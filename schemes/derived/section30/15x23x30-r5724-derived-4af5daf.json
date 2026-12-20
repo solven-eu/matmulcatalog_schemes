@@ -1,0 +1,55 @@
+{
+  "lineage_str": "SumInner(ConcatCols(OrientAs(2x15x15-r345-hk71-16b8c51, ⟨15,2,15⟩), OrientAs(2x15x15-r345-hk71-16b8c51, ⟨15,2,15⟩)), KronProduct(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), OrientAs(5x5x7-r127-perminov_ZT-9d68374, ⟨5,7,5⟩)))",
+  "lineage_compact": "2x15x15-r345-hk71-16b8c51→⟨15,2,15⟩ +p 2x15x15-r345-hk71-16b8c51→⟨15,2,15⟩ +m 3x3x7 ∖[||0] ⊗ 5x5x7-r127-perminov_ZT-9d68374→⟨5,7,5⟩",
+  "lineage": {
+    "op": "SumInner",
+    "left": {
+      "op": "ConcatCols",
+      "left": {
+        "op": "OrientAs",
+        "n": 15,
+        "m": 2,
+        "p": 15,
+        "axisMap": "pnm",
+        "child": {"op": "Atom", "ref": "2x15x15-r345-hk71-16b8c51"}
+      },
+      "right": {
+        "op": "OrientAs",
+        "n": 15,
+        "m": 2,
+        "p": 15,
+        "axisMap": "pnm",
+        "child": {"op": "Atom", "ref": "2x15x15-r345-hk71-16b8c51"}
+      }
+    },
+    "right": {
+      "op": "KronProduct",
+      "outer": {
+        "op": "Project",
+        "keepN": [0, 1, 2],
+        "keepM": [0, 1, 2],
+        "keepP": [1, 2, 3, 4, 5, 6],
+        "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+      },
+      "inner": {
+        "op": "OrientAs",
+        "n": 5,
+        "m": 7,
+        "p": 5,
+        "axisMap": "mpn",
+        "child": {"op": "Atom", "ref": "5x5x7-r127-perminov_ZT-9d68374"}
+      }
+    }
+  },
+  "n": [15, 23, 30],
+  "m": 5724,
+  "hash": "4af5daf546b77675ff90ffaf77ef872cd0b695f3ecf742028225ac97aabdbe87",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "scheme_type": "stub",
+  "verified": true
+}

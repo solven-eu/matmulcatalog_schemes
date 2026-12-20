@@ -1,0 +1,51 @@
+{
+  "lineage_str": "Recombination(base=AxisSplit<1,2,1>=2 :: CANONICAL, allocA=[9], allocB=[2, 20], allocC=[22], leaves=[ConcatCols(OrientAs(2x9x9-r126-hk71-1e432f3, ⟨9,2,9⟩), OrientAs(2x9x13-r182-hk71-da2bf47, ⟨9,2,13⟩)), Serendipitous(3x4x11 ⊗ ⟨3,5,2⟩)])",
+  "lineage_compact": "R[AxisSplit<1,2,1>=2 :: CANONICAL; 9 | 2,20 | 22]",
+  "lineage": {
+    "op": "Recombination",
+    "base": {"op": "Atom", "ref": "AxisSplit<1,2,1>=2 :: CANONICAL"},
+    "allocA": [9],
+    "allocB": [2, 20],
+    "allocC": [22],
+    "leaves": [
+      {
+        "op": "ConcatCols",
+        "left": {
+          "op": "OrientAs",
+          "n": 9,
+          "m": 2,
+          "p": 9,
+          "axisMap": "pnm",
+          "child": {"op": "Atom", "ref": "2x9x9-r126-hk71-1e432f3"}
+        },
+        "right": {
+          "op": "OrientAs",
+          "n": 9,
+          "m": 2,
+          "p": 13,
+          "axisMap": "mnp",
+          "child": {"op": "Atom", "ref": "2x9x13-r182-hk71-da2bf47"}
+        }
+      },
+      {
+        "op": "SerendipitousProduct",
+        "n2": 3,
+        "m2": 5,
+        "p2": 2,
+        "base": {"op": "Atom", "ref": "3x4x11@999a6c3"}
+      }
+    ]
+  },
+  "n": [9, 22, 22],
+  "m": 2644,
+  "hash": "15612236e843f5af517ba2ba123053d3c6ca4be240762b7e64971c7ac22bf17f",
+  "scheme_type": "stub",
+  "verified": true,
+  "fields": [
+    "F2",
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ]
+}

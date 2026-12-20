@@ -1,0 +1,34 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(2x9x17-r238-hk71-7e8b497, ⟨9,17,2⟩), Project(9x17x19, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16], keepP=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]))",
+  "lineage_compact": "2x9x17-r238-hk71-7e8b497→⟨9,17,2⟩ +p 9x17x19 ∖[||0]",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 9,
+      "m": 17,
+      "p": 2,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "2x9x17-r238-hk71-7e8b497"}
+    },
+    "right": {
+      "op": "Project",
+      "keepN": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "keepM": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
+      "keepP": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18],
+      "child": {"op": "Atom", "ref": "9x17x19@6bda6f863602c80835738c25785c2e823ea6f9b360e0c0e9b26a2cbfeb3241e3"}
+    }
+  },
+  "n": [9, 17, 20],
+  "m": 1830,
+  "hash": "3cf6cea50fbc5c4a4d527abde3db615e606b800a8ae6889b51c24a88fd76d5c6",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-20"},
+  "scheme_type": "stub",
+  "verified": true
+}

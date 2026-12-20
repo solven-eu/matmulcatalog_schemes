@@ -1,0 +1,50 @@
+{
+  "lineage_str": "ConcatCols(Serendipitous(OrientAs(2x3x10, ⟨3,10,2⟩) ⊗ ⟨6,2,2⟩), KronProduct(2x2x2, Project(OrientAs(10x9x13, ⟨9,10,13⟩), keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepP=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])))",
+  "lineage_compact": "2x3x10→⟨3,10,2⟩ ⊗ˢ⟨6,2,2⟩ +p 2x2x2 ⊗ 10x9x13→⟨9,10,13⟩ ∖[||0]",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "SerendipitousProduct",
+      "n2": 6,
+      "m2": 2,
+      "p2": 2,
+      "base": {
+        "op": "OrientAs",
+        "n": 3,
+        "m": 10,
+        "p": 2,
+        "axisMap": "mpn",
+        "child": {"op": "Atom", "ref": "2x3x10@60807c7"}
+      }
+    },
+    "right": {
+      "op": "KronProduct",
+      "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+      "inner": {
+        "op": "Project",
+        "keepN": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+        "keepM": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+        "keepP": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+        "child": {
+          "op": "OrientAs",
+          "n": 9,
+          "m": 10,
+          "p": 13,
+          "axisMap": "mnp",
+          "child": {"op": "Atom", "ref": "10x9x13@8c62898"}
+        }
+      }
+    }
+  },
+  "n": [18, 20, 28],
+  "m": 5610,
+  "hash": "fd5c613d9c5c47bec93663476ee8687bf81561f91019dca6c85b552f0535110d",
+  "scheme_type": "stub",
+  "verified": true,
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ]
+}

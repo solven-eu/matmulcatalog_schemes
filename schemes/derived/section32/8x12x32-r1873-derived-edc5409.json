@@ -1,0 +1,44 @@
+{
+  "lineage_str": "ConcatCols(SumInner(OrientAs(2x6x8-r75-perminov_Z-b661843, ⟨8,6,2⟩), OrientAs(2x6x8-r75-perminov_Z-b661843, ⟨8,6,2⟩)), KronProduct(2x3x3, 4x4x10-r115-perminov_ZT-022a32b))",
+  "lineage_compact": "2x6x8-r75-perminov_Z-b661843→⟨8,6,2⟩ +m 2x6x8-r75-perminov_Z-b661843→⟨8,6,2⟩ +p 2x3x3 ⊗ 4x4x10-r115-perminov_ZT-022a32b",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "SumInner",
+      "left": {
+        "op": "OrientAs",
+        "n": 8,
+        "m": 6,
+        "p": 2,
+        "axisMap": "pmn",
+        "child": {"op": "Atom", "ref": "2x6x8-r75-perminov_Z-b661843"}
+      },
+      "right": {
+        "op": "OrientAs",
+        "n": 8,
+        "m": 6,
+        "p": 2,
+        "axisMap": "pmn",
+        "child": {"op": "Atom", "ref": "2x6x8-r75-perminov_Z-b661843"}
+      }
+    },
+    "right": {
+      "op": "KronProduct",
+      "outer": {"op": "Atom", "ref": "2x3x3@497eea7"},
+      "inner": {"op": "Atom", "ref": "4x4x10-r115-perminov_ZT-022a32b"}
+    }
+  },
+  "n": [8, 12, 32],
+  "m": 1873,
+  "hash": "edc54092ecd27a2067da3d9a5cd7ac5b0ea1a3eabc615b7ae0712974eea8fb6a",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "scheme_type": "stub",
+  "verified": true
+}
