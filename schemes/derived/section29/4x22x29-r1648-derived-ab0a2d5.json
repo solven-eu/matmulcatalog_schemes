@@ -1,0 +1,35 @@
+{
+  "lineage_str": "ConcatCols(naive-4x22x1, Serendipitous(OrientAs(2x4x11, ⟨2,11,4⟩) ⊗ ⟨2,2,7⟩))",
+  "lineage_compact": "naive-4x22x1 +p 2x4x11→⟨2,11,4⟩ ⊗ˢ⟨2,2,7⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {"op": "Atom", "ref": "naive-4x22x1"},
+    "right": {
+      "op": "SerendipitousProduct",
+      "n2": 2,
+      "m2": 2,
+      "p2": 7,
+      "base": {
+        "op": "OrientAs",
+        "n": 2,
+        "m": 11,
+        "p": 4,
+        "axisMap": "npm",
+        "child": {"op": "Atom", "ref": "2x4x11@0ae9c5e"}
+      }
+    }
+  },
+  "n": [4, 22, 29],
+  "m": 1648,
+  "hash": "ab0a2d5d1019e843b5c529f251413acd12062fa8b5867559f063eb61b99bd953",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "scheme_type": "stub",
+  "verified": true
+}

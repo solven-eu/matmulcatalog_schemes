@@ -1,0 +1,77 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(2x13x21-r420-hk71-a2b36d8, ⟨13,21,2⟩), ConcatRows(Recombination(base=2x4x4, allocA=[2, 2], allocB=[5, 5, 5, 6], allocC=[6, 6, 6, 6], leaves=[2x5x6-r47-alphaevolve-7387644, Recombination(base=ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])]), KronProduct(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), OrientAs(Recombination(base=ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨3,7,4⟩))))",
+  "lineage_compact": "2x13x21-r420-hk71-a2b36d8→⟨13,21,2⟩ +p R[2x4x4; 2,2 | 5,5,5,6 | 6,6,6,6] +n 3x3x7 ∖[||0] ⊗ R[ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL; 1,1,1 | 1,1,1,1 | 1,1,1,1,1,1,1]→⟨3,7,4⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 13,
+      "m": 21,
+      "p": 2,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "2x13x21-r420-hk71-a2b36d8"}
+    },
+    "right": {
+      "op": "ConcatRows",
+      "top": {
+        "op": "Recombination",
+        "base": {"op": "Atom", "ref": "2x4x4@8cad2d94115a935be395d08eb6a36fef1ac953f78fad3b453f5298e97fcefeb2"},
+        "allocA": [2, 2],
+        "allocB": [5, 5, 5, 6],
+        "allocC": [6, 6, 6, 6],
+        "leaves": [
+          {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"},
+          {
+            "op": "Recombination",
+            "base": {"op": "Atom", "ref": "ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL"},
+            "allocA": [1, 1],
+            "allocB": [1, 1, 1, 1, 1, 1],
+            "allocC": [1, 1, 1, 1, 1, 1],
+            "leaves": [
+              {"op": "Atom", "ref": "naive-1x1x1"}
+            ]
+          }
+        ]
+      },
+      "bottom": {
+        "op": "KronProduct",
+        "outer": {
+          "op": "Project",
+          "keepN": [0, 1, 2],
+          "keepM": [0, 1, 2],
+          "keepP": [1, 2, 3, 4, 5, 6],
+          "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+        },
+        "inner": {
+          "op": "OrientAs",
+          "n": 3,
+          "m": 7,
+          "p": 4,
+          "axisMap": "npm",
+          "child": {
+            "op": "Recombination",
+            "base": {"op": "Atom", "ref": "ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL"},
+            "allocA": [1, 1, 1],
+            "allocB": [1, 1, 1, 1],
+            "allocC": [1, 1, 1, 1, 1, 1, 1],
+            "leaves": [
+              {"op": "Atom", "ref": "naive-1x1x1"}
+            ]
+          }
+        }
+      }
+    }
+  },
+  "n": [13, 21, 26],
+  "m": 4213,
+  "hash": "5e569fb4587e5d1eec4116ff0f9290ffe4db7816b56f794e6ab2d7f9f32a1f02",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-20"},
+  "scheme_type": "stub",
+  "verified": true
+}

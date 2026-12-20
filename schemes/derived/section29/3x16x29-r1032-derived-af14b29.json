@@ -1,0 +1,78 @@
+{
+  "lineage_str": "ConcatCols(SumInner(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), SumInner(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), SumInner(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), SumInner(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), 3x4x6-r54-alphaevolve-c197868)))), ConcatCols(OrientAs(3x10x16-r355-perminov_ZT-6cc036e, ⟨3,16,10⟩), OrientAs(3x13x16-r464-perminov_Q-b26a7aa, ⟨3,16,13⟩)))",
+  "lineage_compact": "3x3x7 ∖[||0] +m 3x3x7 ∖[||0] +m 3x3x7 ∖[||0] +m 3x3x7 ∖[||0] +m 3x4x6-r54-alphaevolve-c197868 +p 3x10x16-r355-perminov_ZT-6cc036e→⟨3,16,10⟩ +p 3x13x16-r464-perminov_Q-b26a7aa→⟨3,16,13⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "SumInner",
+      "left": {
+        "op": "Project",
+        "keepN": [0, 1, 2],
+        "keepM": [0, 1, 2],
+        "keepP": [1, 2, 3, 4, 5, 6],
+        "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+      },
+      "right": {
+        "op": "SumInner",
+        "left": {
+          "op": "Project",
+          "keepN": [0, 1, 2],
+          "keepM": [0, 1, 2],
+          "keepP": [1, 2, 3, 4, 5, 6],
+          "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+        },
+        "right": {
+          "op": "SumInner",
+          "left": {
+            "op": "Project",
+            "keepN": [0, 1, 2],
+            "keepM": [0, 1, 2],
+            "keepP": [1, 2, 3, 4, 5, 6],
+            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+          },
+          "right": {
+            "op": "SumInner",
+            "left": {
+              "op": "Project",
+              "keepN": [0, 1, 2],
+              "keepM": [0, 1, 2],
+              "keepP": [1, 2, 3, 4, 5, 6],
+              "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+            },
+            "right": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"}
+          }
+        }
+      }
+    },
+    "right": {
+      "op": "ConcatCols",
+      "left": {
+        "op": "OrientAs",
+        "n": 3,
+        "m": 16,
+        "p": 10,
+        "axisMap": "npm",
+        "child": {"op": "Atom", "ref": "3x10x16-r355-perminov_ZT-6cc036e"}
+      },
+      "right": {
+        "op": "OrientAs",
+        "n": 3,
+        "m": 16,
+        "p": 13,
+        "axisMap": "npm",
+        "child": {"op": "Atom", "ref": "3x13x16-r464-perminov_Q-b26a7aa"}
+      }
+    }
+  },
+  "n": [3, 16, 29],
+  "m": 1032,
+  "hash": "af14b294073335dac7a53934e584d83836a92a6265d2a177424488574825472d",
+  "scheme_type": "stub",
+  "verified": true,
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ]
+}
