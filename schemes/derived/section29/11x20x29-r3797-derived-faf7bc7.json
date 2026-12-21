@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 5], allocB=[10, 10], allocC=[15, 14], leaves=[6x10x15-r594-perminov_ZT-183864a, Recombination(base=2x2x2, allocA=[3, 2], allocB=[5, 5], allocC=[8, 7], leaves=[Recombination(base=ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), 2x5x8-r63-perminov_Z-0cda074, Recombination(base=ext[3x5x7-r79-perminov_Z-5908efd.json] / <3,5,7>=79 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=ext[2x5x7-r55-perminov_Z-258f126.json] / <2,5,7>=55 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])]), KronProduct(2x2x2, Recombination(base=ext[3x5x7-r79-perminov_Z-5908efd.json] / <3,5,7>=79 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])), Recombination(base=2x2x2, allocA=[3, 2], allocB=[5, 5], allocC=[7, 7], leaves=[Recombination(base=ext[3x5x7-r79-perminov_Z-5908efd.json] / <3,5,7>=79 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=ext[2x5x7-r55-perminov_Z-258f126.json] / <2,5,7>=55 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])])])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 5], allocB=[10, 10], allocC=[15, 14], leaves=[6x10x15, Recombination(base=2x2x2, allocA=[3, 2], allocB=[5, 5], allocC=[8, 7], leaves=[Recombination(base=3x5x8, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), 2x5x8, Recombination(base=3x5x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=2x5x7, allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])]), KronProduct(2x2x2, Recombination(base=3x5x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])), Recombination(base=2x2x2, allocA=[3, 2], allocB=[5, 5], allocC=[7, 7], leaves=[Recombination(base=3x5x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=2x5x7, allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])])])",
   "lineage_compact": "R[2x2x2; 6,5 | 10,10 | 15,14]",
   "lineage": {
     "op": "Recombination",
@@ -8,7 +8,7 @@
     "allocB": [10, 10],
     "allocC": [15, 14],
     "leaves": [
-      {"op": "Atom", "ref": "6x10x15-r594-perminov_ZT-183864a"},
+      {"op": "Atom", "ref": "6x10x15@55a75c6"},
       {
         "op": "Recombination",
         "base": {"op": "@ref", "id": "L0"},
@@ -18,7 +18,7 @@
         "leaves": [
           {
             "op": "Recombination",
-            "base": {"op": "Atom", "ref": "ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL"},
+            "base": {"op": "Atom", "ref": "3x5x8@8be898b"},
             "allocA": [1, 1, 1],
             "allocB": [1, 1, 1, 1, 1],
             "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
@@ -26,10 +26,10 @@
               {"op": "Atom", "ref": "naive-1x1x1"}
             ]
           },
-          {"op": "Atom", "ref": "2x5x8-r63-perminov_Z-0cda074"},
+          {"op": "Atom", "ref": "2x5x8@0cda074"},
           {
             "op": "Recombination",
-            "base": {"op": "Atom", "ref": "ext[3x5x7-r79-perminov_Z-5908efd.json] / <3,5,7>=79 :: CANONICAL"},
+            "base": {"op": "Atom", "ref": "3x5x7@5908efd"},
             "allocA": [1, 1, 1],
             "allocB": [1, 1, 1, 1, 1],
             "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -39,7 +39,7 @@
           },
           {
             "op": "Recombination",
-            "base": {"op": "Atom", "ref": "ext[2x5x7-r55-perminov_Z-258f126.json] / <2,5,7>=55 :: CANONICAL"},
+            "base": {"op": "Atom", "ref": "2x5x7@258f126"},
             "allocA": [1, 1],
             "allocB": [1, 1, 1, 1, 1],
             "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -54,7 +54,7 @@
         "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
         "inner": {
           "op": "Recombination",
-          "base": {"op": "Atom", "ref": "ext[3x5x7-r79-perminov_Z-5908efd.json] / <3,5,7>=79 :: CANONICAL"},
+          "base": {"op": "Atom", "ref": "3x5x7@5908efd"},
           "allocA": [1, 1, 1],
           "allocB": [1, 1, 1, 1, 1],
           "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -72,7 +72,7 @@
         "leaves": [
           {
             "op": "Recombination",
-            "base": {"op": "Atom", "ref": "ext[3x5x7-r79-perminov_Z-5908efd.json] / <3,5,7>=79 :: CANONICAL"},
+            "base": {"op": "Atom", "ref": "3x5x7@5908efd"},
             "allocA": [1, 1, 1],
             "allocB": [1, 1, 1, 1, 1],
             "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -82,7 +82,7 @@
           },
           {
             "op": "Recombination",
-            "base": {"op": "Atom", "ref": "ext[2x5x7-r55-perminov_Z-258f126.json] / <2,5,7>=55 :: CANONICAL"},
+            "base": {"op": "Atom", "ref": "2x5x7@258f126"},
             "allocA": [1, 1],
             "allocB": [1, 1, 1, 1, 1],
             "allocC": [1, 1, 1, 1, 1, 1, 1],

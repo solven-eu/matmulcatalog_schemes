@@ -1,11 +1,11 @@
 {
-  "lineage_str": "ConcatCols(Recombination(base=ext[2x7x7-r76-perminov_Z-f028f76.json] / <2,7,7>=76 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ConcatCols(Recombination(base=ext[2x7x7-r76-perminov_Z-f028f76.json] / <2,7,7>=76 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ConcatCols(Recombination(base=ext[2x7x7-r76-perminov_Z-f028f76.json] / <2,7,7>=76 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), 2x7x9-r99-hk71-07c7ab4)))",
-  "lineage_compact": "R[ext[2x7x7-r76-perminov_Z-f028f76.json] / <2,7,7>=76 :: CANONICAL; 1,1 | 1,1,1,1,1,1,1 | 1,1,1,1,1,1,1] +p R[ext[2x7x7-r76-perminov_Z-f028f76.json] / <2,7,7>=76 :: CANONICAL; 1,1 | 1,1,1,1,1,1,1 | 1,1,1,1,1,1,1] +p R[ext[2x7x7-r76-perminov_Z-f028f76.json] / <2,7,7>=76 :: CANONICAL; 1,1 | 1,1,1,1,1,1,1 | 1,1,1,1,1,1,1] +p 2x7x9-r99-hk71-07c7ab4",
+  "lineage_str": "ConcatCols(Recombination(base=2x7x7, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ConcatCols(Recombination(base=2x7x7, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ConcatCols(Recombination(base=2x7x7, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), 2x7x9)))",
+  "lineage_compact": "R[2x7x7; 1,1 | 1,1,1,1,1,1,1 | 1,1,1,1,1,1,1] +p R[2x7x7; 1,1 | 1,1,1,1,1,1,1 | 1,1,1,1,1,1,1] +p R[2x7x7; 1,1 | 1,1,1,1,1,1,1 | 1,1,1,1,1,1,1] +p 2x7x9",
   "lineage": {
     "op": "ConcatCols",
     "left": {
       "op": "Recombination",
-      "base": {"op": "Atom", "ref": "ext[2x7x7-r76-perminov_Z-f028f76.json] / <2,7,7>=76 :: CANONICAL"},
+      "base": {"op": "Atom", "ref": "2x7x7@0328f2c"},
       "allocA": [1, 1],
       "allocB": [1, 1, 1, 1, 1, 1, 1],
       "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -17,7 +17,7 @@
       "op": "ConcatCols",
       "left": {
         "op": "Recombination",
-        "base": {"op": "Atom", "ref": "ext[2x7x7-r76-perminov_Z-f028f76.json] / <2,7,7>=76 :: CANONICAL"},
+        "base": {"op": "Atom", "ref": "2x7x7@0328f2c"},
         "allocA": [1, 1],
         "allocB": [1, 1, 1, 1, 1, 1, 1],
         "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -29,7 +29,7 @@
         "op": "ConcatCols",
         "left": {
           "op": "Recombination",
-          "base": {"op": "Atom", "ref": "ext[2x7x7-r76-perminov_Z-f028f76.json] / <2,7,7>=76 :: CANONICAL"},
+          "base": {"op": "Atom", "ref": "2x7x7@0328f2c"},
           "allocA": [1, 1],
           "allocB": [1, 1, 1, 1, 1, 1, 1],
           "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -37,7 +37,7 @@
             {"op": "Atom", "ref": "naive-1x1x1"}
           ]
         },
-        "right": {"op": "Atom", "ref": "2x7x9-r99-hk71-07c7ab4"}
+        "right": {"op": "Atom", "ref": "2x7x9@b12c3d7"}
       }
     }
   },
@@ -45,13 +45,15 @@
   "m": 321,
   "hash": "8a7d205fb9adf770cdffda1ec971d1501b6df4e22ffd9ba16c2ea395f0e702a4",
   "fields": [
-    "F2",
-    "F3",
-    "Z",
     "Q",
     "R",
     "C"
   ],
   "scheme_type": "stub",
-  "verified": true
+  "verified": true,
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ]
 }

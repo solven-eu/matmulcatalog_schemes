@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(SumInner(Recombination(base=Transpose(2x4x4, perm=\"ABC->CBA\"), allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), SumInner(OrientAs(2x4x5-r32-alphaevolve-6216e15, ⟨4,5,2⟩), SumInner(OrientAs(2x4x11-r70-perminov_ZT-0ae9c5e, ⟨4,11,2⟩), OrientAs(2x4x11-r70-perminov_ZT-0ae9c5e, ⟨4,11,2⟩)))), SumInner(naive-4x1x30, KronProduct(2x5x6-r47-alphaevolve-7387644, OrientAs(2x5x6-r47-alphaevolve-7387644, ⟨2,6,5⟩))))",
-  "lineage_compact": "R[2x4x4^ABC->CBA; 1,1,1,1 | 1,1,1,1 | 1,1] +m 2x4x5-r32-alphaevolve-6216e15→⟨4,5,2⟩ +m 2x4x11-r70-perminov_ZT-0ae9c5e→⟨4,11,2⟩ +m 2x4x11-r70-perminov_ZT-0ae9c5e→⟨4,11,2⟩ +p naive-4x1x30 +m 2x5x6-r47-alphaevolve-7387644 ⊗ 2x5x6-r47-alphaevolve-7387644→⟨2,6,5⟩",
+  "lineage_str": "ConcatCols(SumInner(Recombination(base=Transpose(2x4x4, perm=\"ABC->CBA\"), allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), SumInner(OrientAs(2x4x5, ⟨4,5,2⟩), SumInner(OrientAs(2x4x11, ⟨4,11,2⟩), OrientAs(2x4x11, ⟨4,11,2⟩)))), SumInner(naive-4x1x30, KronProduct(2x5x6, OrientAs(2x5x6, ⟨2,6,5⟩))))",
+  "lineage_compact": "R[2x4x4^ABC->CBA; 1,1,1,1 | 1,1,1,1 | 1,1] +m 2x4x5→⟨4,5,2⟩ +m 2x4x11→⟨4,11,2⟩ +m 2x4x11→⟨4,11,2⟩ +p naive-4x1x30 +m 2x5x6 ⊗ 2x5x6→⟨2,6,5⟩",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -27,7 +27,7 @@
           "m": 5,
           "p": 2,
           "axisMap": "mpn",
-          "child": {"op": "Atom", "ref": "2x4x5-r32-alphaevolve-6216e15"}
+          "child": {"op": "Atom", "ref": "2x4x5@6216e15"}
         },
         "right": {
           "op": "SumInner",
@@ -37,7 +37,7 @@
             "m": 11,
             "p": 2,
             "axisMap": "mpn",
-            "child": {"op": "Atom", "ref": "2x4x11-r70-perminov_ZT-0ae9c5e"}
+            "child": {"op": "Atom", "ref": "2x4x11@a786a03"}
           },
           "right": {
             "op": "OrientAs",
@@ -45,7 +45,7 @@
             "m": 11,
             "p": 2,
             "axisMap": "mpn",
-            "child": {"op": "Atom", "ref": "2x4x11-r70-perminov_ZT-0ae9c5e"}
+            "child": {"op": "Atom", "ref": "2x4x11@a786a03"}
           }
         }
       }
@@ -55,14 +55,14 @@
       "left": {"op": "Atom", "ref": "naive-4x1x30"},
       "right": {
         "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"},
+        "outer": {"op": "Atom", "ref": "2x5x6@7387644"},
         "inner": {
           "op": "OrientAs",
           "n": 2,
           "m": 6,
           "p": 5,
           "axisMap": "npm",
-          "child": {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"}
+          "child": {"op": "Atom", "ref": "2x5x6@7387644"}
         }
       }
     }

@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=Transpose(3x3x4, perm=\"ABC->ACA\"), allocA=[3, 3, 3], allocB=[4, 4, 4, 4], allocC=[5, 6, 6], leaves=[3x4x6-r54-alphaevolve-c197868, Recombination(base=ext[3x4x5-r47-alphatensor_Z-6bc7fbe.json] / <3,4,5>=47 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1])])",
+  "lineage_str": "Recombination(base=Transpose(3x3x4, perm=\"ABC->ACA\"), allocA=[3, 3, 3], allocB=[4, 4, 4, 4], allocC=[5, 6, 6], leaves=[3x4x6, Recombination(base=3x4x5, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1])])",
   "lineage_compact": "R[3x3x4^ABC->ACA; 3,3,3 | 4,4,4,4 | 5,6,6]",
   "lineage": {
     "op": "Recombination",
@@ -12,10 +12,10 @@
     "allocB": [4, 4, 4, 4],
     "allocC": [5, 6, 6],
     "leaves": [
-      {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"},
+      {"op": "Atom", "ref": "3x4x6@c197868"},
       {
         "op": "Recombination",
-        "base": {"op": "Atom", "ref": "ext[3x4x5-r47-alphatensor_Z-6bc7fbe.json] / <3,4,5>=47 :: CANONICAL"},
+        "base": {"op": "Atom", "ref": "3x4x5@6bc7fbe"},
         "allocA": [1, 1, 1],
         "allocB": [1, 1, 1, 1],
         "allocC": [1, 1, 1, 1, 1],

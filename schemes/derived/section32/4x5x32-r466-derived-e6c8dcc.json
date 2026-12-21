@@ -1,11 +1,11 @@
 {
-  "lineage_str": "ConcatCols(Recombination(base=ext[4x5x8-r118-perminov_ZT-ed19319.json] / <4,5,8>=118 :: CANONICAL, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ConcatCols(4x5x12-r174-perminov_ZT-640e987, 4x5x12-r174-perminov_ZT-640e987))",
-  "lineage_compact": "R[ext[4x5x8-r118-perminov_ZT-ed19319.json] / <4,5,8>=118 :: CANONICAL; 1,1,1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1,1] +p 4x5x12-r174-perminov_ZT-640e987 +p 4x5x12-r174-perminov_ZT-640e987",
+  "lineage_str": "ConcatCols(Recombination(base=4x5x8, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ConcatCols(4x5x12, 4x5x12))",
+  "lineage_compact": "R[4x5x8; 1,1,1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1,1] +p 4x5x12 +p 4x5x12",
   "lineage": {
     "op": "ConcatCols",
     "left": {
       "op": "Recombination",
-      "base": {"op": "Atom", "ref": "ext[4x5x8-r118-perminov_ZT-ed19319.json] / <4,5,8>=118 :: CANONICAL"},
+      "base": {"op": "Atom", "ref": "4x5x8@ed19319"},
       "allocA": [1, 1, 1, 1],
       "allocB": [1, 1, 1, 1, 1],
       "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
@@ -15,8 +15,8 @@
     },
     "right": {
       "op": "ConcatCols",
-      "left": {"op": "Atom", "ref": "4x5x12-r174-perminov_ZT-640e987"},
-      "right": {"op": "Atom", "ref": "4x5x12-r174-perminov_ZT-640e987"}
+      "left": {"op": "Atom", "ref": "4x5x12@640e987"},
+      "right": {"op": "Atom", "ref": "4x5x12@640e987"}
     }
   },
   "n": [4, 5, 32],

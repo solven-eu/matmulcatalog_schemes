@@ -1,5 +1,5 @@
 {
-  "lineage_str": "ConcatCols(Recombination(base=2x2x2, allocA=[5, 5], allocB=[6, 5], allocC=[4, 4], leaves=[OrientAs(4x5x6-r90-alphaevolve-8aa8e60, ⟨5,6,4⟩), OrientAs(4x5x5-r76-alphatensor_Z-54f4614, ⟨5,5,4⟩)]), Recombination(base=2x2x2, allocA=[5, 5], allocB=[6, 5], allocC=[12, 12], leaves=[Recombination(base=2x2x2, allocA=[3, 2], allocB=[3, 3], allocC=[6, 6], leaves=[Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatCols(2x3x3, 2x3x3)]), 5x5x12-r204-perminov_ZT-61a6cb7]))",
+  "lineage_str": "ConcatCols(Recombination(base=2x2x2, allocA=[5, 5], allocB=[6, 5], allocC=[4, 4], leaves=[OrientAs(4x5x6, ⟨5,6,4⟩), OrientAs(4x5x5, ⟨5,5,4⟩)]), Recombination(base=2x2x2, allocA=[5, 5], allocB=[6, 5], allocC=[12, 12], leaves=[Recombination(base=2x2x2, allocA=[3, 2], allocB=[3, 3], allocC=[6, 6], leaves=[Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatCols(2x3x3, 2x3x3)]), 5x5x12]))",
   "lineage_compact": "R[2x2x2; 5,5 | 6,5 | 4,4] +p R[2x2x2; 5,5 | 6,5 | 12,12]",
   "lineage": {
     "op": "ConcatCols",
@@ -16,7 +16,7 @@
           "m": 6,
           "p": 4,
           "axisMap": "mpn",
-          "child": {"op": "Atom", "ref": "4x5x6-r90-alphaevolve-8aa8e60"}
+          "child": {"op": "Atom", "ref": "4x5x6@8aa8e60"}
         },
         {
           "op": "OrientAs",
@@ -24,7 +24,7 @@
           "m": 5,
           "p": 4,
           "axisMap": "mpn",
-          "child": {"op": "Atom", "ref": "4x5x5-r76-alphatensor_Z-54f4614"}
+          "child": {"op": "Atom", "ref": "4x5x5@54f4614"}
         }
       ]
     },
@@ -56,7 +56,7 @@
             }
           ]
         },
-        {"op": "Atom", "ref": "5x5x12-r204-perminov_ZT-61a6cb7"}
+        {"op": "Atom", "ref": "5x5x12@61a6cb7"}
       ]
     }
   },

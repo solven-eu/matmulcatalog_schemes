@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[5, 6], allocB=[8, 8], allocC=[10, 12], leaves=[KronProduct(2x2x2, 3x4x6-r54-alphaevolve-c197868), 6x8x10-r327-perminov_ZT-d052dd5, Recombination(base=2x2x2, allocA=[3, 2], allocB=[4, 4], allocC=[6, 6], leaves=[3x4x6-r54-alphaevolve-c197868, Recombination(base=ext[2x4x6-r39-hk71-bddc04d.json] / <2,4,6>=39 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])]), Recombination(base=2x2x2, allocA=[3, 2], allocB=[4, 4], allocC=[5, 5], leaves=[Recombination(base=3x4x5, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=2x4x5, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1])])])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[5, 6], allocB=[8, 8], allocC=[10, 12], leaves=[KronProduct(2x2x2, 3x4x6), 6x8x10, Recombination(base=2x2x2, allocA=[3, 2], allocB=[4, 4], allocC=[6, 6], leaves=[3x4x6, Recombination(base=2x4x6, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])]), Recombination(base=2x2x2, allocA=[3, 2], allocB=[4, 4], allocC=[5, 5], leaves=[Recombination(base=3x4x5, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=2x4x5, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1])])])",
   "lineage_compact": "R[2x2x2; 5,6 | 8,8 | 10,12]",
   "lineage": {
     "op": "Recombination",
@@ -11,9 +11,9 @@
       {
         "op": "KronProduct",
         "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-        "inner": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"}
+        "inner": {"op": "Atom", "ref": "3x4x6@c197868"}
       },
-      {"op": "Atom", "ref": "6x8x10-r327-perminov_ZT-d052dd5"},
+      {"op": "Atom", "ref": "6x8x10@d052dd5"},
       {
         "op": "Recombination",
         "base": {"op": "@ref", "id": "L0"},
@@ -21,10 +21,10 @@
         "allocB": [4, 4],
         "allocC": [6, 6],
         "leaves": [
-          {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"},
+          {"op": "Atom", "ref": "3x4x6@c197868"},
           {
             "op": "Recombination",
-            "base": {"op": "Atom", "ref": "ext[2x4x6-r39-hk71-bddc04d.json] / <2,4,6>=39 :: CANONICAL"},
+            "base": {"op": "Atom", "ref": "2x4x6@bddc04d"},
             "allocA": [1, 1],
             "allocB": [1, 1, 1, 1],
             "allocC": [1, 1, 1, 1, 1, 1],

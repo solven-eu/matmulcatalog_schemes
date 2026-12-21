@@ -1,5 +1,5 @@
 {
-  "lineage_str": "ConcatCols(Recombination(base=2x2x2, allocA=[3, 2], allocB=[4, 4], allocC=[7, 7], leaves=[Recombination(base=ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), 2x4x7-r45-alphaevolve-7a1bd74]), Recombination(base=2x2x2, allocA=[3, 2], allocB=[4, 4], allocC=[7, 7], leaves=[Recombination(base=ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), 2x4x7-r45-alphaevolve-7a1bd74]))",
+  "lineage_str": "ConcatCols(Recombination(base=2x2x2, allocA=[3, 2], allocB=[4, 4], allocC=[7, 7], leaves=[Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), 2x4x7]), Recombination(base=2x2x2, allocA=[3, 2], allocB=[4, 4], allocC=[7, 7], leaves=[Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), 2x4x7]))",
   "lineage_compact": "R[2x2x2; 3,2 | 4,4 | 7,7] +p R[2x2x2; 3,2 | 4,4 | 7,7]",
   "lineage": {
     "op": "ConcatCols",
@@ -12,7 +12,7 @@
       "leaves": [
         {
           "op": "Recombination",
-          "base": {"op": "Atom", "ref": "ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL"},
+          "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
           "allocA": [1, 1, 1],
           "allocB": [1, 1, 1, 1],
           "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -20,7 +20,7 @@
             {"op": "Atom", "ref": "naive-1x1x1"}
           ]
         },
-        {"op": "Atom", "ref": "2x4x7-r45-alphaevolve-7a1bd74"}
+        {"op": "Atom", "ref": "2x4x7@7a1bd74"}
       ]
     },
     "right": {
@@ -32,7 +32,7 @@
       "leaves": [
         {
           "op": "Recombination",
-          "base": {"op": "Atom", "ref": "ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL"},
+          "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
           "allocA": [1, 1, 1],
           "allocB": [1, 1, 1, 1],
           "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -40,7 +40,7 @@
             {"op": "Atom", "ref": "naive-1x1x1"}
           ]
         },
-        {"op": "Atom", "ref": "2x4x7-r45-alphaevolve-7a1bd74"}
+        {"op": "Atom", "ref": "2x4x7@7a1bd74"}
       ]
     }
   },

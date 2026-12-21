@@ -1,6 +1,6 @@
 {
-  "lineage_str": "SumInner(Serendipitous(OrientAs(2x5x5, ⟨5,2,5⟩) ⊗ ⟨3,4,6⟩), KronProduct(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), OrientAs(5x5x7-r127-perminov_ZT-9d68374, ⟨5,7,5⟩)))",
-  "lineage_compact": "2x5x5→⟨5,2,5⟩ ⊗ˢ⟨3,4,6⟩ +m 3x3x7 ↓[0,1,2|0,1,2|1,2,3,4,5,6] ⊗ 5x5x7-r127-perminov_ZT-9d68374→⟨5,7,5⟩",
+  "lineage_str": "SumInner(Serendipitous(OrientAs(2x5x5, ⟨5,2,5⟩) ⊗ ⟨3,4,6⟩), KronProduct(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), OrientAs(5x5x7, ⟨5,7,5⟩)))",
+  "lineage_compact": "2x5x5→⟨5,2,5⟩ ⊗ˢ⟨3,4,6⟩ +m 3x3x7 ∖[||0] ⊗ 5x5x7→⟨5,7,5⟩",
   "lineage": {
     "op": "SumInner",
     "left": {
@@ -32,7 +32,7 @@
         "m": 7,
         "p": 5,
         "axisMap": "mpn",
-        "child": {"op": "Atom", "ref": "5x5x7-r127-perminov_ZT-9d68374"}
+        "child": {"op": "Atom", "ref": "5x5x7@9d68374"}
       }
     }
   },

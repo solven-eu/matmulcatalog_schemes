@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 8], allocB=[8, 9], allocC=[14, 15], leaves=[8x9x15-r699-perminov_Z-c92bc67, KronProduct(2x2x2, Recombination(base=ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])), Serendipitous(OrientAs(7x2x3, ⟨2,3,7⟩) ⊗ ⟨3,3,2⟩), Serendipitous(OrientAs(2x3x4, ⟨2,4,3⟩) ⊗ ⟨4,2,5⟩), 6x9x15-r529-perminov_Q-5fdb986, Serendipitous(OrientAs(7x2x3, ⟨2,3,7⟩) ⊗ ⟨4,3,2⟩)])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 8], allocB=[8, 9], allocC=[14, 15], leaves=[8x9x15, KronProduct(2x2x2, Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])), Serendipitous(OrientAs(7x2x3, ⟨2,3,7⟩) ⊗ ⟨3,3,2⟩), Serendipitous(OrientAs(2x3x4, ⟨2,4,3⟩) ⊗ ⟨4,2,5⟩), 6x9x15, Serendipitous(OrientAs(7x2x3, ⟨2,3,7⟩) ⊗ ⟨4,3,2⟩)])",
   "lineage_compact": "R[2x2x2; 6,8 | 8,9 | 14,15]",
   "lineage": {
     "op": "Recombination",
@@ -8,13 +8,13 @@
     "allocB": [8, 9],
     "allocC": [14, 15],
     "leaves": [
-      {"op": "Atom", "ref": "8x9x15-r699-perminov_Z-c92bc67"},
+      {"op": "Atom", "ref": "8x9x15@c92bc67"},
       {
         "op": "KronProduct",
         "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
         "inner": {
           "op": "Recombination",
-          "base": {"op": "Atom", "ref": "ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL"},
+          "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
           "allocA": [1, 1, 1],
           "allocB": [1, 1, 1, 1],
           "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -51,7 +51,7 @@
           "child": {"op": "Atom", "ref": "2x3x4@91c6b69"}
         }
       },
-      {"op": "Atom", "ref": "6x9x15-r529-perminov_Q-5fdb986"},
+      {"op": "Atom", "ref": "6x9x15@5fdb986"},
       {
         "op": "SerendipitousProduct",
         "n2": 4,

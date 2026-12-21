@@ -1,18 +1,18 @@
 {
-  "lineage_str": "SumInner(ConcatCols(3x4x6-r54-alphaevolve-c197868, ConcatCols(3x4x6-r54-alphaevolve-c197868, ConcatCols(3x4x6-r54-alphaevolve-c197868, 3x4x6-r54-alphaevolve-c197868))), Recombination(base=2x4x4, allocA=[2, 1], allocB=[6, 6, 6, 6], allocC=[6, 6, 6, 6], leaves=[naive-1x6x6, Recombination(base=ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])]))",
-  "lineage_compact": "3x4x6-r54-alphaevolve-c197868 +p 3x4x6-r54-alphaevolve-c197868 +p 3x4x6-r54-alphaevolve-c197868 +p 3x4x6-r54-alphaevolve-c197868 +m R[2x4x4; 2,1 | 6,6,6,6 | 6,6,6,6]",
+  "lineage_str": "SumInner(ConcatCols(3x4x6, ConcatCols(3x4x6, ConcatCols(3x4x6, 3x4x6))), Recombination(base=2x4x4, allocA=[2, 1], allocB=[6, 6, 6, 6], allocC=[6, 6, 6, 6], leaves=[naive-1x6x6, Recombination(base=2x6x6, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])]))",
+  "lineage_compact": "3x4x6 +p 3x4x6 +p 3x4x6 +p 3x4x6 +m R[2x4x4; 2,1 | 6,6,6,6 | 6,6,6,6]",
   "lineage": {
     "op": "SumInner",
     "left": {
       "op": "ConcatCols",
-      "left": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"},
+      "left": {"op": "Atom", "ref": "3x4x6@c197868"},
       "right": {
         "op": "ConcatCols",
-        "left": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"},
+        "left": {"op": "Atom", "ref": "3x4x6@c197868"},
         "right": {
           "op": "ConcatCols",
-          "left": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"},
-          "right": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"}
+          "left": {"op": "Atom", "ref": "3x4x6@c197868"},
+          "right": {"op": "Atom", "ref": "3x4x6@c197868"}
         }
       }
     },
@@ -26,7 +26,7 @@
         {"op": "Atom", "ref": "naive-1x6x6"},
         {
           "op": "Recombination",
-          "base": {"op": "Atom", "ref": "ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL"},
+          "base": {"op": "Atom", "ref": "2x6x6@7fdebe7"},
           "allocA": [1, 1],
           "allocB": [1, 1, 1, 1, 1, 1],
           "allocC": [1, 1, 1, 1, 1, 1],

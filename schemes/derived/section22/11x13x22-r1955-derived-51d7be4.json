@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[5, 6], allocB=[6, 7], allocC=[10, 12], leaves=[Recombination(base=2x2x2, allocA=[3, 3], allocB=[4, 3], allocC=[6, 6], leaves=[3x4x6-r54-alphaevolve-c197868, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])]), 5x6x10-r216-perminov_ZT-5db4783, ConcatCols(OrientAs(4x5x7-r104-perminov_ZT-4a1b410, ⟨5,7,4⟩), OrientAs(5x6x7-r150-kauers_2026-b7666c1, ⟨5,7,6⟩)), KronProduct(2x2x2, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])), Recombination(base=2x2x2, allocA=[3, 2], allocB=[4, 3], allocC=[6, 6], leaves=[3x4x6-r54-alphaevolve-c197868, Recombination(base=ext[2x4x6-r39-hk71-bddc04d.json] / <2,4,6>=39 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ConcatCols(2x3x3, 2x3x3), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])]), Recombination(base=2x2x2, allocA=[3, 3], allocB=[3, 4], allocC=[4, 6], leaves=[3x4x6-r54-alphaevolve-c197868, Recombination(base=3x3x4, allocA=[1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1]), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), Recombination(base=3x4x4, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1])])])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[5, 6], allocB=[6, 7], allocC=[10, 12], leaves=[Recombination(base=2x2x2, allocA=[3, 3], allocB=[4, 3], allocC=[6, 6], leaves=[3x4x6, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])]), 5x6x10, ConcatCols(OrientAs(4x5x7, ⟨5,7,4⟩), OrientAs(5x6x7, ⟨5,7,6⟩)), KronProduct(2x2x2, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])), Recombination(base=2x2x2, allocA=[3, 2], allocB=[4, 3], allocC=[6, 6], leaves=[3x4x6, Recombination(base=2x4x6, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ConcatCols(2x3x3, 2x3x3), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])]), Recombination(base=2x2x2, allocA=[3, 3], allocB=[3, 4], allocC=[4, 6], leaves=[3x4x6, Recombination(base=3x3x4, allocA=[1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1]), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), Recombination(base=3x4x4, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1])])])",
   "lineage_compact": "R[2x2x2; 5,6 | 6,7 | 10,12]",
   "lineage": {
     "op": "Recombination",
@@ -15,7 +15,7 @@
         "allocB": [4, 3],
         "allocC": [6, 6],
         "leaves": [
-          {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"},
+          {"op": "Atom", "ref": "3x4x6@c197868"},
           {
             "op": "Project",
             "keepN": [0, 1, 2],
@@ -25,7 +25,7 @@
           }
         ]
       },
-      {"op": "Atom", "ref": "5x6x10-r216-perminov_ZT-5db4783"},
+      {"op": "Atom", "ref": "5x6x10@5db4783"},
       {
         "op": "ConcatCols",
         "left": {
@@ -34,7 +34,7 @@
           "m": 7,
           "p": 4,
           "axisMap": "mpn",
-          "child": {"op": "Atom", "ref": "4x5x7-r104-perminov_ZT-4a1b410"}
+          "child": {"op": "Atom", "ref": "4x5x7@4c05684afe2d51e73f7471365c76fe0a1929f0712452ad433f4b4378d0126811"}
         },
         "right": {
           "op": "OrientAs",
@@ -42,7 +42,7 @@
           "m": 7,
           "p": 6,
           "axisMap": "npm",
-          "child": {"op": "Atom", "ref": "5x6x7-r150-kauers_2026-b7666c1"}
+          "child": {"op": "Atom", "ref": "5x6x7@b7666c1"}
         }
       },
       {
@@ -63,10 +63,10 @@
         "allocB": [4, 3],
         "allocC": [6, 6],
         "leaves": [
-          {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"},
+          {"op": "Atom", "ref": "3x4x6@c197868"},
           {
             "op": "Recombination",
-            "base": {"op": "Atom", "ref": "ext[2x4x6-r39-hk71-bddc04d.json] / <2,4,6>=39 :: CANONICAL"},
+            "base": {"op": "Atom", "ref": "2x4x6@bddc04d"},
             "allocA": [1, 1],
             "allocB": [1, 1, 1, 1],
             "allocC": [1, 1, 1, 1, 1, 1],
@@ -95,7 +95,7 @@
         "allocB": [3, 4],
         "allocC": [4, 6],
         "leaves": [
-          {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"},
+          {"op": "Atom", "ref": "3x4x6@c197868"},
           {
             "op": "Recombination",
             "base": {"op": "Atom", "ref": "3x3x4@a5da05f9c305b9f4f041c45b66def9b2ca0fc2d330bf4974bb1c2e863fec89d5"},

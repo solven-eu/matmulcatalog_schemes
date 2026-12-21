@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[3, 3, 3], allocB=[6, 5], allocC=[3, 3, 3], leaves=[Recombination(base=Transpose(3x3x5, perm=\"ABC->BCA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2])]), 9x11x12-r738-perminov_Q-435e5a3)",
-  "lineage_compact": "R[2x3x3^ABC->CAB; 3,3,3 | 6,5 | 3,3,3] +p 9x11x12-r738-perminov_Q-435e5a3",
+  "lineage_str": "ConcatCols(Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[3, 3, 3], allocB=[6, 5], allocC=[3, 3, 3], leaves=[Recombination(base=Transpose(3x3x5, perm=\"ABC->BCA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2])]), 9x11x12)",
+  "lineage_compact": "R[2x3x3^ABC->CAB; 3,3,3 | 6,5 | 3,3,3] +p 9x11x12",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -44,7 +44,7 @@
         }
       ]
     },
-    "right": {"op": "Atom", "ref": "9x11x12-r738-perminov_Q-435e5a3"}
+    "right": {"op": "Atom", "ref": "9x11x12@435e5a3"}
   },
   "n": [9, 11, 21],
   "m": 1314,

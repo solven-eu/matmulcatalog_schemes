@@ -1,20 +1,20 @@
 {
-  "lineage_str": "ConcatCols(4x8x8-r180-perminov_ZT-7ab537a, ConcatCols(KronProduct(2x2x2, 2x4x5-r32-alphaevolve-6216e15), KronProduct(2x2x2, 2x4x5-r32-alphaevolve-6216e15)))",
-  "lineage_compact": "4x8x8-r180-perminov_ZT-7ab537a +p 2x2x2 ⊗ 2x4x5-r32-alphaevolve-6216e15 +p 2x2x2 ⊗ 2x4x5-r32-alphaevolve-6216e15",
+  "lineage_str": "ConcatCols(4x8x8, ConcatCols(KronProduct(2x2x2, 2x4x5), KronProduct(2x2x2, 2x4x5)))",
+  "lineage_compact": "4x8x8 +p 2x2x2 ⊗ 2x4x5 +p 2x2x2 ⊗ 2x4x5",
   "lineage": {
     "op": "ConcatCols",
-    "left": {"op": "Atom", "ref": "4x8x8-r180-perminov_ZT-7ab537a"},
+    "left": {"op": "Atom", "ref": "4x8x8@7ab537a"},
     "right": {
       "op": "ConcatCols",
       "left": {
         "op": "KronProduct",
         "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-        "inner": {"op": "Atom", "ref": "2x4x5-r32-alphaevolve-6216e15"}
+        "inner": {"op": "Atom", "ref": "2x4x5@6216e15"}
       },
       "right": {
         "op": "KronProduct",
         "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-        "inner": {"op": "Atom", "ref": "2x4x5-r32-alphaevolve-6216e15"}
+        "inner": {"op": "Atom", "ref": "2x4x5@6216e15"}
       }
     }
   },

@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(Recombination(base=2x2x2, allocA=[3, 2], allocB=[5, 5], allocC=[5, 5], leaves=[Recombination(base=3x5x5, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=2x5x5, allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1])]), SumInner(5x5x12-r204-perminov_ZT-61a6cb7, 5x5x12-r204-perminov_ZT-61a6cb7))",
-  "lineage_compact": "R[2x2x2; 3,2 | 5,5 | 5,5] +p 5x5x12-r204-perminov_ZT-61a6cb7 +m 5x5x12-r204-perminov_ZT-61a6cb7",
+  "lineage_str": "ConcatCols(Recombination(base=2x2x2, allocA=[3, 2], allocB=[5, 5], allocC=[5, 5], leaves=[Recombination(base=3x5x5, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=2x5x5, allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1])]), SumInner(5x5x12, 5x5x12))",
+  "lineage_compact": "R[2x2x2; 3,2 | 5,5 | 5,5] +p 5x5x12 +m 5x5x12",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -34,8 +34,8 @@
     },
     "right": {
       "op": "SumInner",
-      "left": {"op": "Atom", "ref": "5x5x12-r204-perminov_ZT-61a6cb7"},
-      "right": {"op": "Atom", "ref": "5x5x12-r204-perminov_ZT-61a6cb7"}
+      "left": {"op": "Atom", "ref": "5x5x12@61a6cb7"},
+      "right": {"op": "Atom", "ref": "5x5x12@61a6cb7"}
     }
   },
   "n": [5, 10, 22],

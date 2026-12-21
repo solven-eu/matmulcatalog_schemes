@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(SumInner(OrientAs(3x5x6-r68-alphaevolve-14be9c3, ⟨5,6,3⟩), OrientAs(Recombination(base=ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨5,8,3⟩)), Recombination(base=2x4x4, allocA=[2, 3], allocB=[3, 3, 3, 5], allocC=[6, 6, 6, 6], leaves=[Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatCols(2x3x3, 2x3x3), 3x5x6-r68-alphaevolve-14be9c3, 2x5x6-r47-alphaevolve-7387644]))",
-  "lineage_compact": "3x5x6-r68-alphaevolve-14be9c3→⟨5,6,3⟩ +m R[ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL; 1,1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1,1]→⟨5,8,3⟩ +p R[2x4x4; 2,3 | 3,3,3,5 | 6,6,6,6]",
+  "lineage_str": "ConcatCols(SumInner(OrientAs(3x5x6, ⟨5,6,3⟩), OrientAs(Recombination(base=3x5x8, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨5,8,3⟩)), Recombination(base=2x4x4, allocA=[2, 3], allocB=[3, 3, 3, 5], allocC=[6, 6, 6, 6], leaves=[Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatCols(2x3x3, 2x3x3), 3x5x6, 2x5x6]))",
+  "lineage_compact": "3x5x6→⟨5,6,3⟩ +m R[3x5x8; 1,1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1,1]→⟨5,8,3⟩ +p R[2x4x4; 2,3 | 3,3,3,5 | 6,6,6,6]",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -11,7 +11,7 @@
         "m": 6,
         "p": 3,
         "axisMap": "mpn",
-        "child": {"op": "Atom", "ref": "3x5x6-r68-alphaevolve-14be9c3"}
+        "child": {"op": "Atom", "ref": "3x5x6@14be9c3"}
       },
       "right": {
         "op": "OrientAs",
@@ -21,7 +21,7 @@
         "axisMap": "mpn",
         "child": {
           "op": "Recombination",
-          "base": {"op": "Atom", "ref": "ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL"},
+          "base": {"op": "Atom", "ref": "3x5x8@8be898b"},
           "allocA": [1, 1, 1],
           "allocB": [1, 1, 1, 1, 1],
           "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
@@ -50,8 +50,8 @@
           "left": {"op": "Atom", "ref": "2x3x3@497eea7"},
           "right": {"op": "Atom", "ref": "2x3x3@497eea7"}
         },
-        {"op": "Atom", "ref": "3x5x6-r68-alphaevolve-14be9c3"},
-        {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"}
+        {"op": "Atom", "ref": "3x5x6@14be9c3"},
+        {"op": "Atom", "ref": "2x5x6@7387644"}
       ]
     }
   },

@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(2x6x8-r75-perminov_Z-b661843, ⟨2,8,6⟩), ConcatCols(OrientAs(2x6x8-r75-perminov_Z-b661843, ⟨2,8,6⟩), ConcatCols(OrientAs(2x6x8-r75-perminov_Z-b661843, ⟨2,8,6⟩), ConcatCols(OrientAs(2x6x8-r75-perminov_Z-b661843, ⟨2,8,6⟩), 2x8x8-r100-hk71-1fe5b7a))))",
-  "lineage_compact": "2x6x8-r75-perminov_Z-b661843→⟨2,8,6⟩ +p 2x6x8-r75-perminov_Z-b661843→⟨2,8,6⟩ +p 2x6x8-r75-perminov_Z-b661843→⟨2,8,6⟩ +p 2x6x8-r75-perminov_Z-b661843→⟨2,8,6⟩ +p 2x8x8-r100-hk71-1fe5b7a",
+  "lineage_str": "ConcatCols(OrientAs(2x6x8, ⟨2,8,6⟩), ConcatCols(OrientAs(2x6x8, ⟨2,8,6⟩), ConcatCols(OrientAs(2x6x8, ⟨2,8,6⟩), ConcatCols(OrientAs(2x6x8, ⟨2,8,6⟩), 2x8x8))))",
+  "lineage_compact": "2x6x8→⟨2,8,6⟩ +p 2x6x8→⟨2,8,6⟩ +p 2x6x8→⟨2,8,6⟩ +p 2x6x8→⟨2,8,6⟩ +p 2x8x8",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -9,7 +9,7 @@
       "m": 8,
       "p": 6,
       "axisMap": "npm",
-      "child": {"op": "Atom", "ref": "2x6x8-r75-perminov_Z-b661843"}
+      "child": {"op": "Atom", "ref": "2x6x8@c299d3c"}
     },
     "right": {
       "op": "ConcatCols",
@@ -19,7 +19,7 @@
         "m": 8,
         "p": 6,
         "axisMap": "npm",
-        "child": {"op": "Atom", "ref": "2x6x8-r75-perminov_Z-b661843"}
+        "child": {"op": "Atom", "ref": "2x6x8@c299d3c"}
       },
       "right": {
         "op": "ConcatCols",
@@ -29,7 +29,7 @@
           "m": 8,
           "p": 6,
           "axisMap": "npm",
-          "child": {"op": "Atom", "ref": "2x6x8-r75-perminov_Z-b661843"}
+          "child": {"op": "Atom", "ref": "2x6x8@c299d3c"}
         },
         "right": {
           "op": "ConcatCols",
@@ -39,9 +39,9 @@
             "m": 8,
             "p": 6,
             "axisMap": "npm",
-            "child": {"op": "Atom", "ref": "2x6x8-r75-perminov_Z-b661843"}
+            "child": {"op": "Atom", "ref": "2x6x8@c299d3c"}
           },
-          "right": {"op": "Atom", "ref": "2x8x8-r100-hk71-1fe5b7a"}
+          "right": {"op": "Atom", "ref": "2x8x8@fd9722e"}
         }
       }
     }
@@ -50,13 +50,15 @@
   "m": 392,
   "hash": "bfe58b4968dc6b08c2e448fc7c1229352dec6f787274ead0fed9d41c8ead0913",
   "fields": [
-    "F2",
-    "F3",
-    "Z",
     "Q",
     "R",
     "C"
   ],
   "scheme_type": "stub",
-  "verified": true
+  "verified": true,
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ]
 }

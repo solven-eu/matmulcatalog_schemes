@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(KronProduct(2x2x2, Recombination(base=ext[2x7x7-r76-perminov_Z-f028f76.json] / <2,7,7>=76 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])), 4x14x15-r557-perminov_Q-423ba1e)",
-  "lineage_compact": "2x2x2 ⊗ R[ext[2x7x7-r76-perminov_Z-f028f76.json] / <2,7,7>=76 :: CANONICAL; 1,1 | 1,1,1,1,1,1,1 | 1,1,1,1,1,1,1] +p 4x14x15-r557-perminov_Q-423ba1e",
+  "lineage_str": "ConcatCols(KronProduct(2x2x2, Recombination(base=2x7x7, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])), 4x14x15)",
+  "lineage_compact": "2x2x2 ⊗ R[2x7x7; 1,1 | 1,1,1,1,1,1,1 | 1,1,1,1,1,1,1] +p 4x14x15",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -8,7 +8,7 @@
       "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
       "inner": {
         "op": "Recombination",
-        "base": {"op": "Atom", "ref": "ext[2x7x7-r76-perminov_Z-f028f76.json] / <2,7,7>=76 :: CANONICAL"},
+        "base": {"op": "Atom", "ref": "2x7x7@0328f2c"},
         "allocA": [1, 1],
         "allocB": [1, 1, 1, 1, 1, 1, 1],
         "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -17,7 +17,7 @@
         ]
       }
     },
-    "right": {"op": "Atom", "ref": "4x14x15-r557-perminov_Q-423ba1e"}
+    "right": {"op": "Atom", "ref": "4x14x15@06ecb7a"}
   },
   "n": [4, 14, 29],
   "m": 1076,

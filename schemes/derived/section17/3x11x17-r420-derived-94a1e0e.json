@@ -1,13 +1,13 @@
 {
-  "lineage_str": "ConcatCols(SumInner(Recombination(base=ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ConcatCols(Recombination(base=Transpose(3x3x6, perm=\"ABC->ACA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=ext[3x5x6-r68-alphaevolve-14be9c3.json] / <3,6,5>=68 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1]))), SumInner(3x5x9-r102-perminov_ZT-bf97d17, ConcatCols(Recombination(base=Transpose(3x3x6, perm=\"ABC->ACA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), ConcatCols(Recombination(base=Transpose(3x3x6, perm=\"ABC->ACA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=Transpose(3x3x6, perm=\"ABC->ACA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1])))))",
-  "lineage_compact": "R[ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL; 1,1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1,1] +m R[3x3x6^ABC->ACA; 1,1,1 | 1,1,1,1,1,1 | 1,1,1] +p R[ext[3x5x6-r68-alphaevolve-14be9c3.json] / <3,6,5>=68 :: CANONICAL; 1,1,1 | 1,1,1,1,1,1 | 1,1,1,1,1] +p 3x5x9-r102-perminov_ZT-bf97d17 +m R[3x3x6^ABC->ACA; 1,1,1 | 1,1,1,1,1,1 | 1,1,1] +p R[3x3x6^ABC->ACA; 1,1,1 | 1,1,1,1,1,1 | 1,1,1] +p R[3x3x6^ABC->ACA; 1,1,1 | 1,1,1,1,1,1 | 1,1,1]",
+  "lineage_str": "ConcatCols(SumInner(Recombination(base=3x5x8, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ConcatCols(Recombination(base=Transpose(3x3x6, perm=\"ABC->ACA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=3x5x6, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1]))), SumInner(3x5x9, ConcatCols(Recombination(base=Transpose(3x3x6, perm=\"ABC->ACA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), ConcatCols(Recombination(base=Transpose(3x3x6, perm=\"ABC->ACA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=Transpose(3x3x6, perm=\"ABC->ACA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1])))))",
+  "lineage_compact": "R[3x5x8; 1,1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1,1] +m R[3x3x6^ABC->ACA; 1,1,1 | 1,1,1,1,1,1 | 1,1,1] +p R[3x5x6; 1,1,1 | 1,1,1,1,1,1 | 1,1,1,1,1] +p 3x5x9 +m R[3x3x6^ABC->ACA; 1,1,1 | 1,1,1,1,1,1 | 1,1,1] +p R[3x3x6^ABC->ACA; 1,1,1 | 1,1,1,1,1,1 | 1,1,1] +p R[3x3x6^ABC->ACA; 1,1,1 | 1,1,1,1,1,1 | 1,1,1]",
   "lineage": {
     "op": "ConcatCols",
     "left": {
       "op": "SumInner",
       "left": {
         "op": "Recombination",
-        "base": {"op": "Atom", "ref": "ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL"},
+        "base": {"op": "Atom", "ref": "3x5x8@8be898b"},
         "allocA": [1, 1, 1],
         "allocB": [1, 1, 1, 1, 1],
         "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
@@ -34,7 +34,7 @@
         },
         "right": {
           "op": "Recombination",
-          "base": {"op": "Atom", "ref": "ext[3x5x6-r68-alphaevolve-14be9c3.json] / <3,6,5>=68 :: CANONICAL"},
+          "base": {"op": "Atom", "ref": "3x5x6@14be9c3"},
           "allocA": [1, 1, 1],
           "allocB": [1, 1, 1, 1, 1, 1],
           "allocC": [1, 1, 1, 1, 1],
@@ -46,7 +46,7 @@
     },
     "right": {
       "op": "SumInner",
-      "left": {"op": "Atom", "ref": "3x5x9-r102-perminov_ZT-bf97d17"},
+      "left": {"op": "Atom", "ref": "3x5x9@bf97d17"},
       "right": {
         "op": "ConcatCols",
         "left": {

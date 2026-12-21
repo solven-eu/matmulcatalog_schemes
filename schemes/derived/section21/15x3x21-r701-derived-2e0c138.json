@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatRows(KronProduct(naive-1x1x7, Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), ConcatCols(OrientAs(3x7x9-r141-perminov_ZT-50734ab, ⟨9,3,7⟩), OrientAs(3x9x14-r281-perminov_ZT-951dd66, ⟨9,3,14⟩)))",
-  "lineage_compact": "naive-1x1x7 ⊗ 3x3x7→⟨7,3,3⟩ ∖[0||] +n 3x7x9-r141-perminov_ZT-50734ab→⟨9,3,7⟩ +p 3x9x14-r281-perminov_ZT-951dd66→⟨9,3,14⟩",
+  "lineage_str": "ConcatRows(KronProduct(naive-1x1x7, Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), ConcatCols(OrientAs(3x7x9, ⟨9,3,7⟩), OrientAs(3x9x14, ⟨9,3,14⟩)))",
+  "lineage_compact": "naive-1x1x7 ⊗ 3x3x7→⟨7,3,3⟩ ∖[0||] +n 3x7x9→⟨9,3,7⟩ +p 3x9x14→⟨9,3,14⟩",
   "lineage": {
     "op": "ConcatRows",
     "top": {
@@ -29,7 +29,7 @@
         "m": 3,
         "p": 7,
         "axisMap": "pnm",
-        "child": {"op": "Atom", "ref": "3x7x9-r141-perminov_ZT-50734ab"}
+        "child": {"op": "Atom", "ref": "3x7x9@50734ab"}
       },
       "right": {
         "op": "OrientAs",
@@ -37,7 +37,7 @@
         "m": 3,
         "p": 14,
         "axisMap": "mnp",
-        "child": {"op": "Atom", "ref": "3x9x14-r281-perminov_ZT-951dd66"}
+        "child": {"op": "Atom", "ref": "3x9x14@67023b7"}
       }
     }
   },

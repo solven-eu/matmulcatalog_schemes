@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(4x4x10-r115-perminov_ZT-022a32b, ⟨4,10,4⟩), KronProduct(Recombination(base=2x2x2, allocA=[1, 1], allocB=[1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), Recombination(base=ext[2x5x7-r55-perminov_Z-258f126.json] / <2,5,7>=55 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])))",
-  "lineage_compact": "4x4x10-r115-perminov_ZT-022a32b→⟨4,10,4⟩ +p R[2x2x2; 1,1 | 1,1 | 1,1] ⊗ R[ext[2x5x7-r55-perminov_Z-258f126.json] / <2,5,7>=55 :: CANONICAL; 1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1]",
+  "lineage_str": "ConcatCols(OrientAs(4x4x10, ⟨4,10,4⟩), KronProduct(Recombination(base=2x2x2, allocA=[1, 1], allocB=[1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), Recombination(base=2x5x7, allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])))",
+  "lineage_compact": "4x4x10→⟨4,10,4⟩ +p R[2x2x2; 1,1 | 1,1 | 1,1] ⊗ R[2x5x7; 1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1]",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -9,7 +9,7 @@
       "m": 10,
       "p": 4,
       "axisMap": "mpn",
-      "child": {"op": "Atom", "ref": "4x4x10-r115-perminov_ZT-022a32b"}
+      "child": {"op": "Atom", "ref": "4x4x10@022a32b"}
     },
     "right": {
       "op": "KronProduct",
@@ -25,7 +25,7 @@
       },
       "inner": {
         "op": "Recombination",
-        "base": {"op": "Atom", "ref": "ext[2x5x7-r55-perminov_Z-258f126.json] / <2,5,7>=55 :: CANONICAL"},
+        "base": {"op": "Atom", "ref": "2x5x7@258f126"},
         "allocA": [1, 1],
         "allocB": [1, 1, 1, 1, 1],
         "allocC": [1, 1, 1, 1, 1, 1, 1],

@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(Recombination(base=Transpose(2x4x5, perm=\"ABC->ACB\"), allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1]), ConcatCols(2x5x6-r47-alphaevolve-7387644, ConcatCols(2x5x6-r47-alphaevolve-7387644, 2x5x6-r47-alphaevolve-7387644)))",
-  "lineage_compact": "R[2x4x5^ABC->ACB; 1,1 | 1,1,1,1,1 | 1,1,1,1] +p 2x5x6-r47-alphaevolve-7387644 +p 2x5x6-r47-alphaevolve-7387644 +p 2x5x6-r47-alphaevolve-7387644",
+  "lineage_str": "ConcatCols(Recombination(base=Transpose(2x4x5, perm=\"ABC->ACB\"), allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1]), ConcatCols(2x5x6, ConcatCols(2x5x6, 2x5x6)))",
+  "lineage_compact": "R[2x4x5^ABC->ACB; 1,1 | 1,1,1,1,1 | 1,1,1,1] +p 2x5x6 +p 2x5x6 +p 2x5x6",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -19,11 +19,11 @@
     },
     "right": {
       "op": "ConcatCols",
-      "left": {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"},
+      "left": {"op": "Atom", "ref": "2x5x6@7387644"},
       "right": {
         "op": "ConcatCols",
-        "left": {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"},
-        "right": {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"}
+        "left": {"op": "Atom", "ref": "2x5x6@7387644"},
+        "right": {"op": "Atom", "ref": "2x5x6@7387644"}
       }
     }
   },

@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(2x6x8-r75-perminov_Z-b661843, ⟨2,8,6⟩), ConcatCols(OrientAs(2x6x8-r75-perminov_Z-b661843, ⟨2,8,6⟩), 2x8x8-r100-hk71-1fe5b7a))",
-  "lineage_compact": "2x6x8-r75-perminov_Z-b661843→⟨2,8,6⟩ +p 2x6x8-r75-perminov_Z-b661843→⟨2,8,6⟩ +p 2x8x8-r100-hk71-1fe5b7a",
+  "lineage_str": "ConcatCols(OrientAs(2x6x8, ⟨2,8,6⟩), ConcatCols(OrientAs(2x6x8, ⟨2,8,6⟩), 2x8x8))",
+  "lineage_compact": "2x6x8→⟨2,8,6⟩ +p 2x6x8→⟨2,8,6⟩ +p 2x8x8",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -9,7 +9,7 @@
       "m": 8,
       "p": 6,
       "axisMap": "npm",
-      "child": {"op": "Atom", "ref": "2x6x8-r75-perminov_Z-b661843"}
+      "child": {"op": "Atom", "ref": "2x6x8@c299d3c"}
     },
     "right": {
       "op": "ConcatCols",
@@ -19,22 +19,24 @@
         "m": 8,
         "p": 6,
         "axisMap": "npm",
-        "child": {"op": "Atom", "ref": "2x6x8-r75-perminov_Z-b661843"}
+        "child": {"op": "Atom", "ref": "2x6x8@c299d3c"}
       },
-      "right": {"op": "Atom", "ref": "2x8x8-r100-hk71-1fe5b7a"}
+      "right": {"op": "Atom", "ref": "2x8x8@fd9722e"}
     }
   },
   "n": [2, 8, 20],
   "m": 244,
   "hash": "f61763f4a6d7956ed5dfb31b3a4cf8568b891e3e0a7a08fa6844e6500f5b4d79",
   "fields": [
-    "F2",
-    "F3",
-    "Z",
     "Q",
     "R",
     "C"
   ],
   "scheme_type": "stub",
-  "verified": true
+  "verified": true,
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ]
 }

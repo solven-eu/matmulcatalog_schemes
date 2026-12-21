@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 8], allocB=[9, 9], allocC=[11, 12], leaves=[Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[3, 3, 2], allocB=[3, 3, 3], allocC=[6, 6], leaves=[Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatCols(2x3x3, 2x3x3)]), 8x9x11-r521-perminov_ZT-fa59ef2, 6x9x12-r429-perminov_Q-45a8a82, 6x9x11-r404-perminov_Q-634a6fe])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 8], allocB=[9, 9], allocC=[11, 12], leaves=[Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[3, 3, 2], allocB=[3, 3, 3], allocC=[6, 6], leaves=[Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatCols(2x3x3, 2x3x3)]), 8x9x11, Transpose(6x12x9, perm=\"ABC->ACB\"), 6x9x11])",
   "lineage_compact": "R[2x2x2; 6,8 | 9,9 | 11,12]",
   "lineage": {
     "op": "Recombination",
@@ -33,9 +33,13 @@
           }
         ]
       },
-      {"op": "Atom", "ref": "8x9x11-r521-perminov_ZT-fa59ef2"},
-      {"op": "Atom", "ref": "6x9x12-r429-perminov_Q-45a8a82"},
-      {"op": "Atom", "ref": "6x9x11-r404-perminov_Q-634a6fe"}
+      {"op": "Atom", "ref": "8x9x11@fa59ef2"},
+      {
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "6x12x9@99de852"}
+      },
+      {"op": "Atom", "ref": "6x9x11@634a6fe"}
     ]
   },
   "n": [14, 18, 23],

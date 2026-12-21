@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[4, 4, 3], allocB=[11, 11], allocC=[9, 9, 9], leaves=[OrientAs(4x9x11-r275-perminov_ZT-58d6c5a, ⟨4,11,9⟩), SumInner(3x5x9-r102-perminov_ZT-bf97d17, ConcatCols(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), ConcatCols(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]))))])",
+  "lineage_str": "Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[4, 4, 3], allocB=[11, 11], allocC=[9, 9, 9], leaves=[OrientAs(4x9x11, ⟨4,11,9⟩), SumInner(3x5x9, ConcatCols(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), ConcatCols(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]))))])",
   "lineage_compact": "R[2x3x3^ABC->CAB; 4,4,3 | 11,11 | 9,9,9]",
   "lineage": {
     "op": "Recombination",
@@ -18,11 +18,11 @@
         "m": 11,
         "p": 9,
         "axisMap": "npm",
-        "child": {"op": "Atom", "ref": "4x9x11-r275-perminov_ZT-58d6c5a"}
+        "child": {"op": "Atom", "ref": "4x9x11@58d6c5a"}
       },
       {
         "op": "SumInner",
-        "left": {"op": "Atom", "ref": "3x5x9-r102-perminov_ZT-bf97d17"},
+        "left": {"op": "Atom", "ref": "3x5x9@bf97d17"},
         "right": {
           "op": "ConcatCols",
           "left": {

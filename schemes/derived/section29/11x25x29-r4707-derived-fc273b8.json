@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 5], allocB=[13, 12], allocC=[15, 14], leaves=[6x13x15-r763-perminov_Z-cacc65a, 6x12x15-r686-perminov_Q-a06dc94, Recombination(base=2x2x2, allocA=[3, 2], allocB=[7, 6], allocC=[7, 7], leaves=[3x7x7-r111-perminov_Z-1e6a476, Recombination(base=ext[2x7x7-r76-perminov_Z-f028f76.json] / <2,7,7>=76 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=ext[2x6x7-r66-perminov_ZT-ed57436.json] / <2,6,7>=66 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ConcatCols(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), OrientAs(3x4x6-r54-alphaevolve-c197868, ⟨3,6,4⟩))]), Serendipitous(2x4x7 ⊗ ⟨3,3,2⟩), ConcatCols(OrientAs(5x5x12-r204-perminov_ZT-61a6cb7, ⟨5,12,5⟩), ConcatCols(OrientAs(5x5x12-r204-perminov_ZT-61a6cb7, ⟨5,12,5⟩), OrientAs(5x5x12-r204-perminov_ZT-61a6cb7, ⟨5,12,5⟩)))])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 5], allocB=[13, 12], allocC=[15, 14], leaves=[6x13x15, 6x12x15, Recombination(base=2x2x2, allocA=[3, 2], allocB=[7, 6], allocC=[7, 7], leaves=[3x7x7, Recombination(base=2x7x7, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=2x6x7, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ConcatCols(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), OrientAs(3x4x6, ⟨3,6,4⟩))]), Serendipitous(2x4x7 ⊗ ⟨3,3,2⟩), ConcatCols(OrientAs(5x5x12, ⟨5,12,5⟩), ConcatCols(OrientAs(5x5x12, ⟨5,12,5⟩), OrientAs(5x5x12, ⟨5,12,5⟩)))])",
   "lineage_compact": "R[2x2x2; 6,5 | 13,12 | 15,14]",
   "lineage": {
     "op": "Recombination",
@@ -8,8 +8,8 @@
     "allocB": [13, 12],
     "allocC": [15, 14],
     "leaves": [
-      {"op": "Atom", "ref": "6x13x15-r763-perminov_Z-cacc65a"},
-      {"op": "Atom", "ref": "6x12x15-r686-perminov_Q-a06dc94"},
+      {"op": "Atom", "ref": "6x13x15@cd9fe7a"},
+      {"op": "Atom", "ref": "6x12x15@a06dc94"},
       {
         "op": "Recombination",
         "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
@@ -17,10 +17,10 @@
         "allocB": [7, 6],
         "allocC": [7, 7],
         "leaves": [
-          {"op": "Atom", "ref": "3x7x7-r111-perminov_Z-1e6a476"},
+          {"op": "Atom", "ref": "3x7x7@1e6a476"},
           {
             "op": "Recombination",
-            "base": {"op": "Atom", "ref": "ext[2x7x7-r76-perminov_Z-f028f76.json] / <2,7,7>=76 :: CANONICAL"},
+            "base": {"op": "Atom", "ref": "2x7x7@0328f2c"},
             "allocA": [1, 1],
             "allocB": [1, 1, 1, 1, 1, 1, 1],
             "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -30,7 +30,7 @@
           },
           {
             "op": "Recombination",
-            "base": {"op": "Atom", "ref": "ext[2x6x7-r66-perminov_ZT-ed57436.json] / <2,6,7>=66 :: CANONICAL"},
+            "base": {"op": "Atom", "ref": "2x6x7@498433d"},
             "allocA": [1, 1],
             "allocB": [1, 1, 1, 1, 1, 1],
             "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -60,7 +60,7 @@
               "m": 6,
               "p": 4,
               "axisMap": "npm",
-              "child": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"}
+              "child": {"op": "Atom", "ref": "3x4x6@c197868"}
             }
           }
         ]
@@ -80,7 +80,7 @@
           "m": 12,
           "p": 5,
           "axisMap": "mpn",
-          "child": {"op": "Atom", "ref": "5x5x12-r204-perminov_ZT-61a6cb7"}
+          "child": {"op": "Atom", "ref": "5x5x12@61a6cb7"}
         },
         "right": {
           "op": "ConcatCols",
@@ -90,7 +90,7 @@
             "m": 12,
             "p": 5,
             "axisMap": "mpn",
-            "child": {"op": "Atom", "ref": "5x5x12-r204-perminov_ZT-61a6cb7"}
+            "child": {"op": "Atom", "ref": "5x5x12@61a6cb7"}
           },
           "right": {
             "op": "OrientAs",
@@ -98,7 +98,7 @@
             "m": 12,
             "p": 5,
             "axisMap": "mpn",
-            "child": {"op": "Atom", "ref": "5x5x12-r204-perminov_ZT-61a6cb7"}
+            "child": {"op": "Atom", "ref": "5x5x12@61a6cb7"}
           }
         }
       }

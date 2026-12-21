@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[10, 12], allocB=[12, 16], allocC=[14, 15], leaves=[OrientAs(12x15x16-r1725-perminov_Z-337086a, ⟨12,16,15⟩), 10x12x14-r1048-perminov_ZT-107b016, OrientAs(10x14x16-r1398-perminov_Q-0e7ae97, ⟨10,16,14⟩), KronProduct(2x4x5-r32-alphaevolve-6216e15, Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), OrientAs(Serendipitous(OrientAs(3x4x5, ⟨5,3,4⟩) ⊗ ⟨2,5,4⟩), ⟨10,16,15⟩), OrientAs(12x14x16-r1617-perminov_Q-1500a76, ⟨12,16,14⟩)])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[10, 12], allocB=[12, 16], allocC=[14, 15], leaves=[OrientAs(12x15x16, ⟨12,16,15⟩), 10x12x14, OrientAs(10x14x16, ⟨10,16,14⟩), KronProduct(2x4x5, Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), OrientAs(Serendipitous(OrientAs(3x4x5, ⟨5,3,4⟩) ⊗ ⟨2,5,4⟩), ⟨10,16,15⟩), OrientAs(12x14x16, ⟨12,16,14⟩)])",
   "lineage_compact": "R[2x2x2; 10,12 | 12,16 | 14,15]",
   "lineage": {
     "op": "Recombination",
@@ -14,20 +14,20 @@
         "m": 16,
         "p": 15,
         "axisMap": "npm",
-        "child": {"op": "Atom", "ref": "12x15x16-r1725-perminov_Z-337086a"}
+        "child": {"op": "Atom", "ref": "12x15x16@337086a"}
       },
-      {"op": "Atom", "ref": "10x12x14-r1048-perminov_ZT-107b016"},
+      {"op": "Atom", "ref": "10x12x14@107b016"},
       {
         "op": "OrientAs",
         "n": 10,
         "m": 16,
         "p": 14,
         "axisMap": "npm",
-        "child": {"op": "Atom", "ref": "10x14x16-r1398-perminov_Q-0e7ae97"}
+        "child": {"op": "Atom", "ref": "10x14x16@f3bd582"}
       },
       {
         "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x4x5-r32-alphaevolve-6216e15"},
+        "outer": {"op": "Atom", "ref": "2x4x5@6216e15"},
         "inner": {
           "op": "Project",
           "keepN": [1, 2, 3, 4, 5, 6],
@@ -70,7 +70,7 @@
         "m": 16,
         "p": 14,
         "axisMap": "npm",
-        "child": {"op": "Atom", "ref": "12x14x16-r1617-perminov_Q-1500a76"}
+        "child": {"op": "Atom", "ref": "12x14x16@1500a76"}
       }
     ]
   },

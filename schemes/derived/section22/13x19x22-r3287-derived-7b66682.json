@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 7], allocB=[9, 10], allocC=[10, 12], leaves=[7x10x12-r557-perminov_Q-6bea6f4, 7x9x10-r433-perminov_Z-08ee9fa, 6x9x12-r429-perminov_Q-45a8a82, Recombination(base=2x2x2, allocA=[4, 3], allocB=[5, 5], allocC=[5, 5], leaves=[Recombination(base=4x5x5, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=3x5x5, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1])]), KronProduct(2x2x2, 3x5x6-r68-alphaevolve-14be9c3), 7x9x12-r508-perminov_Q-bed063c, KronProduct(2x2x2, 3x5x5)])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 7], allocB=[9, 10], allocC=[10, 12], leaves=[7x10x12, 7x9x10, Transpose(6x12x9, perm=\"ABC->ACB\"), Recombination(base=2x2x2, allocA=[4, 3], allocB=[5, 5], allocC=[5, 5], leaves=[Recombination(base=4x5x5, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=3x5x5, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1])]), KronProduct(2x2x2, 3x5x6), 7x9x12, KronProduct(2x2x2, 3x5x5)])",
   "lineage_compact": "R[2x2x2; 6,7 | 9,10 | 10,12]",
   "lineage": {
     "op": "Recombination",
@@ -8,9 +8,13 @@
     "allocB": [9, 10],
     "allocC": [10, 12],
     "leaves": [
-      {"op": "Atom", "ref": "7x10x12-r557-perminov_Q-6bea6f4"},
-      {"op": "Atom", "ref": "7x9x10-r433-perminov_Z-08ee9fa"},
-      {"op": "Atom", "ref": "6x9x12-r429-perminov_Q-45a8a82"},
+      {"op": "Atom", "ref": "7x10x12@6bea6f4"},
+      {"op": "Atom", "ref": "7x9x10@08ee9fa"},
+      {
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "6x12x9@99de852"}
+      },
       {
         "op": "Recombination",
         "base": {"op": "@ref", "id": "L0"},
@@ -43,9 +47,9 @@
       {
         "op": "KronProduct",
         "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-        "inner": {"op": "Atom", "ref": "3x5x6-r68-alphaevolve-14be9c3"}
+        "inner": {"op": "Atom", "ref": "3x5x6@14be9c3"}
       },
-      {"op": "Atom", "ref": "7x9x12-r508-perminov_Q-bed063c"},
+      {"op": "Atom", "ref": "7x9x12@bed063c"},
       {
         "op": "KronProduct",
         "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},

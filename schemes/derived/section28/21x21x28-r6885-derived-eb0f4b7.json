@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(KronProduct(Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), OrientAs(Recombination(base=ext[2x7x7-r76-perminov_Z-f028f76.json] / <2,7,7>=76 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨7,7,2⟩)), KronProduct(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), OrientAs(4x7x7-r144-perminov_ZT-b57b3ce, ⟨7,7,4⟩)))",
-  "lineage_compact": "R[2x3x3^ABC->CBA; 1,1,1 | 1,1,1 | 1,1] ⊗ R[ext[2x7x7-r76-perminov_Z-f028f76.json] / <2,7,7>=76 :: CANONICAL; 1,1 | 1,1,1,1,1,1,1 | 1,1,1,1,1,1,1]→⟨7,7,2⟩ +p 3x3x7 ∖[||0] ⊗ 4x7x7-r144-perminov_ZT-b57b3ce→⟨7,7,4⟩",
+  "lineage_str": "ConcatCols(KronProduct(Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), OrientAs(Recombination(base=2x7x7, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨7,7,2⟩)), KronProduct(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), OrientAs(4x7x7, ⟨7,7,4⟩)))",
+  "lineage_compact": "R[2x3x3^ABC->CBA; 1,1,1 | 1,1,1 | 1,1] ⊗ R[2x7x7; 1,1 | 1,1,1,1,1,1,1 | 1,1,1,1,1,1,1]→⟨7,7,2⟩ +p 3x3x7 ∖[||0] ⊗ 4x7x7→⟨7,7,4⟩",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -27,7 +27,7 @@
         "axisMap": "mpn",
         "child": {
           "op": "Recombination",
-          "base": {"op": "Atom", "ref": "ext[2x7x7-r76-perminov_Z-f028f76.json] / <2,7,7>=76 :: CANONICAL"},
+          "base": {"op": "Atom", "ref": "2x7x7@0328f2c"},
           "allocA": [1, 1],
           "allocB": [1, 1, 1, 1, 1, 1, 1],
           "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -52,7 +52,7 @@
         "m": 7,
         "p": 4,
         "axisMap": "mpn",
-        "child": {"op": "Atom", "ref": "4x7x7-r144-perminov_ZT-b57b3ce"}
+        "child": {"op": "Atom", "ref": "4x7x7@b57b3ce"}
       }
     }
   },

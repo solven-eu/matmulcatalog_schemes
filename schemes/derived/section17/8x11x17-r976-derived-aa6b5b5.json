@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x3x3, allocA=[4, 4], allocB=[4, 4, 3], allocC=[6, 6, 5], leaves=[OrientAs(3x4x6-r54-alphaevolve-c197868, ⟨4,3,6⟩), 4x4x6-r73-perminov_ZT-5bb1a46, Recombination(base=ext[4x4x5-r61-derived-c3a71f1.json] / <4,4,5>=61 :: CANONICAL, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=ext[3x4x5-r47-alphatensor_Z-6bc7fbe.json] / <4,3,5>=47 :: CANONICAL, allocA=[1, 1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1])])",
+  "lineage_str": "Recombination(base=2x3x3, allocA=[4, 4], allocB=[4, 4, 3], allocC=[6, 6, 5], leaves=[OrientAs(3x4x6, ⟨4,3,6⟩), 4x4x6, Recombination(base=4x4x5, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=3x4x5, allocA=[1, 1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1])])",
   "lineage_compact": "R[2x3x3; 4,4 | 4,4,3 | 6,6,5]",
   "lineage": {
     "op": "Recombination",
@@ -14,12 +14,12 @@
         "m": 3,
         "p": 6,
         "axisMap": "mnp",
-        "child": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"}
+        "child": {"op": "Atom", "ref": "3x4x6@c197868"}
       },
-      {"op": "Atom", "ref": "4x4x6-r73-perminov_ZT-5bb1a46"},
+      {"op": "Atom", "ref": "4x4x6@5bb1a46"},
       {
         "op": "Recombination",
-        "base": {"op": "Atom", "ref": "ext[4x4x5-r61-derived-c3a71f1.json] / <4,4,5>=61 :: CANONICAL"},
+        "base": {"op": "Atom", "ref": "4x4x5@c3a71f1"},
         "allocA": [1, 1, 1, 1],
         "allocB": [1, 1, 1, 1],
         "allocC": [1, 1, 1, 1, 1],
@@ -29,7 +29,7 @@
       },
       {
         "op": "Recombination",
-        "base": {"op": "Atom", "ref": "ext[3x4x5-r47-alphatensor_Z-6bc7fbe.json] / <4,3,5>=47 :: CANONICAL"},
+        "base": {"op": "Atom", "ref": "3x4x5@6bc7fbe"},
         "allocA": [1, 1, 1, 1],
         "allocB": [1, 1, 1],
         "allocC": [1, 1, 1, 1, 1],

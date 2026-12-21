@@ -1,13 +1,13 @@
 {
-  "lineage_str": "ConcatCols(naive-4x20x1, KronProduct(2x4x5-r32-alphaevolve-6216e15, 2x5x6-r47-alphaevolve-7387644))",
-  "lineage_compact": "naive-4x20x1 +p 2x4x5-r32-alphaevolve-6216e15 ⊗ 2x5x6-r47-alphaevolve-7387644",
+  "lineage_str": "ConcatCols(naive-4x20x1, KronProduct(2x4x5, 2x5x6))",
+  "lineage_compact": "naive-4x20x1 +p 2x4x5 ⊗ 2x5x6",
   "lineage": {
     "op": "ConcatCols",
     "left": {"op": "Atom", "ref": "naive-4x20x1"},
     "right": {
       "op": "KronProduct",
-      "outer": {"op": "Atom", "ref": "2x4x5-r32-alphaevolve-6216e15"},
-      "inner": {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"}
+      "outer": {"op": "Atom", "ref": "2x4x5@6216e15"},
+      "inner": {"op": "Atom", "ref": "2x5x6@7387644"}
     }
   },
   "n": [4, 20, 31],

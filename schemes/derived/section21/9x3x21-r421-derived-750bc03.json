@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(3x7x9-r141-perminov_ZT-50734ab, ⟨9,3,7⟩), OrientAs(3x9x14-r281-perminov_ZT-951dd66, ⟨9,3,14⟩))",
-  "lineage_compact": "3x7x9-r141-perminov_ZT-50734ab→⟨9,3,7⟩ +p 3x9x14-r281-perminov_ZT-951dd66→⟨9,3,14⟩",
+  "lineage_str": "ConcatCols(OrientAs(3x7x9, ⟨9,3,7⟩), OrientAs(3x9x14, ⟨9,3,14⟩))",
+  "lineage_compact": "3x7x9→⟨9,3,7⟩ +p 3x9x14→⟨9,3,14⟩",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -9,7 +9,7 @@
       "m": 3,
       "p": 7,
       "axisMap": "pnm",
-      "child": {"op": "Atom", "ref": "3x7x9-r141-perminov_ZT-50734ab"}
+      "child": {"op": "Atom", "ref": "3x7x9@50734ab"}
     },
     "right": {
       "op": "OrientAs",
@@ -17,20 +17,22 @@
       "m": 3,
       "p": 14,
       "axisMap": "mnp",
-      "child": {"op": "Atom", "ref": "3x9x14-r281-perminov_ZT-951dd66"}
+      "child": {"op": "Atom", "ref": "3x9x14@67023b7"}
     }
   },
   "n": [9, 3, 21],
   "m": 421,
   "hash": "750bc0399ef5d4533b714949a0b7058ace02205a546d16405f2d47268169a00c",
   "fields": [
-    "F2",
-    "F3",
-    "Z",
     "Q",
     "R",
     "C"
   ],
   "scheme_type": "stub",
-  "verified": true
+  "verified": true,
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ]
 }

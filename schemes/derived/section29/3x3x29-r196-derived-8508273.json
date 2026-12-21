@@ -1,9 +1,9 @@
 {
-  "lineage_str": "ConcatCols(3x3x5-r36-alphatensor_Z-3895b40, ConcatCols(ConcatCols(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])), ConcatCols(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]))))",
-  "lineage_compact": "3x3x5-r36-alphatensor_Z-3895b40 +p 3x3x7 ↓[0,1,2|0,1,2|1,2,3,4,5,6] +p 3x3x7 ↓[0,1,2|0,1,2|1,2,3,4,5,6] +p 3x3x7 ↓[0,1,2|0,1,2|1,2,3,4,5,6] +p 3x3x7 ↓[0,1,2|0,1,2|1,2,3,4,5,6]",
+  "lineage_str": "ConcatCols(3x3x5, ConcatCols(ConcatCols(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])), ConcatCols(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]))))",
+  "lineage_compact": "3x3x5 +p 3x3x7 ∖[||0] +p 3x3x7 ∖[||0] +p 3x3x7 ∖[||0] +p 3x3x7 ∖[||0]",
   "lineage": {
     "op": "ConcatCols",
-    "left": {"op": "Atom", "ref": "3x3x5-r36-alphatensor_Z-3895b40"},
+    "left": {"op": "Atom", "ref": "3x3x5@3895b40"},
     "right": {
       "op": "ConcatCols",
       "left": {

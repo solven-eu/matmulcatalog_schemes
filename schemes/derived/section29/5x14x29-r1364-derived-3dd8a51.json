@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(SumInner(OrientAs(2x5x5-r40-alphatensor_Z-67f5fb7, ⟨5,2,5⟩), OrientAs(5x5x12-r204-perminov_ZT-61a6cb7, ⟨5,12,5⟩)), Recombination(base=2x4x4, allocA=[2, 3], allocB=[3, 3, 3, 5], allocC=[6, 6, 6, 6], leaves=[Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatCols(2x3x3, 2x3x3), 3x5x6-r68-alphaevolve-14be9c3, 2x5x6-r47-alphaevolve-7387644]))",
-  "lineage_compact": "2x5x5-r40-alphatensor_Z-67f5fb7→⟨5,2,5⟩ +m 5x5x12-r204-perminov_ZT-61a6cb7→⟨5,12,5⟩ +p R[2x4x4; 2,3 | 3,3,3,5 | 6,6,6,6]",
+  "lineage_str": "ConcatCols(SumInner(OrientAs(2x5x5, ⟨5,2,5⟩), OrientAs(5x5x12, ⟨5,12,5⟩)), Recombination(base=2x4x4, allocA=[2, 3], allocB=[3, 3, 3, 5], allocC=[6, 6, 6, 6], leaves=[Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatCols(2x3x3, 2x3x3), 3x5x6, 2x5x6]))",
+  "lineage_compact": "2x5x5→⟨5,2,5⟩ +m 5x5x12→⟨5,12,5⟩ +p R[2x4x4; 2,3 | 3,3,3,5 | 6,6,6,6]",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -11,7 +11,7 @@
         "m": 2,
         "p": 5,
         "axisMap": "pnm",
-        "child": {"op": "Atom", "ref": "2x5x5-r40-alphatensor_Z-67f5fb7"}
+        "child": {"op": "Atom", "ref": "2x5x5@67f5fb7"}
       },
       "right": {
         "op": "OrientAs",
@@ -19,7 +19,7 @@
         "m": 12,
         "p": 5,
         "axisMap": "mpn",
-        "child": {"op": "Atom", "ref": "5x5x12-r204-perminov_ZT-61a6cb7"}
+        "child": {"op": "Atom", "ref": "5x5x12@61a6cb7"}
       }
     },
     "right": {
@@ -41,8 +41,8 @@
           "left": {"op": "Atom", "ref": "2x3x3@497eea7"},
           "right": {"op": "Atom", "ref": "2x3x3@497eea7"}
         },
-        {"op": "Atom", "ref": "3x5x6-r68-alphaevolve-14be9c3"},
-        {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"}
+        {"op": "Atom", "ref": "3x5x6@14be9c3"},
+        {"op": "Atom", "ref": "2x5x6@7387644"}
       ]
     }
   },

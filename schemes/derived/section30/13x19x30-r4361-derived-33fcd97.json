@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 7], allocB=[10, 9], allocC=[15, 15], leaves=[7x10x15-r694-perminov_Z-8331cd6, 6x10x15-r594-perminov_ZT-183864a, Recombination(base=2x3x3, allocA=[3, 4], allocB=[3, 3, 3], allocC=[3, 6, 6], leaves=[Recombination(base=Transpose(3x3x4, perm=\"ABC->CBA\"), allocA=[1, 1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), OrientAs(3x4x6-r54-alphaevolve-c197868, ⟨4,3,6⟩), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), Recombination(base=3x3x3, allocA=[1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1])]), 6x9x15-r529-perminov_Q-5fdb986])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 7], allocB=[10, 9], allocC=[15, 15], leaves=[7x10x15, 6x10x15, Recombination(base=2x3x3, allocA=[3, 4], allocB=[3, 3, 3], allocC=[3, 6, 6], leaves=[Recombination(base=Transpose(3x3x4, perm=\"ABC->CBA\"), allocA=[1, 1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), OrientAs(3x4x6, ⟨4,3,6⟩), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), Recombination(base=3x3x3, allocA=[1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1])]), 6x9x15])",
   "lineage_compact": "R[2x2x2; 6,7 | 10,9 | 15,15]",
   "lineage": {
     "op": "Recombination",
@@ -8,8 +8,8 @@
     "allocB": [10, 9],
     "allocC": [15, 15],
     "leaves": [
-      {"op": "Atom", "ref": "7x10x15-r694-perminov_Z-8331cd6"},
-      {"op": "Atom", "ref": "6x10x15-r594-perminov_ZT-183864a"},
+      {"op": "Atom", "ref": "7x10x15@8331cd6"},
+      {"op": "Atom", "ref": "6x10x15@55a75c6"},
       {
         "op": "Recombination",
         "base": {"op": "Atom", "ref": "2x3x3@497eea7516980c20e35ba6344c58711a9e9a68af3f51f6e7558b469c5cd104a9"},
@@ -37,7 +37,7 @@
             "m": 3,
             "p": 6,
             "axisMap": "mnp",
-            "child": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"}
+            "child": {"op": "Atom", "ref": "3x4x6@c197868"}
           },
           {
             "op": "Project",
@@ -58,7 +58,7 @@
           }
         ]
       },
-      {"op": "Atom", "ref": "6x9x15-r529-perminov_Q-5fdb986"}
+      {"op": "Atom", "ref": "6x9x15@5fdb986"}
     ]
   },
   "n": [13, 19, 30],

@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[7, 6], allocB=[12, 11], allocC=[12, 15], leaves=[7x12x15-r815-perminov_Z-110f0ab, OrientAs(Recombination(base=2x2x2, allocA=[6, 6], allocB=[6, 6], allocC=[4, 3], leaves=[KronProduct(2x2x2, Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1])), ConcatRows(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]))]), ⟨7,12,12⟩), OrientAs(Recombination(base=2x2x2, allocA=[6, 5], allocB=[6, 6], allocC=[4, 3], leaves=[KronProduct(2x2x2, Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1])), OrientAs(4x5x6-r90-alphaevolve-8aa8e60, ⟨5,6,4⟩), ConcatRows(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2])), OrientAs(3x5x6-r68-alphaevolve-14be9c3, ⟨5,6,3⟩)]), ⟨7,11,12⟩), 6x12x15-r686-perminov_Q-a06dc94, 7x11x15-r769-witteveen_2026-37766b7, 6x11x12-r521-perminov_ZT-77435fe])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[7, 6], allocB=[12, 11], allocC=[12, 15], leaves=[7x12x15, OrientAs(Recombination(base=2x2x2, allocA=[6, 6], allocB=[6, 6], allocC=[4, 3], leaves=[KronProduct(2x2x2, Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1])), ConcatRows(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]))]), ⟨7,12,12⟩), OrientAs(Recombination(base=2x2x2, allocA=[6, 5], allocB=[6, 6], allocC=[4, 3], leaves=[KronProduct(2x2x2, Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1])), OrientAs(4x5x6, ⟨5,6,4⟩), ConcatRows(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2])), OrientAs(3x5x6, ⟨5,6,3⟩)]), ⟨7,11,12⟩), 6x12x15, 7x11x15, 6x11x12])",
   "lineage_compact": "R[2x2x2; 7,6 | 12,11 | 12,15]",
   "lineage": {
     "op": "Recombination",
@@ -8,7 +8,7 @@
     "allocB": [12, 11],
     "allocC": [12, 15],
     "leaves": [
-      {"op": "Atom", "ref": "7x12x15-r815-perminov_Z-110f0ab"},
+      {"op": "Atom", "ref": "7x12x15@110f0ab"},
       {
         "op": "OrientAs",
         "n": 7,
@@ -111,7 +111,7 @@
               "m": 6,
               "p": 4,
               "axisMap": "mpn",
-              "child": {"op": "Atom", "ref": "4x5x6-r90-alphaevolve-8aa8e60"}
+              "child": {"op": "Atom", "ref": "4x5x6@8aa8e60"}
             },
             {
               "op": "ConcatRows",
@@ -150,14 +150,14 @@
               "m": 6,
               "p": 3,
               "axisMap": "mpn",
-              "child": {"op": "Atom", "ref": "3x5x6-r68-alphaevolve-14be9c3"}
+              "child": {"op": "Atom", "ref": "3x5x6@14be9c3"}
             }
           ]
         }
       },
-      {"op": "Atom", "ref": "6x12x15-r686-perminov_Q-a06dc94"},
-      {"op": "Atom", "ref": "7x11x15-r769-witteveen_2026-37766b7"},
-      {"op": "Atom", "ref": "6x11x12-r521-perminov_ZT-77435fe"}
+      {"op": "Atom", "ref": "6x12x15@a06dc94"},
+      {"op": "Atom", "ref": "7x11x15@e948298"},
+      {"op": "Atom", "ref": "6x11x12@77435fe"}
     ]
   },
   "n": [13, 23, 27],

@@ -1,16 +1,16 @@
 {
-  "lineage_str": "ConcatCols(KronProduct(2x2x2, 3x4x6-r54-alphaevolve-c197868), KronProduct(2x4x5-r32-alphaevolve-6216e15, Recombination(base=Transpose(2x3x4, perm=\"ABC->BAC\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1])))",
-  "lineage_compact": "2x2x2 ⊗ 3x4x6-r54-alphaevolve-c197868 +p 2x4x5-r32-alphaevolve-6216e15 ⊗ R[2x3x4^ABC->BAC; 1,1,1 | 1,1 | 1,1,1,1]",
+  "lineage_str": "ConcatCols(KronProduct(2x2x2, 3x4x6), KronProduct(2x4x5, Recombination(base=Transpose(2x3x4, perm=\"ABC->BAC\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1])))",
+  "lineage_compact": "2x2x2 ⊗ 3x4x6 +p 2x4x5 ⊗ R[2x3x4^ABC->BAC; 1,1,1 | 1,1 | 1,1,1,1]",
   "lineage": {
     "op": "ConcatCols",
     "left": {
       "op": "KronProduct",
       "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-      "inner": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"}
+      "inner": {"op": "Atom", "ref": "3x4x6@c197868"}
     },
     "right": {
       "op": "KronProduct",
-      "outer": {"op": "Atom", "ref": "2x4x5-r32-alphaevolve-6216e15"},
+      "outer": {"op": "Atom", "ref": "2x4x5@6216e15"},
       "inner": {
         "op": "Recombination",
         "base": {

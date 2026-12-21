@@ -1,21 +1,21 @@
 {
-  "lineage_str": "ConcatCols(3x4x6-r54-alphaevolve-c197868, ConcatCols(3x4x6-r54-alphaevolve-c197868, ConcatCols(3x4x6-r54-alphaevolve-c197868, ConcatCols(3x4x6-r54-alphaevolve-c197868, Recombination(base=ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])))))",
-  "lineage_compact": "3x4x6-r54-alphaevolve-c197868 +p 3x4x6-r54-alphaevolve-c197868 +p 3x4x6-r54-alphaevolve-c197868 +p 3x4x6-r54-alphaevolve-c197868 +p R[ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL; 1,1,1 | 1,1,1,1 | 1,1,1,1,1,1,1]",
+  "lineage_str": "ConcatCols(3x4x6, ConcatCols(3x4x6, ConcatCols(3x4x6, ConcatCols(3x4x6, Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])))))",
+  "lineage_compact": "3x4x6 +p 3x4x6 +p 3x4x6 +p 3x4x6 +p R[3x4x7; 1,1,1 | 1,1,1,1 | 1,1,1,1,1,1,1]",
   "lineage": {
     "op": "ConcatCols",
-    "left": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"},
+    "left": {"op": "Atom", "ref": "3x4x6@c197868"},
     "right": {
       "op": "ConcatCols",
-      "left": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"},
+      "left": {"op": "Atom", "ref": "3x4x6@c197868"},
       "right": {
         "op": "ConcatCols",
-        "left": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"},
+        "left": {"op": "Atom", "ref": "3x4x6@c197868"},
         "right": {
           "op": "ConcatCols",
-          "left": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"},
+          "left": {"op": "Atom", "ref": "3x4x6@c197868"},
           "right": {
             "op": "Recombination",
-            "base": {"op": "Atom", "ref": "ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL"},
+            "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
             "allocA": [1, 1, 1],
             "allocB": [1, 1, 1, 1],
             "allocC": [1, 1, 1, 1, 1, 1, 1],

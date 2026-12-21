@@ -1,19 +1,19 @@
 {
-  "lineage_str": "ConcatCols(KronProduct(2x2x2, 2x5x6-r47-alphaevolve-7387644), KronProduct(2x2x2, Recombination(base=ext[2x5x7-r55-perminov_Z-258f126.json] / <2,5,7>=55 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])))",
-  "lineage_compact": "2x2x2 ⊗ 2x5x6-r47-alphaevolve-7387644 +p 2x2x2 ⊗ R[ext[2x5x7-r55-perminov_Z-258f126.json] / <2,5,7>=55 :: CANONICAL; 1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1]",
+  "lineage_str": "ConcatCols(KronProduct(2x2x2, 2x5x6), KronProduct(2x2x2, Recombination(base=2x5x7, allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])))",
+  "lineage_compact": "2x2x2 ⊗ 2x5x6 +p 2x2x2 ⊗ R[2x5x7; 1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1]",
   "lineage": {
     "op": "ConcatCols",
     "left": {
       "op": "KronProduct",
       "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-      "inner": {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"}
+      "inner": {"op": "Atom", "ref": "2x5x6@7387644"}
     },
     "right": {
       "op": "KronProduct",
       "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
       "inner": {
         "op": "Recombination",
-        "base": {"op": "Atom", "ref": "ext[2x5x7-r55-perminov_Z-258f126.json] / <2,5,7>=55 :: CANONICAL"},
+        "base": {"op": "Atom", "ref": "2x5x7@258f126"},
         "allocA": [1, 1],
         "allocB": [1, 1, 1, 1, 1],
         "allocC": [1, 1, 1, 1, 1, 1, 1],

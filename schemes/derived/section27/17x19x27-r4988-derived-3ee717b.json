@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[8, 9], allocB=[9, 10], allocC=[12, 15], leaves=[9x10x15-r864-perminov_ZT-477779d, KronProduct(Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])), 8x9x15-r699-perminov_Z-c92bc67, Project(OrientAs(10x9x13, ⟨9,10,13⟩), keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepP=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]), 8x10x15-r778-perminov_Q-f76b305, 9x9x15-r760-perminov_Q-19f51a1, 8x10x12-r624-perminov_Q-c5b7abd])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[8, 9], allocB=[9, 10], allocC=[12, 15], leaves=[9x10x15, KronProduct(Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])), 8x9x15, Project(OrientAs(10x9x13, ⟨9,10,13⟩), keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepP=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]), 8x10x15, 9x9x15, 8x10x12])",
   "lineage_compact": "R[2x2x2; 8,9 | 9,10 | 12,15]",
   "lineage": {
     "op": "Recombination",
@@ -8,7 +8,7 @@
     "allocB": [9, 10],
     "allocC": [12, 15],
     "leaves": [
-      {"op": "Atom", "ref": "9x10x15-r864-perminov_ZT-477779d"},
+      {"op": "Atom", "ref": "9x10x15@118674a"},
       {
         "op": "KronProduct",
         "outer": {
@@ -33,7 +33,7 @@
           "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
         }
       },
-      {"op": "Atom", "ref": "8x9x15-r699-perminov_Z-c92bc67"},
+      {"op": "Atom", "ref": "8x9x15@c92bc67"},
       {
         "op": "Project",
         "keepN": [0, 1, 2, 3, 4, 5, 6, 7, 8],
@@ -48,9 +48,9 @@
           "child": {"op": "Atom", "ref": "10x9x13@8c62898"}
         }
       },
-      {"op": "Atom", "ref": "8x10x15-r778-perminov_Q-f76b305"},
-      {"op": "Atom", "ref": "9x9x15-r760-perminov_Q-19f51a1"},
-      {"op": "Atom", "ref": "8x10x12-r624-perminov_Q-c5b7abd"}
+      {"op": "Atom", "ref": "8x10x15@f76b305"},
+      {"op": "Atom", "ref": "9x9x15@19f51a1"},
+      {"op": "Atom", "ref": "8x10x12@ddad911"}
     ]
   },
   "n": [17, 19, 27],

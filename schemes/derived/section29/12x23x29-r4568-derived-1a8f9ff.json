@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 6], allocB=[12, 11], allocC=[15, 14], leaves=[6x12x15-r686-perminov_Q-a06dc94, Serendipitous(2x4x7 ⊗ ⟨3,3,2⟩), 6x11x15-r653-perminov_ZT-cecce6d, Recombination(base=2x2x2, allocA=[3, 3], allocB=[6, 5], allocC=[7, 7], leaves=[ConcatCols(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), OrientAs(3x4x6-r54-alphaevolve-c197868, ⟨3,6,4⟩)), Recombination(base=ext[3x5x7-r79-perminov_Z-5908efd.json] / <3,5,7>=79 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])])])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 6], allocB=[12, 11], allocC=[15, 14], leaves=[6x12x15, Serendipitous(2x4x7 ⊗ ⟨3,3,2⟩), 6x11x15, Recombination(base=2x2x2, allocA=[3, 3], allocB=[6, 5], allocC=[7, 7], leaves=[ConcatCols(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), OrientAs(3x4x6, ⟨3,6,4⟩)), Recombination(base=3x5x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])])])",
   "lineage_compact": "R[2x2x2; 6,6 | 12,11 | 15,14]",
   "lineage": {
     "op": "Recombination",
@@ -8,7 +8,7 @@
     "allocB": [12, 11],
     "allocC": [15, 14],
     "leaves": [
-      {"op": "Atom", "ref": "6x12x15-r686-perminov_Q-a06dc94"},
+      {"op": "Atom", "ref": "6x12x15@a06dc94"},
       {
         "op": "SerendipitousProduct",
         "n2": 3,
@@ -16,7 +16,7 @@
         "p2": 2,
         "base": {"op": "Atom", "ref": "2x4x7@bd4f4b32aeac118787713525801ac95e5a87f1c24c472c0b52dd26e659057a61"}
       },
-      {"op": "Atom", "ref": "6x11x15-r653-perminov_ZT-cecce6d"},
+      {"op": "Atom", "ref": "6x11x15@cb65726"},
       {
         "op": "Recombination",
         "base": {"op": "@ref", "id": "L0"},
@@ -46,12 +46,12 @@
               "m": 6,
               "p": 4,
               "axisMap": "npm",
-              "child": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"}
+              "child": {"op": "Atom", "ref": "3x4x6@c197868"}
             }
           },
           {
             "op": "Recombination",
-            "base": {"op": "Atom", "ref": "ext[3x5x7-r79-perminov_Z-5908efd.json] / <3,5,7>=79 :: CANONICAL"},
+            "base": {"op": "Atom", "ref": "3x5x7@5908efd"},
             "allocA": [1, 1, 1],
             "allocB": [1, 1, 1, 1, 1],
             "allocC": [1, 1, 1, 1, 1, 1, 1],

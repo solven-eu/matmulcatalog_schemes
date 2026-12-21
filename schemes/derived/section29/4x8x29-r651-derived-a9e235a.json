@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(Recombination(base=ext[4x7x8-r161-perminov_ZT-281318d.json] / <4,7,8>=161 :: CANONICAL, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨4,8,7⟩), KronProduct(2x2x2, 2x4x11-r70-perminov_ZT-0ae9c5e))",
-  "lineage_compact": "R[ext[4x7x8-r161-perminov_ZT-281318d.json] / <4,7,8>=161 :: CANONICAL; 1,1,1,1 | 1,1,1,1,1,1,1 | 1,1,1,1,1,1,1,1]→⟨4,8,7⟩ +p 2x2x2 ⊗ 2x4x11-r70-perminov_ZT-0ae9c5e",
+  "lineage_str": "ConcatCols(OrientAs(Recombination(base=4x7x8, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨4,8,7⟩), KronProduct(2x2x2, 2x4x11))",
+  "lineage_compact": "R[4x7x8; 1,1,1,1 | 1,1,1,1,1,1,1 | 1,1,1,1,1,1,1,1]→⟨4,8,7⟩ +p 2x2x2 ⊗ 2x4x11",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -11,7 +11,7 @@
       "axisMap": "npm",
       "child": {
         "op": "Recombination",
-        "base": {"op": "Atom", "ref": "ext[4x7x8-r161-perminov_ZT-281318d.json] / <4,7,8>=161 :: CANONICAL"},
+        "base": {"op": "Atom", "ref": "4x7x8@281318d"},
         "allocA": [1, 1, 1, 1],
         "allocB": [1, 1, 1, 1, 1, 1, 1],
         "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
@@ -23,7 +23,7 @@
     "right": {
       "op": "KronProduct",
       "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-      "inner": {"op": "Atom", "ref": "2x4x11-r70-perminov_ZT-0ae9c5e"}
+      "inner": {"op": "Atom", "ref": "2x4x11@a786a03"}
     }
   },
   "n": [4, 8, 29],

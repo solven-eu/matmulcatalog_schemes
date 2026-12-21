@@ -1,16 +1,16 @@
 {
-  "lineage_str": "Recombination(base=ext[2x3x4-r20-hk71-89186e6.json] / <2,3,4>=20 :: CANONICAL, allocA=[2, 2], allocB=[4, 4, 4], allocC=[5, 4, 4, 4], leaves=[Recombination(base=ext[2x4x5-r32-derived-6216e15.json] / <2,4,5>=32 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=ext[2x4x4-r26-hk71-8cad2d9.json] / <2,4,4>=26 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1])])",
-  "lineage_compact": "R[ext[2x3x4-r20-hk71-89186e6.json] / <2,3,4>=20 :: CANONICAL; 2,2 | 4,4,4 | 5,4,4,4]",
+  "lineage_str": "Recombination(base=2x3x4, allocA=[2, 2], allocB=[4, 4, 4], allocC=[5, 4, 4, 4], leaves=[Recombination(base=2x4x5, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=2x4x4, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1])])",
+  "lineage_compact": "R[2x3x4; 2,2 | 4,4,4 | 5,4,4,4]",
   "lineage": {
     "op": "Recombination",
-    "base": {"op": "Atom", "ref": "ext[2x3x4-r20-hk71-89186e6.json] / <2,3,4>=20 :: CANONICAL"},
+    "base": {"op": "Atom", "ref": "2x3x4@91c6b69"},
     "allocA": [2, 2],
     "allocB": [4, 4, 4],
     "allocC": [5, 4, 4, 4],
     "leaves": [
       {
         "op": "Recombination",
-        "base": {"op": "Atom", "ref": "ext[2x4x5-r32-derived-6216e15.json] / <2,4,5>=32 :: CANONICAL"},
+        "base": {"op": "Atom", "ref": "2x4x5@6216e15"},
         "allocA": [1, 1],
         "allocB": [1, 1, 1, 1],
         "allocC": [1, 1, 1, 1, 1],
@@ -20,7 +20,7 @@
       },
       {
         "op": "Recombination",
-        "base": {"op": "Atom", "ref": "ext[2x4x4-r26-hk71-8cad2d9.json] / <2,4,4>=26 :: CANONICAL"},
+        "base": {"op": "Atom", "ref": "2x4x4@8e5986a"},
         "allocA": [1, 1],
         "allocB": [1, 1, 1, 1],
         "allocC": [1, 1, 1, 1],

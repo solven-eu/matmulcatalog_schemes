@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(SumInner(Recombination(base=Transpose(2x4x4, perm=\"ABC->CBA\"), allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), SumInner(Recombination(base=Transpose(2x4x5, perm=\"ABC->BCA\"), allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), OrientAs(2x4x11-r70-perminov_ZT-0ae9c5e, ⟨4,11,2⟩))), Serendipitous(2x4x8 ⊗ ⟨2,5,3⟩))",
-  "lineage_compact": "R[2x4x4^ABC->CBA; 1,1,1,1 | 1,1,1,1 | 1,1] +m R[2x4x5^ABC->BCA; 1,1,1,1 | 1,1,1,1,1 | 1,1] +m 2x4x11-r70-perminov_ZT-0ae9c5e→⟨4,11,2⟩ +p 2x4x8 ⊗ˢ⟨2,5,3⟩",
+  "lineage_str": "ConcatCols(SumInner(Recombination(base=Transpose(2x4x4, perm=\"ABC->CBA\"), allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), SumInner(Recombination(base=Transpose(2x4x5, perm=\"ABC->BCA\"), allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), OrientAs(2x4x11, ⟨4,11,2⟩))), Serendipitous(2x4x8 ⊗ ⟨2,5,3⟩))",
+  "lineage_compact": "R[2x4x4^ABC->CBA; 1,1,1,1 | 1,1,1,1 | 1,1] +m R[2x4x5^ABC->BCA; 1,1,1,1 | 1,1,1,1,1 | 1,1] +m 2x4x11→⟨4,11,2⟩ +p 2x4x8 ⊗ˢ⟨2,5,3⟩",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -41,7 +41,7 @@
           "m": 11,
           "p": 2,
           "axisMap": "mpn",
-          "child": {"op": "Atom", "ref": "2x4x11-r70-perminov_ZT-0ae9c5e"}
+          "child": {"op": "Atom", "ref": "2x4x11@a786a03"}
         }
       }
     },

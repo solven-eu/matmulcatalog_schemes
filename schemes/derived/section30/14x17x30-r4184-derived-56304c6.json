@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 8], allocB=[8, 9], allocC=[15, 15], leaves=[8x9x15-r699-perminov_Z-c92bc67, Serendipitous(OrientAs(2x3x4, ⟨2,4,3⟩) ⊗ ⟨4,2,5⟩), KronProduct(2x4x5-r32-alphaevolve-6216e15, Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1])), 6x9x15-r529-perminov_Q-5fdb986])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 8], allocB=[8, 9], allocC=[15, 15], leaves=[8x9x15, Serendipitous(OrientAs(2x3x4, ⟨2,4,3⟩) ⊗ ⟨4,2,5⟩), KronProduct(2x4x5, Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1])), 6x9x15])",
   "lineage_compact": "R[2x2x2; 6,8 | 8,9 | 15,15]",
   "lineage": {
     "op": "Recombination",
@@ -8,7 +8,7 @@
     "allocB": [8, 9],
     "allocC": [15, 15],
     "leaves": [
-      {"op": "Atom", "ref": "8x9x15-r699-perminov_Z-c92bc67"},
+      {"op": "Atom", "ref": "8x9x15@c92bc67"},
       {
         "op": "SerendipitousProduct",
         "n2": 4,
@@ -25,7 +25,7 @@
       },
       {
         "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x4x5-r32-alphaevolve-6216e15"},
+        "outer": {"op": "Atom", "ref": "2x4x5@6216e15"},
         "inner": {
           "op": "Recombination",
           "base": {
@@ -41,7 +41,7 @@
           ]
         }
       },
-      {"op": "Atom", "ref": "6x9x15-r529-perminov_Q-5fdb986"}
+      {"op": "Atom", "ref": "6x9x15@5fdb986"}
     ]
   },
   "n": [14, 17, 30],

@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 10], allocB=[10, 9], allocC=[14, 14], leaves=[KronProduct(2x2x2, 5x5x7-r127-perminov_ZT-9d68374), ConcatCols(OrientAs(2x9x10-r140-hk71-433453b, ⟨9,10,2⟩), Project(OrientAs(10x9x13, ⟨9,10,13⟩), keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepP=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])), 9x9x14-r720-perminov_Q-53d432d])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 10], allocB=[10, 9], allocC=[14, 14], leaves=[KronProduct(2x2x2, 5x5x7), ConcatCols(OrientAs(2x9x10, ⟨9,10,2⟩), Project(OrientAs(10x9x13, ⟨9,10,13⟩), keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepP=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])), Transpose(9x14x9, perm=\"ABC->CAB\")])",
   "lineage_compact": "R[2x2x2; 9,10 | 10,9 | 14,14]",
   "lineage": {
     "op": "Recombination",
@@ -11,7 +11,7 @@
       {
         "op": "KronProduct",
         "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-        "inner": {"op": "Atom", "ref": "5x5x7-r127-perminov_ZT-9d68374"}
+        "inner": {"op": "Atom", "ref": "5x5x7@9d68374"}
       },
       {
         "op": "ConcatCols",
@@ -21,7 +21,7 @@
           "m": 10,
           "p": 2,
           "axisMap": "mpn",
-          "child": {"op": "Atom", "ref": "2x9x10-r140-hk71-433453b"}
+          "child": {"op": "Atom", "ref": "2x9x10@5e2f2fa"}
         },
         "right": {
           "op": "Project",
@@ -38,7 +38,11 @@
           }
         }
       },
-      {"op": "Atom", "ref": "9x9x14-r720-perminov_Q-53d432d"}
+      {
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "9x14x9@a0e4098"}
+      }
     ]
   },
   "n": [19, 19, 28],

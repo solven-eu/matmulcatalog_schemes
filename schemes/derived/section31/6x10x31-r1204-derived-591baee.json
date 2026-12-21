@@ -1,5 +1,5 @@
 {
-  "lineage_str": "ConcatCols(Recombination(base=2x2x2, allocA=[3, 3], allocB=[5, 5], allocC=[7, 6], leaves=[Recombination(base=ext[3x5x7-r79-perminov_Z-5908efd.json] / <3,5,7>=79 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), 3x5x6-r68-alphaevolve-14be9c3]), Recombination(base=2x3x3, allocA=[3, 3], allocB=[4, 3, 3], allocC=[6, 6, 6], leaves=[Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), 3x4x6-r54-alphaevolve-c197868]))",
+  "lineage_str": "ConcatCols(Recombination(base=2x2x2, allocA=[3, 3], allocB=[5, 5], allocC=[7, 6], leaves=[Recombination(base=3x5x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), 3x5x6]), Recombination(base=2x3x3, allocA=[3, 3], allocB=[4, 3, 3], allocC=[6, 6, 6], leaves=[Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), 3x4x6]))",
   "lineage_compact": "R[2x2x2; 3,3 | 5,5 | 7,6] +p R[2x3x3; 3,3 | 4,3,3 | 6,6,6]",
   "lineage": {
     "op": "ConcatCols",
@@ -12,7 +12,7 @@
       "leaves": [
         {
           "op": "Recombination",
-          "base": {"op": "Atom", "ref": "ext[3x5x7-r79-perminov_Z-5908efd.json] / <3,5,7>=79 :: CANONICAL"},
+          "base": {"op": "Atom", "ref": "3x5x7@5908efd"},
           "allocA": [1, 1, 1],
           "allocB": [1, 1, 1, 1, 1],
           "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -20,7 +20,7 @@
             {"op": "Atom", "ref": "naive-1x1x1"}
           ]
         },
-        {"op": "Atom", "ref": "3x5x6-r68-alphaevolve-14be9c3"}
+        {"op": "Atom", "ref": "3x5x6@14be9c3"}
       ]
     },
     "right": {
@@ -37,7 +37,7 @@
           "keepP": [1, 2, 3, 4, 5, 6],
           "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
         },
-        {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"}
+        {"op": "Atom", "ref": "3x4x6@c197868"}
       ]
     }
   },

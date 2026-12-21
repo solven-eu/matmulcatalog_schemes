@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[5, 6], allocB=[12, 15], allocC=[14, 15], leaves=[6x15x15-r859-perminov_Q-06c1f02, Serendipitous(2x4x7 ⊗ ⟨3,3,2⟩), ConcatCols(OrientAs(5x5x12-r204-perminov_ZT-61a6cb7, ⟨5,12,5⟩), ConcatCols(OrientAs(5x5x12-r204-perminov_ZT-61a6cb7, ⟨5,12,5⟩), OrientAs(5x5x12-r204-perminov_ZT-61a6cb7, ⟨5,12,5⟩))), Serendipitous(OrientAs(7x2x3, ⟨2,3,7⟩) ⊗ ⟨3,5,2⟩), 5x15x15-r761-perminov_ZT-2547c0d, 6x12x15-r686-perminov_Q-a06dc94, Recombination(base=2x3x3, allocA=[3, 2], allocB=[5, 5, 5], allocC=[5, 5, 4], leaves=[2x5x5-r40-alphatensor_Z-67f5fb7, 3x5x5-r58-alphatensor_Z-263818a, OrientAs(3x4x5-r47-alphatensor_Z-6bc7fbe, ⟨3,5,4⟩), OrientAs(2x4x5-r32-alphaevolve-6216e15, ⟨2,5,4⟩)])])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[5, 6], allocB=[12, 15], allocC=[14, 15], leaves=[6x15x15, Serendipitous(2x4x7 ⊗ ⟨3,3,2⟩), ConcatCols(OrientAs(5x5x12, ⟨5,12,5⟩), ConcatCols(OrientAs(5x5x12, ⟨5,12,5⟩), OrientAs(5x5x12, ⟨5,12,5⟩))), Serendipitous(OrientAs(7x2x3, ⟨2,3,7⟩) ⊗ ⟨3,5,2⟩), 5x15x15, 6x12x15, Recombination(base=2x3x3, allocA=[3, 2], allocB=[5, 5, 5], allocC=[5, 5, 4], leaves=[2x5x5, 3x5x5, OrientAs(3x4x5, ⟨3,5,4⟩), OrientAs(2x4x5, ⟨2,5,4⟩)])])",
   "lineage_compact": "R[2x2x2; 5,6 | 12,15 | 14,15]",
   "lineage": {
     "op": "Recombination",
@@ -8,7 +8,7 @@
     "allocB": [12, 15],
     "allocC": [14, 15],
     "leaves": [
-      {"op": "Atom", "ref": "6x15x15-r859-perminov_Q-06c1f02"},
+      {"op": "Atom", "ref": "6x15x15@06c1f02"},
       {
         "op": "SerendipitousProduct",
         "n2": 3,
@@ -24,7 +24,7 @@
           "m": 12,
           "p": 5,
           "axisMap": "mpn",
-          "child": {"op": "Atom", "ref": "5x5x12-r204-perminov_ZT-61a6cb7"}
+          "child": {"op": "Atom", "ref": "5x5x12@61a6cb7"}
         },
         "right": {
           "op": "ConcatCols",
@@ -34,7 +34,7 @@
             "m": 12,
             "p": 5,
             "axisMap": "mpn",
-            "child": {"op": "Atom", "ref": "5x5x12-r204-perminov_ZT-61a6cb7"}
+            "child": {"op": "Atom", "ref": "5x5x12@61a6cb7"}
           },
           "right": {
             "op": "OrientAs",
@@ -42,7 +42,7 @@
             "m": 12,
             "p": 5,
             "axisMap": "mpn",
-            "child": {"op": "Atom", "ref": "5x5x12-r204-perminov_ZT-61a6cb7"}
+            "child": {"op": "Atom", "ref": "5x5x12@61a6cb7"}
           }
         }
       },
@@ -60,8 +60,8 @@
           "child": {"op": "Atom", "ref": "7x2x3@7d96426"}
         }
       },
-      {"op": "Atom", "ref": "5x15x15-r761-perminov_ZT-2547c0d"},
-      {"op": "Atom", "ref": "6x12x15-r686-perminov_Q-a06dc94"},
+      {"op": "Atom", "ref": "5x15x15@2547c0d"},
+      {"op": "Atom", "ref": "6x12x15@a06dc94"},
       {
         "op": "Recombination",
         "base": {"op": "Atom", "ref": "2x3x3@497eea7516980c20e35ba6344c58711a9e9a68af3f51f6e7558b469c5cd104a9"},
@@ -69,15 +69,15 @@
         "allocB": [5, 5, 5],
         "allocC": [5, 5, 4],
         "leaves": [
-          {"op": "Atom", "ref": "2x5x5-r40-alphatensor_Z-67f5fb7"},
-          {"op": "Atom", "ref": "3x5x5-r58-alphatensor_Z-263818a"},
+          {"op": "Atom", "ref": "2x5x5@67f5fb7"},
+          {"op": "Atom", "ref": "3x5x5@263818a"},
           {
             "op": "OrientAs",
             "n": 3,
             "m": 5,
             "p": 4,
             "axisMap": "npm",
-            "child": {"op": "Atom", "ref": "3x4x5-r47-alphatensor_Z-6bc7fbe"}
+            "child": {"op": "Atom", "ref": "3x4x5@6bc7fbe"}
           },
           {
             "op": "OrientAs",
@@ -85,7 +85,7 @@
             "m": 5,
             "p": 4,
             "axisMap": "npm",
-            "child": {"op": "Atom", "ref": "2x4x5-r32-alphaevolve-6216e15"}
+            "child": {"op": "Atom", "ref": "2x4x5@6216e15"}
           }
         ]
       }

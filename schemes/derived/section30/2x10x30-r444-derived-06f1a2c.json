@@ -1,26 +1,28 @@
 {
-  "lineage_str": "ConcatCols(2x10x10-r155-hk71-177ef8b, ConcatCols(2x10x10-r155-hk71-177ef8b, 2x10x10-r155-hk71-177ef8b))",
-  "lineage_compact": "2x10x10-r155-hk71-177ef8b +p 2x10x10-r155-hk71-177ef8b +p 2x10x10-r155-hk71-177ef8b",
+  "lineage_str": "ConcatCols(2x10x10, ConcatCols(2x10x10, 2x10x10))",
+  "lineage_compact": "2x10x10 +p 2x10x10 +p 2x10x10",
   "lineage": {
     "op": "ConcatCols",
-    "left": {"op": "Atom", "ref": "2x10x10-r155-hk71-177ef8b"},
+    "left": {"op": "Atom", "ref": "2x10x10@7054156"},
     "right": {
       "op": "ConcatCols",
-      "left": {"op": "Atom", "ref": "2x10x10-r155-hk71-177ef8b"},
-      "right": {"op": "Atom", "ref": "2x10x10-r155-hk71-177ef8b"}
+      "left": {"op": "Atom", "ref": "2x10x10@7054156"},
+      "right": {"op": "Atom", "ref": "2x10x10@7054156"}
     }
   },
   "n": [2, 10, 30],
   "m": 444,
   "hash": "06f1a2c4ffa218ab51e4c58b9618b012ff1c8558f235d7510551cf0afface424",
   "fields": [
-    "F2",
-    "F3",
-    "Z",
     "Q",
     "R",
     "C"
   ],
   "scheme_type": "stub",
-  "verified": true
+  "verified": true,
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x4x4, allocA=[3, 4], allocB=[6, 6, 6, 4], allocC=[8, 8, 8, 8], leaves=[KronProduct(2x2x2, 2x3x4), 3x4x8-r73-perminov_Z-89c37df, ConcatCols(OrientAs(3x3x6-r40-smirnov13-d246191, ⟨3,6,3⟩), OrientAs(3x5x6-r68-alphaevolve-14be9c3, ⟨3,6,5⟩)), ConcatCols(4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e, 4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e)])",
+  "lineage_str": "Recombination(base=2x4x4, allocA=[3, 4], allocB=[6, 6, 6, 4], allocC=[8, 8, 8, 8], leaves=[KronProduct(2x2x2, 2x3x4), 3x4x8, ConcatCols(OrientAs(3x3x6, ⟨3,6,3⟩), OrientAs(3x5x6, ⟨3,6,5⟩)), ConcatCols(4x4x4, 4x4x4)])",
   "lineage_compact": "R[2x4x4; 3,4 | 6,6,6,4 | 8,8,8,8]",
   "lineage": {
     "op": "Recombination",
@@ -13,7 +13,7 @@
         "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
         "inner": {"op": "Atom", "ref": "2x3x4@91c6b69"}
       },
-      {"op": "Atom", "ref": "3x4x8-r73-perminov_Z-89c37df"},
+      {"op": "Atom", "ref": "3x4x8@89c37df"},
       {
         "op": "ConcatCols",
         "left": {
@@ -22,7 +22,7 @@
           "m": 6,
           "p": 3,
           "axisMap": "mpn",
-          "child": {"op": "Atom", "ref": "3x3x6-r40-smirnov13-d246191"}
+          "child": {"op": "Atom", "ref": "3x3x6@d246191"}
         },
         "right": {
           "op": "OrientAs",
@@ -30,13 +30,13 @@
           "m": 6,
           "p": 5,
           "axisMap": "npm",
-          "child": {"op": "Atom", "ref": "3x5x6-r68-alphaevolve-14be9c3"}
+          "child": {"op": "Atom", "ref": "3x5x6@14be9c3"}
         }
       },
       {
         "op": "ConcatCols",
-        "left": {"op": "Atom", "ref": "4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e"},
-        "right": {"op": "Atom", "ref": "4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e"}
+        "left": {"op": "Atom", "ref": "4x4x4@929db4e"},
+        "right": {"op": "Atom", "ref": "4x4x4@929db4e"}
       }
     ]
   },

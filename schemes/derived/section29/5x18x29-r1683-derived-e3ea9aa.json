@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=OrientAs(2x5x6, ⟨2,6,5⟩), allocA=[3, 2], allocB=[3, 3, 3, 3, 3, 3], allocC=[6, 6, 6, 6, 5], leaves=[3x3x5-r36-alphatensor_Z-3895b40, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatCols(2x3x3-r15-alphatensor_Z-497eea7, 2x3x3-r15-alphatensor_Z-497eea7), 2x3x5-r25-alphatensor_Z-31f79a7])",
+  "lineage_str": "Recombination(base=OrientAs(2x5x6, ⟨2,6,5⟩), allocA=[3, 2], allocB=[3, 3, 3, 3, 3, 3], allocC=[6, 6, 6, 6, 5], leaves=[3x3x5, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatCols(2x3x3, 2x3x3), 2x3x5])",
   "lineage_compact": "R[2x5x6→⟨2,6,5⟩; 3,2 | 3,3,3,3,3,3 | 6,6,6,6,5]",
   "lineage": {
     "op": "Recombination",
@@ -15,7 +15,7 @@
     "allocB": [3, 3, 3, 3, 3, 3],
     "allocC": [6, 6, 6, 6, 5],
     "leaves": [
-      {"op": "Atom", "ref": "3x3x5-r36-alphatensor_Z-3895b40"},
+      {"op": "Atom", "ref": "3x3x5@3895b40"},
       {
         "op": "Project",
         "keepN": [0, 1, 2],
@@ -25,10 +25,10 @@
       },
       {
         "op": "ConcatCols",
-        "left": {"op": "Atom", "ref": "2x3x3-r15-alphatensor_Z-497eea7"},
-        "right": {"op": "Atom", "ref": "2x3x3-r15-alphatensor_Z-497eea7"}
+        "left": {"op": "Atom", "ref": "2x3x3@497eea7"},
+        "right": {"op": "Atom", "ref": "2x3x3@497eea7"}
       },
-      {"op": "Atom", "ref": "2x3x5-r25-alphatensor_Z-31f79a7"}
+      {"op": "Atom", "ref": "2x3x5@31f79a7"}
     ]
   },
   "n": [5, 18, 29],

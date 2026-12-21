@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(2x9x12-r168-hk71-1e99416, ⟨9,12,2⟩), KronProduct(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), Recombination(base=Transpose(3x3x4, perm=\"ABC->BCA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1])))",
-  "lineage_compact": "2x9x12-r168-hk71-1e99416→⟨9,12,2⟩ +p 3x3x7 ∖[||0] ⊗ R[3x3x4^ABC->BCA; 1,1,1 | 1,1,1,1 | 1,1,1]",
+  "lineage_str": "ConcatCols(OrientAs(2x9x12, ⟨9,12,2⟩), KronProduct(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), Recombination(base=Transpose(3x3x4, perm=\"ABC->BCA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1])))",
+  "lineage_compact": "2x9x12→⟨9,12,2⟩ +p 3x3x7 ∖[||0] ⊗ R[3x3x4^ABC->BCA; 1,1,1 | 1,1,1,1 | 1,1,1]",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -9,7 +9,7 @@
       "m": 12,
       "p": 2,
       "axisMap": "mpn",
-      "child": {"op": "Atom", "ref": "2x9x12-r168-hk71-1e99416"}
+      "child": {"op": "Atom", "ref": "2x9x12@67d65e7"}
     },
     "right": {
       "op": "KronProduct",

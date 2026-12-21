@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[4, 4], allocB=[8, 9], allocC=[9, 8], leaves=[KronProduct(Recombination(base=2x3x3, allocA=[1, 1], allocB=[1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=2x3x3, allocA=[1, 1], allocB=[1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1])), Recombination(base=2x2x2, allocA=[2, 2], allocB=[4, 4], allocC=[5, 4], leaves=[Recombination(base=ext[2x4x5-r32-derived-6216e15.json] / <2,4,5>=32 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=ext[2x4x4-r26-hk71-8cad2d9.json] / <2,4,4>=26 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1])]), 4x8x8-r180-perminov_ZT-7ab537a])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[4, 4], allocB=[8, 9], allocC=[9, 8], leaves=[KronProduct(Recombination(base=2x3x3, allocA=[1, 1], allocB=[1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=2x3x3, allocA=[1, 1], allocB=[1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1])), Recombination(base=2x2x2, allocA=[2, 2], allocB=[4, 4], allocC=[5, 4], leaves=[Recombination(base=2x4x5, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=2x4x4, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1])]), 4x8x8])",
   "lineage_compact": "R[2x2x2; 4,4 | 8,9 | 9,8]",
   "lineage": {
     "op": "Recombination",
@@ -40,7 +40,7 @@
         "leaves": [
           {
             "op": "Recombination",
-            "base": {"op": "Atom", "ref": "ext[2x4x5-r32-derived-6216e15.json] / <2,4,5>=32 :: CANONICAL"},
+            "base": {"op": "Atom", "ref": "2x4x5@6216e15"},
             "allocA": [1, 1],
             "allocB": [1, 1, 1, 1],
             "allocC": [1, 1, 1, 1, 1],
@@ -50,7 +50,7 @@
           },
           {
             "op": "Recombination",
-            "base": {"op": "Atom", "ref": "ext[2x4x4-r26-hk71-8cad2d9.json] / <2,4,4>=26 :: CANONICAL"},
+            "base": {"op": "Atom", "ref": "2x4x4@8e5986a"},
             "allocA": [1, 1],
             "allocB": [1, 1, 1, 1],
             "allocC": [1, 1, 1, 1],
@@ -60,7 +60,7 @@
           }
         ]
       },
-      {"op": "Atom", "ref": "4x8x8-r180-perminov_ZT-7ab537a"}
+      {"op": "Atom", "ref": "4x8x8@7ab537a"}
     ]
   },
   "n": [8, 17, 17],

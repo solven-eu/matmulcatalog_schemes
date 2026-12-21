@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(naive-9x29x1, SumInner(ConcatCols(OrientAs(2x9x9-r126-hk71-1e432f3, ⟨9,2,9⟩), ConcatCols(OrientAs(2x9x9-r126-hk71-1e432f3, ⟨9,2,9⟩), OrientAs(2x9x12-r168-hk71-1e99416, ⟨9,2,12⟩))), KronProduct(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), OrientAs(3x5x9-r102-perminov_ZT-bf97d17, ⟨3,9,5⟩))))",
-  "lineage_compact": "naive-9x29x1 +p 2x9x9-r126-hk71-1e432f3→⟨9,2,9⟩ +p 2x9x9-r126-hk71-1e432f3→⟨9,2,9⟩ +p 2x9x12-r168-hk71-1e99416→⟨9,2,12⟩ +m 3x3x7 ∖[||0] ⊗ 3x5x9-r102-perminov_ZT-bf97d17→⟨3,9,5⟩",
+  "lineage_str": "ConcatCols(naive-9x29x1, SumInner(ConcatCols(OrientAs(2x9x9, ⟨9,2,9⟩), ConcatCols(OrientAs(2x9x9, ⟨9,2,9⟩), OrientAs(2x9x12, ⟨9,2,12⟩))), KronProduct(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), OrientAs(3x5x9, ⟨3,9,5⟩))))",
+  "lineage_compact": "naive-9x29x1 +p 2x9x9→⟨9,2,9⟩ +p 2x9x9→⟨9,2,9⟩ +p 2x9x12→⟨9,2,12⟩ +m 3x3x7 ∖[||0] ⊗ 3x5x9→⟨3,9,5⟩",
   "lineage": {
     "op": "ConcatCols",
     "left": {"op": "Atom", "ref": "naive-9x29x1"},
@@ -14,7 +14,7 @@
           "m": 2,
           "p": 9,
           "axisMap": "pnm",
-          "child": {"op": "Atom", "ref": "2x9x9-r126-hk71-1e432f3"}
+          "child": {"op": "Atom", "ref": "2x9x9@f233ae8"}
         },
         "right": {
           "op": "ConcatCols",
@@ -24,7 +24,7 @@
             "m": 2,
             "p": 9,
             "axisMap": "pnm",
-            "child": {"op": "Atom", "ref": "2x9x9-r126-hk71-1e432f3"}
+            "child": {"op": "Atom", "ref": "2x9x9@f233ae8"}
           },
           "right": {
             "op": "OrientAs",
@@ -32,7 +32,7 @@
             "m": 2,
             "p": 12,
             "axisMap": "mnp",
-            "child": {"op": "Atom", "ref": "2x9x12-r168-hk71-1e99416"}
+            "child": {"op": "Atom", "ref": "2x9x12@67d65e7"}
           }
         }
       },
@@ -51,7 +51,7 @@
           "m": 9,
           "p": 5,
           "axisMap": "npm",
-          "child": {"op": "Atom", "ref": "3x5x9-r102-perminov_ZT-bf97d17"}
+          "child": {"op": "Atom", "ref": "3x5x9@bf97d17"}
         }
       }
     }

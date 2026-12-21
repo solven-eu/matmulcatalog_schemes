@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(2x11x12-r204-hk71-0a11433, ⟨12,2,11⟩), OrientAs(2x12x20-r370-hk71-b358227, ⟨12,2,20⟩))",
-  "lineage_compact": "2x11x12-r204-hk71-0a11433→⟨12,2,11⟩ +p 2x12x20-r370-hk71-b358227→⟨12,2,20⟩",
+  "lineage_str": "ConcatCols(OrientAs(2x11x12, ⟨12,2,11⟩), OrientAs(2x12x20, ⟨12,2,20⟩))",
+  "lineage_compact": "2x11x12→⟨12,2,11⟩ +p 2x12x20→⟨12,2,20⟩",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -9,7 +9,7 @@
       "m": 2,
       "p": 11,
       "axisMap": "pnm",
-      "child": {"op": "Atom", "ref": "2x11x12-r204-hk71-0a11433"}
+      "child": {"op": "Atom", "ref": "2x11x12@08cb5e7"}
     },
     "right": {
       "op": "OrientAs",
@@ -17,21 +17,23 @@
       "m": 2,
       "p": 20,
       "axisMap": "mnp",
-      "child": {"op": "Atom", "ref": "2x12x20-r370-hk71-b358227"}
+      "child": {"op": "Atom", "ref": "2x12x20@6ffb59241ef8254f33e3f4db0905bc0232d693189bf699ce83bd5403cc8151e9"}
     }
   },
   "n": [12, 2, 31],
   "m": 550,
   "hash": "1e240bf5920baff8d9771202d42b295607f9fa92f5922c8af4106c3bbf457df8",
   "fields": [
-    "F2",
-    "F3",
-    "Z",
     "Q",
     "R",
     "C"
   ],
   "contribution": {"found": "2026-12-20"},
   "scheme_type": "stub",
-  "verified": true
+  "verified": true,
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ]
 }

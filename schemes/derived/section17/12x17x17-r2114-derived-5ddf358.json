@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 6], allocB=[9, 8], allocC=[9, 8], leaves=[6x9x9-r332-perminov_Q-1d3cee7, Serendipitous(2x3x4 ⊗ ⟨3,3,2⟩), KronProduct(Recombination(base=2x2x2, allocA=[1, 1], allocB=[1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), Recombination(base=ext[3x4x4-r38-derived-644bd5e.json] / <3,4,4>=38 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1]))])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 6], allocB=[9, 8], allocC=[9, 8], leaves=[6x9x9, Serendipitous(2x3x4 ⊗ ⟨3,3,2⟩), KronProduct(Recombination(base=2x2x2, allocA=[1, 1], allocB=[1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), Recombination(base=3x4x4, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1]))])",
   "lineage_compact": "R[2x2x2; 6,6 | 9,8 | 9,8]",
   "lineage": {
     "op": "Recombination",
@@ -8,7 +8,7 @@
     "allocB": [9, 8],
     "allocC": [9, 8],
     "leaves": [
-      {"op": "Atom", "ref": "6x9x9-r332-perminov_Q-1d3cee7"},
+      {"op": "Atom", "ref": "6x9x9@1d3cee7"},
       {
         "op": "SerendipitousProduct",
         "n2": 3,
@@ -30,7 +30,7 @@
         },
         "inner": {
           "op": "Recombination",
-          "base": {"op": "Atom", "ref": "ext[3x4x4-r38-derived-644bd5e.json] / <3,4,4>=38 :: CANONICAL"},
+          "base": {"op": "Atom", "ref": "3x4x4@644bd5e"},
           "allocA": [1, 1, 1],
           "allocB": [1, 1, 1, 1],
           "allocC": [1, 1, 1, 1],

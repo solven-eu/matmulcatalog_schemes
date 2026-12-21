@@ -1,6 +1,6 @@
 {
-  "lineage_str": "SumInner(naive-6x1x30, KronProduct(OrientAs(2x5x8-r63-perminov_Z-0cda074, ⟨2,8,5⟩), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])))",
-  "lineage_compact": "naive-6x1x30 +m 2x5x8-r63-perminov_Z-0cda074→⟨2,8,5⟩ ⊗ 3x3x7 ↓[0,1,2|0,1,2|1,2,3,4,5,6]",
+  "lineage_str": "SumInner(naive-6x1x30, KronProduct(OrientAs(2x5x8, ⟨2,8,5⟩), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])))",
+  "lineage_compact": "naive-6x1x30 +m 2x5x8→⟨2,8,5⟩ ⊗ 3x3x7 ∖[||0]",
   "lineage": {
     "op": "SumInner",
     "left": {"op": "Atom", "ref": "naive-6x1x30"},
@@ -12,7 +12,7 @@
         "m": 8,
         "p": 5,
         "axisMap": "npm",
-        "child": {"op": "Atom", "ref": "2x5x8-r63-perminov_Z-0cda074"}
+        "child": {"op": "Atom", "ref": "2x5x8@0cda074"}
       },
       "inner": {
         "op": "Project",

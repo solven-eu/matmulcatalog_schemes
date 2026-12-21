@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[12, 9], allocB=[15, 14], allocC=[14, 15], leaves=[KronProduct(2x5x5-r40-alphatensor_Z-67f5fb7, Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), OrientAs(12x14x15-r1538-perminov_Q-da5c5dc, ⟨12,15,14⟩), 12x14x14-r1449-perminov_Q-123d024, 9x15x15-r1236-perminov_Q-2caf3b5, 9x14x14-r1101-perminov_Q-f934ab1])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[12, 9], allocB=[15, 14], allocC=[14, 15], leaves=[KronProduct(2x5x5, Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), OrientAs(12x14x15, ⟨12,15,14⟩), 12x14x14, 9x15x15, 9x14x14])",
   "lineage_compact": "R[2x2x2; 12,9 | 15,14 | 14,15]",
   "lineage": {
     "op": "Recombination",
@@ -10,7 +10,7 @@
     "leaves": [
       {
         "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x5x5-r40-alphatensor_Z-67f5fb7"},
+        "outer": {"op": "Atom", "ref": "2x5x5@67f5fb7"},
         "inner": {
           "op": "Project",
           "keepN": [1, 2, 3, 4, 5, 6],
@@ -32,11 +32,11 @@
         "m": 15,
         "p": 14,
         "axisMap": "npm",
-        "child": {"op": "Atom", "ref": "12x14x15-r1538-perminov_Q-da5c5dc"}
+        "child": {"op": "Atom", "ref": "12x14x15@cccfcaf"}
       },
-      {"op": "Atom", "ref": "12x14x14-r1449-perminov_Q-123d024"},
-      {"op": "Atom", "ref": "9x15x15-r1236-perminov_Q-2caf3b5"},
-      {"op": "Atom", "ref": "9x14x14-r1101-perminov_Q-f934ab1"}
+      {"op": "Atom", "ref": "12x14x14@855b9f2"},
+      {"op": "Atom", "ref": "9x15x15@b24d3a3"},
+      {"op": "Atom", "ref": "9x14x14@66e0542"}
     ]
   },
   "n": [21, 29, 29],

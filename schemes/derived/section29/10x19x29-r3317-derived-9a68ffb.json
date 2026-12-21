@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x4x4, allocA=[5, 5], allocB=[5, 5, 5, 4], allocC=[7, 7, 7, 8], leaves=[5x5x7-r127-perminov_ZT-9d68374, OrientAs(Recombination(base=ext[4x5x8-r118-perminov_ZT-ed19319.json] / <4,5,8>=118 :: CANONICAL, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨5,4,8⟩), Recombination(base=ext[5x5x8-r144-perminov_ZT-2554eb2.json] / <5,5,8>=144 :: CANONICAL, allocA=[1, 1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), OrientAs(4x5x7-r104-perminov_ZT-4a1b410, ⟨5,4,7⟩)])",
+  "lineage_str": "Recombination(base=2x4x4, allocA=[5, 5], allocB=[5, 5, 5, 4], allocC=[7, 7, 7, 8], leaves=[5x5x7, OrientAs(Recombination(base=4x5x8, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨5,4,8⟩), Recombination(base=5x5x8, allocA=[1, 1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), OrientAs(4x5x7, ⟨5,4,7⟩)])",
   "lineage_compact": "R[2x4x4; 5,5 | 5,5,5,4 | 7,7,7,8]",
   "lineage": {
     "op": "Recombination",
@@ -8,7 +8,7 @@
     "allocB": [5, 5, 5, 4],
     "allocC": [7, 7, 7, 8],
     "leaves": [
-      {"op": "Atom", "ref": "5x5x7-r127-perminov_ZT-9d68374"},
+      {"op": "Atom", "ref": "5x5x7@9d68374"},
       {
         "op": "OrientAs",
         "n": 5,
@@ -17,7 +17,7 @@
         "axisMap": "mnp",
         "child": {
           "op": "Recombination",
-          "base": {"op": "Atom", "ref": "ext[4x5x8-r118-perminov_ZT-ed19319.json] / <4,5,8>=118 :: CANONICAL"},
+          "base": {"op": "Atom", "ref": "4x5x8@ed19319"},
           "allocA": [1, 1, 1, 1],
           "allocB": [1, 1, 1, 1, 1],
           "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
@@ -28,7 +28,7 @@
       },
       {
         "op": "Recombination",
-        "base": {"op": "Atom", "ref": "ext[5x5x8-r144-perminov_ZT-2554eb2.json] / <5,5,8>=144 :: CANONICAL"},
+        "base": {"op": "Atom", "ref": "5x5x8@2554eb2"},
         "allocA": [1, 1, 1, 1, 1],
         "allocB": [1, 1, 1, 1, 1],
         "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
@@ -42,7 +42,7 @@
         "m": 4,
         "p": 7,
         "axisMap": "mnp",
-        "child": {"op": "Atom", "ref": "4x5x7-r104-perminov_ZT-4a1b410"}
+        "child": {"op": "Atom", "ref": "4x5x7@4c05684afe2d51e73f7471365c76fe0a1929f0712452ad433f4b4378d0126811"}
       }
     ]
   },

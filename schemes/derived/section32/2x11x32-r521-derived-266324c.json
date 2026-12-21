@@ -1,23 +1,25 @@
 {
-  "lineage_str": "ConcatCols(2x11x11-r187-hk71-cc5a294, 2x11x21-r357-hk71-6467199)",
-  "lineage_compact": "2x11x11-r187-hk71-cc5a294 +p 2x11x21-r357-hk71-6467199",
+  "lineage_str": "ConcatCols(2x11x11, 2x11x21)",
+  "lineage_compact": "2x11x11 +p 2x11x21",
   "lineage": {
     "op": "ConcatCols",
-    "left": {"op": "Atom", "ref": "2x11x11-r187-hk71-cc5a294"},
-    "right": {"op": "Atom", "ref": "2x11x21-r357-hk71-6467199"}
+    "left": {"op": "Atom", "ref": "2x11x11@ba08fa6"},
+    "right": {"op": "Atom", "ref": "2x11x21@1a17c6103c0b2f388fb534eea02aff75cb8c1550488f271f621662076bc88110"}
   },
   "n": [2, 11, 32],
   "m": 521,
   "hash": "266324c46521872e453f4a793ebe7e3acb81b2cf07069fd26e2d514a26152fec",
   "fields": [
-    "F2",
-    "F3",
-    "Z",
     "Q",
     "R",
     "C"
   ],
   "contribution": {"found": "2026-12-20"},
   "scheme_type": "stub",
-  "verified": true
+  "verified": true,
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ]
 }

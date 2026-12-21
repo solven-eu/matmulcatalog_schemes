@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(naive-4x26x1, SumInner(ConcatCols(OrientAs(2x4x8-r51-alphaevolve-0426307, ⟨4,2,8⟩), ConcatCols(OrientAs(2x4x11-r70-perminov_ZT-0ae9c5e, ⟨4,2,11⟩), OrientAs(2x4x11-r70-perminov_ZT-0ae9c5e, ⟨4,2,11⟩))), Serendipitous(OrientAs(12x2x6, ⟨2,12,6⟩) ⊗ ⟨2,2,5⟩)))",
-  "lineage_compact": "naive-4x26x1 +p 2x4x8-r51-alphaevolve-0426307→⟨4,2,8⟩ +p 2x4x11-r70-perminov_ZT-0ae9c5e→⟨4,2,11⟩ +p 2x4x11-r70-perminov_ZT-0ae9c5e→⟨4,2,11⟩ +m 12x2x6→⟨2,12,6⟩ ⊗ˢ⟨2,2,5⟩",
+  "lineage_str": "ConcatCols(naive-4x26x1, SumInner(ConcatCols(OrientAs(2x4x8, ⟨4,2,8⟩), ConcatCols(OrientAs(2x4x11, ⟨4,2,11⟩), OrientAs(2x4x11, ⟨4,2,11⟩))), Serendipitous(OrientAs(12x2x6, ⟨2,12,6⟩) ⊗ ⟨2,2,5⟩)))",
+  "lineage_compact": "naive-4x26x1 +p 2x4x8→⟨4,2,8⟩ +p 2x4x11→⟨4,2,11⟩ +p 2x4x11→⟨4,2,11⟩ +m 12x2x6→⟨2,12,6⟩ ⊗ˢ⟨2,2,5⟩",
   "lineage": {
     "op": "ConcatCols",
     "left": {"op": "Atom", "ref": "naive-4x26x1"},
@@ -14,7 +14,7 @@
           "m": 2,
           "p": 8,
           "axisMap": "mnp",
-          "child": {"op": "Atom", "ref": "2x4x8-r51-alphaevolve-0426307"}
+          "child": {"op": "Atom", "ref": "2x4x8@0426307"}
         },
         "right": {
           "op": "ConcatCols",
@@ -24,7 +24,7 @@
             "m": 2,
             "p": 11,
             "axisMap": "mnp",
-            "child": {"op": "Atom", "ref": "2x4x11-r70-perminov_ZT-0ae9c5e"}
+            "child": {"op": "Atom", "ref": "2x4x11@a786a03"}
           },
           "right": {
             "op": "OrientAs",
@@ -32,7 +32,7 @@
             "m": 2,
             "p": 11,
             "axisMap": "mnp",
-            "child": {"op": "Atom", "ref": "2x4x11-r70-perminov_ZT-0ae9c5e"}
+            "child": {"op": "Atom", "ref": "2x4x11@a786a03"}
           }
         }
       },

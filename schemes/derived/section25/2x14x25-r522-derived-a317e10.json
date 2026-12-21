@@ -1,27 +1,29 @@
 {
-  "lineage_str": "ConcatCols(SumInner(2x7x7-r76-perminov_Z-f028f76, 2x7x7-r76-perminov_Z-f028f76), 2x14x18-r387-hk71-ae6af40)",
-  "lineage_compact": "2x7x7-r76-perminov_Z-f028f76 +m 2x7x7-r76-perminov_Z-f028f76 +p 2x14x18-r387-hk71-ae6af40",
+  "lineage_str": "ConcatCols(SumInner(2x7x7, 2x7x7), 2x14x18)",
+  "lineage_compact": "2x7x7 +m 2x7x7 +p 2x14x18",
   "lineage": {
     "op": "ConcatCols",
     "left": {
       "op": "SumInner",
-      "left": {"op": "Atom", "ref": "2x7x7-r76-perminov_Z-f028f76"},
-      "right": {"op": "Atom", "ref": "2x7x7-r76-perminov_Z-f028f76"}
+      "left": {"op": "Atom", "ref": "2x7x7@0328f2c"},
+      "right": {"op": "Atom", "ref": "2x7x7@0328f2c"}
     },
-    "right": {"op": "Atom", "ref": "2x14x18-r387-hk71-ae6af40"}
+    "right": {"op": "Atom", "ref": "2x14x18@5abee07af08c9a51a065366d7f091bc9255b000a8888833b0732952a5baef318"}
   },
   "n": [2, 14, 25],
   "m": 522,
   "hash": "a317e1098a06011dd54503435123fe25054ee6c9e29a7ba1dfb0ad64c55f6bee",
   "fields": [
-    "F2",
-    "F3",
-    "Z",
     "Q",
     "R",
     "C"
   ],
   "contribution": {"found": "2026-12-20"},
   "scheme_type": "stub",
-  "verified": true
+  "verified": true,
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ]
 }

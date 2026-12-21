@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[7, 8], allocB=[12, 10], allocC=[15, 14], leaves=[8x12x15-r904-perminov_Q-d2e4dc6, 7x12x15-r815-perminov_Z-110f0ab, 7x10x15-r694-perminov_Z-8331cd6, 8x12x14-r843-perminov_Q-6498e80, Recombination(base=2x2x2, allocA=[4, 3], allocB=[5, 5], allocC=[7, 7], leaves=[4x5x7-r104-perminov_ZT-4a1b410, Recombination(base=ext[3x5x7-r79-perminov_Z-5908efd.json] / <3,5,7>=79 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])]), 8x10x15-r778-perminov_Q-f76b305])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[7, 8], allocB=[12, 10], allocC=[15, 14], leaves=[8x12x15, 7x12x15, 7x10x15, 8x12x14, Recombination(base=2x2x2, allocA=[4, 3], allocB=[5, 5], allocC=[7, 7], leaves=[4x5x7, Recombination(base=3x5x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])]), 8x10x15])",
   "lineage_compact": "R[2x2x2; 7,8 | 12,10 | 15,14]",
   "lineage": {
     "op": "Recombination",
@@ -8,10 +8,10 @@
     "allocB": [12, 10],
     "allocC": [15, 14],
     "leaves": [
-      {"op": "Atom", "ref": "8x12x15-r904-perminov_Q-d2e4dc6"},
-      {"op": "Atom", "ref": "7x12x15-r815-perminov_Z-110f0ab"},
-      {"op": "Atom", "ref": "7x10x15-r694-perminov_Z-8331cd6"},
-      {"op": "Atom", "ref": "8x12x14-r843-perminov_Q-6498e80"},
+      {"op": "Atom", "ref": "8x12x15@d2e4dc6"},
+      {"op": "Atom", "ref": "7x12x15@110f0ab"},
+      {"op": "Atom", "ref": "7x10x15@8331cd6"},
+      {"op": "Atom", "ref": "8x12x14@2c75f0e"},
       {
         "op": "Recombination",
         "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
@@ -19,10 +19,10 @@
         "allocB": [5, 5],
         "allocC": [7, 7],
         "leaves": [
-          {"op": "Atom", "ref": "4x5x7-r104-perminov_ZT-4a1b410"},
+          {"op": "Atom", "ref": "4x5x7@4c05684afe2d51e73f7471365c76fe0a1929f0712452ad433f4b4378d0126811"},
           {
             "op": "Recombination",
-            "base": {"op": "Atom", "ref": "ext[3x5x7-r79-perminov_Z-5908efd.json] / <3,5,7>=79 :: CANONICAL"},
+            "base": {"op": "Atom", "ref": "3x5x7@5908efd"},
             "allocA": [1, 1, 1],
             "allocB": [1, 1, 1, 1, 1],
             "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -32,7 +32,7 @@
           }
         ]
       },
-      {"op": "Atom", "ref": "8x10x15-r778-perminov_Q-f76b305"}
+      {"op": "Atom", "ref": "8x10x15@f76b305"}
     ]
   },
   "n": [15, 22, 29],

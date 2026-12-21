@@ -1,13 +1,13 @@
 {
-  "lineage_str": "ConcatCols(SumInner(Recombination(base=ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), SumInner(OrientAs(3x7x9-r141-perminov_ZT-50734ab, ⟨3,9,7⟩), OrientAs(3x7x14-r219-perminov_ZT-77b3583, ⟨3,14,7⟩))), SumInner(ConcatCols(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatCols(Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), ConcatCols(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])))), Recombination(base=2x4x4, allocA=[2, 1], allocB=[6, 6, 6, 6], allocC=[5, 5, 5, 5], leaves=[naive-1x6x5, OrientAs(2x5x6-r47-alphaevolve-7387644, ⟨2,6,5⟩)])))",
-  "lineage_compact": "R[ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL; 1,1,1 | 1,1,1,1 | 1,1,1,1,1,1,1] +m 3x7x9-r141-perminov_ZT-50734ab→⟨3,9,7⟩ +m 3x7x14-r219-perminov_ZT-77b3583→⟨3,14,7⟩ +p 3x3x7 ↓[0,1,2|0,1,2|1,2,3,4,5,6] +p R[2x3x3^ABC->CBA; 1,1,1 | 1,1,1 | 1,1] +p 3x3x7 ↓[0,1,2|0,1,2|1,2,3,4,5,6] +p 3x3x7 ↓[0,1,2|0,1,2|1,2,3,4,5,6] +m R[2x4x4; 2,1 | 6,6,6,6 | 5,5,5,5]",
+  "lineage_str": "ConcatCols(SumInner(Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), SumInner(OrientAs(3x7x9, ⟨3,9,7⟩), OrientAs(3x7x14, ⟨3,14,7⟩))), SumInner(ConcatCols(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatCols(Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), ConcatCols(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])))), Recombination(base=2x4x4, allocA=[2, 1], allocB=[6, 6, 6, 6], allocC=[5, 5, 5, 5], leaves=[naive-1x6x5, OrientAs(2x5x6, ⟨2,6,5⟩)])))",
+  "lineage_compact": "R[3x4x7; 1,1,1 | 1,1,1,1 | 1,1,1,1,1,1,1] +m 3x7x9→⟨3,9,7⟩ +m 3x7x14→⟨3,14,7⟩ +p 3x3x7 ∖[||0] +p R[2x3x3^ABC->CBA; 1,1,1 | 1,1,1 | 1,1] +p 3x3x7 ∖[||0] +p 3x3x7 ∖[||0] +m R[2x4x4; 2,1 | 6,6,6,6 | 5,5,5,5]",
   "lineage": {
     "op": "ConcatCols",
     "left": {
       "op": "SumInner",
       "left": {
         "op": "Recombination",
-        "base": {"op": "Atom", "ref": "ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL"},
+        "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
         "allocA": [1, 1, 1],
         "allocB": [1, 1, 1, 1],
         "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -23,7 +23,7 @@
           "m": 9,
           "p": 7,
           "axisMap": "npm",
-          "child": {"op": "Atom", "ref": "3x7x9-r141-perminov_ZT-50734ab"}
+          "child": {"op": "Atom", "ref": "3x7x9@50734ab"}
         },
         "right": {
           "op": "OrientAs",
@@ -31,7 +31,7 @@
           "m": 14,
           "p": 7,
           "axisMap": "npm",
-          "child": {"op": "Atom", "ref": "3x7x14-r219-perminov_ZT-77b3583"}
+          "child": {"op": "Atom", "ref": "3x7x14@77b3583"}
         }
       }
     },
@@ -95,7 +95,7 @@
             "m": 6,
             "p": 5,
             "axisMap": "npm",
-            "child": {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"}
+            "child": {"op": "Atom", "ref": "2x5x6@7387644"}
           }
         ]
       }

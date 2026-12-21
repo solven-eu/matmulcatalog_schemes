@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(2x9x9-r126-hk71-1e432f3, ⟨9,9,2⟩), KronProduct(3x3x4, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])))",
-  "lineage_compact": "2x9x9-r126-hk71-1e432f3→⟨9,9,2⟩ +p 3x3x4 ⊗ 3x3x7 ∖[||0]",
+  "lineage_str": "ConcatCols(OrientAs(2x9x9, ⟨9,9,2⟩), KronProduct(3x3x4, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])))",
+  "lineage_compact": "2x9x9→⟨9,9,2⟩ +p 3x3x4 ⊗ 3x3x7 ∖[||0]",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -9,7 +9,7 @@
       "m": 9,
       "p": 2,
       "axisMap": "mpn",
-      "child": {"op": "Atom", "ref": "2x9x9-r126-hk71-1e432f3"}
+      "child": {"op": "Atom", "ref": "2x9x9@f233ae8"}
     },
     "right": {
       "op": "KronProduct",
