@@ -1,0 +1,26 @@
+{
+  "lineage_str": "ConcatCols(Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x8x15-r336.json,sha256=bea427206851276c82dbf0547a99818325777832b77386a2674d0b1716986396), KronProduct(2x2x2, 2x4x8-r51-alphaevolve-0426307))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x8x15-r336.json,sha256=bea427206851276c82dbf0547a99818325777832b77386a2674d0b1716986396) +p 2x2x2 ⊗ 2x4x8-r51-alphaevolve-0426307",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x8x15-r336.json,sha256=bea427206851276c82dbf0547a99818325777832b77386a2674d0b1716986396)"},
+    "right": {
+      "op": "KronProduct",
+      "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+      "inner": {"op": "Atom", "ref": "2x4x8-r51-alphaevolve-0426307"}
+    }
+  },
+  "n": [4, 8, 31],
+  "m": 693,
+  "hash": "9fb900ea7bf63436648d0a4766853f6e2b4e1d6eca5163ad7946a84bc736c54a",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-22"},
+  "scheme_type": "stub"
+}
