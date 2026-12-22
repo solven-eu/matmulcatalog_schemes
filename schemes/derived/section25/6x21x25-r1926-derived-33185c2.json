@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(naive-6x21x1, KronProduct(OrientAs(2x4x7-r45-alphaevolve-7a1bd74, ⟨2,7,4⟩), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])))",
-  "lineage_compact": "naive-6x21x1 +p 2x4x7-r45-alphaevolve-7a1bd74→⟨2,7,4⟩ ⊗ 3x3x7 ↓[0,1,2|0,1,2|1,2,3,4,5,6]",
+  "lineage_str": "ConcatCols(naive-6x21x1, KronProduct(OrientAs(2x4x7, ⟨2,7,4⟩), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])))",
+  "lineage_compact": "naive-6x21x1 +p 2x4x7→⟨2,7,4⟩ ⊗ 3x3x7 ∖[||0]",
   "lineage": {
     "op": "ConcatCols",
     "left": {"op": "Atom", "ref": "naive-6x21x1"},
@@ -12,7 +12,7 @@
         "m": 7,
         "p": 4,
         "axisMap": "npm",
-        "child": {"op": "Atom", "ref": "2x4x7-r45-alphaevolve-7a1bd74"}
+        "child": {"op": "Atom", "ref": "2x4x7@7a1bd74"}
       },
       "inner": {
         "op": "Project",

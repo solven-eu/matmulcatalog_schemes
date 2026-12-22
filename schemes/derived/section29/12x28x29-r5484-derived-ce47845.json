@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=AxisSplit<1,2,1>=2 :: CANONICAL, allocA=[12], allocB=[4, 24], allocC=[29], leaves=[ConcatCols(OrientAs(4x12x14-r452-perminov_Q-62715f7, ⟨12,4,14⟩), KronProduct(Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=Transpose(2x4x5, perm=\"ABC->BAC\"), allocA=[1, 1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1]))), Project(12x24x30, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28])])",
+  "lineage_str": "Recombination(base=AxisSplit<1,2,1>=2 :: CANONICAL, allocA=[12], allocB=[4, 24], allocC=[29], leaves=[ConcatCols(OrientAs(4x12x14, ⟨12,4,14⟩), KronProduct(Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=Transpose(2x4x5, perm=\"ABC->BAC\"), allocA=[1, 1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1]))), Project(12x24x30, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28])])",
   "lineage_compact": "R[AxisSplit<1,2,1>=2 :: CANONICAL; 12 | 4,24 | 29]",
   "lineage": {
     "op": "Recombination",
@@ -16,7 +16,7 @@
           "m": 4,
           "p": 14,
           "axisMap": "mnp",
-          "child": {"op": "Atom", "ref": "4x12x14-r452-perminov_Q-62715f7"}
+          "child": {"op": "Atom", "ref": "4x12x14@62715f7"}
         },
         "right": {
           "op": "KronProduct",

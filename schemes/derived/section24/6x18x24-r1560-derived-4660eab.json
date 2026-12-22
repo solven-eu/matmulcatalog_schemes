@@ -1,6 +1,6 @@
 {
-  "lineage_str": "KronProduct(OrientAs(Recombination(base=ext[2x4x6-r39-hk71-bddc04d.json] / <2,4,6>=39 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨2,6,4⟩), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]))",
-  "lineage_compact": "R[ext[2x4x6-r39-hk71-bddc04d.json] / <2,4,6>=39 :: CANONICAL; 1,1 | 1,1,1,1 | 1,1,1,1,1,1]→⟨2,6,4⟩ ⊗ 3x3x7 ↓[0,1,2|0,1,2|1,2,3,4,5,6]",
+  "lineage_str": "KronProduct(OrientAs(Recombination(base=2x4x6, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨2,6,4⟩), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]))",
+  "lineage_compact": "R[2x4x6; 1,1 | 1,1,1,1 | 1,1,1,1,1,1]→⟨2,6,4⟩ ⊗ 3x3x7 ∖[||0]",
   "lineage": {
     "op": "KronProduct",
     "outer": {
@@ -11,7 +11,7 @@
       "axisMap": "npm",
       "child": {
         "op": "Recombination",
-        "base": {"op": "Atom", "ref": "ext[2x4x6-r39-hk71-bddc04d.json] / <2,4,6>=39 :: CANONICAL"},
+        "base": {"op": "Atom", "ref": "2x4x6@bddc04d"},
         "allocA": [1, 1],
         "allocB": [1, 1, 1, 1],
         "allocC": [1, 1, 1, 1, 1, 1],

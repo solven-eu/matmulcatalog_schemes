@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(SumInner(OrientAs(5x6x9-r193-perminov_ZT-39b9662, ⟨6,9,5⟩), Recombination(base=2x2x2, allocA=[3, 3], allocB=[6, 6], allocC=[3, 2], leaves=[Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), SumInner(Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]))])), KronProduct(OrientAs(2x4x7-r45-alphaevolve-7a1bd74, ⟨2,7,4⟩), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])))",
-  "lineage_compact": "5x6x9-r193-perminov_ZT-39b9662→⟨6,9,5⟩ +m R[2x2x2; 3,3 | 6,6 | 3,2] +p 2x4x7-r45-alphaevolve-7a1bd74→⟨2,7,4⟩ ⊗ 3x3x7 ↓[0,1,2|0,1,2|1,2,3,4,5,6]",
+  "lineage_str": "ConcatCols(SumInner(OrientAs(5x6x9, ⟨6,9,5⟩), Recombination(base=2x2x2, allocA=[3, 3], allocB=[6, 6], allocC=[3, 2], leaves=[Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), SumInner(Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]))])), KronProduct(OrientAs(2x4x7, ⟨2,7,4⟩), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])))",
+  "lineage_compact": "5x6x9→⟨6,9,5⟩ +m R[2x2x2; 3,3 | 6,6 | 3,2] +p 2x4x7→⟨2,7,4⟩ ⊗ 3x3x7 ∖[||0]",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -11,7 +11,7 @@
         "m": 9,
         "p": 5,
         "axisMap": "mpn",
-        "child": {"op": "Atom", "ref": "5x6x9-r193-perminov_ZT-39b9662"}
+        "child": {"op": "Atom", "ref": "5x6x9@39b9662"}
       },
       "right": {
         "op": "Recombination",
@@ -73,7 +73,7 @@
         "m": 7,
         "p": 4,
         "axisMap": "npm",
-        "child": {"op": "Atom", "ref": "2x4x7-r45-alphaevolve-7a1bd74"}
+        "child": {"op": "Atom", "ref": "2x4x7@7a1bd74"}
       },
       "inner": {
         "op": "Project",

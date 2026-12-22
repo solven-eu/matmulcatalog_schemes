@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[10, 9], allocB=[12, 10], allocC=[12, 11], leaves=[10x12x12-r900-perminov_Q-b7f0ceb, 10x10x12-r766-perminov_ZT-a1e93e9, OrientAs(9x11x12-r738-perminov_Q-435e5a3, ⟨9,12,11⟩), Recombination(base=2x2x2, allocA=[5, 5], allocB=[5, 5], allocC=[6, 5], leaves=[5x5x6-r110-perminov_ZT-3420f61, 5x5x5-r93-alphaevolve-9728dd0]), OrientAs(Project(OrientAs(9x10x13, ⟨10,13,9⟩), keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepM=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8]), ⟨9,10,12⟩)])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[10, 9], allocB=[12, 10], allocC=[12, 11], leaves=[10x12x12, 10x10x12, OrientAs(9x11x12, ⟨9,12,11⟩), Recombination(base=2x2x2, allocA=[5, 5], allocB=[5, 5], allocC=[6, 5], leaves=[5x5x6, 5x5x5]), OrientAs(Project(OrientAs(9x10x13, ⟨10,13,9⟩), keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepM=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8]), ⟨9,10,12⟩)])",
   "lineage_compact": "R[2x2x2; 10,9 | 12,10 | 12,11]",
   "lineage": {
     "op": "Recombination",
@@ -8,15 +8,15 @@
     "allocB": [12, 10],
     "allocC": [12, 11],
     "leaves": [
-      {"op": "Atom", "ref": "10x12x12-r900-perminov_Q-b7f0ceb"},
-      {"op": "Atom", "ref": "10x10x12-r766-perminov_ZT-a1e93e9"},
+      {"op": "Atom", "ref": "10x12x12@b7f0ceb"},
+      {"op": "Atom", "ref": "10x10x12@a606ebf"},
       {
         "op": "OrientAs",
         "n": 9,
         "m": 12,
         "p": 11,
         "axisMap": "npm",
-        "child": {"op": "Atom", "ref": "9x11x12-r738-perminov_Q-435e5a3"}
+        "child": {"op": "Atom", "ref": "9x11x12@435e5a3"}
       },
       {
         "op": "Recombination",
@@ -25,8 +25,8 @@
         "allocB": [5, 5],
         "allocC": [6, 5],
         "leaves": [
-          {"op": "Atom", "ref": "5x5x6-r110-perminov_ZT-3420f61"},
-          {"op": "Atom", "ref": "5x5x5-r93-alphaevolve-9728dd0"}
+          {"op": "Atom", "ref": "5x5x6@3420f61"},
+          {"op": "Atom", "ref": "5x5x5@9728dd0"}
         ]
       },
       {

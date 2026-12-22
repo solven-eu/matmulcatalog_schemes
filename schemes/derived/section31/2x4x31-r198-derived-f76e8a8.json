@@ -1,16 +1,16 @@
 {
-  "lineage_str": "ConcatCols(2x4x4, ConcatCols(2x4x5-r32-alphaevolve-6216e15, ConcatCols(2x4x11-r70-perminov_ZT-0ae9c5e, 2x4x11-r70-perminov_ZT-0ae9c5e)))",
-  "lineage_compact": "2x4x4 +p 2x4x5-r32-alphaevolve-6216e15 +p 2x4x11-r70-perminov_ZT-0ae9c5e +p 2x4x11-r70-perminov_ZT-0ae9c5e",
+  "lineage_str": "ConcatCols(2x4x4, ConcatCols(2x4x5, ConcatCols(2x4x11, 2x4x11)))",
+  "lineage_compact": "2x4x4 +p 2x4x5 +p 2x4x11 +p 2x4x11",
   "lineage": {
     "op": "ConcatCols",
     "left": {"op": "Atom", "ref": "2x4x4@8e5986a"},
     "right": {
       "op": "ConcatCols",
-      "left": {"op": "Atom", "ref": "2x4x5-r32-alphaevolve-6216e15"},
+      "left": {"op": "Atom", "ref": "2x4x5@6216e15"},
       "right": {
         "op": "ConcatCols",
-        "left": {"op": "Atom", "ref": "2x4x11-r70-perminov_ZT-0ae9c5e"},
-        "right": {"op": "Atom", "ref": "2x4x11-r70-perminov_ZT-0ae9c5e"}
+        "left": {"op": "Atom", "ref": "2x4x11@a786a03"},
+        "right": {"op": "Atom", "ref": "2x4x11@a786a03"}
       }
     }
   },

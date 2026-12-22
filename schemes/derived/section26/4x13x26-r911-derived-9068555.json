@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(ConcatRows(Recombination(base=Transpose(2x4x5, perm=\"ABC->CAB\"), allocA=[1, 1, 1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1]), OrientAs(2x4x8-r51-alphaevolve-0426307, ⟨8,2,4⟩)), ⟨4,13,2⟩), 4x13x24)",
-  "lineage_compact": "R[2x4x5^ABC->CAB; 1,1,1,1,1 | 1,1 | 1,1,1,1] +n 2x4x8-r51-alphaevolve-0426307→⟨8,2,4⟩→⟨4,13,2⟩ +p 4x13x24",
+  "lineage_str": "ConcatCols(OrientAs(ConcatRows(Recombination(base=Transpose(2x4x5, perm=\"ABC->CAB\"), allocA=[1, 1, 1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1]), OrientAs(2x4x8, ⟨8,2,4⟩)), ⟨4,13,2⟩), 4x13x24)",
+  "lineage_compact": "R[2x4x5^ABC->CAB; 1,1,1,1,1 | 1,1 | 1,1,1,1] +n 2x4x8→⟨8,2,4⟩→⟨4,13,2⟩ +p 4x13x24",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -31,7 +31,7 @@
           "m": 2,
           "p": 4,
           "axisMap": "pnm",
-          "child": {"op": "Atom", "ref": "2x4x8-r51-alphaevolve-0426307"}
+          "child": {"op": "Atom", "ref": "2x4x8@0426307"}
         }
       }
     },

@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[11, 9], allocB=[10, 12], allocC=[10, 12], leaves=[11x12x12-r968-perminov_Q-501db78, Recombination(base=2x2x2, allocA=[6, 5], allocB=[5, 5], allocC=[5, 5], leaves=[OrientAs(5x5x6-r110-perminov_ZT-3420f61, ⟨6,5,5⟩), Recombination(base=5x5x5, allocA=[1, 1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1])]), OrientAs(10x11x12-r849-perminov_Q-227284b, ⟨11,12,10⟩), Project(9x10x13, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepP=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[11, 9], allocB=[10, 12], allocC=[10, 12], leaves=[11x12x12, Recombination(base=2x2x2, allocA=[6, 5], allocB=[5, 5], allocC=[5, 5], leaves=[OrientAs(5x5x6, ⟨6,5,5⟩), Recombination(base=5x5x5, allocA=[1, 1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1])]), OrientAs(10x11x12, ⟨11,12,10⟩), Project(9x10x13, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepP=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])])",
   "lineage_compact": "R[2x2x2; 11,9 | 10,12 | 10,12]",
   "lineage": {
     "op": "Recombination",
@@ -8,7 +8,7 @@
     "allocB": [10, 12],
     "allocC": [10, 12],
     "leaves": [
-      {"op": "Atom", "ref": "11x12x12-r968-perminov_Q-501db78"},
+      {"op": "Atom", "ref": "11x12x12@501db78"},
       {
         "op": "Recombination",
         "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
@@ -22,7 +22,7 @@
             "m": 5,
             "p": 5,
             "axisMap": "pnm",
-            "child": {"op": "Atom", "ref": "5x5x6-r110-perminov_ZT-3420f61"}
+            "child": {"op": "Atom", "ref": "5x5x6@3420f61"}
           },
           {
             "op": "Recombination",
@@ -42,7 +42,7 @@
         "m": 12,
         "p": 10,
         "axisMap": "mpn",
-        "child": {"op": "Atom", "ref": "10x11x12-r849-perminov_Q-227284b"}
+        "child": {"op": "Atom", "ref": "10x11x12@33f0cee"}
       },
       {
         "op": "Project",

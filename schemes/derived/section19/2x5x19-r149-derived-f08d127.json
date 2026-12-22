@@ -1,15 +1,15 @@
 {
-  "lineage_str": "ConcatCols(2x5x6-r47-alphaevolve-7387644, ConcatCols(2x5x6-r47-alphaevolve-7387644, Recombination(base=ext[2x5x7-r55-perminov_Z-258f126.json] / <2,5,7>=55 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])))",
-  "lineage_compact": "2x5x6-r47-alphaevolve-7387644 +p 2x5x6-r47-alphaevolve-7387644 +p R[ext[2x5x7-r55-perminov_Z-258f126.json] / <2,5,7>=55 :: CANONICAL; 1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1]",
+  "lineage_str": "ConcatCols(2x5x6, ConcatCols(2x5x6, Recombination(base=2x5x7, allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])))",
+  "lineage_compact": "2x5x6 +p 2x5x6 +p R[2x5x7; 1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1]",
   "lineage": {
     "op": "ConcatCols",
-    "left": {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"},
+    "left": {"op": "Atom", "ref": "2x5x6@7387644"},
     "right": {
       "op": "ConcatCols",
-      "left": {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"},
+      "left": {"op": "Atom", "ref": "2x5x6@7387644"},
       "right": {
         "op": "Recombination",
-        "base": {"op": "Atom", "ref": "ext[2x5x7-r55-perminov_Z-258f126.json] / <2,5,7>=55 :: CANONICAL"},
+        "base": {"op": "Atom", "ref": "2x5x7@258f126"},
         "allocA": [1, 1],
         "allocB": [1, 1, 1, 1, 1],
         "allocC": [1, 1, 1, 1, 1, 1, 1],

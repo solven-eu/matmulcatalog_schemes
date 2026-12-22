@@ -1,6 +1,6 @@
 {
-  "lineage_str": "SumInner(OrientAs(2x18x30-r825-hk71-376d0d8, ⟨18,2,30⟩), KronProduct(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), OrientAs(5x6x8-r170-perminov_ZT-b476d2a, ⟨6,8,5⟩)))",
-  "lineage_compact": "2x18x30-r825-hk71-376d0d8→⟨18,2,30⟩ +m 3x3x7 ↓[0,1,2|0,1,2|1,2,3,4,5,6] ⊗ 5x6x8-r170-perminov_ZT-b476d2a→⟨6,8,5⟩",
+  "lineage_str": "SumInner(OrientAs(2x18x30, ⟨18,2,30⟩), KronProduct(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), OrientAs(5x6x8, ⟨6,8,5⟩)))",
+  "lineage_compact": "2x18x30→⟨18,2,30⟩ +m 3x3x7 ∖[||0] ⊗ 5x6x8→⟨6,8,5⟩",
   "lineage": {
     "op": "SumInner",
     "left": {
@@ -9,7 +9,7 @@
       "m": 2,
       "p": 30,
       "axisMap": "mnp",
-      "child": {"op": "Atom", "ref": "2x18x30-r825-hk71-376d0d8"}
+      "child": {"op": "Atom", "ref": "2x18x30@b45a59b1dc8e6c892192b422c51fb75c3a515668df753cc916f672cc3ea59bc4"}
     },
     "right": {
       "op": "KronProduct",
@@ -26,7 +26,7 @@
         "m": 8,
         "p": 5,
         "axisMap": "mpn",
-        "child": {"op": "Atom", "ref": "5x6x8-r170-perminov_ZT-b476d2a"}
+        "child": {"op": "Atom", "ref": "5x6x8@b476d2a"}
       }
     }
   },

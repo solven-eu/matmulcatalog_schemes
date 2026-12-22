@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x4x4, allocA=[3, 4], allocB=[5, 5, 5, 5], allocC=[8, 8, 8, 6], leaves=[Recombination(base=ext[4x5x8-r118-perminov_ZT-ed19319.json] / <4,5,8>=118 :: CANONICAL, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), 4x5x6-r90-alphaevolve-8aa8e60, 3x5x6-r68-alphaevolve-14be9c3])",
+  "lineage_str": "Recombination(base=2x4x4, allocA=[3, 4], allocB=[5, 5, 5, 5], allocC=[8, 8, 8, 6], leaves=[Recombination(base=4x5x8, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=3x5x8, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), 4x5x6, 3x5x6])",
   "lineage_compact": "R[2x4x4; 3,4 | 5,5,5,5 | 8,8,8,6]",
   "lineage": {
     "op": "Recombination",
@@ -10,7 +10,7 @@
     "leaves": [
       {
         "op": "Recombination",
-        "base": {"op": "Atom", "ref": "ext[4x5x8-r118-perminov_ZT-ed19319.json] / <4,5,8>=118 :: CANONICAL"},
+        "base": {"op": "Atom", "ref": "4x5x8@ed19319"},
         "allocA": [1, 1, 1, 1],
         "allocB": [1, 1, 1, 1, 1],
         "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
@@ -20,7 +20,7 @@
       },
       {
         "op": "Recombination",
-        "base": {"op": "Atom", "ref": "ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL"},
+        "base": {"op": "Atom", "ref": "3x5x8@8be898b"},
         "allocA": [1, 1, 1],
         "allocB": [1, 1, 1, 1, 1],
         "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
@@ -28,8 +28,8 @@
           {"op": "Atom", "ref": "naive-1x1x1"}
         ]
       },
-      {"op": "Atom", "ref": "4x5x6-r90-alphaevolve-8aa8e60"},
-      {"op": "Atom", "ref": "3x5x6-r68-alphaevolve-14be9c3"}
+      {"op": "Atom", "ref": "4x5x6@8aa8e60"},
+      {"op": "Atom", "ref": "3x5x6@14be9c3"}
     ]
   },
   "n": [7, 20, 30],

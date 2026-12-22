@@ -1,6 +1,6 @@
 {
-  "lineage_str": "SumInner(ConcatCols(Recombination(base=Transpose(2x4x4, perm=\"ABC->CBA\"), allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), ConcatCols(4x4x10-r115-perminov_ZT-022a32b, ConcatCols(4x4x10-r115-perminov_ZT-022a32b, 4x4x10-r115-perminov_ZT-022a32b))), Serendipitous(2x5x8 ⊗ ⟨2,5,4⟩))",
-  "lineage_compact": "R[2x4x4^ABC->CBA; 1,1,1,1 | 1,1,1,1 | 1,1] +p 4x4x10-r115-perminov_ZT-022a32b +p 4x4x10-r115-perminov_ZT-022a32b +p 4x4x10-r115-perminov_ZT-022a32b +m 2x5x8 ⊗ˢ⟨2,5,4⟩",
+  "lineage_str": "SumInner(ConcatCols(Recombination(base=Transpose(2x4x4, perm=\"ABC->CBA\"), allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), ConcatCols(4x4x10, ConcatCols(4x4x10, 4x4x10))), Serendipitous(2x5x8 ⊗ ⟨2,5,4⟩))",
+  "lineage_compact": "R[2x4x4^ABC->CBA; 1,1,1,1 | 1,1,1,1 | 1,1] +p 4x4x10 +p 4x4x10 +p 4x4x10 +m 2x5x8 ⊗ˢ⟨2,5,4⟩",
   "lineage": {
     "op": "SumInner",
     "left": {
@@ -21,11 +21,11 @@
       },
       "right": {
         "op": "ConcatCols",
-        "left": {"op": "Atom", "ref": "4x4x10-r115-perminov_ZT-022a32b"},
+        "left": {"op": "Atom", "ref": "4x4x10@022a32b"},
         "right": {
           "op": "ConcatCols",
-          "left": {"op": "Atom", "ref": "4x4x10-r115-perminov_ZT-022a32b"},
-          "right": {"op": "Atom", "ref": "4x4x10-r115-perminov_ZT-022a32b"}
+          "left": {"op": "Atom", "ref": "4x4x10@022a32b"},
+          "right": {"op": "Atom", "ref": "4x4x10@022a32b"}
         }
       }
     },

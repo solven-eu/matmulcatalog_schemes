@@ -1,9 +1,9 @@
 {
-  "lineage_str": "ConcatCols(6x7x7-r212-perminov_ZT-6cc9b57, Recombination(base=2x2x2, allocA=[3, 3], allocB=[4, 3], allocC=[6, 6], leaves=[3x4x6-r54-alphaevolve-c197868, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])]))",
-  "lineage_compact": "6x7x7-r212-perminov_ZT-6cc9b57 +p R[2x2x2; 3,3 | 4,3 | 6,6]",
+  "lineage_str": "ConcatCols(6x7x7, Recombination(base=2x2x2, allocA=[3, 3], allocB=[4, 3], allocC=[6, 6], leaves=[3x4x6, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])]))",
+  "lineage_compact": "6x7x7 +p R[2x2x2; 3,3 | 4,3 | 6,6]",
   "lineage": {
     "op": "ConcatCols",
-    "left": {"op": "Atom", "ref": "6x7x7-r212-perminov_ZT-6cc9b57"},
+    "left": {"op": "Atom", "ref": "6x7x7@6cc9b57"},
     "right": {
       "op": "Recombination",
       "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
@@ -11,7 +11,7 @@
       "allocB": [4, 3],
       "allocC": [6, 6],
       "leaves": [
-        {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"},
+        {"op": "Atom", "ref": "3x4x6@c197868"},
         {
           "op": "Project",
           "keepN": [0, 1, 2],

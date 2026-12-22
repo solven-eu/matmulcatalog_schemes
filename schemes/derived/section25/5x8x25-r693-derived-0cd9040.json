@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[3, 2], allocB=[4, 4], allocC=[13, 12], leaves=[ConcatCols(3x4x6-r54-alphaevolve-c197868, Recombination(base=ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])), ConcatCols(2x4x5, 2x4x8-r51-alphaevolve-0426307), ConcatCols(3x4x6-r54-alphaevolve-c197868, 3x4x6-r54-alphaevolve-c197868), ConcatCols(2x4x4, 2x4x8-r51-alphaevolve-0426307)])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[3, 2], allocB=[4, 4], allocC=[13, 12], leaves=[ConcatCols(3x4x6, Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])), ConcatCols(2x4x5, 2x4x8), ConcatCols(3x4x6, 3x4x6), ConcatCols(2x4x4, 2x4x8)])",
   "lineage_compact": "R[2x2x2; 3,2 | 4,4 | 13,12]",
   "lineage": {
     "op": "Recombination",
@@ -10,10 +10,10 @@
     "leaves": [
       {
         "op": "ConcatCols",
-        "left": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"},
+        "left": {"op": "Atom", "ref": "3x4x6@c197868"},
         "right": {
           "op": "Recombination",
-          "base": {"op": "Atom", "ref": "ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL"},
+          "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
           "allocA": [1, 1, 1],
           "allocB": [1, 1, 1, 1],
           "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -25,17 +25,17 @@
       {
         "op": "ConcatCols",
         "left": {"op": "Atom", "ref": "2x4x5@6216e15"},
-        "right": {"op": "Atom", "ref": "2x4x8-r51-alphaevolve-0426307"}
+        "right": {"op": "Atom", "ref": "2x4x8@0426307"}
       },
       {
         "op": "ConcatCols",
-        "left": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"},
-        "right": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"}
+        "left": {"op": "Atom", "ref": "3x4x6@c197868"},
+        "right": {"op": "Atom", "ref": "3x4x6@c197868"}
       },
       {
         "op": "ConcatCols",
         "left": {"op": "Atom", "ref": "2x4x4@8e5986a"},
-        "right": {"op": "Atom", "ref": "2x4x8-r51-alphaevolve-0426307"}
+        "right": {"op": "Atom", "ref": "2x4x8@0426307"}
       }
     ]
   },

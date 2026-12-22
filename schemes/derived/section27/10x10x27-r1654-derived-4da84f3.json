@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(ConcatRows(SumInner(Recombination(base=Transpose(3x3x4, perm=\"ABC->BCA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2])), SumInner(OrientAs(Recombination(base=ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨7,4,3⟩), ConcatRows(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), OrientAs(3x4x6-r54-alphaevolve-c197868, ⟨4,6,3⟩)))), KronProduct(2x2x2, 5x5x12-r204-perminov_ZT-61a6cb7))",
-  "lineage_compact": "R[3x3x4^ABC->BCA; 1,1,1 | 1,1,1,1 | 1,1,1] +m 3x3x7→⟨3,7,3⟩ ↓[0,1,2|1,2,3,4,5,6|0,1,2] +n R[ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL; 1,1,1 | 1,1,1,1 | 1,1,1,1,1,1,1]→⟨7,4,3⟩ +m 3x3x7→⟨3,7,3⟩ ↓[0,1,2|1,2,3,4,5,6|0,1,2] +n 3x4x6-r54-alphaevolve-c197868→⟨4,6,3⟩ +p 2x2x2 ⊗ 5x5x12-r204-perminov_ZT-61a6cb7",
+  "lineage_str": "ConcatCols(ConcatRows(SumInner(Recombination(base=Transpose(3x3x4, perm=\"ABC->BCA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2])), SumInner(OrientAs(Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨7,4,3⟩), ConcatRows(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), OrientAs(3x4x6, ⟨4,6,3⟩)))), KronProduct(2x2x2, 5x5x12))",
+  "lineage_compact": "R[3x3x4^ABC->BCA; 1,1,1 | 1,1,1,1 | 1,1,1] +m 3x3x7→⟨3,7,3⟩ ∖[|0|] +n R[3x4x7; 1,1,1 | 1,1,1,1 | 1,1,1,1,1,1,1]→⟨7,4,3⟩ +m 3x3x7→⟨3,7,3⟩ ∖[|0|] +n 3x4x6→⟨4,6,3⟩ +p 2x2x2 ⊗ 5x5x12",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -46,7 +46,7 @@
           "axisMap": "pmn",
           "child": {
             "op": "Recombination",
-            "base": {"op": "Atom", "ref": "ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL"},
+            "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
             "allocA": [1, 1, 1],
             "allocB": [1, 1, 1, 1],
             "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -77,7 +77,7 @@
             "m": 6,
             "p": 3,
             "axisMap": "mpn",
-            "child": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"}
+            "child": {"op": "Atom", "ref": "3x4x6@c197868"}
           }
         }
       }
@@ -85,7 +85,7 @@
     "right": {
       "op": "KronProduct",
       "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-      "inner": {"op": "Atom", "ref": "5x5x12-r204-perminov_ZT-61a6cb7"}
+      "inner": {"op": "Atom", "ref": "5x5x12@61a6cb7"}
     }
   },
   "n": [10, 10, 27],

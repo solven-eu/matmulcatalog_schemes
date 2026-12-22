@@ -1,6 +1,6 @@
 {
-  "lineage_str": "SumInner(ConcatCols(KronProduct(naive-1x3x1, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])), ConcatCols(KronProduct(naive-1x3x1, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])), ConcatCols(OrientAs(3x5x9-r102-perminov_ZT-bf97d17, ⟨3,9,5⟩), KronProduct(naive-1x3x1, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]))))), ConcatCols(KronProduct(naive-1x3x1, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])), ConcatCols(KronProduct(naive-1x3x1, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])), ConcatCols(OrientAs(3x5x9-r102-perminov_ZT-bf97d17, ⟨3,9,5⟩), KronProduct(naive-1x3x1, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]))))))",
-  "lineage_compact": "naive-1x3x1 ⊗ 3x3x7 ↓[0,1,2|0,1,2|1,2,3,4,5,6] +p naive-1x3x1 ⊗ 3x3x7 ↓[0,1,2|0,1,2|1,2,3,4,5,6] +p 3x5x9-r102-perminov_ZT-bf97d17→⟨3,9,5⟩ +p naive-1x3x1 ⊗ 3x3x7 ↓[0,1,2|0,1,2|1,2,3,4,5,6] +m naive-1x3x1 ⊗ 3x3x7 ↓[0,1,2|0,1,2|1,2,3,4,5,6] +p naive-1x3x1 ⊗ 3x3x7 ↓[0,1,2|0,1,2|1,2,3,4,5,6] +p 3x5x9-r102-perminov_ZT-bf97d17→⟨3,9,5⟩ +p naive-1x3x1 ⊗ 3x3x7 ↓[0,1,2|0,1,2|1,2,3,4,5,6]",
+  "lineage_str": "SumInner(ConcatCols(KronProduct(naive-1x3x1, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])), ConcatCols(KronProduct(naive-1x3x1, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])), ConcatCols(OrientAs(3x5x9, ⟨3,9,5⟩), KronProduct(naive-1x3x1, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]))))), ConcatCols(KronProduct(naive-1x3x1, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])), ConcatCols(KronProduct(naive-1x3x1, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])), ConcatCols(OrientAs(3x5x9, ⟨3,9,5⟩), KronProduct(naive-1x3x1, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]))))))",
+  "lineage_compact": "naive-1x3x1 ⊗ 3x3x7 ∖[||0] +p naive-1x3x1 ⊗ 3x3x7 ∖[||0] +p 3x5x9→⟨3,9,5⟩ +p naive-1x3x1 ⊗ 3x3x7 ∖[||0] +m naive-1x3x1 ⊗ 3x3x7 ∖[||0] +p naive-1x3x1 ⊗ 3x3x7 ∖[||0] +p 3x5x9→⟨3,9,5⟩ +p naive-1x3x1 ⊗ 3x3x7 ∖[||0]",
   "lineage": {
     "op": "SumInner",
     "left": {
@@ -37,7 +37,7 @@
             "m": 9,
             "p": 5,
             "axisMap": "npm",
-            "child": {"op": "Atom", "ref": "3x5x9-r102-perminov_ZT-bf97d17"}
+            "child": {"op": "Atom", "ref": "3x5x9@bf97d17"}
           },
           "right": {
             "op": "KronProduct",
@@ -87,7 +87,7 @@
             "m": 9,
             "p": 5,
             "axisMap": "npm",
-            "child": {"op": "Atom", "ref": "3x5x9-r102-perminov_ZT-bf97d17"}
+            "child": {"op": "Atom", "ref": "3x5x9@bf97d17"}
           },
           "right": {
             "op": "KronProduct",

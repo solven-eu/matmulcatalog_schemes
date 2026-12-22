@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(ConcatRows(Recombination(base=Transpose(2x4x5, perm=\"ABC->BCA\"), allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), OrientAs(2x5x6-r47-alphaevolve-7387644, ⟨6,5,2⟩)), ⟨2,10,5⟩), 2x10x12-r186-hk71-8fc229b)",
-  "lineage_compact": "R[2x4x5^ABC->BCA; 1,1,1,1 | 1,1,1,1,1 | 1,1] +n 2x5x6-r47-alphaevolve-7387644→⟨6,5,2⟩→⟨2,10,5⟩ +p 2x10x12-r186-hk71-8fc229b",
+  "lineage_str": "ConcatCols(OrientAs(ConcatRows(Recombination(base=Transpose(2x4x5, perm=\"ABC->BCA\"), allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), OrientAs(2x5x6, ⟨6,5,2⟩)), ⟨2,10,5⟩), 2x10x12)",
+  "lineage_compact": "R[2x4x5^ABC->BCA; 1,1,1,1 | 1,1,1,1,1 | 1,1] +n 2x5x6→⟨6,5,2⟩→⟨2,10,5⟩ +p 2x10x12",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -31,11 +31,11 @@
           "m": 5,
           "p": 2,
           "axisMap": "pmn",
-          "child": {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"}
+          "child": {"op": "Atom", "ref": "2x5x6@7387644"}
         }
       }
     },
-    "right": {"op": "Atom", "ref": "2x10x12-r186-hk71-8fc229b"}
+    "right": {"op": "Atom", "ref": "2x10x12@a0dd674"}
   },
   "n": [2, 10, 17],
   "m": 255,

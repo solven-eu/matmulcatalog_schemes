@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(KronProduct(2x2x2, Recombination(base=ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])), 6x8x16-r510-perminov_ZT-d67ed06)",
-  "lineage_compact": "2x2x2 ⊗ R[ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL; 1,1,1 | 1,1,1,1 | 1,1,1,1,1,1,1] +p 6x8x16-r510-perminov_ZT-d67ed06",
+  "lineage_str": "ConcatCols(KronProduct(2x2x2, Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])), 6x8x16)",
+  "lineage_compact": "2x2x2 ⊗ R[3x4x7; 1,1,1 | 1,1,1,1 | 1,1,1,1,1,1,1] +p 6x8x16",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -8,7 +8,7 @@
       "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
       "inner": {
         "op": "Recombination",
-        "base": {"op": "Atom", "ref": "ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL"},
+        "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
         "allocA": [1, 1, 1],
         "allocB": [1, 1, 1, 1],
         "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -17,7 +17,7 @@
         ]
       }
     },
-    "right": {"op": "Atom", "ref": "6x8x16-r510-perminov_ZT-d67ed06"}
+    "right": {"op": "Atom", "ref": "6x8x16@d67ed06"}
   },
   "n": [6, 8, 30],
   "m": 951,

@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 10], allocB=[12, 12], allocC=[14, 16], leaves=[Serendipitous(OrientAs(3x4x5, ⟨5,3,4⟩) ⊗ ⟨2,4,4⟩), KronProduct(2x2x2, 5x6x7-r150-kauers_2026-b7666c1), Project(9x13x16, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]), 9x12x14-r940-perminov_Q-ffecb1f])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 10], allocB=[12, 12], allocC=[14, 16], leaves=[Serendipitous(OrientAs(3x4x5, ⟨5,3,4⟩) ⊗ ⟨2,4,4⟩), KronProduct(2x2x2, 5x6x7), Project(9x13x16, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]), 9x12x14])",
   "lineage_compact": "R[2x2x2; 9,10 | 12,12 | 14,16]",
   "lineage": {
     "op": "Recombination",
@@ -25,7 +25,7 @@
       {
         "op": "KronProduct",
         "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-        "inner": {"op": "Atom", "ref": "5x6x7-r150-kauers_2026-b7666c1"}
+        "inner": {"op": "Atom", "ref": "5x6x7@b7666c1"}
       },
       {
         "op": "Project",
@@ -34,7 +34,7 @@
         "keepP": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
         "child": {"op": "Atom", "ref": "9x13x16@4b0ebf7"}
       },
-      {"op": "Atom", "ref": "9x12x14-r940-perminov_Q-ffecb1f"}
+      {"op": "Atom", "ref": "9x12x14@ffecb1f"}
     ]
   },
   "n": [19, 24, 30],

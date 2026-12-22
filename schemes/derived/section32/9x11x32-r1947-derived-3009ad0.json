@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(2x9x11-r154-hk71-6bd7856, ⟨9,11,2⟩), Recombination(base=3x4x5, allocA=[3, 3, 3], allocB=[3, 3, 3, 2], allocC=[6, 6, 6, 6, 6], leaves=[Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatCols(Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]))]))",
-  "lineage_compact": "2x9x11-r154-hk71-6bd7856→⟨9,11,2⟩ +p R[3x4x5; 3,3,3 | 3,3,3,2 | 6,6,6,6,6]",
+  "lineage_str": "ConcatCols(OrientAs(2x9x11, ⟨9,11,2⟩), Recombination(base=3x4x5, allocA=[3, 3, 3], allocB=[3, 3, 3, 2], allocC=[6, 6, 6, 6, 6], leaves=[Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatCols(Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]))]))",
+  "lineage_compact": "2x9x11→⟨9,11,2⟩ +p R[3x4x5; 3,3,3 | 3,3,3,2 | 6,6,6,6,6]",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -9,7 +9,7 @@
       "m": 11,
       "p": 2,
       "axisMap": "mpn",
-      "child": {"op": "Atom", "ref": "2x9x11-r154-hk71-6bd7856"}
+      "child": {"op": "Atom", "ref": "2x9x11@f9dc238"}
     },
     "right": {
       "op": "Recombination",

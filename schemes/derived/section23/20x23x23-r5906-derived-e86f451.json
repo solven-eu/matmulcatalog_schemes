@@ -1,5 +1,5 @@
 {
-  "lineage_str": "RecombinationWithPair(base=AxisPermute[approximate](2x2x2, permA=[0, 1], permB=[0, 1], permC=[1, 0]), pairs=[[3, 4]], solo=[0, 1, 2, 5, 6], leaves=[11x12x12-r968-perminov_Q-501db78, 9x11x12-r738-perminov_Q-435e5a3, OrientAs(KronProduct(Recombination(base=Transpose(2x3x4, perm=\"ABC->ACB\"), allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), ⟨9,12,12⟩), Recombination(base=2x2x2, allocA=[6, 5], allocB=[6, 5], allocC=[6, 5], leaves=[6x6x6-r153-kauers_2026-5bba1c9, ConcatCols(ConcatRows(SumInner(2x3x3-r15-alphatensor_Z-497eea7, 2x3x3-r15-alphatensor_Z-497eea7), OrientAs(3x3x6-r40-smirnov13-d246191, ⟨3,6,3⟩)), OrientAs(3x5x6-r68-alphaevolve-14be9c3, ⟨5,6,3⟩)), ConcatRows(2x5x6-r47-alphaevolve-7387644, 3x5x6-r68-alphaevolve-14be9c3)])])",
+  "lineage_str": "RecombinationWithPair(base=AxisPermute[approximate](2x2x2, permA=[0, 1], permB=[0, 1], permC=[1, 0]), pairs=[[3, 4]], solo=[0, 1, 2, 5, 6], leaves=[11x12x12, 9x11x12, OrientAs(KronProduct(Recombination(base=Transpose(2x3x4, perm=\"ABC->ACB\"), allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), ⟨9,12,12⟩), Recombination(base=2x2x2, allocA=[6, 5], allocB=[6, 5], allocC=[6, 5], leaves=[6x6x6, ConcatCols(ConcatRows(SumInner(2x3x3, 2x3x3), OrientAs(3x3x6, ⟨3,6,3⟩)), OrientAs(3x5x6, ⟨5,6,3⟩)), ConcatRows(2x5x6, 3x5x6)])])",
   "lineage_compact": "R*[2x2x2^π([0, 1],[0, 1],[1, 0]); 9,11 | 11,12 | 11,12; pairs=[[3, 4]]]",
   "lineage": {
     "op": "RecombinationWithPair",
@@ -19,8 +19,8 @@
     ],
     "solo": [0, 1, 2, 5, 6],
     "leaves": [
-      {"op": "Atom", "ref": "11x12x12-r968-perminov_Q-501db78"},
-      {"op": "Atom", "ref": "9x11x12-r738-perminov_Q-435e5a3"},
+      {"op": "Atom", "ref": "11x12x12@501db78"},
+      {"op": "Atom", "ref": "9x11x12@435e5a3"},
       {
         "op": "OrientAs",
         "n": 9,
@@ -66,15 +66,15 @@
         "allocB": [6, 5],
         "allocC": [6, 5],
         "leaves": [
-          {"op": "Atom", "ref": "6x6x6-r153-kauers_2026-5bba1c9"},
+          {"op": "Atom", "ref": "6x6x6@5bba1c9"},
           {
             "op": "ConcatCols",
             "left": {
               "op": "ConcatRows",
               "top": {
                 "op": "SumInner",
-                "left": {"op": "Atom", "ref": "2x3x3-r15-alphatensor_Z-497eea7"},
-                "right": {"op": "Atom", "ref": "2x3x3-r15-alphatensor_Z-497eea7"}
+                "left": {"op": "Atom", "ref": "2x3x3@497eea7"},
+                "right": {"op": "Atom", "ref": "2x3x3@497eea7"}
               },
               "bottom": {
                 "op": "OrientAs",
@@ -82,7 +82,7 @@
                 "m": 6,
                 "p": 3,
                 "axisMap": "mpn",
-                "child": {"op": "Atom", "ref": "3x3x6-r40-smirnov13-d246191"}
+                "child": {"op": "Atom", "ref": "3x3x6@d246191"}
               }
             },
             "right": {
@@ -91,13 +91,13 @@
               "m": 6,
               "p": 3,
               "axisMap": "mpn",
-              "child": {"op": "Atom", "ref": "3x5x6-r68-alphaevolve-14be9c3"}
+              "child": {"op": "Atom", "ref": "3x5x6@14be9c3"}
             }
           },
           {
             "op": "ConcatRows",
-            "top": {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"},
-            "bottom": {"op": "Atom", "ref": "3x5x6-r68-alphaevolve-14be9c3"}
+            "top": {"op": "Atom", "ref": "2x5x6@7387644"},
+            "bottom": {"op": "Atom", "ref": "3x5x6@14be9c3"}
           }
         ]
       }

@@ -1,22 +1,30 @@
 {
-  "lineage_str": "ConcatCols(perminov_ZT-4x7x7_m144_a1983, Recombination(base=Strassen<2,2,2>=7 :: CANONICAL, allocA=[3, 4], allocB=[3, 4], allocC=[14, 14], leaves=[perminov_Q-4x4x14_m163_a2318, fmm_lille-3x4x14_m126_a1176, ConcatCols(perminov_cr46_cn58_ZT_reduced-2x3x3_m15_a58, fmm_lille-3x3x12_m80_a1724)]))",
-  "lineage_compact": "perminov_ZT-4x7x7_m144_a1983 +p R[Strassen<2,2,2>=7 :: CANONICAL; 3,4 | 3,4 | 14,14]",
+  "lineage_str": "ConcatCols(4x7x7, Recombination(base=2x2x2, allocA=[3, 4], allocB=[3, 4], allocC=[14, 14], leaves=[4x4x14, Transpose(14x4x3, perm=\"ABC->CBA\"), ConcatCols(2x3x3, Transpose(12x3x3, perm=\"ABC->BCA\"))]))",
+  "lineage_compact": "4x7x7 +p R[2x2x2; 3,4 | 3,4 | 14,14]",
   "lineage": {
     "op": "ConcatCols",
-    "left": {"op": "Atom", "ref": "4x7x7"},
+    "left": {"op": "Atom", "ref": "4x7x7@b57b3ce"},
     "right": {
       "op": "Recombination",
-      "base": {"op": "Atom", "ref": "Strassen<2,2,2>=7 :: CANONICAL"},
+      "base": {"op": "Atom", "ref": "2x2x2@18678ba"},
       "allocA": [3, 4],
       "allocB": [3, 4],
       "allocC": [14, 14],
       "leaves": [
-        {"op": "Atom", "ref": "4x4x14"},
-        {"op": "Atom", "ref": "3x4x14"},
+        {"op": "Atom", "ref": "4x4x14@1b6e3ab"},
+        {
+          "op": "Transpose",
+          "perm": "ABC->CBA",
+          "child": {"op": "Atom", "ref": "14x4x3@49fe577"}
+        },
         {
           "op": "ConcatCols",
           "left": {"op": "Atom", "ref": "2x3x3@497eea7"},
-          "right": {"op": "Atom", "ref": "3x3x12"}
+          "right": {
+            "op": "Transpose",
+            "perm": "ABC->BCA",
+            "child": {"op": "Atom", "ref": "12x3x3@96c115e"}
+          }
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
-  "lineage_str": "SumInner(ConcatCols(KronProduct(Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), OrientAs(2x4x5-r32-alphaevolve-6216e15, ⟨4,2,5⟩)), KronProduct(Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), OrientAs(2x4x5-r32-alphaevolve-6216e15, ⟨4,2,5⟩))), KronProduct(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), 4x4x10-r115-perminov_ZT-022a32b))",
-  "lineage_compact": "R[2x3x3^ABC->CAB; 1,1,1 | 1,1 | 1,1,1] ⊗ 2x4x5-r32-alphaevolve-6216e15→⟨4,2,5⟩ +p R[2x3x3^ABC->CAB; 1,1,1 | 1,1 | 1,1,1] ⊗ 2x4x5-r32-alphaevolve-6216e15→⟨4,2,5⟩ +m 3x3x7→⟨3,7,3⟩ ↓[0,1,2|1,2,3,4,5,6|0,1,2] ⊗ 4x4x10-r115-perminov_ZT-022a32b",
+  "lineage_str": "SumInner(ConcatCols(KronProduct(Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), OrientAs(2x4x5, ⟨4,2,5⟩)), KronProduct(Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), OrientAs(2x4x5, ⟨4,2,5⟩))), KronProduct(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), 4x4x10))",
+  "lineage_compact": "R[2x3x3^ABC->CAB; 1,1,1 | 1,1 | 1,1,1] ⊗ 2x4x5→⟨4,2,5⟩ +p R[2x3x3^ABC->CAB; 1,1,1 | 1,1 | 1,1,1] ⊗ 2x4x5→⟨4,2,5⟩ +m 3x3x7→⟨3,7,3⟩ ∖[|0|] ⊗ 4x4x10",
   "lineage": {
     "op": "SumInner",
     "left": {
@@ -28,7 +28,7 @@
           "m": 2,
           "p": 5,
           "axisMap": "mnp",
-          "child": {"op": "Atom", "ref": "2x4x5-r32-alphaevolve-6216e15"}
+          "child": {"op": "Atom", "ref": "2x4x5@6216e15"}
         }
       },
       "right": {
@@ -49,7 +49,7 @@
           "m": 2,
           "p": 5,
           "axisMap": "mnp",
-          "child": {"op": "Atom", "ref": "2x4x5-r32-alphaevolve-6216e15"}
+          "child": {"op": "Atom", "ref": "2x4x5@6216e15"}
         }
       }
     },
@@ -69,7 +69,7 @@
           "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
         }
       },
-      "inner": {"op": "Atom", "ref": "4x4x10-r115-perminov_ZT-022a32b"}
+      "inner": {"op": "Atom", "ref": "4x4x10@022a32b"}
     }
   },
   "n": [12, 28, 30],

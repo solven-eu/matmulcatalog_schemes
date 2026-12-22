@@ -1,13 +1,13 @@
 {
-  "lineage_str": "ConcatCols(SumInner(Recombination(base=ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])), 2x12x12-r222-hk71-89d7933)",
-  "lineage_compact": "R[ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL; 1,1 | 1,1,1,1,1,1 | 1,1,1,1,1,1] +m R[ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL; 1,1 | 1,1,1,1,1,1 | 1,1,1,1,1,1] +p 2x12x12-r222-hk71-89d7933",
+  "lineage_str": "ConcatCols(SumInner(Recombination(base=2x6x6, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=2x6x6, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])), 2x12x12)",
+  "lineage_compact": "R[2x6x6; 1,1 | 1,1,1,1,1,1 | 1,1,1,1,1,1] +m R[2x6x6; 1,1 | 1,1,1,1,1,1 | 1,1,1,1,1,1] +p 2x12x12",
   "lineage": {
     "op": "ConcatCols",
     "left": {
       "op": "SumInner",
       "left": {
         "op": "Recombination",
-        "base": {"op": "Atom", "ref": "ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL"},
+        "base": {"op": "Atom", "ref": "2x6x6@7fdebe7"},
         "allocA": [1, 1],
         "allocB": [1, 1, 1, 1, 1, 1],
         "allocC": [1, 1, 1, 1, 1, 1],
@@ -17,7 +17,7 @@
       },
       "right": {
         "op": "Recombination",
-        "base": {"op": "Atom", "ref": "ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL"},
+        "base": {"op": "Atom", "ref": "2x6x6@7fdebe7"},
         "allocA": [1, 1],
         "allocB": [1, 1, 1, 1, 1, 1],
         "allocC": [1, 1, 1, 1, 1, 1],
@@ -26,19 +26,21 @@
         ]
       }
     },
-    "right": {"op": "Atom", "ref": "2x12x12-r222-hk71-89d7933"}
+    "right": {"op": "Atom", "ref": "2x12x12@2cb5b93"}
   },
   "n": [2, 12, 18],
   "m": 322,
   "hash": "d41600c317af701382e5768a2ddd80c2e8b2f0573ae1c1d07343a25a250a07f9",
   "fields": [
-    "F2",
-    "F3",
-    "Z",
     "Q",
     "R",
     "C"
   ],
   "scheme_type": "stub",
-  "verified": true
+  "verified": true,
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ]
 }

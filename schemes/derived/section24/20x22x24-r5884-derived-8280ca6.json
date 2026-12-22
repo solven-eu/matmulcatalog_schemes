@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 11], allocB=[12, 10], allocC=[12, 12], leaves=[11x12x12-r968-perminov_Q-501db78, KronProduct(Recombination(base=Transpose(2x3x4, perm=\"ABC->BAC\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1]), Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2])), OrientAs(10x11x12-r849-perminov_Q-227284b, ⟨11,10,12⟩), Project(9x10x13, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepP=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 11], allocB=[12, 10], allocC=[12, 12], leaves=[11x12x12, KronProduct(Recombination(base=Transpose(2x3x4, perm=\"ABC->BAC\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1]), Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2])), OrientAs(10x11x12, ⟨11,10,12⟩), Project(9x10x13, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepP=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])])",
   "lineage_compact": "R[2x2x2; 9,11 | 12,10 | 12,12]",
   "lineage": {
     "op": "Recombination",
@@ -8,7 +8,7 @@
     "allocB": [12, 10],
     "allocC": [12, 12],
     "leaves": [
-      {"op": "Atom", "ref": "11x12x12-r968-perminov_Q-501db78"},
+      {"op": "Atom", "ref": "11x12x12@501db78"},
       {
         "op": "KronProduct",
         "outer": {
@@ -46,7 +46,7 @@
         "m": 10,
         "p": 12,
         "axisMap": "mnp",
-        "child": {"op": "Atom", "ref": "10x11x12-r849-perminov_Q-227284b"}
+        "child": {"op": "Atom", "ref": "10x11x12@33f0cee"}
       },
       {
         "op": "Project",

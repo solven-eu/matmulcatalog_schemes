@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=AxisSplit<1,2,1>=2 :: CANONICAL, allocA=[3], allocB=[5, 24], allocC=[29], leaves=[ConcatCols(3x5x6-r68-alphaevolve-14be9c3, ConcatCols(Recombination(base=ext[3x5x7-r79-perminov_Z-5908efd.json] / <3,5,7>=79 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ConcatCols(Recombination(base=ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])))), ConcatCols(SumInner(OrientAs(Recombination(base=ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨3,8,5⟩), SumInner(OrientAs(Recombination(base=ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨3,8,5⟩), OrientAs(Recombination(base=ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨3,8,5⟩))), Recombination(base=2x4x4, allocA=[2, 1], allocB=[6, 6, 6, 6], allocC=[6, 6, 6, 6], leaves=[naive-1x6x6, Recombination(base=ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])]))])",
+  "lineage_str": "Recombination(base=AxisSplit<1,2,1>=2 :: CANONICAL, allocA=[3], allocB=[5, 24], allocC=[29], leaves=[ConcatCols(3x5x6, ConcatCols(Recombination(base=3x5x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ConcatCols(Recombination(base=3x5x8, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=3x5x8, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])))), ConcatCols(SumInner(OrientAs(Recombination(base=3x5x8, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨3,8,5⟩), SumInner(OrientAs(Recombination(base=3x5x8, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨3,8,5⟩), OrientAs(Recombination(base=3x5x8, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨3,8,5⟩))), Recombination(base=2x4x4, allocA=[2, 1], allocB=[6, 6, 6, 6], allocC=[6, 6, 6, 6], leaves=[naive-1x6x6, Recombination(base=2x6x6, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])]))])",
   "lineage_compact": "R[AxisSplit<1,2,1>=2 :: CANONICAL; 3 | 5,24 | 29]",
   "lineage": {
     "op": "Recombination",
@@ -10,12 +10,12 @@
     "leaves": [
       {
         "op": "ConcatCols",
-        "left": {"op": "Atom", "ref": "3x5x6-r68-alphaevolve-14be9c3"},
+        "left": {"op": "Atom", "ref": "3x5x6@14be9c3"},
         "right": {
           "op": "ConcatCols",
           "left": {
             "op": "Recombination",
-            "base": {"op": "Atom", "ref": "ext[3x5x7-r79-perminov_Z-5908efd.json] / <3,5,7>=79 :: CANONICAL"},
+            "base": {"op": "Atom", "ref": "3x5x7@5908efd"},
             "allocA": [1, 1, 1],
             "allocB": [1, 1, 1, 1, 1],
             "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -27,7 +27,7 @@
             "op": "ConcatCols",
             "left": {
               "op": "Recombination",
-              "base": {"op": "Atom", "ref": "ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL"},
+              "base": {"op": "Atom", "ref": "3x5x8@8be898b"},
               "allocA": [1, 1, 1],
               "allocB": [1, 1, 1, 1, 1],
               "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
@@ -37,7 +37,7 @@
             },
             "right": {
               "op": "Recombination",
-              "base": {"op": "Atom", "ref": "ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL"},
+              "base": {"op": "Atom", "ref": "3x5x8@8be898b"},
               "allocA": [1, 1, 1],
               "allocB": [1, 1, 1, 1, 1],
               "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
@@ -60,7 +60,7 @@
             "axisMap": "npm",
             "child": {
               "op": "Recombination",
-              "base": {"op": "Atom", "ref": "ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL"},
+              "base": {"op": "Atom", "ref": "3x5x8@8be898b"},
               "allocA": [1, 1, 1],
               "allocB": [1, 1, 1, 1, 1],
               "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
@@ -79,7 +79,7 @@
               "axisMap": "npm",
               "child": {
                 "op": "Recombination",
-                "base": {"op": "Atom", "ref": "ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL"},
+                "base": {"op": "Atom", "ref": "3x5x8@8be898b"},
                 "allocA": [1, 1, 1],
                 "allocB": [1, 1, 1, 1, 1],
                 "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
@@ -96,7 +96,7 @@
               "axisMap": "npm",
               "child": {
                 "op": "Recombination",
-                "base": {"op": "Atom", "ref": "ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL"},
+                "base": {"op": "Atom", "ref": "3x5x8@8be898b"},
                 "allocA": [1, 1, 1],
                 "allocB": [1, 1, 1, 1, 1],
                 "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
@@ -117,7 +117,7 @@
             {"op": "Atom", "ref": "naive-1x6x6"},
             {
               "op": "Recombination",
-              "base": {"op": "Atom", "ref": "ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL"},
+              "base": {"op": "Atom", "ref": "2x6x6@7fdebe7"},
               "allocA": [1, 1],
               "allocB": [1, 1, 1, 1, 1, 1],
               "allocC": [1, 1, 1, 1, 1, 1],

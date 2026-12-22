@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[7, 7, 7], allocB=[8, 7, 7], allocC=[3, 2], leaves=[OrientAs(Recombination(base=ext[2x7x7-r76-perminov_Z-f028f76.json] / <2,7,7>=76 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨7,7,2⟩), SumInner(OrientAs(Recombination(base=ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨7,4,3⟩), OrientAs(Recombination(base=ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨7,4,3⟩)), OrientAs(3x7x7-r111-perminov_Z-1e6a476, ⟨7,7,3⟩), OrientAs(2x7x8-r88-hk71-e1caeb7, ⟨7,8,2⟩)])",
+  "lineage_str": "Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[7, 7, 7], allocB=[8, 7, 7], allocC=[3, 2], leaves=[OrientAs(Recombination(base=2x7x7, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨7,7,2⟩), SumInner(OrientAs(Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨7,4,3⟩), OrientAs(Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨7,4,3⟩)), OrientAs(3x7x7, ⟨7,7,3⟩), OrientAs(2x7x8, ⟨7,8,2⟩)])",
   "lineage_compact": "R[2x3x3^ABC->CBA; 7,7,7 | 8,7,7 | 3,2]",
   "lineage": {
     "op": "Recombination",
@@ -20,7 +20,7 @@
         "axisMap": "mpn",
         "child": {
           "op": "Recombination",
-          "base": {"op": "Atom", "ref": "ext[2x7x7-r76-perminov_Z-f028f76.json] / <2,7,7>=76 :: CANONICAL"},
+          "base": {"op": "Atom", "ref": "2x7x7@0328f2c"},
           "allocA": [1, 1],
           "allocB": [1, 1, 1, 1, 1, 1, 1],
           "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -39,7 +39,7 @@
           "axisMap": "pmn",
           "child": {
             "op": "Recombination",
-            "base": {"op": "Atom", "ref": "ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL"},
+            "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
             "allocA": [1, 1, 1],
             "allocB": [1, 1, 1, 1],
             "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -56,7 +56,7 @@
           "axisMap": "pmn",
           "child": {
             "op": "Recombination",
-            "base": {"op": "Atom", "ref": "ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL"},
+            "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
             "allocA": [1, 1, 1],
             "allocB": [1, 1, 1, 1],
             "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -72,7 +72,7 @@
         "m": 7,
         "p": 3,
         "axisMap": "mpn",
-        "child": {"op": "Atom", "ref": "3x7x7-r111-perminov_Z-1e6a476"}
+        "child": {"op": "Atom", "ref": "3x7x7@1e6a476"}
       },
       {
         "op": "OrientAs",
@@ -80,7 +80,7 @@
         "m": 8,
         "p": 2,
         "axisMap": "mpn",
-        "child": {"op": "Atom", "ref": "2x7x8-r88-hk71-e1caeb7"}
+        "child": {"op": "Atom", "ref": "2x7x8@afb2df0"}
       }
     ]
   },

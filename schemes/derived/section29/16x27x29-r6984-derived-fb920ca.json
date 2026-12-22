@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(naive-16x27x1, KronProduct(OrientAs(Recombination(base=ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨4,3,7⟩), OrientAs(4x4x9-r104-smirnov22-9759674, ⟨4,9,4⟩)))",
-  "lineage_compact": "naive-16x27x1 +p R[ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL; 1,1,1 | 1,1,1,1 | 1,1,1,1,1,1,1]→⟨4,3,7⟩ ⊗ 4x4x9-r104-smirnov22-9759674→⟨4,9,4⟩",
+  "lineage_str": "ConcatCols(naive-16x27x1, KronProduct(OrientAs(Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨4,3,7⟩), OrientAs(4x4x9, ⟨4,9,4⟩)))",
+  "lineage_compact": "naive-16x27x1 +p R[3x4x7; 1,1,1 | 1,1,1,1 | 1,1,1,1,1,1,1]→⟨4,3,7⟩ ⊗ 4x4x9→⟨4,9,4⟩",
   "lineage": {
     "op": "ConcatCols",
     "left": {"op": "Atom", "ref": "naive-16x27x1"},
@@ -14,7 +14,7 @@
         "axisMap": "mnp",
         "child": {
           "op": "Recombination",
-          "base": {"op": "Atom", "ref": "ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL"},
+          "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
           "allocA": [1, 1, 1],
           "allocB": [1, 1, 1, 1],
           "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -29,7 +29,7 @@
         "m": 9,
         "p": 4,
         "axisMap": "mpn",
-        "child": {"op": "Atom", "ref": "4x4x9-r104-smirnov22-9759674"}
+        "child": {"op": "Atom", "ref": "4x4x9@9759674"}
       }
     }
   },

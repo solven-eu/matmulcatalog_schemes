@@ -1,12 +1,12 @@
 {
-  "lineage_str": "ConcatCols(naive-6x12x1, KronProduct(2x4x5-r32-alphaevolve-6216e15, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])))",
-  "lineage_compact": "naive-6x12x1 +p 2x4x5-r32-alphaevolve-6216e15 ⊗ 3x3x7 ↓[0,1,2|0,1,2|1,2,3,4,5,6]",
+  "lineage_str": "ConcatCols(naive-6x12x1, KronProduct(2x4x5, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])))",
+  "lineage_compact": "naive-6x12x1 +p 2x4x5 ⊗ 3x3x7 ∖[||0]",
   "lineage": {
     "op": "ConcatCols",
     "left": {"op": "Atom", "ref": "naive-6x12x1"},
     "right": {
       "op": "KronProduct",
-      "outer": {"op": "Atom", "ref": "2x4x5-r32-alphaevolve-6216e15"},
+      "outer": {"op": "Atom", "ref": "2x4x5@6216e15"},
       "inner": {
         "op": "Project",
         "keepN": [0, 1, 2],

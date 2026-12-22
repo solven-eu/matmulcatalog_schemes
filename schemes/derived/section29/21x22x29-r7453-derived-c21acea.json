@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 12], allocB=[10, 12], allocC=[15, 14], leaves=[KronProduct(2x4x5-r32-alphaevolve-6216e15, Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), 9x10x15-r861-perminov_Q-118674a, OrientAs(Serendipitous(OrientAs(3x4x5, ⟨4,3,5⟩) ⊗ ⟨3,3,3⟩), ⟨9,12,15⟩), OrientAs(10x12x14-r1048-perminov_ZT-107b016, ⟨12,10,14⟩), 9x12x14-r940-perminov_Q-ffecb1f])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 12], allocB=[10, 12], allocC=[15, 14], leaves=[KronProduct(2x4x5, Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), 9x10x15, OrientAs(Serendipitous(OrientAs(3x4x5, ⟨4,3,5⟩) ⊗ ⟨3,3,3⟩), ⟨9,12,15⟩), OrientAs(10x12x14, ⟨12,10,14⟩), 9x12x14])",
   "lineage_compact": "R[2x2x2; 9,12 | 10,12 | 15,14]",
   "lineage": {
     "op": "Recombination",
@@ -10,7 +10,7 @@
     "leaves": [
       {
         "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x4x5-r32-alphaevolve-6216e15"},
+        "outer": {"op": "Atom", "ref": "2x4x5@6216e15"},
         "inner": {
           "op": "Project",
           "keepN": [1, 2, 3, 4, 5, 6],
@@ -26,7 +26,7 @@
           }
         }
       },
-      {"op": "Atom", "ref": "9x10x15-r861-perminov_Q-118674a"},
+      {"op": "Atom", "ref": "9x10x15@118674a"},
       {
         "op": "OrientAs",
         "n": 9,
@@ -54,9 +54,9 @@
         "m": 10,
         "p": 14,
         "axisMap": "mnp",
-        "child": {"op": "Atom", "ref": "10x12x14-r1048-perminov_ZT-107b016"}
+        "child": {"op": "Atom", "ref": "10x12x14@107b016"}
       },
-      {"op": "Atom", "ref": "9x12x14-r940-perminov_Q-ffecb1f"}
+      {"op": "Atom", "ref": "9x12x14@ffecb1f"}
     ]
   },
   "n": [21, 22, 29],

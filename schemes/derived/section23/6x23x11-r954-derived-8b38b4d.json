@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x4x4, allocA=[3, 3], allocB=[6, 6, 6, 5], allocC=[3, 2, 3, 3], leaves=[OrientAs(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ⟨3,6,3⟩), OrientAs(3x3x5, ⟨3,5,3⟩), OrientAs(ConcatCols(2x3x3-r15-alphatensor_Z-497eea7, 2x3x3-r15-alphatensor_Z-497eea7), ⟨3,6,2⟩), OrientAs(2x3x5, ⟨3,5,2⟩)])",
+  "lineage_str": "Recombination(base=2x4x4, allocA=[3, 3], allocB=[6, 6, 6, 5], allocC=[3, 2, 3, 3], leaves=[OrientAs(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ⟨3,6,3⟩), OrientAs(3x3x5, ⟨3,5,3⟩), OrientAs(ConcatCols(2x3x3, 2x3x3), ⟨3,6,2⟩), OrientAs(2x3x5, ⟨3,5,2⟩)])",
   "lineage_compact": "R[2x4x4; 3,3 | 6,6,6,5 | 3,2,3,3]",
   "lineage": {
     "op": "Recombination",
@@ -38,8 +38,8 @@
         "axisMap": "mpn",
         "child": {
           "op": "ConcatCols",
-          "left": {"op": "Atom", "ref": "2x3x3-r15-alphatensor_Z-497eea7"},
-          "right": {"op": "Atom", "ref": "2x3x3-r15-alphatensor_Z-497eea7"}
+          "left": {"op": "Atom", "ref": "2x3x3@497eea7"},
+          "right": {"op": "Atom", "ref": "2x3x3@497eea7"}
         }
       },
       {

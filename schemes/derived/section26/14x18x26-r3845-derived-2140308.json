@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 8], allocB=[9, 9], allocC=[12, 14], leaves=[Serendipitous(OrientAs(7x2x3, ⟨2,3,7⟩) ⊗ ⟨4,3,2⟩), Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[3, 3, 2], allocB=[3, 3, 3], allocC=[6, 6], leaves=[Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatCols(2x3x3, 2x3x3)]), Serendipitous(OrientAs(7x2x3, ⟨2,3,7⟩) ⊗ ⟨3,3,2⟩), 6x9x12-r429-perminov_Q-45a8a82])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 8], allocB=[9, 9], allocC=[12, 14], leaves=[Serendipitous(OrientAs(7x2x3, ⟨2,3,7⟩) ⊗ ⟨4,3,2⟩), Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[3, 3, 2], allocB=[3, 3, 3], allocC=[6, 6], leaves=[Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatCols(2x3x3, 2x3x3)]), Serendipitous(OrientAs(7x2x3, ⟨2,3,7⟩) ⊗ ⟨3,3,2⟩), Transpose(6x12x9, perm=\"ABC->ACB\")])",
   "lineage_compact": "R[2x2x2; 6,8 | 9,9 | 12,14]",
   "lineage": {
     "op": "Recombination",
@@ -61,7 +61,11 @@
           "child": {"op": "Atom", "ref": "7x2x3@7d96426"}
         }
       },
-      {"op": "Atom", "ref": "6x9x12-r429-perminov_Q-45a8a82"}
+      {
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "6x12x9@99de852"}
+      }
     ]
   },
   "n": [14, 18, 26],

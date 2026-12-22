@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 8], allocB=[9, 9], allocC=[14, 14], leaves=[9x9x14-r720-perminov_Q-53d432d, Serendipitous(OrientAs(7x2x3, ⟨2,3,7⟩) ⊗ ⟨4,3,2⟩)])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 8], allocB=[9, 9], allocC=[14, 14], leaves=[Transpose(9x14x9, perm=\"ABC->CAB\"), Serendipitous(OrientAs(7x2x3, ⟨2,3,7⟩) ⊗ ⟨4,3,2⟩)])",
   "lineage_compact": "R[2x2x2; 9,8 | 9,9 | 14,14]",
   "lineage": {
     "op": "Recombination",
@@ -8,7 +8,11 @@
     "allocB": [9, 9],
     "allocC": [14, 14],
     "leaves": [
-      {"op": "Atom", "ref": "9x9x14-r720-perminov_Q-53d432d"},
+      {
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "9x14x9@a0e4098"}
+      },
       {
         "op": "SerendipitousProduct",
         "n2": 4,

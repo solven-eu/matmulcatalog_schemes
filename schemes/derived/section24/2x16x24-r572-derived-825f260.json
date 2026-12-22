@@ -1,17 +1,17 @@
 {
-  "lineage_str": "ConcatCols(SumInner(2x5x6-r47-alphaevolve-7387644, SumInner(2x5x6-r47-alphaevolve-7387644, Recombination(base=ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]))), 2x16x18-r441-hk71-4b4442b)",
-  "lineage_compact": "2x5x6-r47-alphaevolve-7387644 +m 2x5x6-r47-alphaevolve-7387644 +m R[ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL; 1,1 | 1,1,1,1,1,1 | 1,1,1,1,1,1] +p 2x16x18-r441-hk71-4b4442b",
+  "lineage_str": "ConcatCols(SumInner(2x5x6, SumInner(2x5x6, Recombination(base=2x6x6, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]))), 2x16x18)",
+  "lineage_compact": "2x5x6 +m 2x5x6 +m R[2x6x6; 1,1 | 1,1,1,1,1,1 | 1,1,1,1,1,1] +p 2x16x18",
   "lineage": {
     "op": "ConcatCols",
     "left": {
       "op": "SumInner",
-      "left": {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"},
+      "left": {"op": "Atom", "ref": "2x5x6@7387644"},
       "right": {
         "op": "SumInner",
-        "left": {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"},
+        "left": {"op": "Atom", "ref": "2x5x6@7387644"},
         "right": {
           "op": "Recombination",
-          "base": {"op": "Atom", "ref": "ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL"},
+          "base": {"op": "Atom", "ref": "2x6x6@7fdebe7"},
           "allocA": [1, 1],
           "allocB": [1, 1, 1, 1, 1, 1],
           "allocC": [1, 1, 1, 1, 1, 1],
@@ -21,20 +21,22 @@
         }
       }
     },
-    "right": {"op": "Atom", "ref": "2x16x18-r441-hk71-4b4442b"}
+    "right": {"op": "Atom", "ref": "2x16x18@e27981ac17aa7b0cc37fd9e68e3d9ff47cb53555cf0980274b6ed0a1fc0e00d1"}
   },
   "n": [2, 16, 24],
   "m": 572,
   "hash": "825f260b48bbf1b3480a720cb0a6e9e7fe3a8e4074c3c593edb8520c55bbea72",
   "fields": [
-    "F2",
-    "F3",
-    "Z",
     "Q",
     "R",
     "C"
   ],
   "contribution": {"found": "2026-12-20"},
   "scheme_type": "stub",
-  "verified": true
+  "verified": true,
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ]
 }

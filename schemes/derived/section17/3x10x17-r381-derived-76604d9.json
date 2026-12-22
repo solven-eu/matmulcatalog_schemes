@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(SumInner(Recombination(base=Transpose(3x3x4, perm=\"ABC->ACA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=Transpose(3x3x6, perm=\"ABC->ACA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1])), 3x10x14-r312-perminov_ZT-14f1415)",
-  "lineage_compact": "R[3x3x4^ABC->ACA; 1,1,1 | 1,1,1,1 | 1,1,1] +m R[3x3x6^ABC->ACA; 1,1,1 | 1,1,1,1,1,1 | 1,1,1] +p 3x10x14-r312-perminov_ZT-14f1415",
+  "lineage_str": "ConcatCols(SumInner(Recombination(base=Transpose(3x3x4, perm=\"ABC->ACA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=Transpose(3x3x6, perm=\"ABC->ACA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1])), 3x10x14)",
+  "lineage_compact": "R[3x3x4^ABC->ACA; 1,1,1 | 1,1,1,1 | 1,1,1] +m R[3x3x6^ABC->ACA; 1,1,1 | 1,1,1,1,1,1 | 1,1,1] +p 3x10x14",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -34,7 +34,7 @@
         ]
       }
     },
-    "right": {"op": "Atom", "ref": "3x10x14-r312-perminov_ZT-14f1415"}
+    "right": {"op": "Atom", "ref": "3x10x14@14f1415"}
   },
   "n": [3, 10, 17],
   "m": 381,

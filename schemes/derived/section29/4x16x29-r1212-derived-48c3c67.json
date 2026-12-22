@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(SumInner(OrientAs(4x4x6-r73-perminov_ZT-5bb1a46, ⟨4,6,4⟩), OrientAs(4x4x10-r115-perminov_ZT-022a32b, ⟨4,10,4⟩)), KronProduct(2x4x5-r32-alphaevolve-6216e15, 2x4x5-r32-alphaevolve-6216e15))",
-  "lineage_compact": "4x4x6-r73-perminov_ZT-5bb1a46→⟨4,6,4⟩ +m 4x4x10-r115-perminov_ZT-022a32b→⟨4,10,4⟩ +p 2x4x5-r32-alphaevolve-6216e15 ⊗ 2x4x5-r32-alphaevolve-6216e15",
+  "lineage_str": "ConcatCols(SumInner(OrientAs(4x4x6, ⟨4,6,4⟩), OrientAs(4x4x10, ⟨4,10,4⟩)), KronProduct(2x4x5, 2x4x5))",
+  "lineage_compact": "4x4x6→⟨4,6,4⟩ +m 4x4x10→⟨4,10,4⟩ +p 2x4x5 ⊗ 2x4x5",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -11,7 +11,7 @@
         "m": 6,
         "p": 4,
         "axisMap": "mpn",
-        "child": {"op": "Atom", "ref": "4x4x6-r73-perminov_ZT-5bb1a46"}
+        "child": {"op": "Atom", "ref": "4x4x6@5bb1a46"}
       },
       "right": {
         "op": "OrientAs",
@@ -19,13 +19,13 @@
         "m": 10,
         "p": 4,
         "axisMap": "mpn",
-        "child": {"op": "Atom", "ref": "4x4x10-r115-perminov_ZT-022a32b"}
+        "child": {"op": "Atom", "ref": "4x4x10@022a32b"}
       }
     },
     "right": {
       "op": "KronProduct",
-      "outer": {"op": "Atom", "ref": "2x4x5-r32-alphaevolve-6216e15"},
-      "inner": {"op": "Atom", "ref": "2x4x5-r32-alphaevolve-6216e15"}
+      "outer": {"op": "Atom", "ref": "2x4x5@6216e15"},
+      "inner": {"op": "Atom", "ref": "2x4x5@6216e15"}
     }
   },
   "n": [4, 16, 29],

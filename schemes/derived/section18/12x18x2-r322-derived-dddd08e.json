@@ -1,6 +1,6 @@
 {
-  "lineage_str": "SumInner(ConcatRows(OrientAs(Recombination(base=ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨6,6,2⟩), OrientAs(Recombination(base=ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨6,6,2⟩)), OrientAs(2x12x12-r222-hk71-89d7933, ⟨12,12,2⟩))",
-  "lineage_compact": "R[ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL; 1,1 | 1,1,1,1,1,1 | 1,1,1,1,1,1]→⟨6,6,2⟩ +n R[ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL; 1,1 | 1,1,1,1,1,1 | 1,1,1,1,1,1]→⟨6,6,2⟩ +m 2x12x12-r222-hk71-89d7933→⟨12,12,2⟩",
+  "lineage_str": "SumInner(ConcatRows(OrientAs(Recombination(base=2x6x6, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨6,6,2⟩), OrientAs(Recombination(base=2x6x6, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨6,6,2⟩)), OrientAs(2x12x12, ⟨12,12,2⟩))",
+  "lineage_compact": "R[2x6x6; 1,1 | 1,1,1,1,1,1 | 1,1,1,1,1,1]→⟨6,6,2⟩ +n R[2x6x6; 1,1 | 1,1,1,1,1,1 | 1,1,1,1,1,1]→⟨6,6,2⟩ +m 2x12x12→⟨12,12,2⟩",
   "lineage": {
     "op": "SumInner",
     "left": {
@@ -13,7 +13,7 @@
         "axisMap": "mpn",
         "child": {
           "op": "Recombination",
-          "base": {"op": "Atom", "ref": "ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL"},
+          "base": {"op": "Atom", "ref": "2x6x6@7fdebe7"},
           "allocA": [1, 1],
           "allocB": [1, 1, 1, 1, 1, 1],
           "allocC": [1, 1, 1, 1, 1, 1],
@@ -30,7 +30,7 @@
         "axisMap": "mpn",
         "child": {
           "op": "Recombination",
-          "base": {"op": "Atom", "ref": "ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL"},
+          "base": {"op": "Atom", "ref": "2x6x6@7fdebe7"},
           "allocA": [1, 1],
           "allocB": [1, 1, 1, 1, 1, 1],
           "allocC": [1, 1, 1, 1, 1, 1],
@@ -46,20 +46,22 @@
       "m": 12,
       "p": 2,
       "axisMap": "mpn",
-      "child": {"op": "Atom", "ref": "2x12x12-r222-hk71-89d7933"}
+      "child": {"op": "Atom", "ref": "2x12x12@2cb5b93"}
     }
   },
   "n": [12, 18, 2],
   "m": 322,
   "hash": "dddd08e0329aeee9cd48c7b188fb96986d86166bd604c064ae27f43a367b4415",
   "fields": [
-    "F2",
-    "F3",
-    "Z",
     "Q",
     "R",
     "C"
   ],
   "scheme_type": "stub",
-  "verified": true
+  "verified": true,
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ]
 }

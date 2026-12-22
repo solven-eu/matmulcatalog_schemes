@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(SumInner(OrientAs(2x5x6-r47-alphaevolve-7387644, ⟨6,5,2⟩), SumInner(OrientAs(Recombination(base=ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨6,6,2⟩), OrientAs(2x6x8-r75-perminov_Z-b661843, ⟨6,8,2⟩))), 6x19x24)",
-  "lineage_compact": "2x5x6-r47-alphaevolve-7387644→⟨6,5,2⟩ +m R[ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL; 1,1 | 1,1,1,1,1,1 | 1,1,1,1,1,1]→⟨6,6,2⟩ +m 2x6x8-r75-perminov_Z-b661843→⟨6,8,2⟩ +p 6x19x24",
+  "lineage_str": "ConcatCols(SumInner(OrientAs(2x5x6, ⟨6,5,2⟩), SumInner(OrientAs(Recombination(base=2x6x6, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨6,6,2⟩), OrientAs(2x6x8, ⟨6,8,2⟩))), 6x19x24)",
+  "lineage_compact": "2x5x6→⟨6,5,2⟩ +m R[2x6x6; 1,1 | 1,1,1,1,1,1 | 1,1,1,1,1,1]→⟨6,6,2⟩ +m 2x6x8→⟨6,8,2⟩ +p 6x19x24",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -11,7 +11,7 @@
         "m": 5,
         "p": 2,
         "axisMap": "pmn",
-        "child": {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"}
+        "child": {"op": "Atom", "ref": "2x5x6@7387644"}
       },
       "right": {
         "op": "SumInner",
@@ -23,7 +23,7 @@
           "axisMap": "mpn",
           "child": {
             "op": "Recombination",
-            "base": {"op": "Atom", "ref": "ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL"},
+            "base": {"op": "Atom", "ref": "2x6x6@7fdebe7"},
             "allocA": [1, 1],
             "allocB": [1, 1, 1, 1, 1, 1],
             "allocC": [1, 1, 1, 1, 1, 1],
@@ -38,7 +38,7 @@
           "m": 8,
           "p": 2,
           "axisMap": "mpn",
-          "child": {"op": "Atom", "ref": "2x6x8-r75-perminov_Z-b661843"}
+          "child": {"op": "Atom", "ref": "2x6x8@c299d3c"}
         }
       }
     },

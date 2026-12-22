@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[10, 9], allocB=[12, 9], allocC=[15, 14], leaves=[10x12x15-r1122-perminov_Z-83aca77, OrientAs(Serendipitous(OrientAs(3x4x5, ⟨4,3,5⟩) ⊗ ⟨3,3,3⟩), ⟨9,12,15⟩), 10x12x14-r1048-perminov_ZT-107b016, 9x9x15-r760-perminov_Q-19f51a1, ConcatCols(OrientAs(2x9x10-r140-hk71-433453b, ⟨10,9,2⟩), Project(10x9x13, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepP=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])), 9x12x14-r940-perminov_Q-ffecb1f, OrientAs(9x10x15-r861-perminov_Q-118674a, ⟨10,9,15⟩)])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[10, 9], allocB=[12, 9], allocC=[15, 14], leaves=[10x12x15, OrientAs(Serendipitous(OrientAs(3x4x5, ⟨4,3,5⟩) ⊗ ⟨3,3,3⟩), ⟨9,12,15⟩), 10x12x14, 9x9x15, ConcatCols(OrientAs(2x9x10, ⟨10,9,2⟩), Project(10x9x13, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepP=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])), 9x12x14, OrientAs(9x10x15, ⟨10,9,15⟩)])",
   "lineage_compact": "R[2x2x2; 10,9 | 12,9 | 15,14]",
   "lineage": {
     "op": "Recombination",
@@ -8,7 +8,7 @@
     "allocB": [12, 9],
     "allocC": [15, 14],
     "leaves": [
-      {"op": "Atom", "ref": "10x12x15-r1122-perminov_Z-83aca77"},
+      {"op": "Atom", "ref": "10x12x15@83aca77"},
       {
         "op": "OrientAs",
         "n": 9,
@@ -30,8 +30,8 @@
           }
         }
       },
-      {"op": "Atom", "ref": "10x12x14-r1048-perminov_ZT-107b016"},
-      {"op": "Atom", "ref": "9x9x15-r760-perminov_Q-19f51a1"},
+      {"op": "Atom", "ref": "10x12x14@107b016"},
+      {"op": "Atom", "ref": "9x9x15@19f51a1"},
       {
         "op": "ConcatCols",
         "left": {
@@ -40,7 +40,7 @@
           "m": 9,
           "p": 2,
           "axisMap": "pmn",
-          "child": {"op": "Atom", "ref": "2x9x10-r140-hk71-433453b"}
+          "child": {"op": "Atom", "ref": "2x9x10@5e2f2fa"}
         },
         "right": {
           "op": "Project",
@@ -50,14 +50,14 @@
           "child": {"op": "Atom", "ref": "10x9x13@8c62898"}
         }
       },
-      {"op": "Atom", "ref": "9x12x14-r940-perminov_Q-ffecb1f"},
+      {"op": "Atom", "ref": "9x12x14@ffecb1f"},
       {
         "op": "OrientAs",
         "n": 10,
         "m": 9,
         "p": 15,
         "axisMap": "mnp",
-        "child": {"op": "Atom", "ref": "9x10x15-r861-perminov_Q-118674a"}
+        "child": {"op": "Atom", "ref": "9x10x15@118674a"}
       }
     ]
   },

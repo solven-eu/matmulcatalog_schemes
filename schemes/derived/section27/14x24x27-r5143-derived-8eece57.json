@@ -1,9 +1,9 @@
 {
-  "lineage_str": "ConcatRows(2x24x27-r986-hk71-e242f23, KronProduct(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), 4x4x9-r104-smirnov22-9759674))",
-  "lineage_compact": "2x24x27-r986-hk71-e242f23 +n 3x3x7→⟨3,7,3⟩ ∖[|0|] ⊗ 4x4x9-r104-smirnov22-9759674",
+  "lineage_str": "ConcatRows(2x24x27, KronProduct(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), 4x4x9))",
+  "lineage_compact": "2x24x27 +n 3x3x7→⟨3,7,3⟩ ∖[|0|] ⊗ 4x4x9",
   "lineage": {
     "op": "ConcatRows",
-    "top": {"op": "Atom", "ref": "2x24x27-r986-hk71-e242f23"},
+    "top": {"op": "Atom", "ref": "2x24x27@0c6901c1eaafdac98a4afca672802f1cedf6808b51a5288080983c59aec6991c"},
     "bottom": {
       "op": "KronProduct",
       "outer": {
@@ -20,7 +20,7 @@
           "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
         }
       },
-      "inner": {"op": "Atom", "ref": "4x4x9-r104-smirnov22-9759674"}
+      "inner": {"op": "Atom", "ref": "4x4x9@9759674"}
     }
   },
   "n": [14, 24, 27],

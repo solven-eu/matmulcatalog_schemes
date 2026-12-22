@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 9], allocB=[12, 10], allocC=[15, 14], leaves=[OrientAs(Serendipitous(OrientAs(3x4x5, ⟨4,3,5⟩) ⊗ ⟨3,3,3⟩), ⟨9,12,15⟩), 9x12x14-r940-perminov_Q-ffecb1f, 9x10x15-r861-perminov_Q-118674a, OrientAs(ConcatCols(OrientAs(2x9x10-r140-hk71-433453b, ⟨10,9,2⟩), Project(10x9x13, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepP=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])), ⟨9,10,14⟩)])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 9], allocB=[12, 10], allocC=[15, 14], leaves=[OrientAs(Serendipitous(OrientAs(3x4x5, ⟨4,3,5⟩) ⊗ ⟨3,3,3⟩), ⟨9,12,15⟩), 9x12x14, 9x10x15, OrientAs(ConcatCols(OrientAs(2x9x10, ⟨10,9,2⟩), Project(10x9x13, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepP=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])), ⟨9,10,14⟩)])",
   "lineage_compact": "R[2x2x2; 9,9 | 12,10 | 15,14]",
   "lineage": {
     "op": "Recombination",
@@ -29,8 +29,8 @@
           }
         }
       },
-      {"op": "Atom", "ref": "9x12x14-r940-perminov_Q-ffecb1f"},
-      {"op": "Atom", "ref": "9x10x15-r861-perminov_Q-118674a"},
+      {"op": "Atom", "ref": "9x12x14@ffecb1f"},
+      {"op": "Atom", "ref": "9x10x15@118674a"},
       {
         "op": "OrientAs",
         "n": 9,
@@ -45,7 +45,7 @@
             "m": 9,
             "p": 2,
             "axisMap": "pmn",
-            "child": {"op": "Atom", "ref": "2x9x10-r140-hk71-433453b"}
+            "child": {"op": "Atom", "ref": "2x9x10@5e2f2fa"}
           },
           "right": {
             "op": "Project",

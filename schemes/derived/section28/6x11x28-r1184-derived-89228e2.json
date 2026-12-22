@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(SumInner(OrientAs(3x4x6-r54-alphaevolve-c197868, ⟨6,3,4⟩), KronProduct(2x2x2, Recombination(base=Transpose(2x3x4, perm=\"ABC->BCA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]))), Recombination(base=2x4x4, allocA=[3, 3], allocB=[3, 3, 3, 2], allocC=[6, 6, 6, 6], leaves=[Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatCols(Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]))]))",
-  "lineage_compact": "3x4x6-r54-alphaevolve-c197868→⟨6,3,4⟩ +m 2x2x2 ⊗ R[2x3x4^ABC->BCA; 1,1,1 | 1,1,1,1 | 1,1] +p R[2x4x4; 3,3 | 3,3,3,2 | 6,6,6,6]",
+  "lineage_str": "ConcatCols(SumInner(OrientAs(3x4x6, ⟨6,3,4⟩), KronProduct(2x2x2, Recombination(base=Transpose(2x3x4, perm=\"ABC->BCA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]))), Recombination(base=2x4x4, allocA=[3, 3], allocB=[3, 3, 3, 2], allocC=[6, 6, 6, 6], leaves=[Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatCols(Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]))]))",
+  "lineage_compact": "3x4x6→⟨6,3,4⟩ +m 2x2x2 ⊗ R[2x3x4^ABC->BCA; 1,1,1 | 1,1,1,1 | 1,1] +p R[2x4x4; 3,3 | 3,3,3,2 | 6,6,6,6]",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -11,7 +11,7 @@
         "m": 3,
         "p": 4,
         "axisMap": "pnm",
-        "child": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"}
+        "child": {"op": "Atom", "ref": "3x4x6@c197868"}
       },
       "right": {
         "op": "KronProduct",

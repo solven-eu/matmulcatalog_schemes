@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 12], allocB=[12, 14], allocC=[16, 15], leaves=[12x14x16-r1617-perminov_Q-1500a76, Project(9x13x16, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]), 9x14x16-r1254-perminov_Q-82cd004, KronProduct(2x4x5-r32-alphaevolve-6216e15, Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), 9x14x15-r1175-perminov_Q-a5ff639])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 12], allocB=[12, 14], allocC=[16, 15], leaves=[12x14x16, Project(9x13x16, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]), 9x14x16, KronProduct(2x4x5, Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), 9x14x15])",
   "lineage_compact": "R[2x2x2; 9,12 | 12,14 | 16,15]",
   "lineage": {
     "op": "Recombination",
@@ -8,7 +8,7 @@
     "allocB": [12, 14],
     "allocC": [16, 15],
     "leaves": [
-      {"op": "Atom", "ref": "12x14x16-r1617-perminov_Q-1500a76"},
+      {"op": "Atom", "ref": "12x14x16@1500a76"},
       {
         "op": "Project",
         "keepN": [0, 1, 2, 3, 4, 5, 6, 7, 8],
@@ -16,10 +16,10 @@
         "keepP": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
         "child": {"op": "Atom", "ref": "9x13x16@4b0ebf7"}
       },
-      {"op": "Atom", "ref": "9x14x16-r1254-perminov_Q-82cd004"},
+      {"op": "Atom", "ref": "9x14x16@586a043"},
       {
         "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x4x5-r32-alphaevolve-6216e15"},
+        "outer": {"op": "Atom", "ref": "2x4x5@6216e15"},
         "inner": {
           "op": "Project",
           "keepN": [1, 2, 3, 4, 5, 6],
@@ -35,7 +35,7 @@
           }
         }
       },
-      {"op": "Atom", "ref": "9x14x15-r1175-perminov_Q-a5ff639"}
+      {"op": "Atom", "ref": "9x14x15@192d056"}
     ]
   },
   "n": [21, 26, 31],

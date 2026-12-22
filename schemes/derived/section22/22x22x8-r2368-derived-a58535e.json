@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[8, 7, 7], allocB=[8, 7, 7], allocC=[4, 4], leaves=[OrientAs(Recombination(base=ext[4x7x8-r161-perminov_ZT-281318d.json] / <4,7,8>=161 :: CANONICAL, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨8,7,4⟩), OrientAs(4x8x8-r180-perminov_ZT-7ab537a, ⟨8,8,4⟩), OrientAs(4x7x7-r144-perminov_ZT-b57b3ce, ⟨7,7,4⟩)])",
+  "lineage_str": "Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[8, 7, 7], allocB=[8, 7, 7], allocC=[4, 4], leaves=[OrientAs(Recombination(base=4x7x8, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨8,7,4⟩), OrientAs(4x8x8, ⟨8,8,4⟩), OrientAs(4x7x7, ⟨7,7,4⟩)])",
   "lineage_compact": "R[2x3x3^ABC->CBA; 8,7,7 | 8,7,7 | 4,4]",
   "lineage": {
     "op": "Recombination",
@@ -20,7 +20,7 @@
         "axisMap": "pmn",
         "child": {
           "op": "Recombination",
-          "base": {"op": "Atom", "ref": "ext[4x7x8-r161-perminov_ZT-281318d.json] / <4,7,8>=161 :: CANONICAL"},
+          "base": {"op": "Atom", "ref": "4x7x8@281318d"},
           "allocA": [1, 1, 1, 1],
           "allocB": [1, 1, 1, 1, 1, 1, 1],
           "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
@@ -35,7 +35,7 @@
         "m": 8,
         "p": 4,
         "axisMap": "mpn",
-        "child": {"op": "Atom", "ref": "4x8x8-r180-perminov_ZT-7ab537a"}
+        "child": {"op": "Atom", "ref": "4x8x8@7ab537a"}
       },
       {
         "op": "OrientAs",
@@ -43,7 +43,7 @@
         "m": 7,
         "p": 4,
         "axisMap": "mpn",
-        "child": {"op": "Atom", "ref": "4x7x7-r144-perminov_ZT-b57b3ce"}
+        "child": {"op": "Atom", "ref": "4x7x7@b57b3ce"}
       }
     ]
   },

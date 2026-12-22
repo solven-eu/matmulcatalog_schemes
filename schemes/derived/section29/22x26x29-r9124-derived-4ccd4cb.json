@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[10, 12], allocB=[12, 14], allocC=[14, 15], leaves=[Serendipitous(OrientAs(3x3x7, ⟨3,7,3⟩) ⊗ ⟨4,2,5⟩), 10x12x14-r1048-perminov_ZT-107b016, KronProduct(2x2x2, 5x7x7-r176-perminov_ZT-fb1a527), KronProduct(2x4x5-r32-alphaevolve-6216e15, Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), 10x14x15-r1314-perminov_Z-31eeee1, Serendipitous(OrientAs(2x4x7, ⟨4,2,7⟩) ⊗ ⟨3,7,2⟩)])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[10, 12], allocB=[12, 14], allocC=[14, 15], leaves=[Serendipitous(OrientAs(3x3x7, ⟨3,7,3⟩) ⊗ ⟨4,2,5⟩), 10x12x14, KronProduct(2x2x2, 5x7x7), KronProduct(2x4x5, Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), 10x14x15, Serendipitous(OrientAs(2x4x7, ⟨4,2,7⟩) ⊗ ⟨3,7,2⟩)])",
   "lineage_compact": "R[2x2x2; 10,12 | 12,14 | 14,15]",
   "lineage": {
     "op": "Recombination",
@@ -22,15 +22,15 @@
           "child": {"op": "Atom", "ref": "3x3x7@438169e"}
         }
       },
-      {"op": "Atom", "ref": "10x12x14-r1048-perminov_ZT-107b016"},
+      {"op": "Atom", "ref": "10x12x14@107b016"},
       {
         "op": "KronProduct",
         "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-        "inner": {"op": "Atom", "ref": "5x7x7-r176-perminov_ZT-fb1a527"}
+        "inner": {"op": "Atom", "ref": "5x7x7@fb1a527"}
       },
       {
         "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x4x5-r32-alphaevolve-6216e15"},
+        "outer": {"op": "Atom", "ref": "2x4x5@6216e15"},
         "inner": {
           "op": "Project",
           "keepN": [1, 2, 3, 4, 5, 6],
@@ -46,7 +46,7 @@
           }
         }
       },
-      {"op": "Atom", "ref": "10x14x15-r1314-perminov_Z-31eeee1"},
+      {"op": "Atom", "ref": "10x14x15@31eeee1"},
       {
         "op": "SerendipitousProduct",
         "n2": 3,

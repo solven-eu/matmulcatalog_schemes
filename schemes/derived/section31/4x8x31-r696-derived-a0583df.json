@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(Recombination(base=2x2x2, allocA=[2, 2], allocB=[4, 4], allocC=[5, 4], leaves=[2x4x5-r32-alphaevolve-6216e15, Recombination(base=2x4x4, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1])]), KronProduct(2x2x2, 2x4x11-r70-perminov_ZT-0ae9c5e))",
-  "lineage_compact": "R[2x2x2; 2,2 | 4,4 | 5,4] +p 2x2x2 ⊗ 2x4x11-r70-perminov_ZT-0ae9c5e",
+  "lineage_str": "ConcatCols(Recombination(base=2x2x2, allocA=[2, 2], allocB=[4, 4], allocC=[5, 4], leaves=[2x4x5, Recombination(base=2x4x4, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1])]), KronProduct(2x2x2, 2x4x11))",
+  "lineage_compact": "R[2x2x2; 2,2 | 4,4 | 5,4] +p 2x2x2 ⊗ 2x4x11",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -10,7 +10,7 @@
       "allocB": [4, 4],
       "allocC": [5, 4],
       "leaves": [
-        {"op": "Atom", "ref": "2x4x5-r32-alphaevolve-6216e15"},
+        {"op": "Atom", "ref": "2x4x5@6216e15"},
         {
           "op": "Recombination",
           "base": {"op": "Atom", "ref": "2x4x4@8cad2d94115a935be395d08eb6a36fef1ac953f78fad3b453f5298e97fcefeb2"},
@@ -26,7 +26,7 @@
     "right": {
       "op": "KronProduct",
       "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-      "inner": {"op": "Atom", "ref": "2x4x11-r70-perminov_ZT-0ae9c5e"}
+      "inner": {"op": "Atom", "ref": "2x4x11@a786a03"}
     }
   },
   "n": [4, 8, 31],

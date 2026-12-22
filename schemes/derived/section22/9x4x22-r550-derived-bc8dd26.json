@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(KronProduct(Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1])), OrientAs(4x9x13-r325-perminov_ZT-b1a732e, ⟨9,4,13⟩))",
-  "lineage_compact": "R[2x3x3^ABC->CAB; 1,1,1 | 1,1 | 1,1,1] ⊗ R[2x3x3^ABC->CAB; 1,1,1 | 1,1 | 1,1,1] +p 4x9x13-r325-perminov_ZT-b1a732e→⟨9,4,13⟩",
+  "lineage_str": "ConcatCols(KronProduct(Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1])), OrientAs(4x9x13, ⟨9,4,13⟩))",
+  "lineage_compact": "R[2x3x3^ABC->CAB; 1,1,1 | 1,1 | 1,1,1] ⊗ R[2x3x3^ABC->CAB; 1,1,1 | 1,1 | 1,1,1] +p 4x9x13→⟨9,4,13⟩",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -37,7 +37,7 @@
       "m": 4,
       "p": 13,
       "axisMap": "mnp",
-      "child": {"op": "Atom", "ref": "4x9x13-r325-perminov_ZT-b1a732e"}
+      "child": {"op": "Atom", "ref": "4x9x13@b1a732e"}
     }
   },
   "n": [9, 4, 22],

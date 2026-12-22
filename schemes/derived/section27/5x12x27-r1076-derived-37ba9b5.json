@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(SumInner(OrientAs(3x5x6-r68-alphaevolve-14be9c3, ⟨5,6,3⟩), OrientAs(3x5x6-r68-alphaevolve-14be9c3, ⟨5,6,3⟩)), Recombination(base=2x4x4, allocA=[3, 2], allocB=[3, 3, 3, 3], allocC=[6, 6, 6, 6], leaves=[ConcatCols(2x3x3, 2x3x3), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])]))",
-  "lineage_compact": "3x5x6-r68-alphaevolve-14be9c3→⟨5,6,3⟩ +m 3x5x6-r68-alphaevolve-14be9c3→⟨5,6,3⟩ +p R[2x4x4; 3,2 | 3,3,3,3 | 6,6,6,6]",
+  "lineage_str": "ConcatCols(SumInner(OrientAs(3x5x6, ⟨5,6,3⟩), OrientAs(3x5x6, ⟨5,6,3⟩)), Recombination(base=2x4x4, allocA=[3, 2], allocB=[3, 3, 3, 3], allocC=[6, 6, 6, 6], leaves=[ConcatCols(2x3x3, 2x3x3), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])]))",
+  "lineage_compact": "3x5x6→⟨5,6,3⟩ +m 3x5x6→⟨5,6,3⟩ +p R[2x4x4; 3,2 | 3,3,3,3 | 6,6,6,6]",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -11,7 +11,7 @@
         "m": 6,
         "p": 3,
         "axisMap": "mpn",
-        "child": {"op": "Atom", "ref": "3x5x6-r68-alphaevolve-14be9c3"}
+        "child": {"op": "Atom", "ref": "3x5x6@14be9c3"}
       },
       "right": {
         "op": "OrientAs",
@@ -19,7 +19,7 @@
         "m": 6,
         "p": 3,
         "axisMap": "mpn",
-        "child": {"op": "Atom", "ref": "3x5x6-r68-alphaevolve-14be9c3"}
+        "child": {"op": "Atom", "ref": "3x5x6@14be9c3"}
       }
     },
     "right": {

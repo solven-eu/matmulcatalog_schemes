@@ -1,6 +1,6 @@
 {
-  "lineage_str": "SumInner(ConcatCols(OrientAs(2x5x6-r47-alphaevolve-7387644, ⟨6,2,5⟩), ConcatCols(OrientAs(2x5x6-r47-alphaevolve-7387644, ⟨6,2,5⟩), OrientAs(2x5x6-r47-alphaevolve-7387644, ⟨6,2,5⟩))), KronProduct(2x4x5-r32-alphaevolve-6216e15, Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2])))",
-  "lineage_compact": "2x5x6-r47-alphaevolve-7387644→⟨6,2,5⟩ +p 2x5x6-r47-alphaevolve-7387644→⟨6,2,5⟩ +p 2x5x6-r47-alphaevolve-7387644→⟨6,2,5⟩ +m 2x4x5-r32-alphaevolve-6216e15 ⊗ 3x3x7→⟨3,7,3⟩ ↓[0,1,2|1,2,3,4,5,6|0,1,2]",
+  "lineage_str": "SumInner(ConcatCols(OrientAs(2x5x6, ⟨6,2,5⟩), ConcatCols(OrientAs(2x5x6, ⟨6,2,5⟩), OrientAs(2x5x6, ⟨6,2,5⟩))), KronProduct(2x4x5, Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2])))",
+  "lineage_compact": "2x5x6→⟨6,2,5⟩ +p 2x5x6→⟨6,2,5⟩ +p 2x5x6→⟨6,2,5⟩ +m 2x4x5 ⊗ 3x3x7→⟨3,7,3⟩ ∖[|0|]",
   "lineage": {
     "op": "SumInner",
     "left": {
@@ -11,7 +11,7 @@
         "m": 2,
         "p": 5,
         "axisMap": "pnm",
-        "child": {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"}
+        "child": {"op": "Atom", "ref": "2x5x6@7387644"}
       },
       "right": {
         "op": "ConcatCols",
@@ -21,7 +21,7 @@
           "m": 2,
           "p": 5,
           "axisMap": "pnm",
-          "child": {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"}
+          "child": {"op": "Atom", "ref": "2x5x6@7387644"}
         },
         "right": {
           "op": "OrientAs",
@@ -29,13 +29,13 @@
           "m": 2,
           "p": 5,
           "axisMap": "pnm",
-          "child": {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"}
+          "child": {"op": "Atom", "ref": "2x5x6@7387644"}
         }
       }
     },
     "right": {
       "op": "KronProduct",
-      "outer": {"op": "Atom", "ref": "2x4x5-r32-alphaevolve-6216e15"},
+      "outer": {"op": "Atom", "ref": "2x4x5@6216e15"},
       "inner": {
         "op": "Project",
         "keepN": [0, 1, 2],

@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(3x5x9-r102-perminov_ZT-bf97d17, ⟨5,9,3⟩), Recombination(base=2x3x4, allocA=[3, 2], allocB=[3, 3, 3], allocC=[6, 6, 6, 6], leaves=[ConcatCols(2x3x3, 2x3x3), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])]))",
-  "lineage_compact": "3x5x9-r102-perminov_ZT-bf97d17→⟨5,9,3⟩ +p R[2x3x4; 3,2 | 3,3,3 | 6,6,6,6]",
+  "lineage_str": "ConcatCols(OrientAs(3x5x9, ⟨5,9,3⟩), Recombination(base=2x3x4, allocA=[3, 2], allocB=[3, 3, 3], allocC=[6, 6, 6, 6], leaves=[ConcatCols(2x3x3, 2x3x3), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])]))",
+  "lineage_compact": "3x5x9→⟨5,9,3⟩ +p R[2x3x4; 3,2 | 3,3,3 | 6,6,6,6]",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -9,7 +9,7 @@
       "m": 9,
       "p": 3,
       "axisMap": "mpn",
-      "child": {"op": "Atom", "ref": "3x5x9-r102-perminov_ZT-bf97d17"}
+      "child": {"op": "Atom", "ref": "3x5x9@bf97d17"}
     },
     "right": {
       "op": "Recombination",

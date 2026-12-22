@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x3x3, allocA=[3, 2], allocB=[10, 10, 10], allocC=[6, 6, 6], leaves=[SumInner(2x5x6-r47-alphaevolve-7387644, 2x5x6-r47-alphaevolve-7387644), SumInner(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), SumInner(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), 3x4x6-r54-alphaevolve-c197868))])",
+  "lineage_str": "Recombination(base=2x3x3, allocA=[3, 2], allocB=[10, 10, 10], allocC=[6, 6, 6], leaves=[SumInner(2x5x6, 2x5x6), SumInner(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), SumInner(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), 3x4x6))])",
   "lineage_compact": "R[2x3x3; 3,2 | 10,10,10 | 6,6,6]",
   "lineage": {
     "op": "Recombination",
@@ -10,8 +10,8 @@
     "leaves": [
       {
         "op": "SumInner",
-        "left": {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"},
-        "right": {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"}
+        "left": {"op": "Atom", "ref": "2x5x6@7387644"},
+        "right": {"op": "Atom", "ref": "2x5x6@7387644"}
       },
       {
         "op": "SumInner",
@@ -31,7 +31,7 @@
             "keepP": [1, 2, 3, 4, 5, 6],
             "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
           },
-          "right": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"}
+          "right": {"op": "Atom", "ref": "3x4x6@c197868"}
         }
       }
     ]

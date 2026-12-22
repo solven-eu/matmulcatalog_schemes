@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[7, 6], allocB=[10, 10], allocC=[16, 15], leaves=[7x10x16-r736-perminov_Q-4aea864, KronProduct(2x2x2, Recombination(base=ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])), 7x10x15-r694-perminov_Z-8331cd6, 6x10x15-r594-perminov_ZT-183864a])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[7, 6], allocB=[10, 10], allocC=[16, 15], leaves=[7x10x16, KronProduct(2x2x2, Recombination(base=3x5x8, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])), 7x10x15, 6x10x15])",
   "lineage_compact": "R[2x2x2; 7,6 | 10,10 | 16,15]",
   "lineage": {
     "op": "Recombination",
@@ -8,13 +8,13 @@
     "allocB": [10, 10],
     "allocC": [16, 15],
     "leaves": [
-      {"op": "Atom", "ref": "7x10x16-r736-perminov_Q-4aea864"},
+      {"op": "Atom", "ref": "7x10x16@4aea864"},
       {
         "op": "KronProduct",
         "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
         "inner": {
           "op": "Recombination",
-          "base": {"op": "Atom", "ref": "ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL"},
+          "base": {"op": "Atom", "ref": "3x5x8@8be898b"},
           "allocA": [1, 1, 1],
           "allocB": [1, 1, 1, 1, 1],
           "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
@@ -23,8 +23,8 @@
           ]
         }
       },
-      {"op": "Atom", "ref": "7x10x15-r694-perminov_Z-8331cd6"},
-      {"op": "Atom", "ref": "6x10x15-r594-perminov_ZT-183864a"}
+      {"op": "Atom", "ref": "7x10x15@8331cd6"},
+      {"op": "Atom", "ref": "6x10x15@55a75c6"}
     ]
   },
   "n": [13, 20, 31],

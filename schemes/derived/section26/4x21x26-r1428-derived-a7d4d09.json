@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(SumInner(OrientAs(2x4x5-r32-alphaevolve-6216e15, ⟨4,5,2⟩), SumInner(OrientAs(2x4x5-r32-alphaevolve-6216e15, ⟨4,5,2⟩), OrientAs(2x4x11-r70-perminov_ZT-0ae9c5e, ⟨4,11,2⟩))), Recombination(base=2x4x4, allocA=[2, 2], allocB=[5, 5, 5, 6], allocC=[6, 6, 6, 6], leaves=[2x5x6-r47-alphaevolve-7387644, Recombination(base=ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])]))",
-  "lineage_compact": "2x4x5-r32-alphaevolve-6216e15→⟨4,5,2⟩ +m 2x4x5-r32-alphaevolve-6216e15→⟨4,5,2⟩ +m 2x4x11-r70-perminov_ZT-0ae9c5e→⟨4,11,2⟩ +p R[2x4x4; 2,2 | 5,5,5,6 | 6,6,6,6]",
+  "lineage_str": "ConcatCols(SumInner(OrientAs(2x4x5, ⟨4,5,2⟩), SumInner(OrientAs(2x4x5, ⟨4,5,2⟩), OrientAs(2x4x11, ⟨4,11,2⟩))), Recombination(base=2x4x4, allocA=[2, 2], allocB=[5, 5, 5, 6], allocC=[6, 6, 6, 6], leaves=[2x5x6, Recombination(base=2x6x6, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])]))",
+  "lineage_compact": "2x4x5→⟨4,5,2⟩ +m 2x4x5→⟨4,5,2⟩ +m 2x4x11→⟨4,11,2⟩ +p R[2x4x4; 2,2 | 5,5,5,6 | 6,6,6,6]",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -11,7 +11,7 @@
         "m": 5,
         "p": 2,
         "axisMap": "mpn",
-        "child": {"op": "Atom", "ref": "2x4x5-r32-alphaevolve-6216e15"}
+        "child": {"op": "Atom", "ref": "2x4x5@6216e15"}
       },
       "right": {
         "op": "SumInner",
@@ -21,7 +21,7 @@
           "m": 5,
           "p": 2,
           "axisMap": "mpn",
-          "child": {"op": "Atom", "ref": "2x4x5-r32-alphaevolve-6216e15"}
+          "child": {"op": "Atom", "ref": "2x4x5@6216e15"}
         },
         "right": {
           "op": "OrientAs",
@@ -29,7 +29,7 @@
           "m": 11,
           "p": 2,
           "axisMap": "mpn",
-          "child": {"op": "Atom", "ref": "2x4x11-r70-perminov_ZT-0ae9c5e"}
+          "child": {"op": "Atom", "ref": "2x4x11@a786a03"}
         }
       }
     },
@@ -40,10 +40,10 @@
       "allocB": [5, 5, 5, 6],
       "allocC": [6, 6, 6, 6],
       "leaves": [
-        {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"},
+        {"op": "Atom", "ref": "2x5x6@7387644"},
         {
           "op": "Recombination",
-          "base": {"op": "Atom", "ref": "ext[2x6x6-r56-perminov_ZT-5791b42.json] / <2,6,6>=56 :: CANONICAL"},
+          "base": {"op": "Atom", "ref": "2x6x6@7fdebe7"},
           "allocA": [1, 1],
           "allocB": [1, 1, 1, 1, 1, 1],
           "allocC": [1, 1, 1, 1, 1, 1],

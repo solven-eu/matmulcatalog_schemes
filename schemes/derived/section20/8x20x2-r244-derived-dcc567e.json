@@ -1,6 +1,6 @@
 {
-  "lineage_str": "SumInner(OrientAs(2x6x8-r75-perminov_Z-b661843, ⟨8,6,2⟩), SumInner(OrientAs(2x6x8-r75-perminov_Z-b661843, ⟨8,6,2⟩), OrientAs(2x8x8-r100-hk71-1fe5b7a, ⟨8,8,2⟩)))",
-  "lineage_compact": "2x6x8-r75-perminov_Z-b661843→⟨8,6,2⟩ +m 2x6x8-r75-perminov_Z-b661843→⟨8,6,2⟩ +m 2x8x8-r100-hk71-1fe5b7a→⟨8,8,2⟩",
+  "lineage_str": "SumInner(OrientAs(2x6x8, ⟨8,6,2⟩), SumInner(OrientAs(2x6x8, ⟨8,6,2⟩), OrientAs(2x8x8, ⟨8,8,2⟩)))",
+  "lineage_compact": "2x6x8→⟨8,6,2⟩ +m 2x6x8→⟨8,6,2⟩ +m 2x8x8→⟨8,8,2⟩",
   "lineage": {
     "op": "SumInner",
     "left": {
@@ -9,7 +9,7 @@
       "m": 6,
       "p": 2,
       "axisMap": "pmn",
-      "child": {"op": "Atom", "ref": "2x6x8-r75-perminov_Z-b661843"}
+      "child": {"op": "Atom", "ref": "2x6x8@c299d3c"}
     },
     "right": {
       "op": "SumInner",
@@ -19,7 +19,7 @@
         "m": 6,
         "p": 2,
         "axisMap": "pmn",
-        "child": {"op": "Atom", "ref": "2x6x8-r75-perminov_Z-b661843"}
+        "child": {"op": "Atom", "ref": "2x6x8@c299d3c"}
       },
       "right": {
         "op": "OrientAs",
@@ -27,7 +27,7 @@
         "m": 8,
         "p": 2,
         "axisMap": "mpn",
-        "child": {"op": "Atom", "ref": "2x8x8-r100-hk71-1fe5b7a"}
+        "child": {"op": "Atom", "ref": "2x8x8@fd9722e"}
       }
     }
   },
@@ -35,13 +35,15 @@
   "m": 244,
   "hash": "dcc567e015dae61a5f0fb9dc49ba65042232accfc93ac7b9bac2e6ec5c31044a",
   "fields": [
-    "F2",
-    "F3",
-    "Z",
     "Q",
     "R",
     "C"
   ],
   "scheme_type": "stub",
-  "verified": true
+  "verified": true,
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 9], allocB=[9, 12], allocC=[14, 15], leaves=[Serendipitous(3x4x5 ⊗ ⟨3,3,3⟩), 9x9x14-r720-perminov_Q-53d432d, 9x9x15-r760-perminov_Q-19f51a1, 9x12x14-r940-perminov_Q-ffecb1f])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 9], allocB=[9, 12], allocC=[14, 15], leaves=[Serendipitous(3x4x5 ⊗ ⟨3,3,3⟩), Transpose(9x14x9, perm=\"ABC->CAB\"), 9x9x15, 9x12x14])",
   "lineage_compact": "R[2x2x2; 9,9 | 9,12 | 14,15]",
   "lineage": {
     "op": "Recombination",
@@ -15,9 +15,13 @@
         "p2": 3,
         "base": {"op": "Atom", "ref": "3x4x5@cd8003c"}
       },
-      {"op": "Atom", "ref": "9x9x14-r720-perminov_Q-53d432d"},
-      {"op": "Atom", "ref": "9x9x15-r760-perminov_Q-19f51a1"},
-      {"op": "Atom", "ref": "9x12x14-r940-perminov_Q-ffecb1f"}
+      {
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "9x14x9@a0e4098"}
+      },
+      {"op": "Atom", "ref": "9x9x15@19f51a1"},
+      {"op": "Atom", "ref": "9x12x14@ffecb1f"}
     ]
   },
   "n": [18, 21, 29],

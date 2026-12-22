@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x3x4, allocA=[4, 3], allocB=[3, 3, 3], allocC=[8, 8, 8, 7], leaves=[ConcatCols(Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])), OrientAs(3x4x8-r73-perminov_Z-89c37df, ⟨4,3,8⟩), ConcatCols(naive-3x3x1, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])), OrientAs(Recombination(base=ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨4,3,7⟩)])",
+  "lineage_str": "Recombination(base=2x3x4, allocA=[4, 3], allocB=[3, 3, 3], allocC=[8, 8, 8, 7], leaves=[ConcatCols(Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])), OrientAs(3x4x8, ⟨4,3,8⟩), ConcatCols(naive-3x3x1, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])), OrientAs(Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨4,3,7⟩)])",
   "lineage_compact": "R[2x3x4; 4,3 | 3,3,3 | 8,8,8,7]",
   "lineage": {
     "op": "Recombination",
@@ -38,7 +38,7 @@
         "m": 3,
         "p": 8,
         "axisMap": "mnp",
-        "child": {"op": "Atom", "ref": "3x4x8-r73-perminov_Z-89c37df"}
+        "child": {"op": "Atom", "ref": "3x4x8@89c37df"}
       },
       {
         "op": "ConcatCols",
@@ -59,7 +59,7 @@
         "axisMap": "mnp",
         "child": {
           "op": "Recombination",
-          "base": {"op": "Atom", "ref": "ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL"},
+          "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
           "allocA": [1, 1, 1],
           "allocB": [1, 1, 1, 1],
           "allocC": [1, 1, 1, 1, 1, 1, 1],

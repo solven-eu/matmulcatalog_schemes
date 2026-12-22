@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x3x3, allocA=[5, 5], allocB=[5, 5, 4], allocC=[6, 6, 5], leaves=[OrientAs(4x5x6-r90-alphaevolve-8aa8e60, ⟨5,4,6⟩), 5x5x6-r110-perminov_ZT-3420f61, Recombination(base=5x5x5, allocA=[1, 1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=ext[4x5x5-r76-derived-54f4614.json] / <5,4,5>=76 :: CANONICAL, allocA=[1, 1, 1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1])])",
+  "lineage_str": "Recombination(base=2x3x3, allocA=[5, 5], allocB=[5, 5, 4], allocC=[6, 6, 5], leaves=[OrientAs(4x5x6, ⟨5,4,6⟩), 5x5x6, Recombination(base=5x5x5, allocA=[1, 1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=4x5x5, allocA=[1, 1, 1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1])])",
   "lineage_compact": "R[2x3x3; 5,5 | 5,5,4 | 6,6,5]",
   "lineage": {
     "op": "Recombination",
@@ -14,9 +14,9 @@
         "m": 4,
         "p": 6,
         "axisMap": "mnp",
-        "child": {"op": "Atom", "ref": "4x5x6-r90-alphaevolve-8aa8e60"}
+        "child": {"op": "Atom", "ref": "4x5x6@8aa8e60"}
       },
-      {"op": "Atom", "ref": "5x5x6-r110-perminov_ZT-3420f61"},
+      {"op": "Atom", "ref": "5x5x6@3420f61"},
       {
         "op": "Recombination",
         "base": {"op": "Atom", "ref": "5x5x5@9728dd0a9a23cd60f6ceb20f3e4fbc1d130b3e3542485ff321abc5edff5d392a"},
@@ -29,7 +29,7 @@
       },
       {
         "op": "Recombination",
-        "base": {"op": "Atom", "ref": "ext[4x5x5-r76-derived-54f4614.json] / <5,4,5>=76 :: CANONICAL"},
+        "base": {"op": "Atom", "ref": "4x5x5@54f4614"},
         "allocA": [1, 1, 1, 1, 1],
         "allocB": [1, 1, 1, 1],
         "allocC": [1, 1, 1, 1, 1],

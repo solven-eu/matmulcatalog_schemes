@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[12, 9], allocB=[12, 11], allocC=[12, 15], leaves=[KronProduct(2x4x5-r32-alphaevolve-6216e15, Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), KronProduct(2x4x4, Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), OrientAs(11x12x12-r968-perminov_Q-501db78, ⟨12,11,12⟩), Serendipitous(3x4x5 ⊗ ⟨3,3,3⟩), ConcatCols(OrientAs(6x11x12-r521-perminov_ZT-77435fe, ⟨12,11,6⟩), OrientAs(9x11x12-r738-perminov_Q-435e5a3, ⟨12,11,9⟩)), 9x11x12-r738-perminov_Q-435e5a3])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[12, 9], allocB=[12, 11], allocC=[12, 15], leaves=[KronProduct(2x4x5, Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), KronProduct(2x4x4, Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), OrientAs(11x12x12, ⟨12,11,12⟩), Serendipitous(3x4x5 ⊗ ⟨3,3,3⟩), ConcatCols(OrientAs(6x11x12, ⟨12,11,6⟩), OrientAs(9x11x12, ⟨12,11,9⟩)), 9x11x12])",
   "lineage_compact": "R[2x2x2; 12,9 | 12,11 | 12,15]",
   "lineage": {
     "op": "Recombination",
@@ -10,7 +10,7 @@
     "leaves": [
       {
         "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x4x5-r32-alphaevolve-6216e15"},
+        "outer": {"op": "Atom", "ref": "2x4x5@6216e15"},
         "inner": {
           "op": "Project",
           "keepN": [1, 2, 3, 4, 5, 6],
@@ -50,7 +50,7 @@
         "m": 11,
         "p": 12,
         "axisMap": "pnm",
-        "child": {"op": "Atom", "ref": "11x12x12-r968-perminov_Q-501db78"}
+        "child": {"op": "Atom", "ref": "11x12x12@501db78"}
       },
       {
         "op": "SerendipitousProduct",
@@ -67,7 +67,7 @@
           "m": 11,
           "p": 6,
           "axisMap": "pmn",
-          "child": {"op": "Atom", "ref": "6x11x12-r521-perminov_ZT-77435fe"}
+          "child": {"op": "Atom", "ref": "6x11x12@77435fe"}
         },
         "right": {
           "op": "OrientAs",
@@ -75,10 +75,10 @@
           "m": 11,
           "p": 9,
           "axisMap": "pmn",
-          "child": {"op": "Atom", "ref": "9x11x12-r738-perminov_Q-435e5a3"}
+          "child": {"op": "Atom", "ref": "9x11x12@435e5a3"}
         }
       },
-      {"op": "Atom", "ref": "9x11x12-r738-perminov_Q-435e5a3"}
+      {"op": "Atom", "ref": "9x11x12@435e5a3"}
     ]
   },
   "n": [21, 23, 27],

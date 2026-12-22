@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x3x3, allocA=[4, 3], allocB=[5, 4, 4], allocC=[9, 9, 9], leaves=[ConcatCols(Recombination(base=Transpose(2x3x4, perm=\"ABC->BCA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), Recombination(base=ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])), 4x5x9-r132-perminov_ZT-ec019d6, 4x4x9-r104-smirnov22-9759674, 3x5x9-r102-perminov_ZT-bf97d17])",
+  "lineage_str": "Recombination(base=2x3x3, allocA=[4, 3], allocB=[5, 4, 4], allocC=[9, 9, 9], leaves=[ConcatCols(Recombination(base=Transpose(2x3x4, perm=\"ABC->BCA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])), 4x5x9, 4x4x9, 3x5x9])",
   "lineage_compact": "R[2x3x3; 4,3 | 5,4,4 | 9,9,9]",
   "lineage": {
     "op": "Recombination",
@@ -26,7 +26,7 @@
         },
         "right": {
           "op": "Recombination",
-          "base": {"op": "Atom", "ref": "ext[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json] / <3,4,7>=63 :: CANONICAL"},
+          "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
           "allocA": [1, 1, 1],
           "allocB": [1, 1, 1, 1],
           "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -35,9 +35,9 @@
           ]
         }
       },
-      {"op": "Atom", "ref": "4x5x9-r132-perminov_ZT-ec019d6"},
-      {"op": "Atom", "ref": "4x4x9-r104-smirnov22-9759674"},
-      {"op": "Atom", "ref": "3x5x9-r102-perminov_ZT-bf97d17"}
+      {"op": "Atom", "ref": "4x5x9@ec019d6"},
+      {"op": "Atom", "ref": "4x4x9@9759674"},
+      {"op": "Atom", "ref": "3x5x9@bf97d17"}
     ]
   },
   "n": [7, 13, 27],

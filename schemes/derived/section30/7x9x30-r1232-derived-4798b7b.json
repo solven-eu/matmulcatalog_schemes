@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(6x7x9-r264-perminov_ZT-d42e06b, ⟨7,9,6⟩), Recombination(base=2x3x4, allocA=[4, 3], allocB=[3, 3, 3], allocC=[6, 6, 6, 6], leaves=[Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), OrientAs(3x4x6-r54-alphaevolve-c197868, ⟨4,3,6⟩)]))",
-  "lineage_compact": "6x7x9-r264-perminov_ZT-d42e06b→⟨7,9,6⟩ +p R[2x3x4; 4,3 | 3,3,3 | 6,6,6,6]",
+  "lineage_str": "ConcatCols(OrientAs(6x7x9, ⟨7,9,6⟩), Recombination(base=2x3x4, allocA=[4, 3], allocB=[3, 3, 3], allocC=[6, 6, 6, 6], leaves=[Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), OrientAs(3x4x6, ⟨4,3,6⟩)]))",
+  "lineage_compact": "6x7x9→⟨7,9,6⟩ +p R[2x3x4; 4,3 | 3,3,3 | 6,6,6,6]",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -9,7 +9,7 @@
       "m": 9,
       "p": 6,
       "axisMap": "mpn",
-      "child": {"op": "Atom", "ref": "6x7x9-r264-perminov_ZT-d42e06b"}
+      "child": {"op": "Atom", "ref": "6x7x9@d42e06b"}
     },
     "right": {
       "op": "Recombination",
@@ -31,7 +31,7 @@
           "m": 3,
           "p": 6,
           "axisMap": "mnp",
-          "child": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"}
+          "child": {"op": "Atom", "ref": "3x4x6@c197868"}
         }
       ]
     }
