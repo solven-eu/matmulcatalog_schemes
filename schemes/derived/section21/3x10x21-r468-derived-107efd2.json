@@ -1,0 +1,53 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(ConcatRows(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatRows(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), OrientAs(3x4x6-r54-alphaevolve-c197868, ⟨4,3,6⟩))), ⟨3,10,6⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x10x15-r334.json,sha256=f8ddd57b8e7049d2efb002fb2b3a8b4d4aef567eba2e3e3a3f583bd1970f1432))",
+  "lineage_compact": "3x3x7 ∖[||0] +n 3x3x7 ∖[||0] +n 3x4x6-r54-alphaevolve-c197868→⟨4,3,6⟩→⟨3,10,6⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x10x15-r334.json,sha256=f8ddd57b8e7049d2efb002fb2b3a8b4d4aef567eba2e3e3a3f583bd1970f1432)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 10,
+      "p": 6,
+      "axisMap": "mnp",
+      "child": {
+        "op": "ConcatRows",
+        "top": {
+          "op": "Project",
+          "keepN": [0, 1, 2],
+          "keepM": [0, 1, 2],
+          "keepP": [1, 2, 3, 4, 5, 6],
+          "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+        },
+        "bottom": {
+          "op": "ConcatRows",
+          "top": {
+            "op": "Project",
+            "keepN": [0, 1, 2],
+            "keepM": [0, 1, 2],
+            "keepP": [1, 2, 3, 4, 5, 6],
+            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+          },
+          "bottom": {
+            "op": "OrientAs",
+            "n": 4,
+            "m": 3,
+            "p": 6,
+            "axisMap": "mnp",
+            "child": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"}
+          }
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x10x15-r334.json,sha256=f8ddd57b8e7049d2efb002fb2b3a8b4d4aef567eba2e3e3a3f583bd1970f1432)"}
+  },
+  "n": [3, 10, 21],
+  "m": 468,
+  "hash": "107efd221c060f76f576cac0ef1af26747f8e80bb464a93c36559303caf35655",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-22"},
+  "scheme_type": "stub"
+}

@@ -1,0 +1,27 @@
+{
+  "lineage_str": "ConcatCols(SumInner(3x3x6-r40-smirnov13-d246191, SumInner(3x3x6-r40-smirnov13-d246191, 3x5x6-r68-alphaevolve-14be9c3)), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x11x12-r294.json,sha256=2b3641ced6ddeef4fc6c00bf306bc3988f9ea91cb74cee31c317ddf455be0be5))",
+  "lineage_compact": "3x3x6-r40-smirnov13-d246191 +m 3x3x6-r40-smirnov13-d246191 +m 3x5x6-r68-alphaevolve-14be9c3 +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x11x12-r294.json,sha256=2b3641ced6ddeef4fc6c00bf306bc3988f9ea91cb74cee31c317ddf455be0be5)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "SumInner",
+      "left": {"op": "Atom", "ref": "3x3x6-r40-smirnov13-d246191"},
+      "right": {
+        "op": "SumInner",
+        "left": {"op": "Atom", "ref": "3x3x6-r40-smirnov13-d246191"},
+        "right": {"op": "Atom", "ref": "3x5x6-r68-alphaevolve-14be9c3"}
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x11x12-r294.json,sha256=2b3641ced6ddeef4fc6c00bf306bc3988f9ea91cb74cee31c317ddf455be0be5)"}
+  },
+  "n": [3, 11, 18],
+  "m": 442,
+  "hash": "10dcda36ce696f39937a4a39d8061e236f85dfc19f9ee7ac90083566e23a04e1",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-22"},
+  "scheme_type": "stub"
+}
