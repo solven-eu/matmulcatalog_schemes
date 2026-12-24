@@ -1,0 +1,30 @@
+{
+  "lineage_str": "Recombination(base=Transpose(2x5x6, perm=\"ABC->ACB\"), allocA=[2, 1], allocB=[4, 4, 4, 4, 4, 4], allocC=[5, 5, 5, 5, 5], leaves=[2x4x5, naive-1x4x5])",
+  "lineage_compact": "R[2x5x6^ABC->ACB; 2,1 | 4,4,4,4,4,4 | 5,5,5,5,5]",
+  "lineage": {
+    "op": "Recombination",
+    "base": {
+      "op": "Transpose",
+      "perm": "ABC->ACB",
+      "child": {"op": "Atom", "ref": "2x5x6@413a41d383cae2b08b135acd4e2784b1c6dff4f862656c17b8bd94e053305add"}
+    },
+    "allocA": [2, 1],
+    "allocB": [4, 4, 4, 4, 4, 4],
+    "allocC": [5, 5, 5, 5, 5],
+    "leaves": [
+      {"op": "Atom", "ref": "2x4x5@6216e15"},
+      {"op": "Atom", "ref": "naive-1x4x5"}
+    ]
+  },
+  "n": [3, 24, 25],
+  "m": 1300,
+  "hash": "eea0e51806be4153ab3bfe08c40613e7b1f6212c2f94d0b3d8a1b63fca26d1f2",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-22"},
+  "scheme_type": "stub"
+}

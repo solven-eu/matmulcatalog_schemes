@@ -1,0 +1,27 @@
+{
+  "lineage_str": "Recombination(base=naive-1x2x2, allocA=[3], allocB=[7, 10], allocC=[13, 16], leaves=[Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x7x13-r203.json,sha256=57fee7e2593fbdcfa05ead85e148cde1c3d5f6a55ef20775d5fa685444b08504), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x7x16-r250.json,sha256=45b615c7c3ffb8a39e2d22cdae42668dca26a1d9b0470b125541c8aaac5dd8e0), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x10x13-r290.json,sha256=d73e823e3561023f848791b9e39d1e4e8fb17f3252d2efffb3ab9840701f7d3b), Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/3x10x16_m355_ZT.json,sha256=c388769add9ec558b89b0eb11ad238af02f68d89018c09c182e8b3651821f297)])",
+  "lineage_compact": "R[naive-1x2x2; 3 | 7,10 | 13,16]",
+  "lineage": {
+    "op": "Recombination",
+    "base": {"op": "Atom", "ref": "naive-1x2x2"},
+    "allocA": [3],
+    "allocB": [7, 10],
+    "allocC": [13, 16],
+    "leaves": [
+      {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x7x13-r203.json,sha256=57fee7e2593fbdcfa05ead85e148cde1c3d5f6a55ef20775d5fa685444b08504)"},
+      {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x7x16-r250.json,sha256=45b615c7c3ffb8a39e2d22cdae42668dca26a1d9b0470b125541c8aaac5dd8e0)"},
+      {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x10x13-r290.json,sha256=d73e823e3561023f848791b9e39d1e4e8fb17f3252d2efffb3ab9840701f7d3b)"},
+      {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/3x10x16_m355_ZT.json,sha256=c388769add9ec558b89b0eb11ad238af02f68d89018c09c182e8b3651821f297)"}
+    ]
+  },
+  "n": [3, 17, 29],
+  "m": 1098,
+  "hash": "074d6395f35c9e1e591c5c43487e18f631af9f50302c6a96a20d1c5997c325f0",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-22"},
+  "scheme_type": "stub"
+}
