@@ -1,0 +1,44 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(KronProduct(2x2x2, Recombination(base=Transpose(2x4x5, perm=\"ABC->ACB\"), allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1])), ⟨4,8,10⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x8x15-r336.json,sha256=bea427206851276c82dbf0547a99818325777832b77386a2674d0b1716986396))",
+  "lineage_compact": "2x2x2 ⊗ R[2x4x5^ABC->ACB; 1,1 | 1,1,1,1,1 | 1,1,1,1]→⟨4,8,10⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x8x15-r336.json,sha256=bea427206851276c82dbf0547a99818325777832b77386a2674d0b1716986396)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 4,
+      "m": 8,
+      "p": 10,
+      "axisMap": "npm",
+      "child": {
+        "op": "KronProduct",
+        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+        "inner": {
+          "op": "Recombination",
+          "base": {
+            "op": "Transpose",
+            "perm": "ABC->ACB",
+            "child": {"op": "Atom", "ref": "2x4x5@6216e1524c45656324cbdfd4107eab950cdff4a85a8c97d03d92c1adf609a69f"}
+          },
+          "allocA": [1, 1],
+          "allocB": [1, 1, 1, 1, 1],
+          "allocC": [1, 1, 1, 1],
+          "leaves": [
+            {"op": "Atom", "ref": "naive-1x1x1"}
+          ]
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x8x15-r336.json,sha256=bea427206851276c82dbf0547a99818325777832b77386a2674d0b1716986396)"}
+  },
+  "n": [4, 8, 25],
+  "m": 560,
+  "hash": "33a015769c7812910dd6856b8c59a1850717e4d29e9deee287acbdf1363c478c",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-22"},
+  "scheme_type": "stub"
+}
