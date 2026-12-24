@@ -1,0 +1,30 @@
+{
+  "lineage_str": "Recombination(base=2x4x4, allocA=[1, 2], allocB=[7, 7, 7, 5], allocC=[7, 7, 7, 7], leaves=[Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x7x7-r75.json,sha256=a5625fac3b9828cd04c3b4ceac62c725c9d21056f1dfd65b0011e60c7a0709c9), naive-1x5x7, naive-1x7x7, 2x5x7])",
+  "lineage_compact": "R[2x4x4; 1,2 | 7,7,7,5 | 7,7,7,7]",
+  "lineage": {
+    "op": "Recombination",
+    "base": {"op": "Atom", "ref": "2x4x4@a4ed740a036a37c48fd9a3386a354b8827aa1598a3135f17a8332d0d797c1177"},
+    "allocA": [1, 2],
+    "allocB": [7, 7, 7, 5],
+    "allocC": [7, 7, 7, 7],
+    "leaves": [
+      {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x7x7-r75.json,sha256=a5625fac3b9828cd04c3b4ceac62c725c9d21056f1dfd65b0011e60c7a0709c9)"},
+      {"op": "Atom", "ref": "naive-1x5x7"},
+      {"op": "Atom", "ref": "naive-1x7x7"},
+      {"op": "Atom", "ref": "2x5x7@258f126"}
+    ]
+  },
+  "n": [3, 26, 28],
+  "m": 1582,
+  "hash": "21cc3b2e481afd4834af303f0bc8890c84ef1ae5f7bb5fdae3c2023456af730d",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-22"},
+  "scheme_type": "stub"
+}

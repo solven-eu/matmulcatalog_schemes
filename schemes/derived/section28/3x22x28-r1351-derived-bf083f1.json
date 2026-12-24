@@ -1,0 +1,35 @@
+{
+  "lineage_str": "Recombination(base=naive-1x2x2, allocA=[3], allocB=[3, 19], allocC=[4, 24], leaves=[3x3x4, OrientAs(24x3x3, ⟨3,3,24⟩), 3x19x4, Upstream(repo=tungsten-lang/metaflip-gf2,class=Z,commit=4c7404ca79fab43ea9176ea944e75ccab6023093,path=schemes/3x19x24_m991_Z.json.gz,sha256=7e12271773416510be8affa09e17e8ed6ef5d312de2a1a49ee4345e892d6cbf4)])",
+  "lineage_compact": "R[naive-1x2x2; 3 | 3,19 | 4,24]",
+  "lineage": {
+    "op": "Recombination",
+    "base": {"op": "Atom", "ref": "naive-1x2x2"},
+    "allocA": [3],
+    "allocB": [3, 19],
+    "allocC": [4, 24],
+    "leaves": [
+      {"op": "Atom", "ref": "3x3x4@a5da05f"},
+      {
+        "op": "OrientAs",
+        "n": 3,
+        "m": 3,
+        "p": 24,
+        "axisMap": "mpn",
+        "child": {"op": "Atom", "ref": "24x3x3@90fa562f25f79fa2ef39c23de2fef26f8cda22f43d66fd10904bd086a4b6a21c"}
+      },
+      {"op": "Atom", "ref": "3x19x4@e6e11a36fae3129a730d5992d5342ef344047c897c52b6741c25254a4c792d85"},
+      {"op": "Atom", "ref": "Upstream(repo=tungsten-lang/metaflip-gf2,class=Z,commit=4c7404ca79fab43ea9176ea944e75ccab6023093,path=schemes/3x19x24_m991_Z.json.gz,sha256=7e12271773416510be8affa09e17e8ed6ef5d312de2a1a49ee4345e892d6cbf4)"}
+    ]
+  },
+  "n": [3, 22, 28],
+  "m": 1351,
+  "hash": "bf083f1c88a8dc333b1d059167d4e7650375d9c4a92c6da4d3381a0557c44149",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-22"},
+  "scheme_type": "stub"
+}

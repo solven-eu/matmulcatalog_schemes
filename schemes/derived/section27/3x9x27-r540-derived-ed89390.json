@@ -1,0 +1,38 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(KronProduct(naive-1x1x3, OrientAs(3x3x6-r40-smirnov13-d246191, ⟨3,6,3⟩)), ⟨3,9,6⟩), 3x9x21)",
+  "lineage_compact": "naive-1x1x3 ⊗ 3x3x6-r40-smirnov13-d246191→⟨3,6,3⟩→⟨3,9,6⟩ +p 3x9x21",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 9,
+      "p": 6,
+      "axisMap": "npm",
+      "child": {
+        "op": "KronProduct",
+        "outer": {"op": "Atom", "ref": "naive-1x1x3"},
+        "inner": {
+          "op": "OrientAs",
+          "n": 3,
+          "m": 6,
+          "p": 3,
+          "axisMap": "mpn",
+          "child": {"op": "Atom", "ref": "3x3x6-r40-smirnov13-d246191"}
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "3x9x21@0f751064727188e534573772f0333fd43234acd5d940177927face07cc7299bb"}
+  },
+  "n": [3, 9, 27],
+  "m": 540,
+  "hash": "ed89390793bc3017be5dc861d016600ed2667cd06dfdf34adf5620cb2cca2e9c",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-22"},
+  "scheme_type": "stub"
+}
