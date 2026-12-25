@@ -182,7 +182,7 @@
     "R",
     "C"
   ],
-  "source": "FMM-Lille",
+  "source": "Perminov 2023",
   "u_sparse": {
     "0": {
       "i": [0, 1],
@@ -1031,5 +1031,18 @@
   },
   "source_scheme_url": "https://github.com/dronperminov/FastMatrixMultiplication/blob/master/schemes/known/tensor/2x3x14_tensor.mpl",
   "zt": true,
-  "imported_via": "Perminov FastMatrixMultiplication"
+  "imported_via": "Perminov FastMatrixMultiplication",
+  "discovery": false,
+  "attribution_for_rank": "Rank obtained by the Kronecker product ⟨1,1,2⟩:2 ⊗ ⟨2,3,7⟩:35 (construction stated by FMM-Lille; every factor held here over Z) — not a discovery of this file's publisher.",
+  "rank_construction": {
+    "kind": "kronecker",
+    "construction": "⟨1,1,2⟩:2 ⊗ ⟨2,3,7⟩:35",
+    "factors": [
+      {"format": "⟨1,1,2⟩:2", "catalog": "naive", "origin": "naive (rank n·m·p)"},
+      {"format": "⟨2,3,7⟩:35", "catalog": "2x3x7@d048b18", "origin": "⟨2×3×3:15⟩ + ⟨2×3×4:20⟩ (FMM-Lille)"}
+    ],
+    "field": "Z",
+    "evidence": "https://fmm.univ-lille.fr/2x3x14.html (read 2026-12-25)",
+    "stamped_by": "StampImportRankAttribution 2026-12-25"
+  }
 }
