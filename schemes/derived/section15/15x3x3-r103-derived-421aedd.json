@@ -1,9 +1,9 @@
 {
-  "lineage_str": "ConcatRows(3x3x3-r23-alphaevolve-e134de1, ConcatRows(Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2]), Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])))",
-  "lineage_compact": "3x3x3-r23-alphaevolve-e134de1 +n 3x3x7→⟨7,3,3⟩ ↓[1,2,3,4,5,6|0,1,2|0,1,2] +n 3x3x7→⟨7,3,3⟩ ↓[1,2,3,4,5,6|0,1,2|0,1,2]",
+  "lineage_str": "ConcatRows(3x3x3, ConcatRows(Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2]), Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])))",
+  "lineage_compact": "3x3x3 +n 3x3x7→⟨7,3,3⟩ ∖[0||] +n 3x3x7→⟨7,3,3⟩ ∖[0||]",
   "lineage": {
     "op": "ConcatRows",
-    "top": {"op": "Atom", "ref": "3x3x3-r23-alphaevolve-e134de1"},
+    "top": {"op": "Atom", "ref": "3x3x3@e134de1"},
     "bottom": {
       "op": "ConcatRows",
       "top": {

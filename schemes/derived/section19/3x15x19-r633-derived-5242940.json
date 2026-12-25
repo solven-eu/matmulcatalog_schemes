@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(ConcatRows(3x3x3-r23-alphaevolve-e134de1, ConcatRows(Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2]), Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2]))), ⟨3,15,3⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/3x15x16-r530.json,sha256=4a0b0a5599623fa1bd523614df4c83d7cb6079373d17955b73ad6db83a0eff03))",
-  "lineage_compact": "3x3x3-r23-alphaevolve-e134de1 +n 3x3x7→⟨7,3,3⟩ ∖[0||] +n 3x3x7→⟨7,3,3⟩ ∖[0||]→⟨3,15,3⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/3x15x16-r530.json,sha256=4a0b0a5599623fa1bd523614df4c83d7cb6079373d17955b73ad6db83a0eff03)",
+  "lineage_str": "ConcatCols(OrientAs(ConcatRows(3x3x3, ConcatRows(Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2]), Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2]))), ⟨3,15,3⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/3x15x16-r530.json,sha256=4a0b0a5599623fa1bd523614df4c83d7cb6079373d17955b73ad6db83a0eff03))",
+  "lineage_compact": "3x3x3 +n 3x3x7→⟨7,3,3⟩ ∖[0||] +n 3x3x7→⟨7,3,3⟩ ∖[0||]→⟨3,15,3⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/3x15x16-r530.json,sha256=4a0b0a5599623fa1bd523614df4c83d7cb6079373d17955b73ad6db83a0eff03)",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -11,7 +11,7 @@
       "axisMap": "pnm",
       "child": {
         "op": "ConcatRows",
-        "top": {"op": "Atom", "ref": "3x3x3-r23-alphaevolve-e134de1"},
+        "top": {"op": "Atom", "ref": "3x3x3@e134de1"},
         "bottom": {
           "op": "ConcatRows",
           "top": {

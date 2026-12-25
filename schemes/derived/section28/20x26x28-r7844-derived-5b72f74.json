@@ -13,6 +13,36 @@
       "p": 7,
       "axisMap": "npm",
       "child": {"op": "Atom", "ref": "5x7x13@d87aaf4151dd76283e67b6a8808517f338195d207f78e5fba24068c68fd47b67"}
+    },
+    "innerPins": {
+      "12x2x4": {"op": "Atom", "ref": "12x2x4@cda6ab9"},
+      "4x2x12": {
+        "op": "Transpose",
+        "perm": "ABC->CBA",
+        "child": {"op": "Atom", "ref": "12x2x4@cda6ab9"}
+      },
+      "4x2x4": {
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "2x4x4@8e5986a"}
+      },
+      "4x2x8": {
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "2x4x8@0426307"}
+      },
+      "4x4x4": {"op": "Atom", "ref": "4x4x4@929db4e"},
+      "4x4x8": {"op": "Atom", "ref": "4x4x8@6a277a8248cf6903a515ff63c9f93054a34ce9d56c92360a39998820456c3a02"},
+      "4x6x4": {
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "4x4x6@5bb1a46"}
+      },
+      "4x8x4": {
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "4x4x8@6a277a8248cf6903a515ff63c9f93054a34ce9d56c92360a39998820456c3a02"}
+      }
     }
   },
   "n": [20, 26, 28],

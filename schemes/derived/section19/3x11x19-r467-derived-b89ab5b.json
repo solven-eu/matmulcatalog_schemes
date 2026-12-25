@@ -1,15 +1,15 @@
 {
-  "lineage_str": "ConcatCols(SumInner(3x3x6-r40-smirnov13-d246191, SumInner(3x3x6-r40-smirnov13-d246191, 3x5x6-r68-alphaevolve-14be9c3)), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x11x13-r319.json,sha256=fda5039460e9c150ede6a8e3b6256149b80e13c33f1015153889bd63024694f6))",
-  "lineage_compact": "3x3x6-r40-smirnov13-d246191 +m 3x3x6-r40-smirnov13-d246191 +m 3x5x6-r68-alphaevolve-14be9c3 +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x11x13-r319.json,sha256=fda5039460e9c150ede6a8e3b6256149b80e13c33f1015153889bd63024694f6)",
+  "lineage_str": "ConcatCols(SumInner(3x3x6, SumInner(3x3x6, 3x5x6)), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x11x13-r319.json,sha256=fda5039460e9c150ede6a8e3b6256149b80e13c33f1015153889bd63024694f6))",
+  "lineage_compact": "3x3x6 +m 3x3x6 +m 3x5x6 +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x11x13-r319.json,sha256=fda5039460e9c150ede6a8e3b6256149b80e13c33f1015153889bd63024694f6)",
   "lineage": {
     "op": "ConcatCols",
     "left": {
       "op": "SumInner",
-      "left": {"op": "Atom", "ref": "3x3x6-r40-smirnov13-d246191"},
+      "left": {"op": "Atom", "ref": "3x3x6@d246191"},
       "right": {
         "op": "SumInner",
-        "left": {"op": "Atom", "ref": "3x3x6-r40-smirnov13-d246191"},
-        "right": {"op": "Atom", "ref": "3x5x6-r68-alphaevolve-14be9c3"}
+        "left": {"op": "Atom", "ref": "3x3x6@d246191"},
+        "right": {"op": "Atom", "ref": "3x5x6@14be9c3"}
       }
     },
     "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x11x13-r319.json,sha256=fda5039460e9c150ede6a8e3b6256149b80e13c33f1015153889bd63024694f6)"}

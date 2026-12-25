@@ -14,7 +14,15 @@
         "n2": 3,
         "m2": 4,
         "p2": 2,
-        "base": {"op": "Atom", "ref": "2x4x8@4f864e0"}
+        "base": {"op": "Atom", "ref": "2x4x8@4f864e0"},
+        "innerPins": {
+          "3x4x2": {
+            "op": "Transpose",
+            "perm": "ABC->BCA",
+            "child": {"op": "Atom", "ref": "2x3x4@91c6b69"}
+          },
+          "3x4x4": {"op": "Atom", "ref": "3x4x4@644bd5e"}
+        }
       }
     },
     "right": {"op": "Atom", "ref": "16x16x16@4b533305eb1d5bd3c2a6693a1a3e6a33100672f71bd5beab77b72184e0938261"}

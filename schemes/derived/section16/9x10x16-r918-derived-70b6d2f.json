@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(4x9x10-r250-perminov_ZT-cdbf4b3, ⟨9,10,4⟩), Project(9x10x13, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepP=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]))",
-  "lineage_compact": "4x9x10-r250-perminov_ZT-cdbf4b3→⟨9,10,4⟩ +p 9x10x13 ↓[0,1,2,3,4,5,6,7,8|0,1,2,3,4,5,6,7,8,9|1,2,3,4,5,6,7,8,9,10,11,12]",
+  "lineage_str": "ConcatCols(OrientAs(4x9x10, ⟨9,10,4⟩), Project(9x10x13, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepP=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]))",
+  "lineage_compact": "4x9x10→⟨9,10,4⟩ +p 9x10x13 ∖[||0]",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -9,7 +9,7 @@
       "m": 10,
       "p": 4,
       "axisMap": "mpn",
-      "child": {"op": "Atom", "ref": "4x9x10-r250-perminov_ZT-cdbf4b3"}
+      "child": {"op": "Atom", "ref": "4x9x10@cdbf4b32a769888fe16bc8ae569ac4248415b61693c20dfda3c1bc6d9d73f059"}
     },
     "right": {
       "op": "Project",

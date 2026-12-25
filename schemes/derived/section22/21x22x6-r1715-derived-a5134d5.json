@@ -15,6 +15,28 @@
         "p": 2,
         "axisMap": "mpn",
         "child": {"op": "Atom", "ref": "2x3x11@af163c4"}
+      },
+      "innerPins": {
+        "3x10x3": {
+          "op": "Transpose",
+          "perm": "ABC->CAB",
+          "child": {"op": "Atom", "ref": "10x3x3@79abb2c"}
+        },
+        "3x2x3": {
+          "op": "Transpose",
+          "perm": "ABC->CAB",
+          "child": {"op": "Atom", "ref": "2x3x3@497eea7"}
+        },
+        "3x4x3": {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "3x3x4@a5da05f"}
+        },
+        "3x6x3": {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "3x3x6@d246191"}
+        }
       }
     },
     "bottom": {
@@ -29,6 +51,23 @@
         "p": 2,
         "axisMap": "mpn",
         "child": {"op": "Atom", "ref": "2x4x11@0ae9c5e"}
+      },
+      "innerPins": {
+        "3x2x3": {
+          "op": "Transpose",
+          "perm": "ABC->CAB",
+          "child": {"op": "Atom", "ref": "2x3x3@497eea7"}
+        },
+        "3x4x3": {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "3x3x4@a5da05f"}
+        },
+        "3x6x3": {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "3x3x6@d246191"}
+        }
       }
     }
   },

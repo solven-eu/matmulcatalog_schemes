@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(ConcatRows(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatRows(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), OrientAs(3x4x6-r54-alphaevolve-c197868, ⟨4,3,6⟩))), ⟨3,10,6⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x10x11-r246.json,sha256=8fa48084659d626fee43242a80e8c60c9af649ac2d2f6aa3242b5e258a48643f))",
-  "lineage_compact": "3x3x7 ∖[||0] +n 3x3x7 ∖[||0] +n 3x4x6-r54-alphaevolve-c197868→⟨4,3,6⟩→⟨3,10,6⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x10x11-r246.json,sha256=8fa48084659d626fee43242a80e8c60c9af649ac2d2f6aa3242b5e258a48643f)",
+  "lineage_str": "ConcatCols(OrientAs(ConcatRows(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatRows(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), OrientAs(3x4x6, ⟨4,3,6⟩))), ⟨3,10,6⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x10x11-r246.json,sha256=8fa48084659d626fee43242a80e8c60c9af649ac2d2f6aa3242b5e258a48643f))",
+  "lineage_compact": "3x3x7 ∖[||0] +n 3x3x7 ∖[||0] +n 3x4x6→⟨4,3,6⟩→⟨3,10,6⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x10x11-r246.json,sha256=8fa48084659d626fee43242a80e8c60c9af649ac2d2f6aa3242b5e258a48643f)",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -33,7 +33,7 @@
             "m": 3,
             "p": 6,
             "axisMap": "mnp",
-            "child": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"}
+            "child": {"op": "Atom", "ref": "3x4x6@c197868"}
           }
         }
       }

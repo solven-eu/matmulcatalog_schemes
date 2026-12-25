@@ -13,6 +13,19 @@
       "p": 8,
       "axisMap": "mnp",
       "child": {"op": "Atom", "ref": "3x4x8@0d952e321fd874cbab0b49a84eb3408ae87f52db68d04cccb2457177076bc113"}
+    },
+    "innerPins": {
+      "6x10x12": {"op": "Atom", "ref": "6x10x12@30a83f6"},
+      "6x10x4": {
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "4x6x10@9b10faa"}
+      },
+      "6x10x8": {
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "6x8x10@d052dd5c826f4b6864330c377a4f5f19c0de479b6efc58ab7c59c6822b4d4424"}
+      }
     }
   },
   "n": [24, 30, 32],

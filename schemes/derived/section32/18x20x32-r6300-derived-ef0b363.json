@@ -6,7 +6,24 @@
     "n2": 6,
     "m2": 5,
     "p2": 4,
-    "base": {"op": "Atom", "ref": "3x4x8@0d952e321fd874cbab0b49a84eb3408ae87f52db68d04cccb2457177076bc113"}
+    "base": {"op": "Atom", "ref": "3x4x8@0d952e321fd874cbab0b49a84eb3408ae87f52db68d04cccb2457177076bc113"},
+    "innerPins": {
+      "6x5x12": {
+        "op": "Transpose",
+        "perm": "ABC->CBA",
+        "child": {"op": "Atom", "ref": "12x5x6@590ea68"}
+      },
+      "6x5x4": {
+        "op": "Transpose",
+        "perm": "ABC->CBA",
+        "child": {"op": "Atom", "ref": "4x5x6@8aa8e60"}
+      },
+      "6x5x8": {
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "5x6x8@b476d2a"}
+      }
+    }
   },
   "n": [18, 20, 32],
   "m": 6300,

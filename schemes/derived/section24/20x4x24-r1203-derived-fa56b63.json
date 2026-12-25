@@ -13,6 +13,18 @@
       "p": 8,
       "axisMap": "mnp",
       "child": {"op": "Atom", "ref": "2x4x8@4f864e0"}
+    },
+    "innerPins": {
+      "5x2x3": {
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "2x3x5@31f79a7"}
+      },
+      "5x2x6": {
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "2x5x6@7387644"}
+      }
     }
   },
   "n": [20, 4, 24],

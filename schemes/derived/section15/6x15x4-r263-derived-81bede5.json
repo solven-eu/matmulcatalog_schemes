@@ -1,6 +1,6 @@
 {
-  "lineage_str": "SumInner(OrientAs(Recombination(base=ext[4x6x7-r123-perminov_ZT-436f709.json] / <4,6,7>=123 :: CANONICAL, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨6,7,4⟩), KronProduct(2x2x2, Recombination(base=Transpose(2x3x4, perm=\"ABC->BCA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1])))",
-  "lineage_compact": "R[ext[4x6x7-r123-perminov_ZT-436f709.json] / <4,6,7>=123 :: CANONICAL; 1,1,1,1 | 1,1,1,1,1,1 | 1,1,1,1,1,1,1]→⟨6,7,4⟩ +m 2x2x2 ⊗ R[2x3x4^ABC->BCA; 1,1,1 | 1,1,1,1 | 1,1]",
+  "lineage_str": "SumInner(OrientAs(Recombination(base=4x6x7, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨6,7,4⟩), KronProduct(2x2x2, Recombination(base=Transpose(2x3x4, perm=\"ABC->BCA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1])))",
+  "lineage_compact": "R[4x6x7; 1,1,1,1 | 1,1,1,1,1,1 | 1,1,1,1,1,1,1]→⟨6,7,4⟩ +m 2x2x2 ⊗ R[2x3x4^ABC->BCA; 1,1,1 | 1,1,1,1 | 1,1]",
   "lineage": {
     "op": "SumInner",
     "left": {
@@ -11,7 +11,7 @@
       "axisMap": "mpn",
       "child": {
         "op": "Recombination",
-        "base": {"op": "Atom", "ref": "ext[4x6x7-r123-perminov_ZT-436f709.json] / <4,6,7>=123 :: CANONICAL"},
+        "base": {"op": "Atom", "ref": "4x6x7@436f709"},
         "allocA": [1, 1, 1, 1],
         "allocB": [1, 1, 1, 1, 1, 1],
         "allocC": [1, 1, 1, 1, 1, 1, 1],

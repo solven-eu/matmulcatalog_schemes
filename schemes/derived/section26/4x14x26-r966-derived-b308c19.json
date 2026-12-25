@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(KronProduct(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), 2x5x7-r55-perminov_Z-258f126), ⟨4,14,10⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x14x16-r581.json,sha256=924fab3db0c93c93147c13c9b1586a48ee47bc0628e9ef079b59848895cf9da3))",
-  "lineage_compact": "2x2x3 ∖[||0] ⊗ 2x5x7-r55-perminov_Z-258f126→⟨4,14,10⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x14x16-r581.json,sha256=924fab3db0c93c93147c13c9b1586a48ee47bc0628e9ef079b59848895cf9da3)",
+  "lineage_str": "ConcatCols(OrientAs(KronProduct(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), 2x5x7), ⟨4,14,10⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x14x16-r581.json,sha256=924fab3db0c93c93147c13c9b1586a48ee47bc0628e9ef079b59848895cf9da3))",
+  "lineage_compact": "2x2x3 ∖[||0] ⊗ 2x5x7→⟨4,14,10⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x14x16-r581.json,sha256=924fab3db0c93c93147c13c9b1586a48ee47bc0628e9ef079b59848895cf9da3)",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -18,7 +18,7 @@
           "keepP": [1, 2],
           "child": {"op": "Atom", "ref": "2x2x3@682e003"}
         },
-        "inner": {"op": "Atom", "ref": "2x5x7-r55-perminov_Z-258f126"}
+        "inner": {"op": "Atom", "ref": "2x5x7@258f126"}
       }
     },
     "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x14x16-r581.json,sha256=924fab3db0c93c93147c13c9b1586a48ee47bc0628e9ef079b59848895cf9da3)"}

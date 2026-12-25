@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(ConcatCols(2x4x4-r26-alphatensor_Z-8e5986a, 2x4x5-r32-alphaevolve-6216e15), ⟨2,9,4⟩), OrientAs(ConcatCols(OrientAs(2x3x5-r25-alphatensor_Z-31f79a7, ⟨2,5,3⟩), 2x5x6-r47-alphaevolve-7387644), ⟨2,9,5⟩))",
-  "lineage_compact": "2x4x4-r26-alphatensor_Z-8e5986a +p 2x4x5-r32-alphaevolve-6216e15→⟨2,9,4⟩ +p 2x3x5-r25-alphatensor_Z-31f79a7→⟨2,5,3⟩ +p 2x5x6-r47-alphaevolve-7387644→⟨2,9,5⟩",
+  "lineage_str": "ConcatCols(OrientAs(ConcatCols(2x4x4, 2x4x5), ⟨2,9,4⟩), OrientAs(ConcatCols(OrientAs(2x3x5, ⟨2,5,3⟩), 2x5x6), ⟨2,9,5⟩))",
+  "lineage_compact": "2x4x4 +p 2x4x5→⟨2,9,4⟩ +p 2x3x5→⟨2,5,3⟩ +p 2x5x6→⟨2,9,5⟩",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -11,8 +11,8 @@
       "axisMap": "npm",
       "child": {
         "op": "ConcatCols",
-        "left": {"op": "Atom", "ref": "2x4x4-r26-alphatensor_Z-8e5986a"},
-        "right": {"op": "Atom", "ref": "2x4x5-r32-alphaevolve-6216e15"}
+        "left": {"op": "Atom", "ref": "2x4x4@8e5986a"},
+        "right": {"op": "Atom", "ref": "2x4x5@6216e15"}
       }
     },
     "right": {
@@ -29,9 +29,9 @@
           "m": 5,
           "p": 3,
           "axisMap": "npm",
-          "child": {"op": "Atom", "ref": "2x3x5-r25-alphatensor_Z-31f79a7"}
+          "child": {"op": "Atom", "ref": "2x3x5@31f79a7"}
         },
-        "right": {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"}
+        "right": {"op": "Atom", "ref": "2x5x6@7387644"}
       }
     }
   },

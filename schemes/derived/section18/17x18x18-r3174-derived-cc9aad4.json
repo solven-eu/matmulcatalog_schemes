@@ -1,6 +1,6 @@
 {
   "lineage_str": "ConcatRows(Serendipitous(4x6x6 ⊗ ⟨2,3,3⟩), KronProduct(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2])))",
-  "lineage_compact": "4x6x6 ⊗ˢ⟨2,3,3⟩ +n 3x3x7 ↓[0,1,2|0,1,2|1,2,3,4,5,6] ⊗ 3x3x7→⟨3,7,3⟩ ↓[0,1,2|1,2,3,4,5,6|0,1,2]",
+  "lineage_compact": "4x6x6 ⊗ˢ⟨2,3,3⟩ +n 3x3x7 ∖[||0] ⊗ 3x3x7→⟨3,7,3⟩ ∖[|0|]",
   "lineage": {
     "op": "ConcatRows",
     "top": {
@@ -8,7 +8,16 @@
       "n2": 2,
       "m2": 3,
       "p2": 3,
-      "base": {"op": "Atom", "ref": "4x6x6@145afd0"}
+      "base": {"op": "Atom", "ref": "4x6x6@145afd0"},
+      "innerPins": {
+        "2x3x3": {"op": "Atom", "ref": "2x3x3@497eea7"},
+        "2x3x6": {"op": "Atom", "ref": "2x3x6@f1f8d6e"},
+        "4x3x3": {
+          "op": "Transpose",
+          "perm": "ABC->CAB",
+          "child": {"op": "Atom", "ref": "3x3x4@a5da05f"}
+        }
+      }
     },
     "bottom": {
       "op": "KronProduct",

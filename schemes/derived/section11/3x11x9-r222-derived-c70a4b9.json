@@ -1,9 +1,9 @@
 {
-  "lineage_str": "SumInner(3x5x9-r102-perminov_ZT-bf97d17, ConcatCols(Recombination(base=Transpose(3x3x6, perm=\"ABC->ACA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), ConcatCols(Recombination(base=Transpose(3x3x6, perm=\"ABC->ACA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=Transpose(3x3x6, perm=\"ABC->ACA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]))))",
-  "lineage_compact": "3x5x9-r102-perminov_ZT-bf97d17 +m R[3x3x6^ABC->ACA; 1,1,1 | 1,1,1,1,1,1 | 1,1,1] +p R[3x3x6^ABC->ACA; 1,1,1 | 1,1,1,1,1,1 | 1,1,1] +p R[3x3x6^ABC->ACA; 1,1,1 | 1,1,1,1,1,1 | 1,1,1]",
+  "lineage_str": "SumInner(3x5x9, ConcatCols(Recombination(base=Transpose(3x3x6, perm=\"ABC->ACA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), ConcatCols(Recombination(base=Transpose(3x3x6, perm=\"ABC->ACA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=Transpose(3x3x6, perm=\"ABC->ACA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]))))",
+  "lineage_compact": "3x5x9 +m R[3x3x6^ABC->ACA; 1,1,1 | 1,1,1,1,1,1 | 1,1,1] +p R[3x3x6^ABC->ACA; 1,1,1 | 1,1,1,1,1,1 | 1,1,1] +p R[3x3x6^ABC->ACA; 1,1,1 | 1,1,1,1,1,1 | 1,1,1]",
   "lineage": {
     "op": "SumInner",
-    "left": {"op": "Atom", "ref": "3x5x9-r102-perminov_ZT-bf97d17"},
+    "left": {"op": "Atom", "ref": "3x5x9@bf97d179a7e4a78cddbcb0638b6e0c711ea9a4967e99bd89390c1c06c231d64c"},
     "right": {
       "op": "ConcatCols",
       "left": {

@@ -6,7 +6,19 @@
     "n2": 3,
     "m2": 2,
     "p2": 3,
-    "base": {"op": "Atom", "ref": "3x13x6@2335bcc"}
+    "base": {"op": "Atom", "ref": "3x13x6@2335bcc"},
+    "innerPins": {
+      "3x2x3": {
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "2x3x3@497eea7"}
+      },
+      "3x6x3": {
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "3x3x6@d246191"}
+      }
+    }
   },
   "n": [9, 26, 18],
   "m": 2410,

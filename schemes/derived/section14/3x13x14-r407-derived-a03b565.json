@@ -1,6 +1,6 @@
 {
-  "lineage_str": "SumInner(OrientAs(ConcatRows(2x3x3, ConcatRows(Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2]), Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2]))), ⟨3,3,14⟩), 3x10x14-r312-perminov_ZT-14f1415)",
-  "lineage_compact": "2x3x3 +n 3x3x7→⟨7,3,3⟩ ↓[1,2,3,4,5,6|0,1,2|0,1,2] +n 3x3x7→⟨7,3,3⟩ ↓[1,2,3,4,5,6|0,1,2|0,1,2]→⟨3,3,14⟩ +m 3x10x14-r312-perminov_ZT-14f1415",
+  "lineage_str": "SumInner(OrientAs(ConcatRows(2x3x3, ConcatRows(Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2]), Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2]))), ⟨3,3,14⟩), 3x10x14)",
+  "lineage_compact": "2x3x3 +n 3x3x7→⟨7,3,3⟩ ∖[0||] +n 3x3x7→⟨7,3,3⟩ ∖[0||]→⟨3,3,14⟩ +m 3x10x14",
   "lineage": {
     "op": "SumInner",
     "left": {
@@ -45,7 +45,7 @@
         }
       }
     },
-    "right": {"op": "Atom", "ref": "3x10x14-r312-perminov_ZT-14f1415"}
+    "right": {"op": "Atom", "ref": "3x10x14@14f141506c3996c6fa89ddfa373fc8fca4ef88b31f81ba71bbc63593d0887b7a"}
   },
   "n": [3, 13, 14],
   "m": 407,

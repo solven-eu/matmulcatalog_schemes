@@ -1,6 +1,6 @@
 {
   "lineage_str": "SumInner(Serendipitous(OrientAs(2x4x8, ⟨4,2,8⟩) ⊗ ⟨5,2,3⟩), KronProduct(2x2x2, Project(10x9x13, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepP=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])))",
-  "lineage_compact": "2x4x8→⟨4,2,8⟩ ⊗ˢ⟨5,2,3⟩ +m 2x2x2 ⊗ 10x9x13 ↓[0,1,2,3,4,5,6,7,8,9|0,1,2,3,4,5,6,7,8|1,2,3,4,5,6,7,8,9,10,11,12]",
+  "lineage_compact": "2x4x8→⟨4,2,8⟩ ⊗ˢ⟨5,2,3⟩ +m 2x2x2 ⊗ 10x9x13 ∖[||0]",
   "lineage": {
     "op": "SumInner",
     "left": {
@@ -15,6 +15,18 @@
         "p": 8,
         "axisMap": "mnp",
         "child": {"op": "Atom", "ref": "2x4x8@4f864e0"}
+      },
+      "innerPins": {
+        "5x2x3": {
+          "op": "Transpose",
+          "perm": "ABC->CAB",
+          "child": {"op": "Atom", "ref": "2x3x5@31f79a7"}
+        },
+        "5x2x6": {
+          "op": "Transpose",
+          "perm": "ABC->BAC",
+          "child": {"op": "Atom", "ref": "2x5x6@7387644"}
+        }
       }
     },
     "right": {

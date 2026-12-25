@@ -1,13 +1,13 @@
 {
-  "lineage_str": "SumInner(ConcatCols(Recombination(base=ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])), 3x10x16-r355-perminov_ZT-6cc036e)",
-  "lineage_compact": "R[ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL; 1,1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1,1] +p R[ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL; 1,1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1,1] +m 3x10x16-r355-perminov_ZT-6cc036e",
+  "lineage_str": "SumInner(ConcatCols(Recombination(base=3x5x8, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=3x5x8, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])), 3x10x16)",
+  "lineage_compact": "R[3x5x8; 1,1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1,1] +p R[3x5x8; 1,1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1,1] +m 3x10x16",
   "lineage": {
     "op": "SumInner",
     "left": {
       "op": "ConcatCols",
       "left": {
         "op": "Recombination",
-        "base": {"op": "Atom", "ref": "ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL"},
+        "base": {"op": "Atom", "ref": "3x5x8@8be898b"},
         "allocA": [1, 1, 1],
         "allocB": [1, 1, 1, 1, 1],
         "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
@@ -17,7 +17,7 @@
       },
       "right": {
         "op": "Recombination",
-        "base": {"op": "Atom", "ref": "ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL"},
+        "base": {"op": "Atom", "ref": "3x5x8@8be898b"},
         "allocA": [1, 1, 1],
         "allocB": [1, 1, 1, 1, 1],
         "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
@@ -26,7 +26,7 @@
         ]
       }
     },
-    "right": {"op": "Atom", "ref": "3x10x16-r355-perminov_ZT-6cc036e"}
+    "right": {"op": "Atom", "ref": "3x10x16@6cc036e6ec07c4d57291594fe056b3ded4650941ca7d684f71fff52ce31a9b71"}
   },
   "n": [3, 15, 16],
   "m": 535,

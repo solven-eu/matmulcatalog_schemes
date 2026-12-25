@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(ConcatRows(OrientAs(2x5x6-r47-alphaevolve-7387644, ⟨6,2,5⟩), OrientAs(Recombination(base=ext[2x5x7-r55-perminov_Z-258f126.json] / <2,5,7>=55 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨7,2,5⟩)), ⟨5,13,2⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/5x13x30-r1275.json,sha256=ca3c4c705f71fbf5820b9d1975d7b5df2d51ed556fb64cd6d27299243951454b))",
-  "lineage_compact": "2x5x6-r47-alphaevolve-7387644→⟨6,2,5⟩ +n R[ext[2x5x7-r55-perminov_Z-258f126.json] / <2,5,7>=55 :: CANONICAL; 1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1]→⟨7,2,5⟩→⟨5,13,2⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/5x13x30-r1275.json,sha256=ca3c4c705f71fbf5820b9d1975d7b5df2d51ed556fb64cd6d27299243951454b)",
+  "lineage_str": "ConcatCols(OrientAs(ConcatRows(OrientAs(2x5x6, ⟨6,2,5⟩), OrientAs(Recombination(base=2x5x7, allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨7,2,5⟩)), ⟨5,13,2⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/5x13x30-r1275.json,sha256=ca3c4c705f71fbf5820b9d1975d7b5df2d51ed556fb64cd6d27299243951454b))",
+  "lineage_compact": "2x5x6→⟨6,2,5⟩ +n R[2x5x7; 1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1]→⟨7,2,5⟩→⟨5,13,2⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/5x13x30-r1275.json,sha256=ca3c4c705f71fbf5820b9d1975d7b5df2d51ed556fb64cd6d27299243951454b)",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -17,7 +17,7 @@
           "m": 2,
           "p": 5,
           "axisMap": "pnm",
-          "child": {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"}
+          "child": {"op": "Atom", "ref": "2x5x6@7387644"}
         },
         "bottom": {
           "op": "OrientAs",
@@ -27,7 +27,7 @@
           "axisMap": "pnm",
           "child": {
             "op": "Recombination",
-            "base": {"op": "Atom", "ref": "ext[2x5x7-r55-perminov_Z-258f126.json] / <2,5,7>=55 :: CANONICAL"},
+            "base": {"op": "Atom", "ref": "2x5x7@258f126"},
             "allocA": [1, 1],
             "allocB": [1, 1, 1, 1, 1],
             "allocC": [1, 1, 1, 1, 1, 1, 1],

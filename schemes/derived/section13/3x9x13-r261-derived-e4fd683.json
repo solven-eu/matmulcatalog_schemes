@@ -1,12 +1,12 @@
 {
-  "lineage_str": "ConcatCols(KronProduct(naive-1x3x1, 3x3x6-r40-smirnov13-d246191), OrientAs(3x7x9-r141-perminov_ZT-50734ab, ⟨3,9,7⟩))",
-  "lineage_compact": "naive-1x3x1 ⊗ 3x3x6-r40-smirnov13-d246191 +p 3x7x9-r141-perminov_ZT-50734ab→⟨3,9,7⟩",
+  "lineage_str": "ConcatCols(KronProduct(naive-1x3x1, 3x3x6), OrientAs(3x7x9, ⟨3,9,7⟩))",
+  "lineage_compact": "naive-1x3x1 ⊗ 3x3x6 +p 3x7x9→⟨3,9,7⟩",
   "lineage": {
     "op": "ConcatCols",
     "left": {
       "op": "KronProduct",
       "outer": {"op": "Atom", "ref": "naive-1x3x1"},
-      "inner": {"op": "Atom", "ref": "3x3x6-r40-smirnov13-d246191"}
+      "inner": {"op": "Atom", "ref": "3x3x6@d246191"}
     },
     "right": {
       "op": "OrientAs",
@@ -14,7 +14,7 @@
       "m": 9,
       "p": 7,
       "axisMap": "npm",
-      "child": {"op": "Atom", "ref": "3x7x9-r141-perminov_ZT-50734ab"}
+      "child": {"op": "Atom", "ref": "3x7x9@50734ab40b4aadd348fc76b37cfec45ce109c581b742372f93c3f103dbe7e3b7"}
     }
   },
   "n": [3, 9, 13],

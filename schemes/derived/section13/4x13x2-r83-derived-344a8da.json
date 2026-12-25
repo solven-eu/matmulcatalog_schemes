@@ -1,11 +1,11 @@
 {
-  "lineage_str": "SumInner(Recombination(base=ext[2x4x5-r32-derived-6216e15.json] / <4,5,2>=32 :: CANONICAL, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), Recombination(base=ext[2x4x8-r51-alphaevolve-0426307.json] / <4,8,2>=51 :: CANONICAL, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1, 1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]))",
-  "lineage_compact": "R[ext[2x4x5-r32-derived-6216e15.json] / <4,5,2>=32 :: CANONICAL; 1,1,1,1 | 1,1,1,1,1 | 1,1] +m R[ext[2x4x8-r51-alphaevolve-0426307.json] / <4,8,2>=51 :: CANONICAL; 1,1,1,1 | 1,1,1,1,1,1,1,1 | 1,1]",
+  "lineage_str": "SumInner(Recombination(base=2x4x5, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), Recombination(base=2x4x8, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1, 1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]))",
+  "lineage_compact": "R[2x4x5; 1,1,1,1 | 1,1,1,1,1 | 1,1] +m R[2x4x8; 1,1,1,1 | 1,1,1,1,1,1,1,1 | 1,1]",
   "lineage": {
     "op": "SumInner",
     "left": {
       "op": "Recombination",
-      "base": {"op": "Atom", "ref": "ext[2x4x5-r32-derived-6216e15.json] / <4,5,2>=32 :: CANONICAL"},
+      "base": {"op": "Atom", "ref": "2x4x5@6216e15"},
       "allocA": [1, 1, 1, 1],
       "allocB": [1, 1, 1, 1, 1],
       "allocC": [1, 1],
@@ -15,7 +15,7 @@
     },
     "right": {
       "op": "Recombination",
-      "base": {"op": "Atom", "ref": "ext[2x4x8-r51-alphaevolve-0426307.json] / <4,8,2>=51 :: CANONICAL"},
+      "base": {"op": "Atom", "ref": "2x4x8@0426307"},
       "allocA": [1, 1, 1, 1],
       "allocB": [1, 1, 1, 1, 1, 1, 1, 1],
       "allocC": [1, 1],

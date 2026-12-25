@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(ConcatCols(3x4x4-r38-alphatensor_Z-644bd5e, 3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad), ⟨4,11,3⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x11x16-r474.json,sha256=8e1d0670c075f23eaa02fc85538aedd09c999d929d83fbb7937deab74c2d4802))",
-  "lineage_compact": "3x4x4-r38-alphatensor_Z-644bd5e +p 3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad→⟨4,11,3⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x11x16-r474.json,sha256=8e1d0670c075f23eaa02fc85538aedd09c999d929d83fbb7937deab74c2d4802)",
+  "lineage_str": "ConcatCols(OrientAs(ConcatCols(3x4x4, 3x4x7), ⟨4,11,3⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x11x16-r474.json,sha256=8e1d0670c075f23eaa02fc85538aedd09c999d929d83fbb7937deab74c2d4802))",
+  "lineage_compact": "3x4x4 +p 3x4x7→⟨4,11,3⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x11x16-r474.json,sha256=8e1d0670c075f23eaa02fc85538aedd09c999d929d83fbb7937deab74c2d4802)",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -11,8 +11,8 @@
       "axisMap": "mpn",
       "child": {
         "op": "ConcatCols",
-        "left": {"op": "Atom", "ref": "3x4x4-r38-alphatensor_Z-644bd5e"},
-        "right": {"op": "Atom", "ref": "3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad"}
+        "left": {"op": "Atom", "ref": "3x4x4@644bd5e"},
+        "right": {"op": "Atom", "ref": "3x4x7@ac0e1ad"}
       }
     },
     "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x11x16-r474.json,sha256=8e1d0670c075f23eaa02fc85538aedd09c999d929d83fbb7937deab74c2d4802)"}
