@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=naive-1x2x2, allocA=[3], allocB=[3, 19], allocC=[7, 24], leaves=[ConcatCols(naive-3x3x1, 3x3x6-r40-smirnov13-d246191), OrientAs(24x3x3, ⟨3,3,24⟩), OrientAs(3x7x19, ⟨3,19,7⟩), Upstream(repo=tungsten-lang/metaflip-gf2,class=Z,commit=4c7404ca79fab43ea9176ea944e75ccab6023093,path=schemes/3x19x24_m991_Z.json.gz,sha256=7e12271773416510be8affa09e17e8ed6ef5d312de2a1a49ee4345e892d6cbf4)])",
+  "lineage_str": "Recombination(base=naive-1x2x2, allocA=[3], allocB=[3, 19], allocC=[7, 24], leaves=[3x3x7, Transpose(24x3x3, perm=\"ABC->BCA\"), Transpose(3x7x19, perm=\"ABC->ACB\"), 3x19x24])",
   "lineage_compact": "R[naive-1x2x2; 3 | 3,19 | 7,24]",
   "lineage": {
     "op": "Recombination",
@@ -8,28 +8,18 @@
     "allocB": [3, 19],
     "allocC": [7, 24],
     "leaves": [
+      {"op": "Atom", "ref": "3x3x7@00460b6"},
       {
-        "op": "ConcatCols",
-        "left": {"op": "Atom", "ref": "naive-3x3x1"},
-        "right": {"op": "Atom", "ref": "3x3x6-r40-smirnov13-d246191"}
-      },
-      {
-        "op": "OrientAs",
-        "n": 3,
-        "m": 3,
-        "p": 24,
-        "axisMap": "mpn",
+        "op": "Transpose",
+        "perm": "ABC->BCA",
         "child": {"op": "Atom", "ref": "24x3x3@90fa562f25f79fa2ef39c23de2fef26f8cda22f43d66fd10904bd086a4b6a21c"}
       },
       {
-        "op": "OrientAs",
-        "n": 3,
-        "m": 19,
-        "p": 7,
-        "axisMap": "npm",
-        "child": {"op": "Atom", "ref": "3x7x19@c8c2b54ab8b0406a7e3266d51c27a4c69dd6a9878f28a827fb005ee7aaca600e"}
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "3x7x19@ae38f23af08fe2a3554aa75e456276ecb39059278f246369f4f53cf918c127d4"}
       },
-      {"op": "Atom", "ref": "Upstream(repo=tungsten-lang/metaflip-gf2,class=Z,commit=4c7404ca79fab43ea9176ea944e75ccab6023093,path=schemes/3x19x24_m991_Z.json.gz,sha256=7e12271773416510be8affa09e17e8ed6ef5d312de2a1a49ee4345e892d6cbf4)"}
+      {"op": "Atom", "ref": "3x19x24@ea2aff36fe6f912e6f3295af0bdf50822c16c332de99980607e6a4e3a08c6f89"}
     ]
   },
   "n": [3, 22, 31],

@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=naive-1x2x1, allocA=[22], allocB=[6, 22], allocC=[29], leaves=[OrientAs(6x22x29, ⟨22,6,29⟩), 22x22x29])",
+  "lineage_str": "Recombination(base=naive-1x2x1, allocA=[22], allocB=[6, 22], allocC=[29], leaves=[Transpose(6x22x29, perm=\"ABC->BAC\"), 22x22x29])",
   "lineage_compact": "R[naive-1x2x1; 22 | 6,22 | 29]",
   "lineage": {
     "op": "Recombination",
@@ -9,12 +9,9 @@
     "allocC": [29],
     "leaves": [
       {
-        "op": "OrientAs",
-        "n": 22,
-        "m": 6,
-        "p": 29,
-        "axisMap": "mnp",
-        "child": {"op": "Atom", "ref": "6x22x29@bc53023e98e597ecbd22fccbc073d188bafd9a5e9da950bae769515c7c4f999b"}
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "6x22x29@782e8a672d50724451a72c1c1157ac9328cb409a111d8d6f219d63bf1c72ef27"}
       },
       {"op": "Atom", "ref": "22x22x29@a8859363cacd07867880a018dfbfa92159cedb4dcfaee2ead462effabfc3b085"}
     ]
