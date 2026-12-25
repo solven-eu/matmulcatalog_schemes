@@ -6,7 +6,31 @@
     "n2": 4,
     "m2": 5,
     "p2": 5,
-    "base": {"op": "Atom", "ref": "5x5x6@3420f61"}
+    "base": {"op": "Atom", "ref": "5x5x6@3420f61"},
+    "innerPins": {
+      "12x5x5": {
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "5x5x12@61a6cb73ffb0451138a26505460e4ea9df814407f80a9ab158d38bccaa7deadb"}
+      },
+      "4x10x5": {
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "4x5x10@c4db69a95241c02b5d10c95e09ff12230c83526ce744f5e8567fa14a174e1b35"}
+      },
+      "4x15x5": {
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "4x5x15@6954c99"}
+      },
+      "4x5x10": {"op": "Atom", "ref": "4x5x10@c4db69a95241c02b5d10c95e09ff12230c83526ce744f5e8567fa14a174e1b35"},
+      "4x5x5": {"op": "Atom", "ref": "4x5x5@54f4614"},
+      "8x5x5": {
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "5x5x8@2554eb2"}
+      }
+    }
   },
   "n": [20, 25, 30],
   "m": 8263,

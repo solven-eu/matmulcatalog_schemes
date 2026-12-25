@@ -1,6 +1,6 @@
 {
-  "lineage_str": "SumInner(OrientAs(ConcatRows(OrientAs(2x4x5-r32-alphaevolve-6216e15, ⟨5,2,4⟩), OrientAs(2x4x5-r32-alphaevolve-6216e15, ⟨5,2,4⟩)), ⟨2,4,10⟩), OrientAs(ConcatRows(Recombination(base=Transpose(2x4x5, perm=\"ABC->BCA\"), allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), OrientAs(2x5x6-r47-alphaevolve-7387644, ⟨6,5,2⟩)), ⟨2,5,10⟩))",
-  "lineage_compact": "2x4x5-r32-alphaevolve-6216e15→⟨5,2,4⟩ +n 2x4x5-r32-alphaevolve-6216e15→⟨5,2,4⟩→⟨2,4,10⟩ +m R[2x4x5^ABC->BCA; 1,1,1,1 | 1,1,1,1,1 | 1,1] +n 2x5x6-r47-alphaevolve-7387644→⟨6,5,2⟩→⟨2,5,10⟩",
+  "lineage_str": "SumInner(OrientAs(ConcatRows(OrientAs(2x4x5, ⟨5,2,4⟩), OrientAs(2x4x5, ⟨5,2,4⟩)), ⟨2,4,10⟩), OrientAs(ConcatRows(Recombination(base=Transpose(2x4x5, perm=\"ABC->BCA\"), allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), OrientAs(2x5x6, ⟨6,5,2⟩)), ⟨2,5,10⟩))",
+  "lineage_compact": "2x4x5→⟨5,2,4⟩ +n 2x4x5→⟨5,2,4⟩→⟨2,4,10⟩ +m R[2x4x5^ABC->BCA; 1,1,1,1 | 1,1,1,1,1 | 1,1] +n 2x5x6→⟨6,5,2⟩→⟨2,5,10⟩",
   "lineage": {
     "op": "SumInner",
     "left": {
@@ -17,7 +17,7 @@
           "m": 2,
           "p": 4,
           "axisMap": "pnm",
-          "child": {"op": "Atom", "ref": "2x4x5-r32-alphaevolve-6216e15"}
+          "child": {"op": "Atom", "ref": "2x4x5@6216e15"}
         },
         "bottom": {
           "op": "OrientAs",
@@ -25,7 +25,7 @@
           "m": 2,
           "p": 4,
           "axisMap": "pnm",
-          "child": {"op": "Atom", "ref": "2x4x5-r32-alphaevolve-6216e15"}
+          "child": {"op": "Atom", "ref": "2x4x5@6216e15"}
         }
       }
     },
@@ -57,7 +57,7 @@
           "m": 5,
           "p": 2,
           "axisMap": "pmn",
-          "child": {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"}
+          "child": {"op": "Atom", "ref": "2x5x6@7387644"}
         }
       }
     }

@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(ConcatRows(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), ConcatRows(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), ConcatRows(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), OrientAs(3x4x6-r54-alphaevolve-c197868, ⟨4,6,3⟩)))), ⟨3,13,6⟩), OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x11x13-r319.json,sha256=fda5039460e9c150ede6a8e3b6256149b80e13c33f1015153889bd63024694f6), ⟨3,13,11⟩))",
-  "lineage_compact": "3x3x7→⟨3,7,3⟩ ∖[|0|] +n 3x3x7→⟨3,7,3⟩ ∖[|0|] +n 3x3x7→⟨3,7,3⟩ ∖[|0|] +n 3x4x6-r54-alphaevolve-c197868→⟨4,6,3⟩→⟨3,13,6⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x11x13-r319.json,sha256=fda5039460e9c150ede6a8e3b6256149b80e13c33f1015153889bd63024694f6)→⟨3,13,11⟩",
+  "lineage_str": "ConcatCols(OrientAs(ConcatRows(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), ConcatRows(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), ConcatRows(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), OrientAs(3x4x6, ⟨4,6,3⟩)))), ⟨3,13,6⟩), OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x11x13-r319.json,sha256=fda5039460e9c150ede6a8e3b6256149b80e13c33f1015153889bd63024694f6), ⟨3,13,11⟩))",
+  "lineage_compact": "3x3x7→⟨3,7,3⟩ ∖[|0|] +n 3x3x7→⟨3,7,3⟩ ∖[|0|] +n 3x3x7→⟨3,7,3⟩ ∖[|0|] +n 3x4x6→⟨4,6,3⟩→⟨3,13,6⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x11x13-r319.json,sha256=fda5039460e9c150ede6a8e3b6256149b80e13c33f1015153889bd63024694f6)→⟨3,13,11⟩",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -63,7 +63,7 @@
               "m": 6,
               "p": 3,
               "axisMap": "mpn",
-              "child": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"}
+              "child": {"op": "Atom", "ref": "3x4x6@c197868"}
             }
           }
         }

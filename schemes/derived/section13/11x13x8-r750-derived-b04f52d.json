@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[4, 4, 3], allocB=[5, 4, 4], allocC=[4, 4], leaves=[Recombination(base=4x4x4, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1]), OrientAs(4x4x5-r61-alphaevolve-c3a71f1, ⟨4,5,4⟩), OrientAs(3x4x5-r47-alphatensor_Z-6bc7fbe, ⟨3,5,4⟩), Recombination(base=3x4x4, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1])])",
+  "lineage_str": "Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[4, 4, 3], allocB=[5, 4, 4], allocC=[4, 4], leaves=[Recombination(base=4x4x4, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1]), OrientAs(4x4x5, ⟨4,5,4⟩), OrientAs(3x4x5, ⟨3,5,4⟩), Recombination(base=3x4x4, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1])])",
   "lineage_compact": "R[2x3x3^ABC->CBA; 4,4,3 | 5,4,4 | 4,4]",
   "lineage": {
     "op": "Recombination",
@@ -28,7 +28,7 @@
         "m": 5,
         "p": 4,
         "axisMap": "mpn",
-        "child": {"op": "Atom", "ref": "4x4x5-r61-alphaevolve-c3a71f1"}
+        "child": {"op": "Atom", "ref": "4x4x5@c3a71f1"}
       },
       {
         "op": "OrientAs",
@@ -36,7 +36,7 @@
         "m": 5,
         "p": 4,
         "axisMap": "npm",
-        "child": {"op": "Atom", "ref": "3x4x5-r47-alphatensor_Z-6bc7fbe"}
+        "child": {"op": "Atom", "ref": "3x4x5@6bc7fbe"}
       },
       {
         "op": "Recombination",

@@ -1,11 +1,11 @@
 {
-  "lineage_str": "ConcatCols(SumInner(3x5x9-r102-perminov_ZT-bf97d17, ConcatCols(Recombination(base=Transpose(3x3x6, perm=\"ABC->ACA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), ConcatCols(Recombination(base=Transpose(3x3x6, perm=\"ABC->ACA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=Transpose(3x3x6, perm=\"ABC->ACA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1])))), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x11x14-r343.json,sha256=92932b96db27ab1cadeb842aa76dc350eae678bcb4e229f01f2e086bcec7a4f0))",
-  "lineage_compact": "3x5x9-r102-perminov_ZT-bf97d17 +m R[3x3x6^ABC->ACA; 1,1,1 | 1,1,1,1,1,1 | 1,1,1] +p R[3x3x6^ABC->ACA; 1,1,1 | 1,1,1,1,1,1 | 1,1,1] +p R[3x3x6^ABC->ACA; 1,1,1 | 1,1,1,1,1,1 | 1,1,1] +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x11x14-r343.json,sha256=92932b96db27ab1cadeb842aa76dc350eae678bcb4e229f01f2e086bcec7a4f0)",
+  "lineage_str": "ConcatCols(SumInner(3x5x9, ConcatCols(Recombination(base=Transpose(3x3x6, perm=\"ABC->ACA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), ConcatCols(Recombination(base=Transpose(3x3x6, perm=\"ABC->ACA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=Transpose(3x3x6, perm=\"ABC->ACA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1])))), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x11x14-r343.json,sha256=92932b96db27ab1cadeb842aa76dc350eae678bcb4e229f01f2e086bcec7a4f0))",
+  "lineage_compact": "3x5x9 +m R[3x3x6^ABC->ACA; 1,1,1 | 1,1,1,1,1,1 | 1,1,1] +p R[3x3x6^ABC->ACA; 1,1,1 | 1,1,1,1,1,1 | 1,1,1] +p R[3x3x6^ABC->ACA; 1,1,1 | 1,1,1,1,1,1 | 1,1,1] +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x11x14-r343.json,sha256=92932b96db27ab1cadeb842aa76dc350eae678bcb4e229f01f2e086bcec7a4f0)",
   "lineage": {
     "op": "ConcatCols",
     "left": {
       "op": "SumInner",
-      "left": {"op": "Atom", "ref": "3x5x9-r102-perminov_ZT-bf97d17"},
+      "left": {"op": "Atom", "ref": "3x5x9@bf97d179a7e4a78cddbcb0638b6e0c711ea9a4967e99bd89390c1c06c231d64c"},
       "right": {
         "op": "ConcatCols",
         "left": {

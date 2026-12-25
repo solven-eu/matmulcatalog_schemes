@@ -6,7 +6,22 @@
     "n2": 4,
     "m2": 4,
     "p2": 4,
-    "base": {"op": "Atom", "ref": "4x5x7@b2f10687faa4e4d26c4953f95dbe77dfb8c51b5d695bccf5ea8bf0de398f57f1"}
+    "base": {"op": "Atom", "ref": "4x5x7@b2f10687faa4e4d26c4953f95dbe77dfb8c51b5d695bccf5ea8bf0de398f57f1"},
+    "innerPins": {
+      "4x4x12": {"op": "Atom", "ref": "4x4x12@11df14e"},
+      "4x4x4": {"op": "Atom", "ref": "4x4x4@929db4e"},
+      "4x4x8": {"op": "Atom", "ref": "4x4x8@6a277a8248cf6903a515ff63c9f93054a34ce9d56c92360a39998820456c3a02"},
+      "4x8x4": {
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "4x4x8@6a277a8248cf6903a515ff63c9f93054a34ce9d56c92360a39998820456c3a02"}
+      },
+      "8x4x8": {
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "4x8x8@7ab537ad26a10478f32f6d26e70e5e1dd576124887e10dced05233369825fc5c"}
+      }
+    }
   },
   "n": [16, 20, 28],
   "m": 4967,

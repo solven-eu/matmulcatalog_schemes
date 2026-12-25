@@ -1,6 +1,6 @@
 {
   "lineage_str": "ConcatCols(ConcatRows(Serendipitous(OrientAs(2x3x11, ⟨3,11,2⟩) ⊗ ⟨3,2,3⟩), Serendipitous(OrientAs(2x4x11, ⟨4,11,2⟩) ⊗ ⟨3,2,3⟩)), Project(21x22x23, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21], keepP=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]))",
-  "lineage_compact": "2x3x11→⟨3,11,2⟩ ⊗ˢ⟨3,2,3⟩ +n 2x4x11→⟨4,11,2⟩ ⊗ˢ⟨3,2,3⟩ +p 21x22x23 ↓[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20|0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21|1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22]",
+  "lineage_compact": "2x3x11→⟨3,11,2⟩ ⊗ˢ⟨3,2,3⟩ +n 2x4x11→⟨4,11,2⟩ ⊗ˢ⟨3,2,3⟩ +p 21x22x23 ∖[||0]",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -17,6 +17,28 @@
           "p": 2,
           "axisMap": "mpn",
           "child": {"op": "Atom", "ref": "2x3x11@af163c4"}
+        },
+        "innerPins": {
+          "3x10x3": {
+            "op": "Transpose",
+            "perm": "ABC->CAB",
+            "child": {"op": "Atom", "ref": "10x3x3@79abb2c"}
+          },
+          "3x2x3": {
+            "op": "Transpose",
+            "perm": "ABC->CAB",
+            "child": {"op": "Atom", "ref": "2x3x3@497eea7"}
+          },
+          "3x4x3": {
+            "op": "Transpose",
+            "perm": "ABC->BCA",
+            "child": {"op": "Atom", "ref": "3x3x4@a5da05f"}
+          },
+          "3x6x3": {
+            "op": "Transpose",
+            "perm": "ABC->BCA",
+            "child": {"op": "Atom", "ref": "3x3x6@d246191"}
+          }
         }
       },
       "bottom": {
@@ -31,6 +53,23 @@
           "p": 2,
           "axisMap": "mpn",
           "child": {"op": "Atom", "ref": "2x4x11@0ae9c5e"}
+        },
+        "innerPins": {
+          "3x2x3": {
+            "op": "Transpose",
+            "perm": "ABC->CAB",
+            "child": {"op": "Atom", "ref": "2x3x3@497eea7"}
+          },
+          "3x4x3": {
+            "op": "Transpose",
+            "perm": "ABC->BCA",
+            "child": {"op": "Atom", "ref": "3x3x4@a5da05f"}
+          },
+          "3x6x3": {
+            "op": "Transpose",
+            "perm": "ABC->BCA",
+            "child": {"op": "Atom", "ref": "3x3x6@d246191"}
+          }
         }
       }
     },

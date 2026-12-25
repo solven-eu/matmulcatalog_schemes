@@ -6,7 +6,31 @@
     "n2": 4,
     "m2": 4,
     "p2": 4,
-    "base": {"op": "Atom", "ref": "5x7x7@a88ab920a39d1ef3f1eed63958194f9cfe8f064bb0e58443ba7bdb3dd5f34664"}
+    "base": {"op": "Atom", "ref": "5x7x7@a88ab920a39d1ef3f1eed63958194f9cfe8f064bb0e58443ba7bdb3dd5f34664"},
+    "innerPins": {
+      "16x4x4": {
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "4x16x4@83ae8fd"}
+      },
+      "4x4x20": {
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "4x20x4@be491ac658bb86158f1f6ac2ddf7e25fa19c0ae1c3cb7252b5007e8da150e605"}
+      },
+      "4x4x4": {"op": "Atom", "ref": "4x4x4@929db4e"},
+      "4x4x8": {"op": "Atom", "ref": "4x4x8@6a277a8248cf6903a515ff63c9f93054a34ce9d56c92360a39998820456c3a02"},
+      "4x8x4": {
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "4x4x8@6a277a8248cf6903a515ff63c9f93054a34ce9d56c92360a39998820456c3a02"}
+      },
+      "8x4x4": {
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "4x4x8@6a277a8248cf6903a515ff63c9f93054a34ce9d56c92360a39998820456c3a02"}
+      }
+    }
   },
   "n": [20, 28, 28],
   "m": 8422,

@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(ConcatRows(OrientAs(Recombination(base=ext[3x5x7-r79-perminov_Z-5908efd.json] / <3,5,7>=79 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨7,5,3⟩), OrientAs(Recombination(base=ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨8,5,3⟩)), ⟨5,15,3⟩), Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Q,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-5x15x24_m1160.json,sha256=ab756c75c88ea77eb1d71b58daf9ac3d92a38613c0f3b80e294be4620eb8c54b))",
-  "lineage_compact": "R[ext[3x5x7-r79-perminov_Z-5908efd.json] / <3,5,7>=79 :: CANONICAL; 1,1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1]→⟨7,5,3⟩ +n R[ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL; 1,1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1,1]→⟨8,5,3⟩→⟨5,15,3⟩ +p Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Q,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-5x15x24_m1160.json,sha256=ab756c75c88ea77eb1d71b58daf9ac3d92a38613c0f3b80e294be4620eb8c54b)",
+  "lineage_str": "ConcatCols(OrientAs(ConcatRows(OrientAs(Recombination(base=3x5x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨7,5,3⟩), OrientAs(Recombination(base=3x5x8, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨8,5,3⟩)), ⟨5,15,3⟩), Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Q,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-5x15x24_m1160.json,sha256=ab756c75c88ea77eb1d71b58daf9ac3d92a38613c0f3b80e294be4620eb8c54b))",
+  "lineage_compact": "R[3x5x7; 1,1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1]→⟨7,5,3⟩ +n R[3x5x8; 1,1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1,1]→⟨8,5,3⟩→⟨5,15,3⟩ +p Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Q,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-5x15x24_m1160.json,sha256=ab756c75c88ea77eb1d71b58daf9ac3d92a38613c0f3b80e294be4620eb8c54b)",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -19,7 +19,7 @@
           "axisMap": "pmn",
           "child": {
             "op": "Recombination",
-            "base": {"op": "Atom", "ref": "ext[3x5x7-r79-perminov_Z-5908efd.json] / <3,5,7>=79 :: CANONICAL"},
+            "base": {"op": "Atom", "ref": "3x5x7@5908efd"},
             "allocA": [1, 1, 1],
             "allocB": [1, 1, 1, 1, 1],
             "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -36,7 +36,7 @@
           "axisMap": "pmn",
           "child": {
             "op": "Recombination",
-            "base": {"op": "Atom", "ref": "ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL"},
+            "base": {"op": "Atom", "ref": "3x5x8@8be898b"},
             "allocA": [1, 1, 1],
             "allocB": [1, 1, 1, 1, 1],
             "allocC": [1, 1, 1, 1, 1, 1, 1, 1],

@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(KronProduct(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), 2x3x3-r15-alphatensor_Z-497eea7), 4x6x7-r123-perminov_ZT-436f709)",
-  "lineage_compact": "2x2x3 ↓[0,1|0,1|1,2] ⊗ 2x3x3-r15-alphatensor_Z-497eea7 +p 4x6x7-r123-perminov_ZT-436f709",
+  "lineage_str": "ConcatCols(KronProduct(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), 2x3x3), 4x6x7)",
+  "lineage_compact": "2x2x3 ∖[||0] ⊗ 2x3x3 +p 4x6x7",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -12,9 +12,9 @@
         "keepP": [1, 2],
         "child": {"op": "Atom", "ref": "2x2x3@682e003"}
       },
-      "inner": {"op": "Atom", "ref": "2x3x3-r15-alphatensor_Z-497eea7"}
+      "inner": {"op": "Atom", "ref": "2x3x3@497eea7"}
     },
-    "right": {"op": "Atom", "ref": "4x6x7-r123-perminov_ZT-436f709"}
+    "right": {"op": "Atom", "ref": "4x6x7@436f709"}
   },
   "n": [4, 6, 13],
   "m": 228,

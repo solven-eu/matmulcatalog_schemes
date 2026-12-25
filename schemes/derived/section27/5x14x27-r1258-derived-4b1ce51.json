@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(SumInner(OrientAs(3x5x6-r68-alphaevolve-14be9c3, ⟨3,6,5⟩), OrientAs(Recombination(base=ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨3,8,5⟩)), ⟨5,14,3⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/5x14x24-r1100.json,sha256=94c5dfa39c62a0278bb8e3905db85345df06de62535a66dc7f7402cf37385942))",
-  "lineage_compact": "3x5x6-r68-alphaevolve-14be9c3→⟨3,6,5⟩ +m R[ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL; 1,1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1,1]→⟨3,8,5⟩→⟨5,14,3⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/5x14x24-r1100.json,sha256=94c5dfa39c62a0278bb8e3905db85345df06de62535a66dc7f7402cf37385942)",
+  "lineage_str": "ConcatCols(OrientAs(SumInner(OrientAs(3x5x6, ⟨3,6,5⟩), OrientAs(Recombination(base=3x5x8, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨3,8,5⟩)), ⟨5,14,3⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/5x14x24-r1100.json,sha256=94c5dfa39c62a0278bb8e3905db85345df06de62535a66dc7f7402cf37385942))",
+  "lineage_compact": "3x5x6→⟨3,6,5⟩ +m R[3x5x8; 1,1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1,1]→⟨3,8,5⟩→⟨5,14,3⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/5x14x24-r1100.json,sha256=94c5dfa39c62a0278bb8e3905db85345df06de62535a66dc7f7402cf37385942)",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -17,7 +17,7 @@
           "m": 6,
           "p": 5,
           "axisMap": "npm",
-          "child": {"op": "Atom", "ref": "3x5x6-r68-alphaevolve-14be9c3"}
+          "child": {"op": "Atom", "ref": "3x5x6@14be9c3"}
         },
         "right": {
           "op": "OrientAs",
@@ -27,7 +27,7 @@
           "axisMap": "npm",
           "child": {
             "op": "Recombination",
-            "base": {"op": "Atom", "ref": "ext[3x5x8-r90-perminov_ZT-8be898b.json] / <3,5,8>=90 :: CANONICAL"},
+            "base": {"op": "Atom", "ref": "3x5x8@8be898b"},
             "allocA": [1, 1, 1],
             "allocB": [1, 1, 1, 1, 1],
             "allocC": [1, 1, 1, 1, 1, 1, 1, 1],

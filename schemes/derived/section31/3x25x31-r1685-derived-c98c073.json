@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=naive-1x2x2, allocA=[3], allocB=[3, 22], allocC=[7, 24], leaves=[ConcatCols(naive-3x3x1, 3x3x6-r40-smirnov13-d246191), OrientAs(24x3x3, ⟨3,3,24⟩), OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x7x22-r343.json,sha256=f011e882a843aa825618b65e966b923bc66ce96db744c841ac59ae09a770bf5e), ⟨3,22,7⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/3x22x24-r1133.json,sha256=129a998e4895461b74612d6a37c1050053ddfea8c594af3591b6c1a05c97ea04)])",
+  "lineage_str": "Recombination(base=naive-1x2x2, allocA=[3], allocB=[3, 22], allocC=[7, 24], leaves=[ConcatCols(naive-3x3x1, 3x3x6), OrientAs(24x3x3, ⟨3,3,24⟩), OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x7x22-r343.json,sha256=f011e882a843aa825618b65e966b923bc66ce96db744c841ac59ae09a770bf5e), ⟨3,22,7⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/3x22x24-r1133.json,sha256=129a998e4895461b74612d6a37c1050053ddfea8c594af3591b6c1a05c97ea04)])",
   "lineage_compact": "R[naive-1x2x2; 3 | 3,22 | 7,24]",
   "lineage": {
     "op": "Recombination",
@@ -11,7 +11,7 @@
       {
         "op": "ConcatCols",
         "left": {"op": "Atom", "ref": "naive-3x3x1"},
-        "right": {"op": "Atom", "ref": "3x3x6-r40-smirnov13-d246191"}
+        "right": {"op": "Atom", "ref": "3x3x6@d246191"}
       },
       {
         "op": "OrientAs",

@@ -13,6 +13,24 @@
       "p": 5,
       "axisMap": "npm",
       "child": {"op": "Atom", "ref": "3x5x11@c5b0f3d"}
+    },
+    "innerPins": {
+      "4x2x5": {
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "2x4x5@6216e15"}
+      },
+      "4x4x5": {"op": "Atom", "ref": "4x4x5@c3a71f1"},
+      "4x6x5": {
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "4x5x6@8aa8e60"}
+      },
+      "4x8x5": {
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "4x5x8@ed19319"}
+      }
     }
   },
   "n": [12, 22, 25],

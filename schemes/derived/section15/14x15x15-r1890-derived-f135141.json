@@ -6,7 +6,20 @@
     "n2": 2,
     "m2": 3,
     "p2": 3,
-    "base": {"op": "Atom", "ref": "7x5x5@e8a79c1"}
+    "base": {"op": "Atom", "ref": "7x5x5@e8a79c1"},
+    "innerPins": {
+      "2x3x3": {"op": "Atom", "ref": "2x3x3@497eea7"},
+      "4x3x3": {
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "3x3x4@a5da05f"}
+      },
+      "6x3x3": {
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "3x3x6@d246191"}
+      }
+    }
   },
   "n": [14, 15, 15],
   "m": 1890,

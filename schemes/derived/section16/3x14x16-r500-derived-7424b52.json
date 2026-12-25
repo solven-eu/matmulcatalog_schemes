@@ -1,18 +1,18 @@
 {
-  "lineage_str": "ConcatCols(SumInner(3x3x6-r40-smirnov13-d246191, SumInner(3x3x6-r40-smirnov13-d246191, SumInner(3x3x6-r40-smirnov13-d246191, 3x5x6-r68-alphaevolve-14be9c3))), OrientAs(3x10x14-r312-perminov_ZT-14f1415, ⟨3,14,10⟩))",
-  "lineage_compact": "3x3x6-r40-smirnov13-d246191 +m 3x3x6-r40-smirnov13-d246191 +m 3x3x6-r40-smirnov13-d246191 +m 3x5x6-r68-alphaevolve-14be9c3 +p 3x10x14-r312-perminov_ZT-14f1415→⟨3,14,10⟩",
+  "lineage_str": "ConcatCols(SumInner(3x3x6, SumInner(3x3x6, SumInner(3x3x6, 3x5x6))), OrientAs(3x10x14, ⟨3,14,10⟩))",
+  "lineage_compact": "3x3x6 +m 3x3x6 +m 3x3x6 +m 3x5x6 +p 3x10x14→⟨3,14,10⟩",
   "lineage": {
     "op": "ConcatCols",
     "left": {
       "op": "SumInner",
-      "left": {"op": "Atom", "ref": "3x3x6-r40-smirnov13-d246191"},
+      "left": {"op": "Atom", "ref": "3x3x6@d246191"},
       "right": {
         "op": "SumInner",
-        "left": {"op": "Atom", "ref": "3x3x6-r40-smirnov13-d246191"},
+        "left": {"op": "Atom", "ref": "3x3x6@d246191"},
         "right": {
           "op": "SumInner",
-          "left": {"op": "Atom", "ref": "3x3x6-r40-smirnov13-d246191"},
-          "right": {"op": "Atom", "ref": "3x5x6-r68-alphaevolve-14be9c3"}
+          "left": {"op": "Atom", "ref": "3x3x6@d246191"},
+          "right": {"op": "Atom", "ref": "3x5x6@14be9c3"}
         }
       }
     },
@@ -22,7 +22,7 @@
       "m": 14,
       "p": 10,
       "axisMap": "npm",
-      "child": {"op": "Atom", "ref": "3x10x14-r312-perminov_ZT-14f1415"}
+      "child": {"op": "Atom", "ref": "3x10x14@14f141506c3996c6fa89ddfa373fc8fca4ef88b31f81ba71bbc63593d0887b7a"}
     }
   },
   "n": [3, 14, 16],

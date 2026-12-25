@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(ConcatRows(OrientAs(Recombination(base=ext[2x5x7-r55-perminov_Z-258f126.json] / <2,5,7>=55 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨7,2,5⟩), OrientAs(2x5x8-r63-perminov_Z-0cda074, ⟨8,2,5⟩)), ⟨5,15,2⟩), Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Q,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-5x15x24_m1160.json,sha256=ab756c75c88ea77eb1d71b58daf9ac3d92a38613c0f3b80e294be4620eb8c54b))",
-  "lineage_compact": "R[ext[2x5x7-r55-perminov_Z-258f126.json] / <2,5,7>=55 :: CANONICAL; 1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1]→⟨7,2,5⟩ +n 2x5x8-r63-perminov_Z-0cda074→⟨8,2,5⟩→⟨5,15,2⟩ +p Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Q,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-5x15x24_m1160.json,sha256=ab756c75c88ea77eb1d71b58daf9ac3d92a38613c0f3b80e294be4620eb8c54b)",
+  "lineage_str": "ConcatCols(OrientAs(ConcatRows(OrientAs(Recombination(base=2x5x7, allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨7,2,5⟩), OrientAs(2x5x8, ⟨8,2,5⟩)), ⟨5,15,2⟩), Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Q,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-5x15x24_m1160.json,sha256=ab756c75c88ea77eb1d71b58daf9ac3d92a38613c0f3b80e294be4620eb8c54b))",
+  "lineage_compact": "R[2x5x7; 1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1]→⟨7,2,5⟩ +n 2x5x8→⟨8,2,5⟩→⟨5,15,2⟩ +p Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Q,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-5x15x24_m1160.json,sha256=ab756c75c88ea77eb1d71b58daf9ac3d92a38613c0f3b80e294be4620eb8c54b)",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -19,7 +19,7 @@
           "axisMap": "pnm",
           "child": {
             "op": "Recombination",
-            "base": {"op": "Atom", "ref": "ext[2x5x7-r55-perminov_Z-258f126.json] / <2,5,7>=55 :: CANONICAL"},
+            "base": {"op": "Atom", "ref": "2x5x7@258f126"},
             "allocA": [1, 1],
             "allocB": [1, 1, 1, 1, 1],
             "allocC": [1, 1, 1, 1, 1, 1, 1],
@@ -34,7 +34,7 @@
           "m": 2,
           "p": 5,
           "axisMap": "pnm",
-          "child": {"op": "Atom", "ref": "2x5x8-r63-perminov_Z-0cda074"}
+          "child": {"op": "Atom", "ref": "2x5x8@0cda074"}
         }
       }
     },
