@@ -3589,7 +3589,7 @@
     "C"
   ],
   "fields_not": [],
-  "source": "FMM-Lille",
+  "source": "Perminov 2023",
   "source_scheme_url": "https://github.com/dronperminov/FastMatrixMultiplication/blob/master/schemes/known/tensor/6x6x8_tensor.mpl",
   "zt": true,
   "imported_via": "Perminov FastMatrixMultiplication",
@@ -4495,5 +4495,24 @@
       ],
       "forms": [415, 444, 468, 490, 515, 540, 564, 587, 420, 452, 472, 497, 518, 543, 565, 589, 427, 454, 480, 504, 521, 545, 568, 592, 430, 457, 482, 506, 527, 553, 572, 596, 433, 461, 484, 508, 531, 561, 577, 602, 436, 464, 487, 512, 538, 563, 585, 609]
     }
+  },
+  "discovery": false,
+  "attribution_for_rank": "Rank obtained by the Kronecker product ⟨2,2,2⟩:7 ⊗ ⟨3,3,4⟩:29 (construction stated by FMM-Lille; every factor held here over Z) — not a discovery of this file's publisher.",
+  "rank_construction": {
+    "kind": "kronecker",
+    "construction": "⟨2,2,2⟩:7 ⊗ ⟨3,3,4⟩:29",
+    "factors": [
+      {"format": "⟨2,2,2⟩:7", "catalog": "2x2x2@db11bcc", "origin": "Strassen 1969 (FMM-Lille)"},
+      {"format": "⟨3,3,4⟩:29", "catalog": "3x3x4@199f3fe", "origin": "Smirnov 2013 (FMM-Lille)"}
+    ],
+    "field": "Z",
+    "evidence": "https://fmm.univ-lille.fr/6x6x8.html (read 2026-12-25)",
+    "lineage": {
+      "op": "KronProduct",
+      "outer": {"op": "Atom", "ref": "2x2x2@db11bcc"},
+      "inner": {"op": "Atom", "ref": "3x3x4@199f3fe"}
+    },
+    "lineage_match": "rank-one-terms-up-to-sign",
+    "stamped_by": "StampImportRankAttribution 2026-12-25"
   }
 }

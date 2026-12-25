@@ -2380,7 +2380,7 @@
     "C"
   ],
   "fields_not": [],
-  "source": "FMM-Lille",
+  "source": "Perminov 2023",
   "source_scheme_url": "https://github.com/dronperminov/FastMatrixMultiplication/blob/master/schemes/known/tensor/4x6x8_tensor.mpl",
   "zt": true,
   "imported_via": "Perminov FastMatrixMultiplication",
@@ -2976,5 +2976,24 @@
       ],
       "forms": [299, 310, 322, 341, 346, 358, 179, 383, 303, 318, 330, 344, 347, 360, 371, 149, 305, 154, 331, 345, 355, 362, 374, 391, 306, 319, 333, 159, 357, 370, 382, 394]
     }
+  },
+  "discovery": false,
+  "attribution_for_rank": "Rank obtained by the Kronecker product ⟨2,2,2⟩:7 ⊗ ⟨2,3,4⟩:20 (construction stated by FMM-Lille; every factor held here over Z) — not a discovery of this file's publisher.",
+  "rank_construction": {
+    "kind": "kronecker",
+    "construction": "⟨2,2,2⟩:7 ⊗ ⟨2,3,4⟩:20",
+    "factors": [
+      {"format": "⟨2,2,2⟩:7", "catalog": "2x2x2@db11bcc", "origin": "Strassen 1969 (FMM-Lille)"},
+      {"format": "⟨2,3,4⟩:20", "catalog": "2x3x4@a9fd3b4", "origin": "Hopcroft and Kerr 1971 (FMM-Lille)"}
+    ],
+    "field": "Z",
+    "evidence": "https://fmm.univ-lille.fr/4x6x8.html (read 2026-12-25)",
+    "lineage": {
+      "op": "KronProduct",
+      "outer": {"op": "Atom", "ref": "2x2x2@db11bcc"},
+      "inner": {"op": "Atom", "ref": "2x3x4@a9fd3b4"}
+    },
+    "lineage_match": "rank-one-terms-up-to-sign",
+    "stamped_by": "StampImportRankAttribution 2026-12-25"
   }
 }
