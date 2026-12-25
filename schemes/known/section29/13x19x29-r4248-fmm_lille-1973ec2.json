@@ -50993,7 +50993,7 @@
   "source": "FMM-Lille",
   "year": 2026,
   "source_url": "https://fmm.univ-lille.fr/13x19x29.html",
-  "discovery": "TBD",
+  "discovery": false,
   "discovery_note": "FMM-Lille tensor artifact 13x19x29_tensor.mpl.bz2 (fmm.univ-lille.fr), 4248 triads, downloaded and imported 2026-09-30 by ImportFmmTensorArtifacts (exact BigInteger symbolic proof, random spot-check, mod-2 / mod-3 reductions, canonical-disk round-trip). Against this catalog over Q at import time: BEATS 4249 (−1). FMM-Lille is an aggregator: who first reached this rank is on the per-format page when it names a source — `discovery` stays TBD until that is read.",
   "notes": "Re-encoded from FMM-Lille's Maple Triad listing (third matrix p×n, transposed here) into the catalog's canonical format — no coefficient was changed.",
   "verified": true,
@@ -51001,5 +51001,20 @@
   "has_buds": true,
   "buds": "112×U⟨1,1,2⟩ + 23×U⟨1,1,3⟩ + 2×U⟨1,1,4⟩ + 10×U⟨1,1,5⟩ + 33×V⟨2,1,1⟩ + 21×W⟨1,2,1⟩ + 3789×⟨1,1,1⟩",
   "projection_margin": 116,
-  "source_scheme_url": "https://fmm.univ-lille.fr/13x19x29_tensor.mpl.bz2"
+  "source_scheme_url": "https://fmm.univ-lille.fr/13x19x29_tensor.mpl.bz2",
+  "attribution_for_rank": "Rank obtained by the decomposition ⟨6,9,15⟩:529 + ⟨6,9,15⟩:529 + ⟨7,10,14⟩:653 + ⟨6,10,14⟩:553 + ⟨7,10,15⟩:694 + ⟨7,9,14⟩:597 + ⟨7,10,15⟩:694 (construction stated by FMM-Lille; every factor held here over Q) — not a discovery of this file's publisher.",
+  "rank_construction": {
+    "kind": "decomposition",
+    "construction": "⟨6,9,15⟩:529 + ⟨6,9,15⟩:529 + ⟨7,10,14⟩:653 + ⟨6,10,14⟩:553 + ⟨7,10,15⟩:694 + ⟨7,9,14⟩:597 + ⟨7,10,15⟩:694",
+    "factors": [
+      {"format": "⟨6,9,15⟩:529", "catalog": "6x9x15@5fdb986", "origin": "Perminov 2026 (FMM-Lille)"},
+      {"format": "⟨7,10,14⟩:653", "catalog": "7x10x14@10c0211", "origin": "3 ⟨3×5×7:79⟩ + 4 ⟨4×5×7:104⟩ (FMM-Lille)"},
+      {"format": "⟨6,10,14⟩:553", "catalog": "6x10x14@ce997a4", "origin": "⟨2×2×2:7⟩ ⊗ ⟨3×5×7:79⟩ (FMM-Lille)"},
+      {"format": "⟨7,10,15⟩:694", "catalog": "7x10x15@8331cd6", "origin": "Perminov 2026 (FMM-Lille)"},
+      {"format": "⟨7,9,14⟩:597", "catalog": "7x9x14@2c5a41b", "origin": "3 ⟨3×3×4:29⟩ + 3 ⟨3×3×6:40⟩ + 3 ⟨3×4×6:54⟩ + 6 ⟨3×4×4:38⟩ (FMM-Lille)"}
+    ],
+    "field": "Q",
+    "evidence": "https://fmm.univ-lille.fr/13x19x29.html (read 2026-12-25)",
+    "stamped_by": "StampImportRankAttribution 2026-12-25"
+  }
 }
