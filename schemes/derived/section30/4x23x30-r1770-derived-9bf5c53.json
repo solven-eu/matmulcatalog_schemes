@@ -1,0 +1,30 @@
+{
+  "lineage_str": "Recombination(base=AxisSplit<1,2,1>=2 :: CANONICAL, allocA=[4], allocB=[3, 20], allocC=[30], leaves=[Transpose(3x4x30, perm=\"ABC->BAC\"), 4x20x30])",
+  "lineage_compact": "R[AxisSplit<1,2,1>=2 :: CANONICAL; 4 | 3,20 | 30]",
+  "lineage": {
+    "op": "Recombination",
+    "base": {"op": "Atom", "ref": "AxisSplit<1,2,1>=2 :: CANONICAL"},
+    "allocA": [4],
+    "allocB": [3, 20],
+    "allocC": [30],
+    "leaves": [
+      {
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "3x4x30@dd87f8cba60114b28ff441368d1c26378f0a279b85ae57117ea30fff6b4e7cdb"}
+      },
+      {"op": "Atom", "ref": "4x20x30@3defd3b9a2cb4ac384630f03970ced54ce30b19f871b9f179c30173e415c585f"}
+    ]
+  },
+  "n": [4, 23, 30],
+  "m": 1770,
+  "hash": "9bf5c53c838b8026f9e12c5d99dec9783b0855993837b1692b1ff5f39b5e8216",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-25"},
+  "scheme_type": "stub",
+  "verified": true
+}
