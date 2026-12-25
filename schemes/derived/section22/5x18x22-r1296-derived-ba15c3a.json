@@ -1,0 +1,72 @@
+{
+  "lineage_str": "Recombination(base=2x3x4, allocA=[2, 3], allocB=[6, 6, 6], allocC=[4, 6, 6, 6], leaves=[ConcatCols(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2])), OrientAs(3x4x6, ⟨3,6,4⟩), Upstream(repo=mizopl/we-star,class=ZT,commit=7b3e22ccc0490424878bb65ec6dd647570443c8b,path=solutions/fast-matrix-multiplication/slp_addition_reduced/2x6x6_m56_cr221_cn542_ZT_reduced.json,sha256=e9e53a4442577b6d97c1ad50bae02d06cc9aaa04a6a60a1b5d96652eabb0fb0e), OrientAs(2x4x6, ⟨2,6,4⟩)])",
+  "lineage_compact": "R[2x3x4; 2,3 | 6,6,6 | 4,6,6,6]",
+  "lineage": {
+    "op": "Recombination",
+    "base": {"op": "Atom", "ref": "2x3x4@4814a6cd4598ae7b01ac2778c2293b1af08971ee24398f54a76a756e01b520b0"},
+    "allocA": [2, 3],
+    "allocB": [6, 6, 6],
+    "allocC": [4, 6, 6, 6],
+    "leaves": [
+      {
+        "op": "ConcatCols",
+        "left": {
+          "op": "Project",
+          "keepN": [0, 1, 2],
+          "keepM": [1, 2, 3, 4, 5, 6],
+          "keepP": [0, 1, 2],
+          "child": {
+            "op": "OrientAs",
+            "n": 3,
+            "m": 7,
+            "p": 3,
+            "axisMap": "mpn",
+            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+          }
+        },
+        "right": {
+          "op": "Project",
+          "keepN": [0, 1, 2],
+          "keepM": [1, 2, 3, 4, 5, 6],
+          "keepP": [0, 1, 2],
+          "child": {
+            "op": "OrientAs",
+            "n": 3,
+            "m": 7,
+            "p": 3,
+            "axisMap": "mpn",
+            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+          }
+        }
+      },
+      {
+        "op": "OrientAs",
+        "n": 3,
+        "m": 6,
+        "p": 4,
+        "axisMap": "npm",
+        "child": {"op": "Atom", "ref": "3x4x6@c197868"}
+      },
+      {"op": "Atom", "ref": "Upstream(repo=mizopl/we-star,class=ZT,commit=7b3e22ccc0490424878bb65ec6dd647570443c8b,path=solutions/fast-matrix-multiplication/slp_addition_reduced/2x6x6_m56_cr221_cn542_ZT_reduced.json,sha256=e9e53a4442577b6d97c1ad50bae02d06cc9aaa04a6a60a1b5d96652eabb0fb0e)"},
+      {
+        "op": "OrientAs",
+        "n": 2,
+        "m": 6,
+        "p": 4,
+        "axisMap": "npm",
+        "child": {"op": "Atom", "ref": "2x4x6@bddc04d"}
+      }
+    ]
+  },
+  "n": [5, 18, 22],
+  "m": 1296,
+  "hash": "ba15c3af7f4915a37f9d17c4a646f18680dad8f22239d42600c08d6ffe44d459",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-24"},
+  "scheme_type": "stub"
+}

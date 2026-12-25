@@ -1,0 +1,33 @@
+{
+  "lineage_str": "Recombination(base=naive-1x2x2, allocA=[3], allocB=[3, 23], allocC=[3, 23], leaves=[3x3x3, OrientAs(23x3x3, ⟨3,3,23⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/3x23x23-r1139.json,sha256=2fa20ad9fc6a12bdebf5c9089ef4209e23595f0ef876d38d8b5bac5e22272bdb)])",
+  "lineage_compact": "R[naive-1x2x2; 3 | 3,23 | 3,23]",
+  "lineage": {
+    "op": "Recombination",
+    "base": {"op": "Atom", "ref": "naive-1x2x2"},
+    "allocA": [3],
+    "allocB": [3, 23],
+    "allocC": [3, 23],
+    "leaves": [
+      {"op": "Atom", "ref": "3x3x3@e134de1"},
+      {
+        "op": "OrientAs",
+        "n": 3,
+        "m": 3,
+        "p": 23,
+        "axisMap": "mpn",
+        "child": {"op": "Atom", "ref": "23x3x3@523bf1f13feaa25159b5175ead6e88af959d0ac5355ede47667e5847f18ac992"}
+      },
+      {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/3x23x23-r1139.json,sha256=2fa20ad9fc6a12bdebf5c9089ef4209e23595f0ef876d38d8b5bac5e22272bdb)"}
+    ]
+  },
+  "n": [3, 26, 26],
+  "m": 1474,
+  "hash": "fc03c6a397ff960c6bbb04c4fbcd4a943c30c1f977ad754b636ab4f76c7a41ec",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-25"},
+  "scheme_type": "stub"
+}
