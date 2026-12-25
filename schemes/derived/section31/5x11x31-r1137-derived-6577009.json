@@ -1,0 +1,23 @@
+{
+  "lineage_str": "ConcatCols(SumInner(5x5x7-r127-perminov_ZT-9d68374, 5x6x7-r150-kauers_2026-b7666c1), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/5x11x24-r860.json,sha256=eb634945045e4397ae6181c32e70927668005c8729729ce81629897b43f46717))",
+  "lineage_compact": "5x5x7-r127-perminov_ZT-9d68374 +m 5x6x7-r150-kauers_2026-b7666c1 +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/5x11x24-r860.json,sha256=eb634945045e4397ae6181c32e70927668005c8729729ce81629897b43f46717)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "SumInner",
+      "left": {"op": "Atom", "ref": "5x5x7-r127-perminov_ZT-9d68374"},
+      "right": {"op": "Atom", "ref": "5x6x7-r150-kauers_2026-b7666c1"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/5x11x24-r860.json,sha256=eb634945045e4397ae6181c32e70927668005c8729729ce81629897b43f46717)"}
+  },
+  "n": [5, 11, 31],
+  "m": 1137,
+  "hash": "6577009395b52a3facaccface2262d9f932df5a50041d1dbd3da4f0e4e3ee2cc",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-25"},
+  "scheme_type": "stub"
+}
