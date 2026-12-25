@@ -1,5 +1,5 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(3x5x9, ⟨5,9,3⟩), Recombination(base=2x3x4, allocA=[3, 2], allocB=[3, 3, 3], allocC=[6, 6, 6, 6], leaves=[ConcatCols(2x3x3, 2x3x3), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])]))",
+  "lineage_str": "ConcatCols(OrientAs(3x5x9, ⟨5,9,3⟩), Recombination(base=2x3x4, allocA=[3, 2], allocB=[3, 3, 3], allocC=[6, 6, 6, 6], leaves=[2x3x6, 3x3x6]))",
   "lineage_compact": "3x5x9→⟨5,9,3⟩ +p R[2x3x4; 3,2 | 3,3,3 | 6,6,6,6]",
   "lineage": {
     "op": "ConcatCols",
@@ -18,18 +18,8 @@
       "allocB": [3, 3, 3],
       "allocC": [6, 6, 6, 6],
       "leaves": [
-        {
-          "op": "ConcatCols",
-          "left": {"op": "Atom", "ref": "2x3x3@497eea7"},
-          "right": {"op": "Atom", "ref": "2x3x3@497eea7"}
-        },
-        {
-          "op": "Project",
-          "keepN": [0, 1, 2],
-          "keepM": [0, 1, 2],
-          "keepP": [1, 2, 3, 4, 5, 6],
-          "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-        }
+        {"op": "Atom", "ref": "2x3x6@f1f8d6e"},
+        {"op": "Atom", "ref": "3x3x6@d246191"}
       ]
     }
   },

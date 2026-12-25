@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[8, 9], allocB=[12, 16], allocC=[12, 16], leaves=[9x16x16, KronProduct(2x3x3, 4x4x4), KronProduct(Recombination(base=Transpose(2x3x4, perm=\"ABC->ACB\"), allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), 4x4x4), Project(9x13x16, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]), 8x16x16])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[8, 9], allocB=[12, 16], allocC=[12, 16], leaves=[9x16x16, Transpose(12x12x8, perm=\"ABC->CAB\"), Transpose(8x12x16, perm=\"ABC->ACB\"), 9x12x16, 8x16x16])",
   "lineage_compact": "R[2x2x2; 8,9 | 12,16 | 12,16]",
   "lineage": {
     "op": "Recombination",
@@ -8,37 +8,18 @@
     "allocB": [12, 16],
     "allocC": [12, 16],
     "leaves": [
-      {"op": "Atom", "ref": "9x16x16@6feb3dd"},
+      {"op": "Atom", "ref": "9x16x16@6feb3dd4310ae8dc446eaded31688f5b3ff94d55333814432d26c7231fd4e1d3"},
       {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x3x3@497eea7"},
-        "inner": {"op": "Atom", "ref": "4x4x4@929db4e"}
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "12x12x8@2554ea3"}
       },
       {
-        "op": "KronProduct",
-        "outer": {
-          "op": "Recombination",
-          "base": {
-            "op": "Transpose",
-            "perm": "ABC->ACB",
-            "child": {"op": "Atom", "ref": "2x3x4@89186e6423a2858785511dc533b2d2d5a6468e9d5265e45bca02948ed46ef171"}
-          },
-          "allocA": [1, 1],
-          "allocB": [1, 1, 1, 1],
-          "allocC": [1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        },
-        "inner": {"op": "Atom", "ref": "4x4x4@929db4e"}
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "8x12x16@68ba3d7eb1a95b5dfd75e55773f0495b60a01f079836aa36a35e1318ec33787f"}
       },
-      {
-        "op": "Project",
-        "keepN": [0, 1, 2, 3, 4, 5, 6, 7, 8],
-        "keepM": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
-        "keepP": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
-        "child": {"op": "Atom", "ref": "9x13x16@4b0ebf7"}
-      },
+      {"op": "Atom", "ref": "9x12x16@e8cfd25"},
       {"op": "Atom", "ref": "8x16x16@083739b"}
     ]
   },

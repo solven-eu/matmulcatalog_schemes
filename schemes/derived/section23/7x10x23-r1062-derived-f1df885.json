@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[4, 3], allocB=[5, 5], allocC=[12, 11], leaves=[4x5x12, ConcatCols(3x5x6, 3x5x6), 4x5x11, ConcatCols(Recombination(base=Transpose(3x3x5, perm=\"ABC->BCA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=3x5x8, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]))])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[4, 3], allocB=[5, 5], allocC=[12, 11], leaves=[4x5x12, 3x5x12, 4x5x11, 3x5x11])",
   "lineage_compact": "R[2x2x2; 4,3 | 5,5 | 12,11]",
   "lineage": {
     "op": "Recombination",
@@ -8,40 +8,10 @@
     "allocB": [5, 5],
     "allocC": [12, 11],
     "leaves": [
-      {"op": "Atom", "ref": "4x5x12@640e987"},
-      {
-        "op": "ConcatCols",
-        "left": {"op": "Atom", "ref": "3x5x6@14be9c3"},
-        "right": {"op": "Atom", "ref": "3x5x6@14be9c3"}
-      },
-      {"op": "Atom", "ref": "4x5x11@06e75ba"},
-      {
-        "op": "ConcatCols",
-        "left": {
-          "op": "Recombination",
-          "base": {
-            "op": "Transpose",
-            "perm": "ABC->BCA",
-            "child": {"op": "Atom", "ref": "3x3x5@3895b40cff82ad2a5971d5a69c73bfc0bfca96d6026ffebce7fe6926014ff3c2"}
-          },
-          "allocA": [1, 1, 1],
-          "allocB": [1, 1, 1, 1, 1],
-          "allocC": [1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        },
-        "right": {
-          "op": "Recombination",
-          "base": {"op": "Atom", "ref": "3x5x8@8be898b"},
-          "allocA": [1, 1, 1],
-          "allocB": [1, 1, 1, 1, 1],
-          "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        }
-      }
+      {"op": "Atom", "ref": "4x5x12@640e987c996dbd3f2f5cef26c37027d51e901c929ca70a198eed31635cc07e87"},
+      {"op": "Atom", "ref": "3x5x12@c4ec605da3d98879b8503fc7e79bc796c5f1a6f920d178968c1d440168d9a002"},
+      {"op": "Atom", "ref": "4x5x11@06e75bafc4e9b3701c51a064ab6357ee0c982c0bd77d6ebc6b9f84cd60210dda"},
+      {"op": "Atom", "ref": "3x5x11@827ee73"}
     ]
   },
   "n": [7, 10, 23],

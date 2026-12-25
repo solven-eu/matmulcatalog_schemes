@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 9], allocB=[10, 10], allocC=[12, 11], leaves=[OrientAs(Project(OrientAs(9x10x13, ⟨10,13,9⟩), keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepM=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8]), ⟨9,10,12⟩), 9x10x11])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 9], allocB=[10, 10], allocC=[12, 11], leaves=[Transpose(10x12x9, perm=\"ABC->CAB\"), 9x10x11])",
   "lineage_compact": "R[2x2x2; 9,9 | 10,10 | 12,11]",
   "lineage": {
     "op": "Recombination",
@@ -9,27 +9,11 @@
     "allocC": [12, 11],
     "leaves": [
       {
-        "op": "OrientAs",
-        "n": 9,
-        "m": 10,
-        "p": 12,
-        "axisMap": "pnm",
-        "child": {
-          "op": "Project",
-          "keepN": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
-          "keepM": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-          "keepP": [0, 1, 2, 3, 4, 5, 6, 7, 8],
-          "child": {
-            "op": "OrientAs",
-            "n": 10,
-            "m": 13,
-            "p": 9,
-            "axisMap": "mpn",
-            "child": {"op": "Atom", "ref": "9x10x13@16f3df1"}
-          }
-        }
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "10x12x9@636c3f5"}
       },
-      {"op": "Atom", "ref": "9x10x11@84562f7"}
+      {"op": "Atom", "ref": "9x10x11@84562f73f85036d74bbe7083cda7b9d23862301e659a71322840282ad8314b90"}
     ]
   },
   "n": [18, 20, 23],

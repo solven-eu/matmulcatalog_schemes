@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 8], allocB=[12, 16], allocC=[14, 15], leaves=[OrientAs(8x15x16, ⟨8,16,15⟩), 8x12x14, 6x12x15, OrientAs(Project(8x14x17, keepN=[0, 1, 2, 3, 4, 5, 6, 7], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], keepP=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]), ⟨8,16,14⟩), Serendipitous(OrientAs(2x3x8, ⟨2,8,3⟩) ⊗ ⟨3,2,5⟩), 8x12x15, OrientAs(6x14x16, ⟨6,16,14⟩)])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 8], allocB=[12, 16], allocC=[14, 15], leaves=[Transpose(8x15x16, perm=\"ABC->ACB\"), 8x12x14, 6x12x15, Transpose(8x14x16, perm=\"ABC->ACB\"), Transpose(6x15x16, perm=\"ABC->ACB\"), 8x12x15, Transpose(6x14x16, perm=\"ABC->ACB\")])",
   "lineage_compact": "R[2x2x2; 6,8 | 12,16 | 14,15]",
   "lineage": {
     "op": "Recombination",
@@ -9,51 +9,27 @@
     "allocC": [14, 15],
     "leaves": [
       {
-        "op": "OrientAs",
-        "n": 8,
-        "m": 16,
-        "p": 15,
-        "axisMap": "npm",
-        "child": {"op": "Atom", "ref": "8x15x16@d6f0121"}
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "8x15x16@d6f01212be3fac58bb54856063b07f895b71cf743e4e391584cf3530ef42ecbc"}
       },
       {"op": "Atom", "ref": "8x12x14@2c75f0e"},
-      {"op": "Atom", "ref": "6x12x15@a06dc94"},
+      {"op": "Atom", "ref": "6x12x15@a06dc94ffb45b6179966cb1fd53b0d97a8b031fad2c4591328b7a7be797d1fde"},
       {
-        "op": "OrientAs",
-        "n": 8,
-        "m": 16,
-        "p": 14,
-        "axisMap": "npm",
-        "child": {
-          "op": "Project",
-          "keepN": [0, 1, 2, 3, 4, 5, 6, 7],
-          "keepM": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
-          "keepP": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
-          "child": {"op": "Atom", "ref": "8x14x17@d91a54619e35bae0ef41dc75968f899ca5c5b48e13835f6ec2c899455feeaeda"}
-        }
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "8x14x16@a062784"}
       },
       {
-        "op": "SerendipitousProduct",
-        "n2": 3,
-        "m2": 2,
-        "p2": 5,
-        "base": {
-          "op": "OrientAs",
-          "n": 2,
-          "m": 8,
-          "p": 3,
-          "axisMap": "npm",
-          "child": {"op": "Atom", "ref": "2x3x8@68085a4"}
-        }
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "6x15x16@5e6aece3c99a0e28d010fcdc9dc21c184cb497a42c4e329d49182e672930b214"}
       },
-      {"op": "Atom", "ref": "8x12x15@d2e4dc6"},
+      {"op": "Atom", "ref": "8x12x15@d2e4dc670a7102561f347031f2d4015ab5cb9b1f7a4553fa05bce5c8b993a8b3"},
       {
-        "op": "OrientAs",
-        "n": 6,
-        "m": 16,
-        "p": 14,
-        "axisMap": "npm",
-        "child": {"op": "Atom", "ref": "6x14x16@935e447"}
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "6x14x16@935e44707b12ad65855b2c6de2f161f99e51c136643b38b4d47da54630f77cf7"}
       }
     ]
   },

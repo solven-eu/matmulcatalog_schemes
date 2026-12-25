@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[3, 3, 3], allocB=[7, 6, 6], allocC=[4, 3], leaves=[Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), OrientAs(Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨3,7,4⟩), OrientAs(3x4x6, ⟨3,6,4⟩), SumInner(naive-3x1x3, Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]))])",
+  "lineage_str": "Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[3, 3, 3], allocB=[7, 6, 6], allocC=[4, 3], leaves=[Transpose(3x3x6, perm=\"ABC->BCA\"), Transpose(3x4x7, perm=\"ABC->ACB\"), Transpose(3x4x6, perm=\"ABC->ACB\"), Transpose(3x3x7, perm=\"ABC->BCA\")])",
   "lineage_compact": "R[2x3x3^ABC->CBA; 3,3,3 | 7,6,6 | 4,3]",
   "lineage": {
     "op": "Recombination",
@@ -13,61 +13,24 @@
     "allocC": [4, 3],
     "leaves": [
       {
-        "op": "Project",
-        "keepN": [0, 1, 2],
-        "keepM": [1, 2, 3, 4, 5, 6],
-        "keepP": [0, 1, 2],
-        "child": {
-          "op": "OrientAs",
-          "n": 3,
-          "m": 7,
-          "p": 3,
-          "axisMap": "mpn",
-          "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-        }
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "3x3x6@d246191"}
       },
       {
-        "op": "OrientAs",
-        "n": 3,
-        "m": 7,
-        "p": 4,
-        "axisMap": "npm",
-        "child": {
-          "op": "Recombination",
-          "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
-          "allocA": [1, 1, 1],
-          "allocB": [1, 1, 1, 1],
-          "allocC": [1, 1, 1, 1, 1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        }
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "3x4x7@ac0e1ad"}
       },
       {
-        "op": "OrientAs",
-        "n": 3,
-        "m": 6,
-        "p": 4,
-        "axisMap": "npm",
+        "op": "Transpose",
+        "perm": "ABC->ACB",
         "child": {"op": "Atom", "ref": "3x4x6@c197868"}
       },
       {
-        "op": "SumInner",
-        "left": {"op": "Atom", "ref": "naive-3x1x3"},
-        "right": {
-          "op": "Project",
-          "keepN": [0, 1, 2],
-          "keepM": [1, 2, 3, 4, 5, 6],
-          "keepP": [0, 1, 2],
-          "child": {
-            "op": "OrientAs",
-            "n": 3,
-            "m": 7,
-            "p": 3,
-            "axisMap": "mpn",
-            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-          }
-        }
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
       }
     ]
   },

@@ -1,5 +1,5 @@
 {
-  "lineage_str": "ConcatCols(4x7x7, Recombination(base=2x2x2, allocA=[3, 4], allocB=[3, 4], allocC=[14, 14], leaves=[4x4x14, Transpose(14x4x3, perm=\"ABC->CBA\"), ConcatCols(2x3x3, Transpose(12x3x3, perm=\"ABC->BCA\"))]))",
+  "lineage_str": "ConcatCols(4x7x7, Recombination(base=2x2x2, allocA=[3, 4], allocB=[3, 4], allocC=[14, 14], leaves=[Transpose(14x4x3, perm=\"ABC->BCA\"), 4x4x14, Transpose(14x3x3, perm=\"ABC->BCA\")]))",
   "lineage_compact": "4x7x7 +p R[2x2x2; 3,4 | 3,4 | 14,14]",
   "lineage": {
     "op": "ConcatCols",
@@ -11,20 +11,16 @@
       "allocB": [3, 4],
       "allocC": [14, 14],
       "leaves": [
+        {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "14x4x3@49fe577"}
+        },
         {"op": "Atom", "ref": "4x4x14@1b6e3ab"},
         {
           "op": "Transpose",
-          "perm": "ABC->CBA",
-          "child": {"op": "Atom", "ref": "14x4x3@49fe577"}
-        },
-        {
-          "op": "ConcatCols",
-          "left": {"op": "Atom", "ref": "2x3x3@497eea7"},
-          "right": {
-            "op": "Transpose",
-            "perm": "ABC->BCA",
-            "child": {"op": "Atom", "ref": "12x3x3@96c115e"}
-          }
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "14x3x3@16fde94"}
         }
       ]
     }

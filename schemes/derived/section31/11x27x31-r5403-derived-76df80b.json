@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[5, 6], allocB=[12, 15], allocC=[15, 16], leaves=[Serendipitous(2x3x8 ⊗ ⟨3,5,2⟩), 6x12x15, 5x12x16, 6x15x15, Recombination(base=2x3x3, allocA=[3, 2], allocB=[5, 5, 5], allocC=[6, 5, 5], leaves=[2x5x6, 3x5x6, Recombination(base=3x5x5, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=2x5x5, allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1])]), Serendipitous(2x3x8 ⊗ ⟨3,4,2⟩), 5x15x15])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[5, 6], allocB=[12, 15], allocC=[15, 16], leaves=[6x15x16, 6x12x15, 5x12x16, 6x15x15, 5x15x16, 6x12x16, 5x15x15])",
   "lineage_compact": "R[2x2x2; 5,6 | 12,15 | 15,16]",
   "lineage": {
     "op": "Recombination",
@@ -8,55 +8,13 @@
     "allocB": [12, 15],
     "allocC": [15, 16],
     "leaves": [
-      {
-        "op": "SerendipitousProduct",
-        "n2": 3,
-        "m2": 5,
-        "p2": 2,
-        "base": {"op": "Atom", "ref": "2x3x8@68085a4"}
-      },
-      {"op": "Atom", "ref": "6x12x15@a06dc94"},
-      {"op": "Atom", "ref": "5x12x16@5903344"},
-      {"op": "Atom", "ref": "6x15x15@06c1f02"},
-      {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "2x3x3@497eea7516980c20e35ba6344c58711a9e9a68af3f51f6e7558b469c5cd104a9"},
-        "allocA": [3, 2],
-        "allocB": [5, 5, 5],
-        "allocC": [6, 5, 5],
-        "leaves": [
-          {"op": "Atom", "ref": "2x5x6@7387644"},
-          {"op": "Atom", "ref": "3x5x6@14be9c3"},
-          {
-            "op": "Recombination",
-            "base": {"op": "Atom", "ref": "3x5x5@263818a8fc3dab9f6fa0d9adb7a25e543286906c6e7dd8e8d3a40c3eb160910b"},
-            "allocA": [1, 1, 1],
-            "allocB": [1, 1, 1, 1, 1],
-            "allocC": [1, 1, 1, 1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          },
-          {
-            "op": "Recombination",
-            "base": {"op": "Atom", "ref": "2x5x5@5e3b69e8989d3ac4c5bd80eb8f6c01e25797d0be4096286bc5fa0f762c281e2f"},
-            "allocA": [1, 1],
-            "allocB": [1, 1, 1, 1, 1],
-            "allocC": [1, 1, 1, 1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          }
-        ]
-      },
-      {
-        "op": "SerendipitousProduct",
-        "n2": 3,
-        "m2": 4,
-        "p2": 2,
-        "base": {"op": "Atom", "ref": "2x3x8@68085a4"}
-      },
-      {"op": "Atom", "ref": "5x15x15@2547c0d"}
+      {"op": "Atom", "ref": "6x15x16@5e6aece3c99a0e28d010fcdc9dc21c184cb497a42c4e329d49182e672930b214"},
+      {"op": "Atom", "ref": "6x12x15@a06dc94ffb45b6179966cb1fd53b0d97a8b031fad2c4591328b7a7be797d1fde"},
+      {"op": "Atom", "ref": "5x12x16@590334426aec3b41d53a71c99f16450bdc1dcbde44df588b9a95b225567bb599"},
+      {"op": "Atom", "ref": "6x15x15@06c1f029c4d4be9a06669bbfa973cde248fb1aca44fd6d90c5c487babb3f0bf4"},
+      {"op": "Atom", "ref": "5x15x16@f68d1757e50bbddd581b0d9f0d224525a054c70288a354ea5b1e272eb81b7a14"},
+      {"op": "Atom", "ref": "6x12x16@968f850b906fa2716d2c0b0327cac8fe2469d84e2ba36490f0fa26b54f4b7e29"},
+      {"op": "Atom", "ref": "5x15x15@2547c0d9bb340e68cccdbf3605619d190c085f409996505a7693a1a99f375a6c"}
     ]
   },
   "n": [11, 27, 31],

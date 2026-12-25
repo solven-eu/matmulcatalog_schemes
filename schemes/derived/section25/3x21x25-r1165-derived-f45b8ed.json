@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x5x5, allocA=[1, 2], allocB=[4, 4, 4, 5, 4], allocC=[5, 5, 5, 5, 5], leaves=[Recombination(base=2x4x5, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1]), naive-1x4x5, Recombination(base=2x5x5, allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1]), naive-1x5x5])",
+  "lineage_str": "Recombination(base=2x5x5, allocA=[1, 2], allocB=[4, 4, 4, 5, 4], allocC=[5, 5, 5, 5, 5], leaves=[2x4x5, naive-1x4x5, 2x5x5, naive-1x5x5])",
   "lineage_compact": "R[2x5x5; 1,2 | 4,4,4,5,4 | 5,5,5,5,5]",
   "lineage": {
     "op": "Recombination",
@@ -8,27 +8,9 @@
     "allocB": [4, 4, 4, 5, 4],
     "allocC": [5, 5, 5, 5, 5],
     "leaves": [
-      {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "2x4x5@6216e1524c45656324cbdfd4107eab950cdff4a85a8c97d03d92c1adf609a69f"},
-        "allocA": [1, 1],
-        "allocB": [1, 1, 1, 1],
-        "allocC": [1, 1, 1, 1, 1],
-        "leaves": [
-          {"op": "Atom", "ref": "naive-1x1x1"}
-        ]
-      },
+      {"op": "Atom", "ref": "2x4x5@6216e15"},
       {"op": "Atom", "ref": "naive-1x4x5"},
-      {
-        "op": "Recombination",
-        "base": {"op": "@ref", "id": "L0"},
-        "allocA": [1, 1],
-        "allocB": [1, 1, 1, 1, 1],
-        "allocC": [1, 1, 1, 1, 1],
-        "leaves": [
-          {"op": "Atom", "ref": "naive-1x1x1"}
-        ]
-      },
+      {"op": "Atom", "ref": "2x5x5@67f5fb7"},
       {"op": "Atom", "ref": "naive-1x5x5"}
     ]
   },

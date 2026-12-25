@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x3x3, allocA=[5, 6], allocB=[6, 6, 6], allocC=[9, 8, 8], leaves=[KronProduct(2x3x3, Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1])), 5x6x8, 5x6x9, KronProduct(2x2x2, 3x3x4)])",
+  "lineage_str": "Recombination(base=2x3x3, allocA=[5, 6], allocB=[6, 6, 6], allocC=[9, 8, 8], leaves=[6x6x9, 5x6x8, 5x6x9, 6x6x8])",
   "lineage_compact": "R[2x3x3; 5,6 | 6,6,6 | 9,8,8]",
   "lineage": {
     "op": "Recombination",
@@ -8,31 +8,10 @@
     "allocB": [6, 6, 6],
     "allocC": [9, 8, 8],
     "leaves": [
-      {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x3x3@497eea7"},
-        "inner": {
-          "op": "Recombination",
-          "base": {
-            "op": "Transpose",
-            "perm": "ABC->CAB",
-            "child": {"op": "@ref", "id": "L0"}
-          },
-          "allocA": [1, 1, 1],
-          "allocB": [1, 1],
-          "allocC": [1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        }
-      },
+      {"op": "Atom", "ref": "6x6x9@f6dd434"},
       {"op": "Atom", "ref": "5x6x8@b476d2a"},
-      {"op": "Atom", "ref": "5x6x9@39b9662"},
-      {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-        "inner": {"op": "Atom", "ref": "3x3x4@a5da05f"}
-      }
+      {"op": "Atom", "ref": "5x6x9@39b966281b2a9e67a3e9e70ce0f45b1ff9419effe732ca81372f8cc1187bec17"},
+      {"op": "Atom", "ref": "6x6x8@f973387"}
     ]
   },
   "n": [11, 18, 25],

@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=Transpose(3x3x4, perm=\"ABC->BCA\"), allocA=[4, 4, 3], allocB=[4, 4, 4, 4], allocC=[10, 10, 10], leaves=[ConcatCols(Recombination(base=Transpose(3x3x4, perm=\"ABC->BCA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])), 4x4x10])",
+  "lineage_str": "Recombination(base=Transpose(3x3x4, perm=\"ABC->BCA\"), allocA=[4, 4, 3], allocB=[4, 4, 4, 4], allocC=[10, 10, 10], leaves=[Transpose(3x10x4, perm=\"ABC->ACB\"), 4x4x10])",
   "lineage_compact": "R[3x3x4^ABC->BCA; 4,4,3 | 4,4,4,4 | 10,10,10]",
   "lineage": {
     "op": "Recombination",
@@ -14,29 +14,11 @@
     "allocC": [10, 10, 10],
     "leaves": [
       {
-        "op": "ConcatCols",
-        "left": {
-          "op": "Recombination",
-          "base": {"op": "@ref", "id": "L0"},
-          "allocA": [1, 1, 1],
-          "allocB": [1, 1, 1, 1],
-          "allocC": [1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        },
-        "right": {
-          "op": "Recombination",
-          "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
-          "allocA": [1, 1, 1],
-          "allocB": [1, 1, 1, 1],
-          "allocC": [1, 1, 1, 1, 1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        }
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "3x10x4@b6c0397"}
       },
-      {"op": "Atom", "ref": "4x4x10@022a32b"}
+      {"op": "Atom", "ref": "4x4x10@022a32bea6baafd4404d524816a2e3865cedb871b208035fe521884374164a92"}
     ]
   },
   "n": [11, 16, 30],

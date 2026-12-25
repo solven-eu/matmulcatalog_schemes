@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[10, 12], allocB=[11, 12], allocC=[12, 14], leaves=[12x12x14, OrientAs(11x12x12, ⟨12,11,12⟩), Recombination(base=2x2x2, allocA=[5, 5], allocB=[6, 5], allocC=[7, 7], leaves=[5x6x7, 5x5x7]), KronProduct(2x4x4, OrientAs(3x3x6, ⟨6,3,3⟩)), 10x12x14, OrientAs(11x12x14, ⟨12,11,14⟩), 10x12x12])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[10, 12], allocB=[11, 12], allocC=[12, 14], leaves=[12x12x14, Transpose(11x12x12, perm=\"ABC->CAB\"), 10x11x14, 12x12x12, 10x12x14, Transpose(11x12x14, perm=\"ABC->BAC\"), 10x12x12])",
   "lineage_compact": "R[2x2x2; 10,12 | 11,12 | 12,14]",
   "lineage": {
     "op": "Recombination",
@@ -8,48 +8,21 @@
     "allocB": [11, 12],
     "allocC": [12, 14],
     "leaves": [
-      {"op": "Atom", "ref": "12x12x14@7a82a30"},
+      {"op": "Atom", "ref": "12x12x14@7a82a30858470bc98a15d5e1e64d2f7e213edfd56e157eb97fae3b9ef0788969"},
       {
-        "op": "OrientAs",
-        "n": 12,
-        "m": 11,
-        "p": 12,
-        "axisMap": "pnm",
-        "child": {"op": "Atom", "ref": "11x12x12@501db78"}
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "11x12x12@501db7807d058861d0c5c5f75112430335340c9089a85d7b8212820df3b54006"}
       },
+      {"op": "Atom", "ref": "10x11x14@88d7641"},
+      {"op": "Atom", "ref": "12x12x12@9f860aa0b697cb0d7d3772c9fb848afddf60a962451d9d45c78b1d4990855403"},
+      {"op": "Atom", "ref": "10x12x14@107b0160330c9316529c42e1b06e7b9a160ddf2b93234e3345edaa75f3906739"},
       {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
-        "allocA": [5, 5],
-        "allocB": [6, 5],
-        "allocC": [7, 7],
-        "leaves": [
-          {"op": "Atom", "ref": "5x6x7@b7666c1"},
-          {"op": "Atom", "ref": "5x5x7@9d68374"}
-        ]
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "11x12x14@203bcb7196726d4e80d6dd403dce211c5015751479c7b23208a5dbf98dc6d854"}
       },
-      {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x4x4@8e5986a"},
-        "inner": {
-          "op": "OrientAs",
-          "n": 6,
-          "m": 3,
-          "p": 3,
-          "axisMap": "pnm",
-          "child": {"op": "Atom", "ref": "3x3x6@d246191"}
-        }
-      },
-      {"op": "Atom", "ref": "10x12x14@107b016"},
-      {
-        "op": "OrientAs",
-        "n": 12,
-        "m": 11,
-        "p": 14,
-        "axisMap": "mnp",
-        "child": {"op": "Atom", "ref": "11x12x14@203bcb7"}
-      },
-      {"op": "Atom", "ref": "10x12x12@b7f0ceb"}
+      {"op": "Atom", "ref": "10x12x12@b7f0cebf13ed198e1386e935b02c2a1d7faa1113a85a3a64909bcaa0496477d9"}
     ]
   },
   "n": [22, 23, 26],

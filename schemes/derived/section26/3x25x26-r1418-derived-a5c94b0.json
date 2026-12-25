@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=naive-1x2x2, allocA=[3], allocB=[3, 22], allocC=[2, 24], leaves=[OrientAs(2x3x3, ⟨3,3,2⟩), OrientAs(24x3x3, ⟨3,3,24⟩), OrientAs(2x3x22, ⟨3,22,2⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/3x22x24-r1133.json,sha256=129a998e4895461b74612d6a37c1050053ddfea8c594af3591b6c1a05c97ea04)])",
+  "lineage_str": "Recombination(base=naive-1x2x2, allocA=[3], allocB=[3, 22], allocC=[2, 24], leaves=[Transpose(2x3x3, perm=\"ABC->BCA\"), Transpose(24x3x3, perm=\"ABC->BCA\"), Transpose(2x3x22, perm=\"ABC->BCA\"), 3x22x24])",
   "lineage_compact": "R[naive-1x2x2; 3 | 3,22 | 2,24]",
   "lineage": {
     "op": "Recombination",
@@ -9,30 +9,21 @@
     "allocC": [2, 24],
     "leaves": [
       {
-        "op": "OrientAs",
-        "n": 3,
-        "m": 3,
-        "p": 2,
-        "axisMap": "mpn",
+        "op": "Transpose",
+        "perm": "ABC->BCA",
         "child": {"op": "Atom", "ref": "2x3x3@497eea7"}
       },
       {
-        "op": "OrientAs",
-        "n": 3,
-        "m": 3,
-        "p": 24,
-        "axisMap": "mpn",
+        "op": "Transpose",
+        "perm": "ABC->BCA",
         "child": {"op": "Atom", "ref": "24x3x3@90fa562f25f79fa2ef39c23de2fef26f8cda22f43d66fd10904bd086a4b6a21c"}
       },
       {
-        "op": "OrientAs",
-        "n": 3,
-        "m": 22,
-        "p": 2,
-        "axisMap": "mpn",
-        "child": {"op": "Atom", "ref": "2x3x22@2b41aa1"}
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "2x3x22@8937275e7cca2170d5f7fa5bbfc0067cfae7dee867eb2650d5606dfcd9b3edb9"}
       },
-      {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/3x22x24-r1133.json,sha256=129a998e4895461b74612d6a37c1050053ddfea8c594af3591b6c1a05c97ea04)"}
+      {"op": "Atom", "ref": "3x22x24@1706e0e90adc76987061e645a26c1ef668f433739710f62bffbb495175d67e0c"}
     ]
   },
   "n": [3, 25, 26],

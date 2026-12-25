@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x3x3, allocA=[2, 2], allocB=[6, 6, 5], allocC=[9, 8, 8], leaves=[Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/2x5x9_m71_ZT.json,sha256=74b8f275e65082a7dc83ae776a9b1281354eb6830a81e87a4203862938cd4ec6), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/2x6x9-r83.json,sha256=39315d79b1035d506465d7df91ca549598f03862a4292db6be1bccbbbfcb7c2d), Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x6x8-r74.json,sha256=ef42a4749b272289b917b6d09fd4cdf3080f67270b7be4473cb77d21a8ac36dd), 2x5x8])",
+  "lineage_str": "Recombination(base=2x3x3, allocA=[2, 2], allocB=[6, 6, 5], allocC=[9, 8, 8], leaves=[2x5x9, 2x6x9, 2x6x8, 2x5x8])",
   "lineage_compact": "R[2x3x3; 2,2 | 6,6,5 | 9,8,8]",
   "lineage": {
     "op": "Recombination",
@@ -8,9 +8,9 @@
     "allocB": [6, 6, 5],
     "allocC": [9, 8, 8],
     "leaves": [
-      {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/2x5x9_m71_ZT.json,sha256=74b8f275e65082a7dc83ae776a9b1281354eb6830a81e87a4203862938cd4ec6)"},
-      {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/2x6x9-r83.json,sha256=39315d79b1035d506465d7df91ca549598f03862a4292db6be1bccbbbfcb7c2d)"},
-      {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x6x8-r74.json,sha256=ef42a4749b272289b917b6d09fd4cdf3080f67270b7be4473cb77d21a8ac36dd)"},
+      {"op": "Atom", "ref": "2x5x9@ee3720253552c96fc223289bdb7a8239a66cd83cd6673020df015781ff73de79"},
+      {"op": "Atom", "ref": "2x6x9@2593ff9af86f50a2e540a28a0bb36cd13856cf93f909fd1701bffcde69e4ba72"},
+      {"op": "Atom", "ref": "2x6x8@c299d3cef978a7c422844b1703ee1efc6ec4a532f832e88b317c23b45ba66ebe"},
       {"op": "Atom", "ref": "2x5x8@0cda074"}
     ]
   },

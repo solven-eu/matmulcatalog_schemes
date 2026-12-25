@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=AxisSplit<1,2,1>=2 :: CANONICAL, allocA=[3], allocB=[6, 6], allocC=[23], leaves=[ConcatCols(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), ConcatCols(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), ConcatCols(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), ConcatCols(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), ConcatCols(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), ConcatCols(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), OrientAs(3x5x6, ⟨3,6,5⟩)))))))])",
+  "lineage_str": "Recombination(base=AxisSplit<1,2,1>=2 :: CANONICAL, allocA=[3], allocB=[6, 6], allocC=[23], leaves=[Transpose(3x23x6, perm=\"ABC->ACB\")])",
   "lineage_compact": "R[AxisSplit<1,2,1>=2 :: CANONICAL; 3 | 6,6 | 23]",
   "lineage": {
     "op": "Recombination",
@@ -9,114 +9,9 @@
     "allocC": [23],
     "leaves": [
       {
-        "op": "ConcatCols",
-        "left": {
-          "op": "Project",
-          "keepN": [0, 1, 2],
-          "keepM": [1, 2, 3, 4, 5, 6],
-          "keepP": [0, 1, 2],
-          "child": {
-            "op": "OrientAs",
-            "n": 3,
-            "m": 7,
-            "p": 3,
-            "axisMap": "mpn",
-            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-          }
-        },
-        "right": {
-          "op": "ConcatCols",
-          "left": {
-            "op": "Project",
-            "keepN": [0, 1, 2],
-            "keepM": [1, 2, 3, 4, 5, 6],
-            "keepP": [0, 1, 2],
-            "child": {
-              "op": "OrientAs",
-              "n": 3,
-              "m": 7,
-              "p": 3,
-              "axisMap": "mpn",
-              "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-            }
-          },
-          "right": {
-            "op": "ConcatCols",
-            "left": {
-              "op": "Project",
-              "keepN": [0, 1, 2],
-              "keepM": [1, 2, 3, 4, 5, 6],
-              "keepP": [0, 1, 2],
-              "child": {
-                "op": "OrientAs",
-                "n": 3,
-                "m": 7,
-                "p": 3,
-                "axisMap": "mpn",
-                "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-              }
-            },
-            "right": {
-              "op": "ConcatCols",
-              "left": {
-                "op": "Project",
-                "keepN": [0, 1, 2],
-                "keepM": [1, 2, 3, 4, 5, 6],
-                "keepP": [0, 1, 2],
-                "child": {
-                  "op": "OrientAs",
-                  "n": 3,
-                  "m": 7,
-                  "p": 3,
-                  "axisMap": "mpn",
-                  "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-                }
-              },
-              "right": {
-                "op": "ConcatCols",
-                "left": {
-                  "op": "Project",
-                  "keepN": [0, 1, 2],
-                  "keepM": [1, 2, 3, 4, 5, 6],
-                  "keepP": [0, 1, 2],
-                  "child": {
-                    "op": "OrientAs",
-                    "n": 3,
-                    "m": 7,
-                    "p": 3,
-                    "axisMap": "mpn",
-                    "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-                  }
-                },
-                "right": {
-                  "op": "ConcatCols",
-                  "left": {
-                    "op": "Project",
-                    "keepN": [0, 1, 2],
-                    "keepM": [1, 2, 3, 4, 5, 6],
-                    "keepP": [0, 1, 2],
-                    "child": {
-                      "op": "OrientAs",
-                      "n": 3,
-                      "m": 7,
-                      "p": 3,
-                      "axisMap": "mpn",
-                      "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-                    }
-                  },
-                  "right": {
-                    "op": "OrientAs",
-                    "n": 3,
-                    "m": 6,
-                    "p": 5,
-                    "axisMap": "npm",
-                    "child": {"op": "Atom", "ref": "3x5x6@14be9c3"}
-                  }
-                }
-              }
-            }
-          }
-        }
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "3x23x6@8f18b8e964be654281d0ba23555059085a5126559130717acc01f05fb60fe7c7"}
       }
     ]
   },

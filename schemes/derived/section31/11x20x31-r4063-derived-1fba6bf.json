@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x4x4, allocA=[5, 6], allocB=[5, 5, 5, 5], allocC=[8, 8, 8, 7], leaves=[OrientAs(5x6x8, ⟨6,5,8⟩), Recombination(base=5x5x8, allocA=[1, 1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), OrientAs(5x6x7, ⟨6,5,7⟩), 5x5x7])",
+  "lineage_str": "Recombination(base=2x4x4, allocA=[5, 6], allocB=[5, 5, 5, 5], allocC=[8, 8, 8, 7], leaves=[Transpose(5x6x8, perm=\"ABC->BAC\"), 5x5x8, Transpose(5x6x7, perm=\"ABC->BAC\"), 5x5x7])",
   "lineage_compact": "R[2x4x4; 5,6 | 5,5,5,5 | 8,8,8,7]",
   "lineage": {
     "op": "Recombination",
@@ -9,29 +9,14 @@
     "allocC": [8, 8, 8, 7],
     "leaves": [
       {
-        "op": "OrientAs",
-        "n": 6,
-        "m": 5,
-        "p": 8,
-        "axisMap": "mnp",
+        "op": "Transpose",
+        "perm": "ABC->BAC",
         "child": {"op": "Atom", "ref": "5x6x8@b476d2a"}
       },
+      {"op": "Atom", "ref": "5x5x8@2554eb2"},
       {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "5x5x8@2554eb2"},
-        "allocA": [1, 1, 1, 1, 1],
-        "allocB": [1, 1, 1, 1, 1],
-        "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
-        "leaves": [
-          {"op": "Atom", "ref": "naive-1x1x1"}
-        ]
-      },
-      {
-        "op": "OrientAs",
-        "n": 6,
-        "m": 5,
-        "p": 7,
-        "axisMap": "mnp",
+        "op": "Transpose",
+        "perm": "ABC->BAC",
         "child": {"op": "Atom", "ref": "5x6x7@b7666c1"}
       },
       {"op": "Atom", "ref": "5x5x7@9d68374"}

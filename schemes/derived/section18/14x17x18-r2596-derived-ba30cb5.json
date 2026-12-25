@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 8], allocB=[8, 9], allocC=[9, 9], leaves=[Serendipitous(OrientAs(3x3x4, ⟨4,3,3⟩) ⊗ ⟨2,3,3⟩), Recombination(base=2x2x2, allocA=[4, 4], allocB=[4, 4], allocC=[5, 4], leaves=[Recombination(base=4x4x5, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=4x4x4, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1])]), Serendipitous(OrientAs(2x3x4, ⟨2,4,3⟩) ⊗ ⟨3,2,3⟩), 6x9x9])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 8], allocB=[8, 9], allocC=[9, 9], leaves=[8x9x9, 8x8x9, 6x8x9, 6x9x9])",
   "lineage_compact": "R[2x2x2; 6,8 | 8,9 | 9,9]",
   "lineage": {
     "op": "Recombination",
@@ -8,64 +8,10 @@
     "allocB": [8, 9],
     "allocC": [9, 9],
     "leaves": [
-      {
-        "op": "SerendipitousProduct",
-        "n2": 2,
-        "m2": 3,
-        "p2": 3,
-        "base": {
-          "op": "OrientAs",
-          "n": 4,
-          "m": 3,
-          "p": 3,
-          "axisMap": "pnm",
-          "child": {"op": "Atom", "ref": "3x3x4@fed2992"}
-        }
-      },
-      {
-        "op": "Recombination",
-        "base": {"op": "@ref", "id": "L0"},
-        "allocA": [4, 4],
-        "allocB": [4, 4],
-        "allocC": [5, 4],
-        "leaves": [
-          {
-            "op": "Recombination",
-            "base": {"op": "Atom", "ref": "4x4x5@c3a71f13fb4f10ca367957eeb8da7c8ca2906f0990040078fb3d6577fdc2ed84"},
-            "allocA": [1, 1, 1, 1],
-            "allocB": [1, 1, 1, 1],
-            "allocC": [1, 1, 1, 1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          },
-          {
-            "op": "Recombination",
-            "base": {"op": "Atom", "ref": "4x4x4@929db4e407faf85e6ff69a5ab89dbd7c6917d95bdf82e156d5692acc9703527b"},
-            "allocA": [1, 1, 1, 1],
-            "allocB": [1, 1, 1, 1],
-            "allocC": [1, 1, 1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          }
-        ]
-      },
-      {
-        "op": "SerendipitousProduct",
-        "n2": 3,
-        "m2": 2,
-        "p2": 3,
-        "base": {
-          "op": "OrientAs",
-          "n": 2,
-          "m": 4,
-          "p": 3,
-          "axisMap": "npm",
-          "child": {"op": "Atom", "ref": "2x3x4@91c6b69"}
-        }
-      },
-      {"op": "Atom", "ref": "6x9x9@1d3cee7"}
+      {"op": "Atom", "ref": "8x9x9@975a495"},
+      {"op": "Atom", "ref": "8x8x9@3251d5d"},
+      {"op": "Atom", "ref": "6x8x9@2c7dca0"},
+      {"op": "Atom", "ref": "6x9x9@1d3cee7c3dbe3454b4839126e60597ffc9637212d8c2459bffce9512597dd89f"}
     ]
   },
   "n": [14, 17, 18],

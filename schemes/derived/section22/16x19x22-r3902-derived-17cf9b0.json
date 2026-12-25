@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[8, 8], allocB=[9, 10], allocC=[10, 12], leaves=[8x10x12, 8x9x10, Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[3, 3, 2], allocB=[3, 3, 3], allocC=[6, 6], leaves=[Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatCols(2x3x3, 2x3x3)]), 8x10x10])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[8, 8], allocB=[9, 10], allocC=[10, 12], leaves=[8x10x12, 8x9x10, Transpose(12x8x9, perm=\"ABC->BCA\"), 8x10x10])",
   "lineage_compact": "R[2x2x2; 8,8 | 9,10 | 10,12]",
   "lineage": {
     "op": "Recombination",
@@ -8,34 +8,14 @@
     "allocB": [9, 10],
     "allocC": [10, 12],
     "leaves": [
-      {"op": "Atom", "ref": "8x10x12@ddad911"},
-      {"op": "Atom", "ref": "8x9x10@cba9048"},
+      {"op": "Atom", "ref": "8x10x12@ddad9117eaac169c53999a7b368ae370b8b9d60c4357ea447cb430f3a22750bd"},
+      {"op": "Atom", "ref": "8x9x10@cba9048f94d07a80603ecd60297a7f8498bc9c9a6d3b5e92f2cfef394b7602b7"},
       {
-        "op": "Recombination",
-        "base": {
-          "op": "Transpose",
-          "perm": "ABC->CBA",
-          "child": {"op": "Atom", "ref": "2x3x3@497eea7516980c20e35ba6344c58711a9e9a68af3f51f6e7558b469c5cd104a9"}
-        },
-        "allocA": [3, 3, 2],
-        "allocB": [3, 3, 3],
-        "allocC": [6, 6],
-        "leaves": [
-          {
-            "op": "Project",
-            "keepN": [0, 1, 2],
-            "keepM": [0, 1, 2],
-            "keepP": [1, 2, 3, 4, 5, 6],
-            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-          },
-          {
-            "op": "ConcatCols",
-            "left": {"op": "Atom", "ref": "2x3x3@497eea7"},
-            "right": {"op": "Atom", "ref": "2x3x3@497eea7"}
-          }
-        ]
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "12x8x9@bca473a"}
       },
-      {"op": "Atom", "ref": "8x10x10@97dba4d"}
+      {"op": "Atom", "ref": "8x10x10@97dba4d8746173d3be7e555470b6b8568d04788f3ee47f3d3180a2ca562891da"}
     ]
   },
   "n": [16, 19, 22],

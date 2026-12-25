@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[5, 5], allocB=[6, 5], allocC=[12, 12], leaves=[Recombination(base=2x2x2, allocA=[3, 2], allocB=[3, 3], allocC=[6, 6], leaves=[Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatCols(2x3x3, 2x3x3)]), 5x5x12])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[5, 5], allocB=[6, 5], allocC=[12, 12], leaves=[Transpose(12x5x6, perm=\"ABC->BCA\"), 5x5x12])",
   "lineage_compact": "R[2x2x2; 5,5 | 6,5 | 12,12]",
   "lineage": {
     "op": "Recombination",
@@ -9,27 +9,11 @@
     "allocC": [12, 12],
     "leaves": [
       {
-        "op": "Recombination",
-        "base": {"op": "@ref", "id": "L0"},
-        "allocA": [3, 2],
-        "allocB": [3, 3],
-        "allocC": [6, 6],
-        "leaves": [
-          {
-            "op": "Project",
-            "keepN": [0, 1, 2],
-            "keepM": [0, 1, 2],
-            "keepP": [1, 2, 3, 4, 5, 6],
-            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-          },
-          {
-            "op": "ConcatCols",
-            "left": {"op": "Atom", "ref": "2x3x3@497eea7"},
-            "right": {"op": "Atom", "ref": "2x3x3@497eea7"}
-          }
-        ]
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "12x5x6@590ea68"}
       },
-      {"op": "Atom", "ref": "5x5x12@61a6cb7"}
+      {"op": "Atom", "ref": "5x5x12@61a6cb73ffb0451138a26505460e4ea9df814407f80a9ab158d38bccaa7deadb"}
     ]
   },
   "n": [10, 11, 24],

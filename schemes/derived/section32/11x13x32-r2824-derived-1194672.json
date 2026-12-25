@@ -1,5 +1,5 @@
 {
-  "lineage_str": "ConcatCols(Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[4, 4, 3], allocB=[5, 4, 4], allocC=[4, 4], leaves=[Recombination(base=4x4x4, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1]), OrientAs(4x4x5, ⟨4,5,4⟩), OrientAs(3x4x5, ⟨3,5,4⟩), Recombination(base=3x4x4, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1])]), Recombination(base=2x2x2, allocA=[6, 5], allocB=[7, 6], allocC=[12, 12], leaves=[Recombination(base=2x2x2, allocA=[3, 3], allocB=[4, 3], allocC=[6, 6], leaves=[3x4x6, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])]), Recombination(base=2x2x2, allocA=[3, 2], allocB=[4, 3], allocC=[6, 6], leaves=[3x4x6, Recombination(base=2x4x6, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ConcatCols(2x3x3, 2x3x3), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])]), Recombination(base=2x2x2, allocA=[3, 2], allocB=[3, 3], allocC=[6, 6], leaves=[Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatCols(2x3x3, 2x3x3)]), KronProduct(2x2x2, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]))]))",
+  "lineage_str": "ConcatCols(Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[4, 4, 3], allocB=[5, 4, 4], allocC=[4, 4], leaves=[4x4x4, Transpose(4x4x5, perm=\"ABC->BCA\"), Transpose(3x4x5, perm=\"ABC->ACB\"), 3x4x4]), Recombination(base=2x2x2, allocA=[6, 5], allocB=[7, 6], allocC=[12, 12], leaves=[Transpose(12x7x6, perm=\"ABC->CBA\"), Transpose(5x12x7, perm=\"ABC->ACB\"), Transpose(12x5x6, perm=\"ABC->BCA\"), Transpose(12x6x6, perm=\"ABC->BCA\")]))",
   "lineage_compact": "R[2x3x3^ABC->CBA; 4,4,3 | 5,4,4 | 4,4] +p R[2x2x2; 6,5 | 7,6 | 12,12]",
   "lineage": {
     "op": "ConcatCols",
@@ -14,42 +14,18 @@
       "allocB": [5, 4, 4],
       "allocC": [4, 4],
       "leaves": [
+        {"op": "Atom", "ref": "4x4x4@929db4e"},
         {
-          "op": "Recombination",
-          "base": {"op": "Atom", "ref": "4x4x4@929db4e407faf85e6ff69a5ab89dbd7c6917d95bdf82e156d5692acc9703527b"},
-          "allocA": [1, 1, 1, 1],
-          "allocB": [1, 1, 1, 1],
-          "allocC": [1, 1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        },
-        {
-          "op": "OrientAs",
-          "n": 4,
-          "m": 5,
-          "p": 4,
-          "axisMap": "mpn",
+          "op": "Transpose",
+          "perm": "ABC->BCA",
           "child": {"op": "Atom", "ref": "4x4x5@c3a71f1"}
         },
         {
-          "op": "OrientAs",
-          "n": 3,
-          "m": 5,
-          "p": 4,
-          "axisMap": "npm",
+          "op": "Transpose",
+          "perm": "ABC->ACB",
           "child": {"op": "Atom", "ref": "3x4x5@6bc7fbe"}
         },
-        {
-          "op": "Recombination",
-          "base": {"op": "Atom", "ref": "3x4x4@644bd5e392bf1f36813d1789373cc4a6c05b27122dbfbe9149e7345f3fa86c05"},
-          "allocA": [1, 1, 1],
-          "allocB": [1, 1, 1, 1],
-          "allocC": [1, 1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        }
+        {"op": "Atom", "ref": "3x4x4@644bd5e"}
       ]
     },
     "right": {
@@ -60,85 +36,24 @@
       "allocC": [12, 12],
       "leaves": [
         {
-          "op": "Recombination",
-          "base": {"op": "@ref", "id": "L0"},
-          "allocA": [3, 3],
-          "allocB": [4, 3],
-          "allocC": [6, 6],
-          "leaves": [
-            {"op": "Atom", "ref": "3x4x6@c197868"},
-            {
-              "op": "Project",
-              "keepN": [0, 1, 2],
-              "keepM": [0, 1, 2],
-              "keepP": [1, 2, 3, 4, 5, 6],
-              "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-            }
-          ]
+          "op": "Transpose",
+          "perm": "ABC->CBA",
+          "child": {"op": "Atom", "ref": "12x7x6@d5ac228"}
         },
         {
-          "op": "Recombination",
-          "base": {"op": "@ref", "id": "L0"},
-          "allocA": [3, 2],
-          "allocB": [4, 3],
-          "allocC": [6, 6],
-          "leaves": [
-            {"op": "Atom", "ref": "3x4x6@c197868"},
-            {
-              "op": "Recombination",
-              "base": {"op": "Atom", "ref": "2x4x6@bddc04d"},
-              "allocA": [1, 1],
-              "allocB": [1, 1, 1, 1],
-              "allocC": [1, 1, 1, 1, 1, 1],
-              "leaves": [
-                {"op": "Atom", "ref": "naive-1x1x1"}
-              ]
-            },
-            {
-              "op": "ConcatCols",
-              "left": {"op": "Atom", "ref": "2x3x3@497eea7"},
-              "right": {"op": "Atom", "ref": "2x3x3@497eea7"}
-            },
-            {
-              "op": "Project",
-              "keepN": [0, 1, 2],
-              "keepM": [0, 1, 2],
-              "keepP": [1, 2, 3, 4, 5, 6],
-              "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-            }
-          ]
+          "op": "Transpose",
+          "perm": "ABC->ACB",
+          "child": {"op": "Atom", "ref": "5x12x7@26218ba"}
         },
         {
-          "op": "Recombination",
-          "base": {"op": "@ref", "id": "L0"},
-          "allocA": [3, 2],
-          "allocB": [3, 3],
-          "allocC": [6, 6],
-          "leaves": [
-            {
-              "op": "Project",
-              "keepN": [0, 1, 2],
-              "keepM": [0, 1, 2],
-              "keepP": [1, 2, 3, 4, 5, 6],
-              "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-            },
-            {
-              "op": "ConcatCols",
-              "left": {"op": "Atom", "ref": "2x3x3@497eea7"},
-              "right": {"op": "Atom", "ref": "2x3x3@497eea7"}
-            }
-          ]
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "12x5x6@590ea68"}
         },
         {
-          "op": "KronProduct",
-          "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-          "inner": {
-            "op": "Project",
-            "keepN": [0, 1, 2],
-            "keepM": [0, 1, 2],
-            "keepP": [1, 2, 3, 4, 5, 6],
-            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-          }
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "12x6x6@040a5b7"}
         }
       ]
     }

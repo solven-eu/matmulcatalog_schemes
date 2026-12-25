@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[4, 4, 3], allocB=[4, 4, 3], allocC=[4, 4], leaves=[Recombination(base=Transpose(3x4x4, perm=\"ABC->CAB\"), allocA=[1, 1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=4x4x4, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=3x3x4, allocA=[1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1])])",
+  "lineage_str": "Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[4, 4, 3], allocB=[4, 4, 3], allocC=[4, 4], leaves=[Transpose(3x4x4, perm=\"ABC->CAB\"), 4x4x4, 3x3x4])",
   "lineage_compact": "R[2x3x3^ABC->CBA; 4,4,3 | 4,4,3 | 4,4]",
   "lineage": {
     "op": "Recombination",
@@ -13,39 +13,12 @@
     "allocC": [4, 4],
     "leaves": [
       {
-        "op": "Recombination",
-        "base": {
-          "op": "Transpose",
-          "perm": "ABC->CAB",
-          "child": {"op": "Atom", "ref": "3x4x4@644bd5e392bf1f36813d1789373cc4a6c05b27122dbfbe9149e7345f3fa86c05"}
-        },
-        "allocA": [1, 1, 1, 1],
-        "allocB": [1, 1, 1],
-        "allocC": [1, 1, 1, 1],
-        "leaves": [
-          {"op": "Atom", "ref": "naive-1x1x1"}
-        ]
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "3x4x4@644bd5e"}
       },
-      {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "4x4x4@929db4e407faf85e6ff69a5ab89dbd7c6917d95bdf82e156d5692acc9703527b"},
-        "allocA": [1, 1, 1, 1],
-        "allocB": [1, 1, 1, 1],
-        "allocC": [1, 1, 1, 1],
-        "leaves": [
-          {"op": "Atom", "ref": "naive-1x1x1"}
-        ]
-      },
-      {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "3x3x4@a5da05f9c305b9f4f041c45b66def9b2ca0fc2d330bf4974bb1c2e863fec89d5"},
-        "allocA": [1, 1, 1],
-        "allocB": [1, 1, 1],
-        "allocC": [1, 1, 1, 1],
-        "leaves": [
-          {"op": "Atom", "ref": "naive-1x1x1"}
-        ]
-      }
+      {"op": "Atom", "ref": "4x4x4@929db4e"},
+      {"op": "Atom", "ref": "3x3x4@a5da05f"}
     ]
   },
   "n": [11, 11, 8],

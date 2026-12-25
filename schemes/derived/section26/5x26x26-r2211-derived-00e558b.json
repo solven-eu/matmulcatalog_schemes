@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x4x4, allocA=[2, 3], allocB=[7, 7, 7, 5], allocC=[7, 7, 6, 6], leaves=[OrientAs(ConcatCols(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), OrientAs(3x4x6, ⟨3,6,4⟩)), ⟨3,7,6⟩), 2x5x7, 3x7x7, 2x7x7, 3x5x7, 3x5x6, OrientAs(2x6x7, ⟨2,7,6⟩)])",
+  "lineage_str": "Recombination(base=2x4x4, allocA=[2, 3], allocB=[7, 7, 7, 5], allocC=[7, 7, 6, 6], leaves=[Transpose(3x6x7, perm=\"ABC->ACB\"), 2x5x7, 3x7x7, 2x7x7, 3x5x7, 3x5x6, Transpose(2x6x7, perm=\"ABC->ACB\")])",
   "lineage_compact": "R[2x4x4; 2,3 | 7,7,7,5 | 7,7,6,6]",
   "lineage": {
     "op": "Recombination",
@@ -9,49 +9,19 @@
     "allocC": [7, 7, 6, 6],
     "leaves": [
       {
-        "op": "OrientAs",
-        "n": 3,
-        "m": 7,
-        "p": 6,
-        "axisMap": "npm",
-        "child": {
-          "op": "ConcatCols",
-          "left": {
-            "op": "Project",
-            "keepN": [0, 1, 2],
-            "keepM": [1, 2, 3, 4, 5, 6],
-            "keepP": [0, 1, 2],
-            "child": {
-              "op": "OrientAs",
-              "n": 3,
-              "m": 7,
-              "p": 3,
-              "axisMap": "mpn",
-              "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-            }
-          },
-          "right": {
-            "op": "OrientAs",
-            "n": 3,
-            "m": 6,
-            "p": 4,
-            "axisMap": "npm",
-            "child": {"op": "Atom", "ref": "3x4x6@c197868"}
-          }
-        }
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "3x6x7@2512d29"}
       },
       {"op": "Atom", "ref": "2x5x7@258f126"},
       {"op": "Atom", "ref": "3x7x7@1e6a476"},
-      {"op": "Atom", "ref": "2x7x7@f028f76"},
+      {"op": "Atom", "ref": "2x7x7@0328f2cdfe0b67a36200ae51a2618478b7a8aa633628d9623414f8de1e05e1c8"},
       {"op": "Atom", "ref": "3x5x7@5908efd"},
       {"op": "Atom", "ref": "3x5x6@14be9c3"},
       {
-        "op": "OrientAs",
-        "n": 2,
-        "m": 7,
-        "p": 6,
-        "axisMap": "npm",
-        "child": {"op": "Atom", "ref": "2x6x7@ed57436"}
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "2x6x7@cd1e85987ce383761b149a844ace94e27e9c11461cfa132fb6a80272d13764d8"}
       }
     ]
   },

@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 6], allocB=[8, 9], allocC=[16, 14], leaves=[Serendipitous(2x3x8 ⊗ ⟨3,3,2⟩), 6x8x16, KronProduct(2x2x2, Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])), Serendipitous(OrientAs(7x2x3, ⟨2,3,7⟩) ⊗ ⟨3,3,2⟩)])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 6], allocB=[8, 9], allocC=[16, 14], leaves=[Transpose(16x6x9, perm=\"ABC->BCA\"), 6x8x16, Transpose(6x14x8, perm=\"ABC->ACB\"), 6x9x14])",
   "lineage_compact": "R[2x2x2; 6,6 | 8,9 | 16,14]",
   "lineage": {
     "op": "Recombination",
@@ -9,41 +9,17 @@
     "allocC": [16, 14],
     "leaves": [
       {
-        "op": "SerendipitousProduct",
-        "n2": 3,
-        "m2": 3,
-        "p2": 2,
-        "base": {"op": "Atom", "ref": "2x3x8@68085a4"}
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "16x6x9@c55717c"}
       },
-      {"op": "Atom", "ref": "6x8x16@d67ed06"},
+      {"op": "Atom", "ref": "6x8x16@d67ed06fdb07ba583ebaf882842662702130787ff04d8faf313d20374df2b667"},
       {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-        "inner": {
-          "op": "Recombination",
-          "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
-          "allocA": [1, 1, 1],
-          "allocB": [1, 1, 1, 1],
-          "allocC": [1, 1, 1, 1, 1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        }
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "6x14x8@1f4aa4d"}
       },
-      {
-        "op": "SerendipitousProduct",
-        "n2": 3,
-        "m2": 3,
-        "p2": 2,
-        "base": {
-          "op": "OrientAs",
-          "n": 2,
-          "m": 3,
-          "p": 7,
-          "axisMap": "mpn",
-          "child": {"op": "Atom", "ref": "7x2x3@7d96426"}
-        }
-      }
+      {"op": "Atom", "ref": "6x9x14@9d0978f"}
     ]
   },
   "n": [12, 17, 30],

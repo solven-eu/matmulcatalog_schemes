@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x4x4, allocA=[4, 3], allocB=[4, 4, 4, 4], allocC=[8, 8, 8, 8], leaves=[3x4x8, ConcatCols(4x4x4, 4x4x4)])",
+  "lineage_str": "Recombination(base=2x4x4, allocA=[4, 3], allocB=[4, 4, 4, 4], allocC=[8, 8, 8, 8], leaves=[3x4x8, 4x4x8])",
   "lineage_compact": "R[2x4x4; 4,3 | 4,4,4,4 | 8,8,8,8]",
   "lineage": {
     "op": "Recombination",
@@ -9,11 +9,7 @@
     "allocC": [8, 8, 8, 8],
     "leaves": [
       {"op": "Atom", "ref": "3x4x8@89c37df"},
-      {
-        "op": "ConcatCols",
-        "left": {"op": "Atom", "ref": "4x4x4@929db4e"},
-        "right": {"op": "Atom", "ref": "4x4x4@929db4e"}
-      }
+      {"op": "Atom", "ref": "4x4x8@6a277a8248cf6903a515ff63c9f93054a34ce9d56c92360a39998820456c3a02"}
     ]
   },
   "n": [7, 16, 32],

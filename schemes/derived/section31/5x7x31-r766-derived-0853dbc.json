@@ -1,5 +1,5 @@
 {
-  "lineage_str": "ConcatCols(5x7x7, Recombination(base=2x2x2, allocA=[3, 2], allocB=[4, 3], allocC=[12, 12], leaves=[ConcatCols(3x4x6, 3x4x6), ConcatCols(2x4x4, 2x4x8), ConcatCols(2x3x3, ConcatCols(2x3x3, ConcatCols(2x3x3, 2x3x3))), ConcatCols(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]))]))",
+  "lineage_str": "ConcatCols(5x7x7, Recombination(base=2x2x2, allocA=[3, 2], allocB=[4, 3], allocC=[12, 12], leaves=[Transpose(3x12x4, perm=\"ABC->ACB\"), Transpose(12x2x4, perm=\"ABC->BCA\"), 2x3x12, Transpose(12x3x3, perm=\"ABC->BCA\")]))",
   "lineage_compact": "5x7x7 +p R[2x2x2; 3,2 | 4,3 | 12,12]",
   "lineage": {
     "op": "ConcatCols",
@@ -12,44 +12,20 @@
       "allocC": [12, 12],
       "leaves": [
         {
-          "op": "ConcatCols",
-          "left": {"op": "Atom", "ref": "3x4x6@c197868"},
-          "right": {"op": "Atom", "ref": "3x4x6@c197868"}
+          "op": "Transpose",
+          "perm": "ABC->ACB",
+          "child": {"op": "Atom", "ref": "3x12x4@dc31897"}
         },
         {
-          "op": "ConcatCols",
-          "left": {"op": "Atom", "ref": "2x4x4@8e5986a"},
-          "right": {"op": "Atom", "ref": "2x4x8@0426307"}
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "12x2x4@cda6ab9"}
         },
+        {"op": "Atom", "ref": "2x3x12@6f4e252"},
         {
-          "op": "ConcatCols",
-          "left": {"op": "Atom", "ref": "2x3x3@497eea7"},
-          "right": {
-            "op": "ConcatCols",
-            "left": {"op": "Atom", "ref": "2x3x3@497eea7"},
-            "right": {
-              "op": "ConcatCols",
-              "left": {"op": "Atom", "ref": "2x3x3@497eea7"},
-              "right": {"op": "Atom", "ref": "2x3x3@497eea7"}
-            }
-          }
-        },
-        {
-          "op": "ConcatCols",
-          "left": {
-            "op": "Project",
-            "keepN": [0, 1, 2],
-            "keepM": [0, 1, 2],
-            "keepP": [1, 2, 3, 4, 5, 6],
-            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-          },
-          "right": {
-            "op": "Project",
-            "keepN": [0, 1, 2],
-            "keepM": [0, 1, 2],
-            "keepP": [1, 2, 3, 4, 5, 6],
-            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-          }
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "12x3x3@96c115e"}
         }
       ]
     }

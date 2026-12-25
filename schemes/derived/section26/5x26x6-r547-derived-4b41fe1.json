@@ -1,5 +1,5 @@
 {
-  "lineage_str": "SumInner(OrientAs(2x5x6, ⟨5,2,6⟩), SumInner(Recombination(base=2x2x2, allocA=[3, 2], allocB=[6, 6], allocC=[3, 3], leaves=[Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), SumInner(2x3x3, 2x3x3)]), Recombination(base=2x2x2, allocA=[3, 2], allocB=[6, 6], allocC=[3, 3], leaves=[Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), SumInner(2x3x3, 2x3x3)])))",
+  "lineage_str": "SumInner(OrientAs(2x5x6, ⟨5,2,6⟩), SumInner(Recombination(base=2x2x2, allocA=[3, 2], allocB=[6, 6], allocC=[3, 3], leaves=[Transpose(3x3x6, perm=\"ABC->BCA\"), Transpose(2x3x6, perm=\"ABC->ACB\")]), Recombination(base=2x2x2, allocA=[3, 2], allocB=[6, 6], allocC=[3, 3], leaves=[Transpose(3x3x6, perm=\"ABC->BCA\"), Transpose(2x3x6, perm=\"ABC->ACB\")])))",
   "lineage_compact": "2x5x6→⟨5,2,6⟩ +m R[2x2x2; 3,2 | 6,6 | 3,3] +m R[2x2x2; 3,2 | 6,6 | 3,3]",
   "lineage": {
     "op": "SumInner",
@@ -21,23 +21,14 @@
         "allocC": [3, 3],
         "leaves": [
           {
-            "op": "Project",
-            "keepN": [0, 1, 2],
-            "keepM": [1, 2, 3, 4, 5, 6],
-            "keepP": [0, 1, 2],
-            "child": {
-              "op": "OrientAs",
-              "n": 3,
-              "m": 7,
-              "p": 3,
-              "axisMap": "mpn",
-              "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-            }
+            "op": "Transpose",
+            "perm": "ABC->BCA",
+            "child": {"op": "Atom", "ref": "3x3x6@d246191"}
           },
           {
-            "op": "SumInner",
-            "left": {"op": "Atom", "ref": "2x3x3@497eea7"},
-            "right": {"op": "Atom", "ref": "2x3x3@497eea7"}
+            "op": "Transpose",
+            "perm": "ABC->ACB",
+            "child": {"op": "Atom", "ref": "2x3x6@f1f8d6e"}
           }
         ]
       },
@@ -49,23 +40,14 @@
         "allocC": [3, 3],
         "leaves": [
           {
-            "op": "Project",
-            "keepN": [0, 1, 2],
-            "keepM": [1, 2, 3, 4, 5, 6],
-            "keepP": [0, 1, 2],
-            "child": {
-              "op": "OrientAs",
-              "n": 3,
-              "m": 7,
-              "p": 3,
-              "axisMap": "mpn",
-              "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-            }
+            "op": "Transpose",
+            "perm": "ABC->BCA",
+            "child": {"op": "Atom", "ref": "3x3x6@d246191"}
           },
           {
-            "op": "SumInner",
-            "left": {"op": "Atom", "ref": "2x3x3@497eea7"},
-            "right": {"op": "Atom", "ref": "2x3x3@497eea7"}
+            "op": "Transpose",
+            "perm": "ABC->ACB",
+            "child": {"op": "Atom", "ref": "2x3x6@f1f8d6e"}
           }
         ]
       }

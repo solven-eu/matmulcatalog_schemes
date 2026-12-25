@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=naive-1x2x2, allocA=[3], allocB=[3, 19], allocC=[2, 24], leaves=[OrientAs(2x3x3, ⟨3,3,2⟩), OrientAs(24x3x3, ⟨3,3,24⟩), OrientAs(2x3x19, ⟨3,19,2⟩), Upstream(repo=tungsten-lang/metaflip-gf2,class=Z,commit=4c7404ca79fab43ea9176ea944e75ccab6023093,path=schemes/3x19x24_m991_Z.json.gz,sha256=7e12271773416510be8affa09e17e8ed6ef5d312de2a1a49ee4345e892d6cbf4)])",
+  "lineage_str": "Recombination(base=naive-1x2x2, allocA=[3], allocB=[3, 19], allocC=[2, 24], leaves=[Transpose(2x3x3, perm=\"ABC->BCA\"), Transpose(24x3x3, perm=\"ABC->BCA\"), Transpose(2x3x19, perm=\"ABC->BCA\"), 3x19x24])",
   "lineage_compact": "R[naive-1x2x2; 3 | 3,19 | 2,24]",
   "lineage": {
     "op": "Recombination",
@@ -9,30 +9,21 @@
     "allocC": [2, 24],
     "leaves": [
       {
-        "op": "OrientAs",
-        "n": 3,
-        "m": 3,
-        "p": 2,
-        "axisMap": "mpn",
+        "op": "Transpose",
+        "perm": "ABC->BCA",
         "child": {"op": "Atom", "ref": "2x3x3@497eea7"}
       },
       {
-        "op": "OrientAs",
-        "n": 3,
-        "m": 3,
-        "p": 24,
-        "axisMap": "mpn",
+        "op": "Transpose",
+        "perm": "ABC->BCA",
         "child": {"op": "Atom", "ref": "24x3x3@90fa562f25f79fa2ef39c23de2fef26f8cda22f43d66fd10904bd086a4b6a21c"}
       },
       {
-        "op": "OrientAs",
-        "n": 3,
-        "m": 19,
-        "p": 2,
-        "axisMap": "mpn",
-        "child": {"op": "Atom", "ref": "2x3x19@b666fc3"}
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "2x3x19@dbf01e1ff251d09ce106b5ed8a3bdc1b3e76bf4a4396b5cfbacda4052ca0fbd3"}
       },
-      {"op": "Atom", "ref": "Upstream(repo=tungsten-lang/metaflip-gf2,class=Z,commit=4c7404ca79fab43ea9176ea944e75ccab6023093,path=schemes/3x19x24_m991_Z.json.gz,sha256=7e12271773416510be8affa09e17e8ed6ef5d312de2a1a49ee4345e892d6cbf4)"}
+      {"op": "Atom", "ref": "3x19x24@ea2aff36fe6f912e6f3295af0bdf50822c16c332de99980607e6a4e3a08c6f89"}
     ]
   },
   "n": [3, 22, 26],

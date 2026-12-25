@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[10, 9], allocB=[12, 11], allocC=[12, 11], leaves=[10x12x12, 10x11x12, OrientAs(9x11x12, ⟨9,12,11⟩), Recombination(base=2x2x2, allocA=[5, 5], allocB=[6, 5], allocC=[6, 5], leaves=[5x6x6, OrientAs(5x5x6, ⟨5,6,5⟩), 5x5x5])])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[10, 9], allocB=[12, 11], allocC=[12, 11], leaves=[10x12x12, 10x11x12, Transpose(9x11x12, perm=\"ABC->ACB\"), 10x11x11])",
   "lineage_compact": "R[2x2x2; 10,9 | 12,11 | 12,11]",
   "lineage": {
     "op": "Recombination",
@@ -8,35 +8,14 @@
     "allocB": [12, 11],
     "allocC": [12, 11],
     "leaves": [
-      {"op": "Atom", "ref": "10x12x12@b7f0ceb"},
-      {"op": "Atom", "ref": "10x11x12@33f0cee"},
+      {"op": "Atom", "ref": "10x12x12@b7f0cebf13ed198e1386e935b02c2a1d7faa1113a85a3a64909bcaa0496477d9"},
+      {"op": "Atom", "ref": "10x11x12@33f0cee5d7c3cbe51a2a47f95d417ad019a0ecdfd9e582d48a6dc3367a56ce45"},
       {
-        "op": "OrientAs",
-        "n": 9,
-        "m": 12,
-        "p": 11,
-        "axisMap": "npm",
-        "child": {"op": "Atom", "ref": "9x11x12@435e5a3"}
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "9x11x12@435e5a39e3eebba4188e885518467c96fe4bbad87105ed733a47b42c4f577767"}
       },
-      {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
-        "allocA": [5, 5],
-        "allocB": [6, 5],
-        "allocC": [6, 5],
-        "leaves": [
-          {"op": "Atom", "ref": "5x6x6@653ce4e"},
-          {
-            "op": "OrientAs",
-            "n": 5,
-            "m": 6,
-            "p": 5,
-            "axisMap": "mpn",
-            "child": {"op": "Atom", "ref": "5x5x6@3420f61"}
-          },
-          {"op": "Atom", "ref": "5x5x5@9728dd0"}
-        ]
-      }
+      {"op": "Atom", "ref": "10x11x11@5fe9d0a3c1b566973ee79c3bac7f5d9db30a16302831797620105c15d6839bb4"}
     ]
   },
   "n": [19, 23, 23],

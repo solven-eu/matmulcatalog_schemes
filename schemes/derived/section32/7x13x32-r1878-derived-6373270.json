@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x3x3, allocA=[3, 4], allocB=[4, 4, 5], allocC=[10, 10, 12], leaves=[4x5x10, 4x5x12, ConcatCols(3x4x6, 3x4x6), ConcatCols(3x5x6, 3x5x6), 3x5x10, ConcatCols(Recombination(base=Transpose(3x3x4, perm=\"ABC->BCA\"), allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])), ConcatCols(Recombination(base=Transpose(2x4x4, perm=\"ABC->CBA\"), allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), 4x4x10), 4x4x10])",
+  "lineage_str": "Recombination(base=2x3x3, allocA=[3, 4], allocB=[4, 4, 5], allocC=[10, 10, 12], leaves=[4x5x10, 4x5x12, Transpose(3x12x4, perm=\"ABC->ACB\"), 3x5x12, 3x5x10, Transpose(3x10x4, perm=\"ABC->ACB\"), 4x4x12, 4x4x10])",
   "lineage_compact": "R[2x3x3; 3,4 | 4,4,5 | 10,10,12]",
   "lineage": {
     "op": "Recombination",
@@ -8,65 +8,22 @@
     "allocB": [4, 4, 5],
     "allocC": [10, 10, 12],
     "leaves": [
-      {"op": "Atom", "ref": "4x5x10@c4db69a"},
-      {"op": "Atom", "ref": "4x5x12@640e987"},
+      {"op": "Atom", "ref": "4x5x10@c4db69a95241c02b5d10c95e09ff12230c83526ce744f5e8567fa14a174e1b35"},
+      {"op": "Atom", "ref": "4x5x12@640e987c996dbd3f2f5cef26c37027d51e901c929ca70a198eed31635cc07e87"},
       {
-        "op": "ConcatCols",
-        "left": {"op": "Atom", "ref": "3x4x6@c197868"},
-        "right": {"op": "Atom", "ref": "3x4x6@c197868"}
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "3x12x4@dc31897"}
       },
+      {"op": "Atom", "ref": "3x5x12@c4ec605da3d98879b8503fc7e79bc796c5f1a6f920d178968c1d440168d9a002"},
+      {"op": "Atom", "ref": "3x5x10@37f632f05bc398ef6993d3f223014ea16e40bb856d917c7ac58e4e607a3125dd"},
       {
-        "op": "ConcatCols",
-        "left": {"op": "Atom", "ref": "3x5x6@14be9c3"},
-        "right": {"op": "Atom", "ref": "3x5x6@14be9c3"}
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "3x10x4@b6c0397"}
       },
-      {"op": "Atom", "ref": "3x5x10@37f632f"},
-      {
-        "op": "ConcatCols",
-        "left": {
-          "op": "Recombination",
-          "base": {
-            "op": "Transpose",
-            "perm": "ABC->BCA",
-            "child": {"op": "Atom", "ref": "3x3x4@a5da05f9c305b9f4f041c45b66def9b2ca0fc2d330bf4974bb1c2e863fec89d5"}
-          },
-          "allocA": [1, 1, 1],
-          "allocB": [1, 1, 1, 1],
-          "allocC": [1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        },
-        "right": {
-          "op": "Recombination",
-          "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
-          "allocA": [1, 1, 1],
-          "allocB": [1, 1, 1, 1],
-          "allocC": [1, 1, 1, 1, 1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        }
-      },
-      {
-        "op": "ConcatCols",
-        "left": {
-          "op": "Recombination",
-          "base": {
-            "op": "Transpose",
-            "perm": "ABC->CBA",
-            "child": {"op": "Atom", "ref": "2x4x4@8cad2d94115a935be395d08eb6a36fef1ac953f78fad3b453f5298e97fcefeb2"}
-          },
-          "allocA": [1, 1, 1, 1],
-          "allocB": [1, 1, 1, 1],
-          "allocC": [1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        },
-        "right": {"op": "Atom", "ref": "4x4x10@022a32b"}
-      },
-      {"op": "Atom", "ref": "4x4x10@022a32b"}
+      {"op": "Atom", "ref": "4x4x12@11df14e"},
+      {"op": "Atom", "ref": "4x4x10@022a32bea6baafd4404d524816a2e3865cedb871b208035fe521884374164a92"}
     ]
   },
   "n": [7, 13, 32],

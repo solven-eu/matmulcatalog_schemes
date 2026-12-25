@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 5], allocB=[10, 9], allocC=[12, 12], leaves=[KronProduct(2x2x2, 3x5x6), SumInner(5x5x12, 5x5x12), Recombination(base=2x2x2, allocA=[3, 2], allocB=[5, 4], allocC=[6, 6], leaves=[3x5x6, 2x5x6, Recombination(base=2x4x6, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), 3x4x6]), Transpose(6x12x9, perm=\"ABC->ACB\")])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 5], allocB=[10, 9], allocC=[12, 12], leaves=[6x10x12, Transpose(12x10x5, perm=\"ABC->CBA\"), 5x9x12, Transpose(6x12x9, perm=\"ABC->ACB\")])",
   "lineage_compact": "R[2x2x2; 6,5 | 10,9 | 12,12]",
   "lineage": {
     "op": "Recombination",
@@ -8,38 +8,13 @@
     "allocB": [10, 9],
     "allocC": [12, 12],
     "leaves": [
+      {"op": "Atom", "ref": "6x10x12@30a83f6"},
       {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-        "inner": {"op": "Atom", "ref": "3x5x6@14be9c3"}
+        "op": "Transpose",
+        "perm": "ABC->CBA",
+        "child": {"op": "Atom", "ref": "12x10x5@739cd4c"}
       },
-      {
-        "op": "SumInner",
-        "left": {"op": "Atom", "ref": "5x5x12@61a6cb7"},
-        "right": {"op": "Atom", "ref": "5x5x12@61a6cb7"}
-      },
-      {
-        "op": "Recombination",
-        "base": {"op": "@ref", "id": "L0"},
-        "allocA": [3, 2],
-        "allocB": [5, 4],
-        "allocC": [6, 6],
-        "leaves": [
-          {"op": "Atom", "ref": "3x5x6@14be9c3"},
-          {"op": "Atom", "ref": "2x5x6@7387644"},
-          {
-            "op": "Recombination",
-            "base": {"op": "Atom", "ref": "2x4x6@bddc04d"},
-            "allocA": [1, 1],
-            "allocB": [1, 1, 1, 1],
-            "allocC": [1, 1, 1, 1, 1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          },
-          {"op": "Atom", "ref": "3x4x6@c197868"}
-        ]
-      },
+      {"op": "Atom", "ref": "5x9x12@27d4f8b"},
       {
         "op": "Transpose",
         "perm": "ABC->ACB",
