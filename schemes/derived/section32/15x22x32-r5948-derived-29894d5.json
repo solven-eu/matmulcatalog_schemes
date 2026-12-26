@@ -26,7 +26,17 @@
         "child": {"op": "Atom", "ref": "4x5x8@ed19319"}
       },
       "5x6x8": {"op": "Atom", "ref": "5x6x8@b476d2a"},
-      "5x8x8": {"op": "Atom", "ref": "5x8x8@e66dbf6"}
+      "5x8x8": {
+        "op": "Recombination",
+        "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
+        "allocA": [3, 2],
+        "allocB": [4, 4],
+        "allocC": [4, 4],
+        "leaves": [
+          {"op": "Atom", "ref": "3x4x4@644bd5e"},
+          {"op": "Atom", "ref": "2x4x4@8cad2d94115a935be395d08eb6a36fef1ac953f78fad3b453f5298e97fcefeb2"}
+        ]
+      }
     }
   },
   "n": [15, 22, 32],

@@ -1,0 +1,36 @@
+{
+  "lineage_str": "Serendipitous(7x2x3 ⊗ ⟨3,12,9⟩)",
+  "lineage_compact": "7x2x3 ⊗ˢ⟨3,12,9⟩",
+  "lineage": {
+    "op": "SerendipitousProduct",
+    "n2": 3,
+    "m2": 12,
+    "p2": 9,
+    "base": {"op": "Atom", "ref": "7x2x3@7d96426"},
+    "innerPins": {
+      "3x12x9": {"op": "Atom", "ref": "3x12x9@1c3f510"},
+      "6x12x9": {"op": "Atom", "ref": "6x12x9@99de852"},
+      "9x12x9": {
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "12x9x9@d2732e5"}
+      }
+    }
+  },
+  "n": [21, 24, 27],
+  "m": 7359,
+  "hash": "c861332fe496db7594717b729e0173227dac2034ae1d10fad6a458a19780fa8d",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub",
+  "verified": true
+}

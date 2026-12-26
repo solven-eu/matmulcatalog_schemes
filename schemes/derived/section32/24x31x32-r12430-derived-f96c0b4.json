@@ -1,6 +1,6 @@
 {
-  "lineage_str": "SumInner(OrientAs(7x24x32, ⟨24,7,32⟩), 24x24x32)",
-  "lineage_compact": "7x24x32→⟨24,7,32⟩ +m 24x24x32",
+  "lineage_str": "SumInner(OrientAs(7x24x32, ⟨24,7,32⟩), ConcatCols(OrientAs(8x24x24, ⟨24,24,8⟩), 24x24x24))",
+  "lineage_compact": "7x24x32→⟨24,7,32⟩ +m 8x24x24→⟨24,24,8⟩ +p 24x24x24",
   "lineage": {
     "op": "SumInner",
     "left": {
@@ -11,7 +11,18 @@
       "axisMap": "mnp",
       "child": {"op": "Atom", "ref": "7x24x32@870bcad80020ef6603b22c68fe2a0cf5d8de4ed64254c64a430b4e5555adc56b"}
     },
-    "right": {"op": "Atom", "ref": "24x24x32@b786a99806fc337cb9133d59d6ee764efe89bbdd8847b09401ddeae7925e3c8c"}
+    "right": {
+      "op": "ConcatCols",
+      "left": {
+        "op": "OrientAs",
+        "n": 24,
+        "m": 24,
+        "p": 8,
+        "axisMap": "mpn",
+        "child": {"op": "Atom", "ref": "8x24x24@696e03e6462823d2c0a8107c82b028be4b848ba15058551a27bb1e8d82182242"}
+      },
+      "right": {"op": "Atom", "ref": "24x24x24@66a5daf6efac044f2f7396fc60fdcb8984f90cffab31c91451d2a8718f59c029"}
+    }
   },
   "n": [24, 31, 32],
   "m": 12430,

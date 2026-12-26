@@ -1,0 +1,47 @@
+{
+  "lineage_str": "Serendipitous(OrientAs(3x4x11, ⟨4,3,11⟩) ⊗ ⟨4,6,2⟩)",
+  "lineage_compact": "3x4x11→⟨4,3,11⟩ ⊗ˢ⟨4,6,2⟩",
+  "lineage": {
+    "op": "SerendipitousProduct",
+    "n2": 4,
+    "m2": 6,
+    "p2": 2,
+    "base": {
+      "op": "OrientAs",
+      "n": 4,
+      "m": 3,
+      "p": 11,
+      "axisMap": "mnp",
+      "child": {"op": "Atom", "ref": "3x4x11@999a6c3"}
+    },
+    "innerPins": {
+      "4x6x2": {
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "2x4x6@bddc04d"}
+      },
+      "4x6x4": {
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "4x4x6@5bb1a46"}
+      },
+      "4x6x6": {"op": "Atom", "ref": "4x6x6@80c5f5a"},
+      "4x6x8": {"op": "Atom", "ref": "4x6x8@8e51fb5"}
+    }
+  },
+  "n": [16, 18, 22],
+  "m": 3643,
+  "hash": "adad070b900dd42ff028fb8738c65f8713be67af02ba3d5473934ec9917b9120",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub",
+  "verified": true
+}

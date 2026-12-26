@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(5x23x28, ⟨23,28,5⟩), OrientAs(23x24x28, ⟨23,28,24⟩))",
-  "lineage_compact": "5x23x28→⟨23,28,5⟩ +p 23x24x28→⟨23,28,24⟩",
+  "lineage_str": "ConcatCols(OrientAs(5x23x28, ⟨23,28,5⟩), OrientAs(ConcatCols(23x24x4, 23x24x24), ⟨23,28,24⟩))",
+  "lineage_compact": "5x23x28→⟨23,28,5⟩ +p 23x24x4 +p 23x24x24→⟨23,28,24⟩",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -17,7 +17,11 @@
       "m": 28,
       "p": 24,
       "axisMap": "npm",
-      "child": {"op": "Atom", "ref": "23x24x28@8098ecf1eb71a6b8a5baabfeda208155f60c661d5cc31c43dfbf711875c6330c"}
+      "child": {
+        "op": "ConcatCols",
+        "left": {"op": "Atom", "ref": "23x24x4@be90e9d55503e89e1713f6b74075d7610b2bafa32bd4d3438eafcb9c343aa221"},
+        "right": {"op": "Atom", "ref": "23x24x24@1cb97968bc89c37fb0396c2e7acc0ec55fe01db6d4a1d099958150f1e5f92878"}
+      }
     }
   },
   "n": [23, 28, 29],

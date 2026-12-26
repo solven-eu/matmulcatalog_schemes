@@ -1,0 +1,67 @@
+{
+  "lineage_str": "ConcatRows(OrientAs(2x5x6, ⟨5,2,6⟩), ConcatRows(OrientAs(Recombination(base=2x6x6, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨6,2,6⟩), OrientAs(Recombination(base=2x6x6, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨6,2,6⟩)))",
+  "lineage_compact": "2x5x6→⟨5,2,6⟩ +n R[2x6x6; 1,1 | 1,1,1,1,1,1 | 1,1,1,1,1,1]→⟨6,2,6⟩ +n R[2x6x6; 1,1 | 1,1,1,1,1,1 | 1,1,1,1,1,1]→⟨6,2,6⟩",
+  "lineage": {
+    "op": "ConcatRows",
+    "top": {
+      "op": "OrientAs",
+      "n": 5,
+      "m": 2,
+      "p": 6,
+      "axisMap": "mnp",
+      "child": {"op": "Atom", "ref": "2x5x6@7387644"}
+    },
+    "bottom": {
+      "op": "ConcatRows",
+      "top": {
+        "op": "OrientAs",
+        "n": 6,
+        "m": 2,
+        "p": 6,
+        "axisMap": "pnm",
+        "child": {
+          "op": "Recombination",
+          "base": {"op": "Atom", "ref": "2x6x6@7fdebe7"},
+          "allocA": [1, 1],
+          "allocB": [1, 1, 1, 1, 1, 1],
+          "allocC": [1, 1, 1, 1, 1, 1],
+          "leaves": [
+            {"op": "Atom", "ref": "naive-1x1x1"}
+          ]
+        }
+      },
+      "bottom": {
+        "op": "OrientAs",
+        "n": 6,
+        "m": 2,
+        "p": 6,
+        "axisMap": "pnm",
+        "child": {
+          "op": "Recombination",
+          "base": {"op": "Atom", "ref": "2x6x6@7fdebe7"},
+          "allocA": [1, 1],
+          "allocB": [1, 1, 1, 1, 1, 1],
+          "allocC": [1, 1, 1, 1, 1, 1],
+          "leaves": [
+            {"op": "Atom", "ref": "naive-1x1x1"}
+          ]
+        }
+      }
+    }
+  },
+  "n": [17, 2, 6],
+  "m": 159,
+  "hash": "0ec126948e0afd9449f8a0857e72c07f0607c2e4ac54592516c6bc37d3b6992c",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub",
+  "verified": true
+}

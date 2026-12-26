@@ -1,0 +1,56 @@
+{
+  "lineage_str": "Serendipitous(OrientAs(3x4x11, ⟨11,3,4⟩) ⊗ ⟨2,10,8⟩)",
+  "lineage_compact": "3x4x11→⟨11,3,4⟩ ⊗ˢ⟨2,10,8⟩",
+  "lineage": {
+    "op": "SerendipitousProduct",
+    "n2": 2,
+    "m2": 10,
+    "p2": 8,
+    "base": {
+      "op": "OrientAs",
+      "n": 11,
+      "m": 3,
+      "p": 4,
+      "axisMap": "pnm",
+      "child": {"op": "Atom", "ref": "3x4x11@6a52439d78dc8de199f3c94906c745096610e2e4a55eb9ddec467b4641d72509"}
+    },
+    "innerPins": {
+      "10x10x8": {
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "8x10x10@97dba4d8746173d3be7e555470b6b8568d04788f3ee47f3d3180a2ca562891da"}
+      },
+      "2x10x8": {
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "2x8x10@9e287b46f913568445975bbf4a3ba09ff28872906e444b304da3398a7ebfba16"}
+      },
+      "4x10x8": {"op": "Atom", "ref": "4x10x8@a38cd5c"},
+      "6x10x8": {
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "6x8x10@d052dd5c826f4b6864330c377a4f5f19c0de479b6efc58ab7c59c6822b4d4424"}
+      },
+      "8x10x8": {
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "10x8x8@947f672"}
+      }
+    }
+  },
+  "n": [22, 30, 32],
+  "m": 11203,
+  "hash": "51f007e466790c10ad1bd710e9e3bca2d1d66138995687148b4eecee32cfbf8e",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

@@ -1,0 +1,42 @@
+{
+  "lineage_str": "Serendipitous(OrientAs(3x4x8, ⟨8,4,3⟩) ⊗ ⟨2,5,9⟩)",
+  "lineage_compact": "3x4x8→⟨8,4,3⟩ ⊗ˢ⟨2,5,9⟩",
+  "lineage": {
+    "op": "SerendipitousProduct",
+    "n2": 2,
+    "m2": 5,
+    "p2": 9,
+    "base": {
+      "op": "OrientAs",
+      "n": 8,
+      "m": 4,
+      "p": 3,
+      "axisMap": "pmn",
+      "child": {"op": "Atom", "ref": "3x4x8@0d952e321fd874cbab0b49a84eb3408ae87f52db68d04cccb2457177076bc113"}
+    },
+    "innerPins": {
+      "2x5x9": {"op": "Atom", "ref": "2x5x9@ee3720253552c96fc223289bdb7a8239a66cd83cd6673020df015781ff73de79"},
+      "4x5x9": {"op": "Atom", "ref": "4x5x9@ec019d6a99ae727e4520574d66ece78b3e4797ee17ae7351a3a2a03312a80bc0"},
+      "6x5x9": {
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "5x6x9@39b966281b2a9e67a3e9e70ce0f45b1ff9419effe732ca81372f8cc1187bec17"}
+      }
+    }
+  },
+  "n": [16, 20, 27],
+  "m": 4875,
+  "hash": "68d6a2f1b62c40b0d34841c9f41b1ce4996c8c605057e7ffa0206f82afa12e36",
+  "fields": [
+    "F2",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F3",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

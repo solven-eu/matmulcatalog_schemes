@@ -1,0 +1,50 @@
+{
+  "lineage_str": "ConcatRows(OrientAs(2x4x5, ⟨5,2,4⟩), ConcatRows(OrientAs(2x4x5, ⟨5,2,4⟩), OrientAs(2x4x11, ⟨11,2,4⟩)))",
+  "lineage_compact": "2x4x5→⟨5,2,4⟩ +n 2x4x5→⟨5,2,4⟩ +n 2x4x11→⟨11,2,4⟩",
+  "lineage": {
+    "op": "ConcatRows",
+    "top": {
+      "op": "OrientAs",
+      "n": 5,
+      "m": 2,
+      "p": 4,
+      "axisMap": "pnm",
+      "child": {"op": "Atom", "ref": "2x4x5@6216e15"}
+    },
+    "bottom": {
+      "op": "ConcatRows",
+      "top": {
+        "op": "OrientAs",
+        "n": 5,
+        "m": 2,
+        "p": 4,
+        "axisMap": "pnm",
+        "child": {"op": "Atom", "ref": "2x4x5@6216e15"}
+      },
+      "bottom": {
+        "op": "OrientAs",
+        "n": 11,
+        "m": 2,
+        "p": 4,
+        "axisMap": "pnm",
+        "child": {"op": "Atom", "ref": "2x4x11@a786a03"}
+      }
+    }
+  },
+  "n": [21, 2, 4],
+  "m": 134,
+  "hash": "8d1dbf5a21cad1254acec7e97a60808050a0edb33ace0ebae828f11480d3f2b9",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub",
+  "verified": true
+}

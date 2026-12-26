@@ -1,0 +1,56 @@
+{
+  "lineage_str": "ConcatCols(Recombination(base=Transpose(2x5x5, perm=\"ABC->CBA\"), allocA=[5, 5, 5, 6, 5], allocB=[5, 5, 6, 5, 6], allocC=[2, 2], leaves=[Transpose(2x5x5, perm=\"ABC->BCA\"), Transpose(2x5x6, perm=\"ABC->BCA\"), Transpose(2x6x6, perm=\"ABC->BCA\")]), SumInner(naive-26x1x26, DIS09Lemma4(n=26)))",
+  "lineage_compact": "R[2x5x5^ABC->CBA; 5,5,5,6,5 | 5,5,6,5,6 | 2,2] +p naive-26x1x26 +m DIS09Lemma4(n=26)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "Recombination",
+      "base": {
+        "op": "Transpose",
+        "perm": "ABC->CBA",
+        "child": {"op": "Atom", "ref": "2x5x5@5e3b69e8989d3ac4c5bd80eb8f6c01e25797d0be4096286bc5fa0f762c281e2f"}
+      },
+      "allocA": [5, 5, 5, 6, 5],
+      "allocB": [5, 5, 6, 5, 6],
+      "allocC": [2, 2],
+      "leaves": [
+        {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "2x5x5@67f5fb7"}
+        },
+        {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "2x5x6@7387644"}
+        },
+        {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "2x6x6@7fdebe7be7e21deb5bcdac78cc6cb92dc59282ec27f49b98fbe945365169c1f3"}
+        }
+      ]
+    },
+    "right": {
+      "op": "SumInner",
+      "left": {"op": "Atom", "ref": "naive-26x1x26"},
+      "right": {"op": "Atom", "ref": "DIS09Lemma4(n=26)"}
+    }
+  },
+  "n": [26, 27, 30],
+  "m": 11145,
+  "hash": "2111b3b8192b3dcbf052284dc5af827e68123f2f60060e0d92883ae0d56d86dd",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub",
+  "verified": true
+}

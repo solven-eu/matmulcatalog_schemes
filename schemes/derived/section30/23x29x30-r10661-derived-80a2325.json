@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=naive-1x1x2, allocA=[23], allocB=[29], allocC=[6, 24], leaves=[Transpose(6x23x29, perm=\"ABC->BCA\"), Transpose(23x24x29, perm=\"ABC->ACB\")])",
+  "lineage_str": "Recombination(base=naive-1x1x2, allocA=[23], allocB=[29], allocC=[6, 24], leaves=[Transpose(6x23x29, perm=\"ABC->BCA\"), Transpose(ConcatCols(OrientAs(5x23x24, ⟨23,24,5⟩), 23x24x24), perm=\"ABC->ACB\")])",
   "lineage_compact": "R[naive-1x1x2; 23 | 29 | 6,24]",
   "lineage": {
     "op": "Recombination",
@@ -16,7 +16,18 @@
       {
         "op": "Transpose",
         "perm": "ABC->ACB",
-        "child": {"op": "Atom", "ref": "23x24x29@1ac7dfd62d4441e317ea6e676012b680d9496c36bffbaab580ed83f491e1d110"}
+        "child": {
+          "op": "ConcatCols",
+          "left": {
+            "op": "OrientAs",
+            "n": 23,
+            "m": 24,
+            "p": 5,
+            "axisMap": "mpn",
+            "child": {"op": "Atom", "ref": "5x23x24@917f7000047a36f1a342edb410ef022b406c7510a1890ce60d3bedec204ae025"}
+          },
+          "right": {"op": "Atom", "ref": "23x24x24@9857086d442431e052b442822586a8d9ec3c03f42740b39549a27936694c752b"}
+        }
       }
     ]
   },

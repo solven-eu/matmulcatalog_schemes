@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[8, 7], allocB=[8, 8], allocC=[8, 8], leaves=[KronProduct(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), 4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e), Recombination(base=2x2x2, allocA=[4, 3], allocB=[4, 4], allocC=[4, 4], leaves=[4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e, 3x4x4-r38-alphatensor_Z-644bd5e])])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[8, 7], allocB=[8, 8], allocC=[8, 8], leaves=[KronProduct(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), 4x4x4), Recombination(base=2x2x2, allocA=[4, 3], allocB=[4, 4], allocC=[4, 4], leaves=[4x4x4, 3x4x4])])",
   "lineage_compact": "R[2x2x2; 8,7 | 8,8 | 8,8]",
   "lineage": {
     "op": "Recombination",
@@ -17,7 +17,7 @@
           "keepP": [1, 2],
           "child": {"op": "Atom", "ref": "2x2x3@682e003"}
         },
-        "inner": {"op": "Atom", "ref": "4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e"}
+        "inner": {"op": "Atom", "ref": "4x4x4@929db4e"}
       },
       {
         "op": "Recombination",
@@ -26,8 +26,8 @@
         "allocB": [4, 4],
         "allocC": [4, 4],
         "leaves": [
-          {"op": "Atom", "ref": "4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e"},
-          {"op": "Atom", "ref": "3x4x4-r38-alphatensor_Z-644bd5e"}
+          {"op": "Atom", "ref": "4x4x4@929db4e"},
+          {"op": "Atom", "ref": "3x4x4@644bd5e"}
         ]
       }
     ]

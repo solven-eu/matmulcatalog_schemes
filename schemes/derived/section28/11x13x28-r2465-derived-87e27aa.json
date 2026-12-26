@@ -1,0 +1,41 @@
+{
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 5], allocB=[7, 6], allocC=[14, 14], leaves=[Transpose(6x14x7, perm=\"ABC->ACB\"), 5x7x14, Transpose(5x14x6, perm=\"ABC->ACB\"), 6x6x14])",
+  "lineage_compact": "R[2x2x2; 6,5 | 7,6 | 14,14]",
+  "lineage": {
+    "op": "Recombination",
+    "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
+    "allocA": [6, 5],
+    "allocB": [7, 6],
+    "allocC": [14, 14],
+    "leaves": [
+      {
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "6x14x7@f804ee8"}
+      },
+      {"op": "Atom", "ref": "5x7x14@1189408"},
+      {
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "5x14x6@295299f"}
+      },
+      {"op": "Atom", "ref": "6x6x14@ee21df4"}
+    ]
+  },
+  "n": [11, 13, 28],
+  "m": 2465,
+  "hash": "87e27aa417078873f473c7c87b4ccf92e9cc6e43ac72398ffaab997b263ee7fc",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub",
+  "verified": true
+}
