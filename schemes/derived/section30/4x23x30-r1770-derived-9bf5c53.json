@@ -1,0 +1,81 @@
+{
+  "lineage_str": "Recombination(base=AxisSplit<1,2,1>=2 :: CANONICAL, allocA=[4], allocB=[3, 20], allocC=[30], leaves=[ConcatCols(OrientAs(3x4x6, ⟨4,3,6⟩), ConcatCols(OrientAs(3x4x6, ⟨4,3,6⟩), ConcatCols(OrientAs(3x4x6, ⟨4,3,6⟩), ConcatCols(OrientAs(3x4x6, ⟨4,3,6⟩), OrientAs(3x4x6, ⟨4,3,6⟩))))), KronProduct(2x4x5, 2x5x6)])",
+  "lineage_compact": "R[AxisSplit<1,2,1>=2 :: CANONICAL; 4 | 3,20 | 30]",
+  "lineage": {
+    "op": "Recombination",
+    "base": {"op": "Atom", "ref": "AxisSplit<1,2,1>=2 :: CANONICAL"},
+    "allocA": [4],
+    "allocB": [3, 20],
+    "allocC": [30],
+    "leaves": [
+      {
+        "op": "ConcatCols",
+        "left": {
+          "op": "OrientAs",
+          "n": 4,
+          "m": 3,
+          "p": 6,
+          "axisMap": "mnp",
+          "child": {"op": "Atom", "ref": "3x4x6@c197868"}
+        },
+        "right": {
+          "op": "ConcatCols",
+          "left": {
+            "op": "OrientAs",
+            "n": 4,
+            "m": 3,
+            "p": 6,
+            "axisMap": "mnp",
+            "child": {"op": "Atom", "ref": "3x4x6@c197868"}
+          },
+          "right": {
+            "op": "ConcatCols",
+            "left": {
+              "op": "OrientAs",
+              "n": 4,
+              "m": 3,
+              "p": 6,
+              "axisMap": "mnp",
+              "child": {"op": "Atom", "ref": "3x4x6@c197868"}
+            },
+            "right": {
+              "op": "ConcatCols",
+              "left": {
+                "op": "OrientAs",
+                "n": 4,
+                "m": 3,
+                "p": 6,
+                "axisMap": "mnp",
+                "child": {"op": "Atom", "ref": "3x4x6@c197868"}
+              },
+              "right": {
+                "op": "OrientAs",
+                "n": 4,
+                "m": 3,
+                "p": 6,
+                "axisMap": "mnp",
+                "child": {"op": "Atom", "ref": "3x4x6@c197868"}
+              }
+            }
+          }
+        }
+      },
+      {
+        "op": "KronProduct",
+        "outer": {"op": "Atom", "ref": "2x4x5@6216e15"},
+        "inner": {"op": "Atom", "ref": "2x5x6@7387644"}
+      }
+    ]
+  },
+  "n": [4, 23, 30],
+  "m": 1770,
+  "hash": "9bf5c53c838b8026f9e12c5d99dec9783b0855993837b1692b1ff5f39b5e8216",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-25"},
+  "scheme_type": "stub",
+  "verified": true
+}
