@@ -1,0 +1,30 @@
+name: Notify matmulcatalog
+
+# matmulcatalog's master records this repository's commit as a submodule pointer. Its
+# advance-schemes-pointer workflow is the only writer of that pointer: tell it at once when
+# master moves here (it also polls hourly, so a missed dispatch only delays it).
+# Needs the MIRROR_TOKEN secret in THIS repository (fine-grained, solven-eu, Contents read/write).
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Dispatch schemes-master-updated
+        env:
+          TOKEN: ${{ secrets.MIRROR_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "::warning::MIRROR_TOKEN is not set in this repository: matmulcatalog will pick up master within the hour"
+            exit 0
+          fi
+          curl -fsS -X POST \
+            -H "Authorization: Bearer $TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/solven-eu/matmulcatalog/dispatches \
+            -d "{\"event_type\":\"schemes-master-updated\",\"client_payload\":{\"sha\":\"${GITHUB_SHA}\"}}"
+          echo "Dispatched for ${GITHUB_SHA:0:12}"

@@ -13,10 +13,25 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
+      # A schemes change may need new code (a new pin class, a new lineage op): it is then a pair
+      # of pull requests with the SAME branch name, here and in matmulcatalog. Validate with that
+      # code branch when it exists, else with master.
+      - name: Code branch to validate with
+        id: code
+        env:
+          HEAD_REF: ${{ github.head_ref }}
+        run: |
+          if [ -n "$HEAD_REF" ] && git ls-remote --exit-code --heads https://github.com/solven-eu/matmulcatalog.git "refs/heads/$HEAD_REF" > /dev/null 2>&1; then
+            echo "ref=$HEAD_REF" >> "$GITHUB_OUTPUT"; echo "Code: same-name branch"
+          else
+            echo "ref=master" >> "$GITHUB_OUTPUT"; echo "Code: master"
+          fi
+
       - name: Checkout matmulcatalog (code)
         uses: actions/checkout@v5
         with:
           repository: solven-eu/matmulcatalog
+          ref: ${{ steps.code.outputs.ref }}
           path: main
 
       - name: Checkout these schemes (the PR)
