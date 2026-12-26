@@ -19,7 +19,7 @@
   "source": "Stapleton 2026",
   "year": 2026,
   "source_url": "https://github.com/dronperminov/FastMatrixMultiplication",
-  "discovery": "TBD",
+  "discovery": false,
   "discovery_note": "Joshua Stapleton, addition-reduced ternary schemes, read from Andrew Perminov's FastMatrixMultiplication (schemes/known/stapleton/additions_reduced_ZT). Auto-imported 2026-11-24 by ImportUpstreamSchemeRepos (exact BigInteger symbolic proof, random spot-check, mod-2 / mod-3 reductions, canonical-disk round-trip). Against this catalog over Q at import time: ties 90. Record status (any ring / Z / ZT class) not yet audited against the dataset's own table — `discovery` stays TBD until it is (RestampContributedProvenance).",
   "notes": "Re-encoded from the upstream Perminov-style JSON (n, m, u, v, w) into the catalog's canonical format — no coefficient was changed. Joshua Stapleton, addition-reduced ternary schemes, read from Andrew Perminov's FastMatrixMultiplication (schemes/known/stapleton/additions_reduced_ZT).",
   "verified": true,
@@ -344,5 +344,17 @@
     }
   },
   "upstream_mirror": "https://github.com/solven-eu/FastMatrixMultiplication",
-  "pinned_copy": {"converted": "2026-12-21", "by": "PinCopies", "note": "Was a copy of the upstream file; now pinned (commit + sha256), the content hash unchanged."}
+  "pinned_copy": {"converted": "2026-12-21", "by": "PinCopies", "note": "Was a copy of the upstream file; now pinned (commit + sha256), the content hash unchanged."},
+  "attribution_for_rank": "Rank obtained by the Kronecker product ⟨2,4,7⟩:45 ⊗ ⟨1,1,2⟩:2 (construction stated by FMM-Lille; every factor held here over Z) — not a discovery of this file's publisher.",
+  "rank_construction": {
+    "kind": "kronecker",
+    "construction": "⟨2,4,7⟩:45 ⊗ ⟨1,1,2⟩:2",
+    "factors": [
+      {"format": "⟨2,4,7⟩:45", "catalog": "2x4x7@bd4f4b3", "origin": "Novikov et ali (AlphaEvolve 2025) (FMM-Lille)"},
+      {"format": "⟨1,1,2⟩:2", "catalog": "naive", "origin": "naive (rank n·m·p)"}
+    ],
+    "field": "Z",
+    "evidence": "https://fmm.univ-lille.fr/2x4x14.html (read 2026-12-25)",
+    "stamped_by": "StampImportRankAttribution 2026-12-25"
+  }
 }

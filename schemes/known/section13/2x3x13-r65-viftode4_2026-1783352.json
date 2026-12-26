@@ -19,7 +19,7 @@
   "source": "viftode4 2026",
   "year": 2026,
   "source_url": "https://github.com/dronperminov/FastMatrixMultiplication",
-  "discovery": "TBD",
+  "discovery": false,
   "discovery_note": "viftode4, addition-reduced ternary schedules (Perminov's issues #25-#27, PRs #24, #28), read from Andrew Perminov's FastMatrixMultiplication (schemes/known/viftode4). Auto-imported 2026-12-16 by ImportUpstreamSchemeRepos (exact BigInteger symbolic proof, random spot-check, mod-2 / mod-3 reductions, canonical-disk round-trip). Against this catalog over Q at import time: ties 65. Record status (any ring / Z / ZT class) not yet audited against the dataset's own table — `discovery` stays TBD until it is (RestampContributedProvenance).",
   "notes": "Re-encoded from the upstream Perminov-style JSON (n, m, u, v, w) into the catalog's canonical format — no coefficient was changed. viftode4, addition-reduced ternary schedules (Perminov's issues #25-#27, PRs #24, #28), read from Andrew Perminov's FastMatrixMultiplication (schemes/known/viftode4).",
   "verified": true,
@@ -262,5 +262,17 @@
     }
   },
   "upstream_mirror": "https://github.com/solven-eu/FastMatrixMultiplication",
-  "pinned_copy": {"converted": "2026-12-21", "by": "PinCopies", "note": "Was a copy of the upstream file; now pinned (commit + sha256), the content hash unchanged."}
+  "pinned_copy": {"converted": "2026-12-21", "by": "PinCopies", "note": "Was a copy of the upstream file; now pinned (commit + sha256), the content hash unchanged."},
+  "attribution_for_rank": "Rank obtained by the decomposition ⟨2,3,3⟩:15 + ⟨2,3,10⟩:50 (construction stated by FMM-Lille; every factor held here over Z) — not a discovery of this file's publisher.",
+  "rank_construction": {
+    "kind": "decomposition",
+    "construction": "⟨2,3,3⟩:15 + ⟨2,3,10⟩:50",
+    "factors": [
+      {"format": "⟨2,3,3⟩:15", "catalog": "2x3x3@d169dc7", "origin": "Hopcroft and Kerr 1971 (FMM-Lille)"},
+      {"format": "⟨2,3,10⟩:50", "catalog": "2x3x10@1d07fb5", "origin": "⟨1×1×2:2⟩ ⊗ ⟨2×3×5:25⟩ (FMM-Lille)"}
+    ],
+    "field": "Z",
+    "evidence": "https://fmm.univ-lille.fr/2x3x13.html (read 2026-12-25)",
+    "stamped_by": "StampImportRankAttribution 2026-12-25"
+  }
 }
