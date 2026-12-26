@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x5x5, allocA=[1, 2], allocB=[5, 5, 5, 6, 5], allocC=[6, 6, 7, 6, 7], leaves=[2x5x6, naive-1x5x6, 2x5x7, naive-1x5x7, 2x6x6, naive-1x6x6, naive-1x6x7, 2x6x7])",
+  "lineage_str": "Recombination(base=2x5x5, allocA=[1, 2], allocB=[5, 5, 5, 6, 5], allocC=[6, 6, 7, 6, 7], leaves=[2x5x6, naive-1x5x6, Recombination(base=2x5x7, allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), naive-1x5x7, Recombination(base=2x6x6, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), naive-1x6x6, naive-1x6x7, Recombination(base=2x6x7, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])])",
   "lineage_compact": "R[2x5x5; 1,2 | 5,5,5,6,5 | 6,6,7,6,7]",
   "lineage": {
     "op": "Recombination",
@@ -10,12 +10,39 @@
     "leaves": [
       {"op": "Atom", "ref": "2x5x6@7387644"},
       {"op": "Atom", "ref": "naive-1x5x6"},
-      {"op": "Atom", "ref": "2x5x7@258f126"},
+      {
+        "op": "Recombination",
+        "base": {"op": "Atom", "ref": "2x5x7@258f126"},
+        "allocA": [1, 1],
+        "allocB": [1, 1, 1, 1, 1],
+        "allocC": [1, 1, 1, 1, 1, 1, 1],
+        "leaves": [
+          {"op": "Atom", "ref": "naive-1x1x1"}
+        ]
+      },
       {"op": "Atom", "ref": "naive-1x5x7"},
-      {"op": "Atom", "ref": "2x6x6@7fdebe7be7e21deb5bcdac78cc6cb92dc59282ec27f49b98fbe945365169c1f3"},
+      {
+        "op": "Recombination",
+        "base": {"op": "Atom", "ref": "2x6x6@7fdebe7"},
+        "allocA": [1, 1],
+        "allocB": [1, 1, 1, 1, 1, 1],
+        "allocC": [1, 1, 1, 1, 1, 1],
+        "leaves": [
+          {"op": "Atom", "ref": "naive-1x1x1"}
+        ]
+      },
       {"op": "Atom", "ref": "naive-1x6x6"},
       {"op": "Atom", "ref": "naive-1x6x7"},
-      {"op": "Atom", "ref": "2x6x7@cd1e85987ce383761b149a844ace94e27e9c11461cfa132fb6a80272d13764d8"}
+      {
+        "op": "Recombination",
+        "base": {"op": "Atom", "ref": "2x6x7@498433d"},
+        "allocA": [1, 1],
+        "allocB": [1, 1, 1, 1, 1, 1],
+        "allocC": [1, 1, 1, 1, 1, 1, 1],
+        "leaves": [
+          {"op": "Atom", "ref": "naive-1x1x1"}
+        ]
+      }
     ]
   },
   "n": [3, 26, 32],

@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[3, 2], allocB=[4, 4], allocC=[12, 12], leaves=[Transpose(3x12x4, perm=\"ABC->ACB\"), Transpose(12x2x4, perm=\"ABC->BCA\")])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[3, 2], allocB=[4, 4], allocC=[12, 12], leaves=[ConcatCols(3x4x6, 3x4x6), ConcatCols(2x4x4, 2x4x8)])",
   "lineage_compact": "R[2x2x2; 3,2 | 4,4 | 12,12]",
   "lineage": {
     "op": "Recombination",
@@ -9,14 +9,14 @@
     "allocC": [12, 12],
     "leaves": [
       {
-        "op": "Transpose",
-        "perm": "ABC->ACB",
-        "child": {"op": "Atom", "ref": "3x12x4@dc31897"}
+        "op": "ConcatCols",
+        "left": {"op": "Atom", "ref": "3x4x6@c197868"},
+        "right": {"op": "Atom", "ref": "3x4x6@c197868"}
       },
       {
-        "op": "Transpose",
-        "perm": "ABC->BCA",
-        "child": {"op": "Atom", "ref": "12x2x4@cda6ab9"}
+        "op": "ConcatCols",
+        "left": {"op": "Atom", "ref": "2x4x4@8e5986a"},
+        "right": {"op": "Atom", "ref": "2x4x8@0426307"}
       }
     ]
   },

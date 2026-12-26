@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 6], allocB=[6, 8], allocC=[9, 12], leaves=[Transpose(12x8x6, perm=\"ABC->CBA\"), 6x6x9, Transpose(12x6x6, perm=\"ABC->BCA\"), 6x8x9])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 6], allocB=[6, 8], allocC=[9, 12], leaves=[KronProduct(2x2x2, 3x4x6), KronProduct(2x3x3, Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1])), KronProduct(2x2x2, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])), Serendipitous(OrientAs(2x3x4, ⟨2,4,3⟩) ⊗ ⟨3,2,3⟩)])",
   "lineage_compact": "R[2x2x2; 6,6 | 6,8 | 9,12]",
   "lineage": {
     "op": "Recombination",
@@ -9,17 +9,65 @@
     "allocC": [9, 12],
     "leaves": [
       {
-        "op": "Transpose",
-        "perm": "ABC->CBA",
-        "child": {"op": "Atom", "ref": "12x8x6@ced9f71"}
+        "op": "KronProduct",
+        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+        "inner": {"op": "Atom", "ref": "3x4x6@c197868"}
       },
-      {"op": "Atom", "ref": "6x6x9@f6dd434"},
       {
-        "op": "Transpose",
-        "perm": "ABC->BCA",
-        "child": {"op": "Atom", "ref": "12x6x6@040a5b7"}
+        "op": "KronProduct",
+        "outer": {"op": "Atom", "ref": "2x3x3@497eea7"},
+        "inner": {
+          "op": "Recombination",
+          "base": {
+            "op": "Transpose",
+            "perm": "ABC->CAB",
+            "child": {"op": "Atom", "ref": "2x3x3@497eea7516980c20e35ba6344c58711a9e9a68af3f51f6e7558b469c5cd104a9"}
+          },
+          "allocA": [1, 1, 1],
+          "allocB": [1, 1],
+          "allocC": [1, 1, 1],
+          "leaves": [
+            {"op": "Atom", "ref": "naive-1x1x1"}
+          ]
+        }
       },
-      {"op": "Atom", "ref": "6x8x9@2c7dca0"}
+      {
+        "op": "KronProduct",
+        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+        "inner": {
+          "op": "Project",
+          "keepN": [0, 1, 2],
+          "keepM": [0, 1, 2],
+          "keepP": [1, 2, 3, 4, 5, 6],
+          "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+        }
+      },
+      {
+        "op": "SerendipitousProduct",
+        "n2": 3,
+        "m2": 2,
+        "p2": 3,
+        "base": {
+          "op": "OrientAs",
+          "n": 2,
+          "m": 4,
+          "p": 3,
+          "axisMap": "npm",
+          "child": {"op": "Atom", "ref": "2x3x4@91c6b69"}
+        },
+        "innerPins": {
+          "3x2x3": {
+            "op": "Transpose",
+            "perm": "ABC->CAB",
+            "child": {"op": "Atom", "ref": "2x3x3@497eea7"}
+          },
+          "3x4x3": {
+            "op": "Transpose",
+            "perm": "ABC->BCA",
+            "child": {"op": "Atom", "ref": "3x3x4@a5da05f"}
+          }
+        }
+      }
     ]
   },
   "n": [12, 14, 21],

@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[9, 9, 9], allocB=[9, 9, 12], allocC=[16, 15], leaves=[Transpose(12x9x15, perm=\"ABC->BAC\"), 9x12x16, 9x9x16, 9x9x15])",
+  "lineage_str": "Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[9, 9, 9], allocB=[9, 9, 12], allocC=[16, 15], leaves=[Serendipitous(3x4x5 ⊗ ⟨3,3,3⟩), Project(9x13x16, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]), 9x9x16, 9x9x15])",
   "lineage_compact": "R[2x3x3^ABC->CBA; 9,9,9 | 9,9,12 | 16,15]",
   "lineage": {
     "op": "Recombination",
@@ -13,13 +13,25 @@
     "allocC": [16, 15],
     "leaves": [
       {
-        "op": "Transpose",
-        "perm": "ABC->BAC",
-        "child": {"op": "Atom", "ref": "12x9x15@935e7bc"}
+        "op": "SerendipitousProduct",
+        "n2": 3,
+        "m2": 3,
+        "p2": 3,
+        "base": {"op": "Atom", "ref": "3x4x5@cd8003c"},
+        "innerPins": {
+          "3x3x3": {"op": "Atom", "ref": "3x3x3@e134de1"},
+          "3x3x6": {"op": "Atom", "ref": "3x3x6@d246191"}
+        }
       },
-      {"op": "Atom", "ref": "9x12x16@e8cfd25"},
-      {"op": "Atom", "ref": "9x9x16@d889f18d346c1b2cabcb32e84d1c086c058abfb765ae6819b954e367d8a1e757"},
-      {"op": "Atom", "ref": "9x9x15@19f51a1dfbcb29df15a525eae55360e7fd8278e76fcd444e40bb5af46f849b27"}
+      {
+        "op": "Project",
+        "keepN": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+        "keepM": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+        "keepP": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+        "child": {"op": "Atom", "ref": "9x13x16@4b0ebf7"}
+      },
+      {"op": "Atom", "ref": "9x9x16@d889f18"},
+      {"op": "Atom", "ref": "9x9x15@19f51a1"}
     ]
   },
   "n": [27, 30, 31],

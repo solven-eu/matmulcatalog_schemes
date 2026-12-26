@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[4, 4], allocB=[12, 11], allocC=[15, 15], leaves=[Transpose(12x15x4, perm=\"ABC->CAB\"), 4x11x15])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[4, 4], allocB=[12, 11], allocC=[15, 15], leaves=[KronProduct(2x3x3, 2x4x5), 4x11x15])",
   "lineage_compact": "R[2x2x2; 4,4 | 12,11 | 15,15]",
   "lineage": {
     "op": "Recombination",
@@ -9,11 +9,11 @@
     "allocC": [15, 15],
     "leaves": [
       {
-        "op": "Transpose",
-        "perm": "ABC->CAB",
-        "child": {"op": "Atom", "ref": "12x15x4@17da851"}
+        "op": "KronProduct",
+        "outer": {"op": "Atom", "ref": "2x3x3@497eea7"},
+        "inner": {"op": "Atom", "ref": "2x4x5@6216e15"}
       },
-      {"op": "Atom", "ref": "4x11x15@17ba1de8c75449673c10e2caae60ed5e78b153c7d8a2845c87bfaf2e2f3ef7a4"}
+      {"op": "Atom", "ref": "4x11x15@17ba1de"}
     ]
   },
   "n": [8, 23, 30],

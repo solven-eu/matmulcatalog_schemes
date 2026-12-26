@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 12], allocB=[12, 12], allocC=[15, 16], leaves=[12x12x16, 12x12x15, 9x12x16, Transpose(12x9x15, perm=\"ABC->BAC\")])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 12], allocB=[12, 12], allocC=[15, 16], leaves=[12x12x16, KronProduct(2x4x5, Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), Project(9x13x16, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]), Serendipitous(3x4x5 ⊗ ⟨3,3,3⟩)])",
   "lineage_compact": "R[2x2x2; 9,12 | 12,12 | 15,16]",
   "lineage": {
     "op": "Recombination",
@@ -8,13 +8,42 @@
     "allocB": [12, 12],
     "allocC": [15, 16],
     "leaves": [
-      {"op": "Atom", "ref": "12x12x16@d48e4cca3f41299331f4e62c4c524f73e786a354b09e85d59c19a08adb5c58fb"},
-      {"op": "Atom", "ref": "12x12x15@1368ab8"},
-      {"op": "Atom", "ref": "9x12x16@e8cfd25"},
+      {"op": "Atom", "ref": "12x12x16@d48e4cc"},
       {
-        "op": "Transpose",
-        "perm": "ABC->BAC",
-        "child": {"op": "Atom", "ref": "12x9x15@935e7bc"}
+        "op": "KronProduct",
+        "outer": {"op": "Atom", "ref": "2x4x5@6216e15"},
+        "inner": {
+          "op": "Project",
+          "keepN": [1, 2, 3, 4, 5, 6],
+          "keepM": [0, 1, 2],
+          "keepP": [0, 1, 2],
+          "child": {
+            "op": "OrientAs",
+            "n": 7,
+            "m": 3,
+            "p": 3,
+            "axisMap": "pnm",
+            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+          }
+        }
+      },
+      {
+        "op": "Project",
+        "keepN": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+        "keepM": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+        "keepP": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+        "child": {"op": "Atom", "ref": "9x13x16@4b0ebf7"}
+      },
+      {
+        "op": "SerendipitousProduct",
+        "n2": 3,
+        "m2": 3,
+        "p2": 3,
+        "base": {"op": "Atom", "ref": "3x4x5@cd8003c"},
+        "innerPins": {
+          "3x3x3": {"op": "Atom", "ref": "3x3x3@e134de1"},
+          "3x3x6": {"op": "Atom", "ref": "3x3x6@d246191"}
+        }
       }
     ]
   },

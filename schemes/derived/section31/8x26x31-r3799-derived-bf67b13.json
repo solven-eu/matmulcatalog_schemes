@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x3x3, allocA=[4, 4], allocB=[8, 9, 9], allocC=[10, 11, 10], leaves=[4x9x10, Transpose(4x10x8, perm=\"ABC->ACB\"), 4x9x11, 4x8x11])",
+  "lineage_str": "Recombination(base=2x3x3, allocA=[4, 4], allocB=[8, 9, 9], allocC=[10, 11, 10], leaves=[4x9x10, KronProduct(2x2x2, 2x4x5), 4x9x11, Recombination(base=2x2x2, allocA=[2, 2], allocB=[4, 4], allocC=[6, 5], leaves=[Recombination(base=2x4x6, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), 2x4x5])])",
   "lineage_compact": "R[2x3x3; 4,4 | 8,9,9 | 10,11,10]",
   "lineage": {
     "op": "Recombination",
@@ -8,14 +8,33 @@
     "allocB": [8, 9, 9],
     "allocC": [10, 11, 10],
     "leaves": [
-      {"op": "Atom", "ref": "4x9x10@cdbf4b32a769888fe16bc8ae569ac4248415b61693c20dfda3c1bc6d9d73f059"},
+      {"op": "Atom", "ref": "4x9x10@cdbf4b3"},
       {
-        "op": "Transpose",
-        "perm": "ABC->ACB",
-        "child": {"op": "Atom", "ref": "4x10x8@a38cd5c"}
+        "op": "KronProduct",
+        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+        "inner": {"op": "Atom", "ref": "2x4x5@6216e15"}
       },
-      {"op": "Atom", "ref": "4x9x11@58d6c5a6b01a42b00bfbce1ff4e479a068da5360d35093b1af64220c0efd5fc8"},
-      {"op": "Atom", "ref": "4x8x11@cf9eaee"}
+      {"op": "Atom", "ref": "4x9x11@58d6c5a"},
+      {
+        "op": "Recombination",
+        "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
+        "allocA": [2, 2],
+        "allocB": [4, 4],
+        "allocC": [6, 5],
+        "leaves": [
+          {
+            "op": "Recombination",
+            "base": {"op": "Atom", "ref": "2x4x6@bddc04d"},
+            "allocA": [1, 1],
+            "allocB": [1, 1, 1, 1],
+            "allocC": [1, 1, 1, 1, 1, 1],
+            "leaves": [
+              {"op": "Atom", "ref": "naive-1x1x1"}
+            ]
+          },
+          {"op": "Atom", "ref": "2x4x5@6216e15"}
+        ]
+      }
     ]
   },
   "n": [8, 26, 31],

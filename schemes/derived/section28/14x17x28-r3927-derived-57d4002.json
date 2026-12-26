@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 8], allocB=[8, 9], allocC=[14, 14], leaves=[8x9x14, 8x8x14, Transpose(6x14x8, perm=\"ABC->ACB\"), 6x9x14])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 8], allocB=[8, 9], allocC=[14, 14], leaves=[Serendipitous(OrientAs(7x2x3, ⟨2,3,7⟩) ⊗ ⟨4,3,2⟩), KronProduct(2x2x2, 4x4x7), KronProduct(2x2x2, Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])), Serendipitous(OrientAs(7x2x3, ⟨2,3,7⟩) ⊗ ⟨3,3,2⟩)])",
   "lineage_compact": "R[2x2x2; 6,8 | 8,9 | 14,14]",
   "lineage": {
     "op": "Recombination",
@@ -8,14 +8,79 @@
     "allocB": [8, 9],
     "allocC": [14, 14],
     "leaves": [
-      {"op": "Atom", "ref": "8x9x14@aaea5ed"},
-      {"op": "Atom", "ref": "8x8x14@ea8fd92"},
       {
-        "op": "Transpose",
-        "perm": "ABC->ACB",
-        "child": {"op": "Atom", "ref": "6x14x8@1f4aa4d"}
+        "op": "SerendipitousProduct",
+        "n2": 4,
+        "m2": 3,
+        "p2": 2,
+        "base": {
+          "op": "OrientAs",
+          "n": 2,
+          "m": 3,
+          "p": 7,
+          "axisMap": "mpn",
+          "child": {"op": "Atom", "ref": "7x2x3@7d96426"}
+        },
+        "innerPins": {
+          "4x3x2": {
+            "op": "Transpose",
+            "perm": "ABC->CBA",
+            "child": {"op": "Atom", "ref": "2x3x4@91c6b69"}
+          },
+          "4x3x4": {
+            "op": "Transpose",
+            "perm": "ABC->CAB",
+            "child": {"op": "Atom", "ref": "3x4x4@644bd5e"}
+          },
+          "4x3x6": {
+            "op": "Transpose",
+            "perm": "ABC->BAC",
+            "child": {"op": "Atom", "ref": "3x4x6@c197868"}
+          }
+        }
       },
-      {"op": "Atom", "ref": "6x9x14@9d0978f"}
+      {
+        "op": "KronProduct",
+        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+        "inner": {"op": "Atom", "ref": "4x4x7@d4e8670"}
+      },
+      {
+        "op": "KronProduct",
+        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+        "inner": {
+          "op": "Recombination",
+          "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
+          "allocA": [1, 1, 1],
+          "allocB": [1, 1, 1, 1],
+          "allocC": [1, 1, 1, 1, 1, 1, 1],
+          "leaves": [
+            {"op": "Atom", "ref": "naive-1x1x1"}
+          ]
+        }
+      },
+      {
+        "op": "SerendipitousProduct",
+        "n2": 3,
+        "m2": 3,
+        "p2": 2,
+        "base": {
+          "op": "OrientAs",
+          "n": 2,
+          "m": 3,
+          "p": 7,
+          "axisMap": "mpn",
+          "child": {"op": "Atom", "ref": "7x2x3@7d96426"}
+        },
+        "innerPins": {
+          "3x3x2": {
+            "op": "Transpose",
+            "perm": "ABC->BCA",
+            "child": {"op": "Atom", "ref": "2x3x3@497eea7"}
+          },
+          "3x3x4": {"op": "Atom", "ref": "3x3x4@a5da05f"},
+          "3x3x6": {"op": "Atom", "ref": "3x3x6@d246191"}
+        }
+      }
     ]
   },
   "n": [14, 17, 28],
