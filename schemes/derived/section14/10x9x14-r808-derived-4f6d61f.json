@@ -1,24 +1,5 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(2x9x10-r140-hk71-433453b, ⟨10,9,2⟩), Project(10x9x13, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepP=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]))",
-  "lineage_compact": "2x9x10-r140-hk71-433453b→⟨10,9,2⟩ +p 10x9x13 ↓[0,1,2,3,4,5,6,7,8,9|0,1,2,3,4,5,6,7,8|1,2,3,4,5,6,7,8,9,10,11,12]",
-  "lineage": {
-    "op": "ConcatCols",
-    "left": {
-      "op": "OrientAs",
-      "n": 10,
-      "m": 9,
-      "p": 2,
-      "axisMap": "pmn",
-      "child": {"op": "Atom", "ref": "2x9x10-r140-hk71-433453b"}
-    },
-    "right": {
-      "op": "Project",
-      "keepN": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
-      "keepM": [0, 1, 2, 3, 4, 5, 6, 7, 8],
-      "keepP": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-      "child": {"op": "Atom", "ref": "10x9x13@8c62898"}
-    }
-  },
+  "lineage_unreproducible": {"reason": "the recorded lineage no longer rebuilds these matrices (its moving leaves now resolve to other schemes); the matrices are kept as the only record of this scheme, the lineage is kept as text for history only and is not a recipe", "checked": "2026-12-26", "replay": "BETTER: replays to r802 (stored r808), content aeaf194 instead of 4f6d61f", "lineage_compact": "2x9x10-r140-hk71-433453b→⟨10,9,2⟩ +p 10x9x13 ↓[0,1,2,3,4,5,6,7,8,9|0,1,2,3,4,5,6,7,8|1,2,3,4,5,6,7,8,9,10,11,12]"},
   "n": [10, 9, 14],
   "m": 808,
   "u_sparse": {

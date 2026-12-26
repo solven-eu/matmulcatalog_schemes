@@ -1,42 +1,5 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(ConcatRows(Recombination(base=Transpose(2x4x5, perm=\"ABC->BCA\"), allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), OrientAs(2x5x6-r47-alphaevolve-7387644, ⟨6,5,2⟩)), ⟨2,10,5⟩), 2x10x10-r155-hk71-177ef8b)",
-  "lineage_compact": "R[2x4x5^ABC->BCA; 1,1,1,1 | 1,1,1,1,1 | 1,1] +n 2x5x6-r47-alphaevolve-7387644→⟨6,5,2⟩→⟨2,10,5⟩ +p 2x10x10-r155-hk71-177ef8b",
-  "lineage": {
-    "op": "ConcatCols",
-    "left": {
-      "op": "OrientAs",
-      "n": 2,
-      "m": 10,
-      "p": 5,
-      "axisMap": "pnm",
-      "child": {
-        "op": "ConcatRows",
-        "top": {
-          "op": "Recombination",
-          "base": {
-            "op": "Transpose",
-            "perm": "ABC->BCA",
-            "child": {"op": "Atom", "ref": "2x4x5@6216e1524c45656324cbdfd4107eab950cdff4a85a8c97d03d92c1adf609a69f"}
-          },
-          "allocA": [1, 1, 1, 1],
-          "allocB": [1, 1, 1, 1, 1],
-          "allocC": [1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        },
-        "bottom": {
-          "op": "OrientAs",
-          "n": 6,
-          "m": 5,
-          "p": 2,
-          "axisMap": "pmn",
-          "child": {"op": "Atom", "ref": "2x5x6-r47-alphaevolve-7387644"}
-        }
-      }
-    },
-    "right": {"op": "Atom", "ref": "2x10x10-r155-hk71-177ef8b"}
-  },
+  "lineage_unreproducible": {"reason": "the recorded lineage no longer rebuilds these matrices (its moving leaves now resolve to other schemes); the matrices are kept as the only record of this scheme, the lineage is kept as text for history only and is not a recipe", "checked": "2026-12-26", "replay": "BETTER: replays to r227 (stored r234), content 75a40de instead of 3000170", "lineage_compact": "R[2x4x5^ABC->BCA; 1,1,1,1 | 1,1,1,1,1 | 1,1] +n 2x5x6-r47-alphaevolve-7387644→⟨6,5,2⟩→⟨2,10,5⟩ +p 2x10x10-r155-hk71-177ef8b"},
   "n": [2, 10, 15],
   "m": 234,
   "u_sparse": {

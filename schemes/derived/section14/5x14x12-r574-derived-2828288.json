@@ -1,43 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[3, 2], allocB=[7, 7], allocC=[6, 6], leaves=[SumInner(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), 3x4x6-r54-alphaevolve-c197868), OrientAs(Recombination(base=ext[2x6x7-r66-perminov_ZT-ed57436.json] / <2,6,7>=66 :: CANONICAL, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨2,7,6⟩)])",
-  "lineage_compact": "R[2x2x2; 3,2 | 7,7 | 6,6]",
-  "lineage": {
-    "op": "Recombination",
-    "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
-    "allocA": [3, 2],
-    "allocB": [7, 7],
-    "allocC": [6, 6],
-    "leaves": [
-      {
-        "op": "SumInner",
-        "left": {
-          "op": "Project",
-          "keepN": [0, 1, 2],
-          "keepM": [0, 1, 2],
-          "keepP": [1, 2, 3, 4, 5, 6],
-          "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-        },
-        "right": {"op": "Atom", "ref": "3x4x6-r54-alphaevolve-c197868"}
-      },
-      {
-        "op": "OrientAs",
-        "n": 2,
-        "m": 7,
-        "p": 6,
-        "axisMap": "npm",
-        "child": {
-          "op": "Recombination",
-          "base": {"op": "Atom", "ref": "ext[2x6x7-r66-perminov_ZT-ed57436.json] / <2,6,7>=66 :: CANONICAL"},
-          "allocA": [1, 1],
-          "allocB": [1, 1, 1, 1, 1, 1],
-          "allocC": [1, 1, 1, 1, 1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        }
-      }
-    ]
-  },
+  "lineage_unreproducible": {"reason": "the recorded lineage no longer rebuilds these matrices (its moving leaves now resolve to other schemes); the matrices are kept as the only record of this scheme, the lineage is kept as text for history only and is not a recipe", "checked": "2026-12-26", "replay": "BETTER: replays to r571 (stored r574), content 0cb09e7 instead of 2828288", "lineage_compact": "R[2x2x2; 3,2 | 7,7 | 6,6]"},
   "n": [5, 14, 12],
   "m": 574,
   "u_sparse": {

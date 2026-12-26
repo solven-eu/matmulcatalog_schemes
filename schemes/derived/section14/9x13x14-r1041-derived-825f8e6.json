@@ -1,21 +1,5 @@
 {
-  "lineage_str": "Recombination(base=Transpose(2x3x3, perm=\"ABC->BBA\"), allocA=[3, 3, 3], allocB=[5, 4, 4], allocC=[7, 7], leaves=[3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad, 3x5x7-r79-perminov_Z-5908efd])",
-  "lineage_compact": "R[2x3x3^ABC->BBA; 3,3,3 | 5,4,4 | 7,7]",
-  "lineage": {
-    "op": "Recombination",
-    "base": {
-      "op": "Transpose",
-      "perm": "ABC->BBA",
-      "child": {"op": "Atom", "ref": "2x3x3@497eea7516980c20e35ba6344c58711a9e9a68af3f51f6e7558b469c5cd104a9"}
-    },
-    "allocA": [3, 3, 3],
-    "allocB": [5, 4, 4],
-    "allocC": [7, 7],
-    "leaves": [
-      {"op": "Atom", "ref": "3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad"},
-      {"op": "Atom", "ref": "3x5x7-r79-perminov_Z-5908efd"}
-    ]
-  },
+  "lineage_unreproducible": {"reason": "the recorded lineage no longer rebuilds these matrices (its moving leaves now resolve to other schemes); the matrices are kept as the only record of this scheme, the lineage is kept as text for history only and is not a recipe", "checked": "2026-12-26", "replay": "SAME_RANK: replays to r1041 (stored r1041), content a3fee41 instead of 825f8e6", "lineage_compact": "R[2x3x3^ABC->BBA; 3,3,3 | 5,4,4 | 7,7]"},
   "n": [9, 13, 14],
   "m": 1041,
   "u_sparse": {
