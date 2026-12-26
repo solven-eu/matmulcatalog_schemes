@@ -1,0 +1,41 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/9x19x23-r2279.json,sha256=5d5e0e7ea65d93639c6f379b661c9a4b2fa9d3acad2e9f7e67210ab6cb82c159), ⟨19,23,9⟩), OrientAs(Upstream(repo=gsidebottom/mat_mul,class=Q,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=large/19x22x23_5173_rational/19x22x23_m5173_Q.json.gz,sha256=277df5338895d1a24eb403c16300373b6f091cd692a650c49b17e3294d02f41a), ⟨19,23,22⟩))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/9x19x23-r2279.json,sha256=5d5e0e7ea65d93639c6f379b661c9a4b2fa9d3acad2e9f7e67210ab6cb82c159)→⟨19,23,9⟩ +p Upstream(repo=gsidebottom/mat_mul,class=Q,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=large/19x22x23_5173_rational/19x22x23_m5173_Q.json.gz,sha256=277df5338895d1a24eb403c16300373b6f091cd692a650c49b17e3294d02f41a)→⟨19,23,22⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 19,
+      "m": 23,
+      "p": 9,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/9x19x23-r2279.json,sha256=5d5e0e7ea65d93639c6f379b661c9a4b2fa9d3acad2e9f7e67210ab6cb82c159)"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 19,
+      "m": 23,
+      "p": 22,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=gsidebottom/mat_mul,class=Q,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=large/19x22x23_5173_rational/19x22x23_m5173_Q.json.gz,sha256=277df5338895d1a24eb403c16300373b6f091cd692a650c49b17e3294d02f41a)"}
+    }
+  },
+  "n": [19, 23, 31],
+  "m": 7452,
+  "hash": "a47b90c4d41e9f191c588e2319a6293b7d0a2e18059431aca1d74c0e5544f100",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Below the 7469 Aviv Orly posted for this format in https://github.com/solven-eu/matmulcatalog/issues/44 (2026-12-09, CC BY 4.0), the best rank we knew of; a lineage of catalog atoms. A bound, not an optimum.",
+  "reproduces_issue": "https://github.com/solven-eu/matmulcatalog/issues/44"
+}
