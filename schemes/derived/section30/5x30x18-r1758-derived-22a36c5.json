@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x3x3, allocA=[3, 2], allocB=[10, 10, 10], allocC=[6, 6, 6], leaves=[SumInner(2x5x6, 2x5x6), SumInner(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), SumInner(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), 3x4x6))])",
+  "lineage_str": "Recombination(base=2x3x3, allocA=[3, 2], allocB=[10, 10, 10], allocC=[6, 6, 6], leaves=[Transpose(2x6x10, perm=\"ABC->ACB\"), Transpose(10x3x6, perm=\"ABC->BAC\")])",
   "lineage_compact": "R[2x3x3; 3,2 | 10,10,10 | 6,6,6]",
   "lineage": {
     "op": "Recombination",
@@ -9,30 +9,14 @@
     "allocC": [6, 6, 6],
     "leaves": [
       {
-        "op": "SumInner",
-        "left": {"op": "Atom", "ref": "2x5x6@7387644"},
-        "right": {"op": "Atom", "ref": "2x5x6@7387644"}
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "2x6x10@fdf6ac9604e15b1d1e853e1929e32e1478b154d214368592c21b1f603882c8c2"}
       },
       {
-        "op": "SumInner",
-        "left": {
-          "op": "Project",
-          "keepN": [0, 1, 2],
-          "keepM": [0, 1, 2],
-          "keepP": [1, 2, 3, 4, 5, 6],
-          "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-        },
-        "right": {
-          "op": "SumInner",
-          "left": {
-            "op": "Project",
-            "keepN": [0, 1, 2],
-            "keepM": [0, 1, 2],
-            "keepP": [1, 2, 3, 4, 5, 6],
-            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-          },
-          "right": {"op": "Atom", "ref": "3x4x6@c197868"}
-        }
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "10x3x6@0ba43ad"}
       }
     ]
   },

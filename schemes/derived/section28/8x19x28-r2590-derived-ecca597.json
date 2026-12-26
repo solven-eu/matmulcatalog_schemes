@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[4, 4], allocB=[10, 9], allocC=[14, 14], leaves=[KronProduct(2x2x2, Recombination(base=2x5x7, allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])), 4x9x14])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[4, 4], allocB=[10, 9], allocC=[14, 14], leaves=[4x10x14, 4x9x14])",
   "lineage_compact": "R[2x2x2; 4,4 | 10,9 | 14,14]",
   "lineage": {
     "op": "Recombination",
@@ -8,20 +8,7 @@
     "allocB": [10, 9],
     "allocC": [14, 14],
     "leaves": [
-      {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-        "inner": {
-          "op": "Recombination",
-          "base": {"op": "Atom", "ref": "2x5x7@258f126"},
-          "allocA": [1, 1],
-          "allocB": [1, 1, 1, 1, 1],
-          "allocC": [1, 1, 1, 1, 1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        }
-      },
+      {"op": "Atom", "ref": "4x10x14@2d27d62"},
       {"op": "Atom", "ref": "4x9x14@b378562"}
     ]
   },
@@ -36,6 +23,7 @@
     "R",
     "C"
   ],
+  "fields_not": [],
   "scheme_type": "stub",
   "verified": true,
   "additions": 118604,

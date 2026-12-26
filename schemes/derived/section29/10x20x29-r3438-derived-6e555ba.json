@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x4x4, allocA=[5, 5], allocB=[5, 5, 5, 5], allocC=[7, 7, 7, 8], leaves=[5x5x7, Recombination(base=5x5x8, allocA=[1, 1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])])",
+  "lineage_str": "Recombination(base=2x4x4, allocA=[5, 5], allocB=[5, 5, 5, 5], allocC=[7, 7, 7, 8], leaves=[5x5x7, 5x5x8])",
   "lineage_compact": "R[2x4x4; 5,5 | 5,5,5,5 | 7,7,7,8]",
   "lineage": {
     "op": "Recombination",
@@ -9,16 +9,7 @@
     "allocC": [7, 7, 7, 8],
     "leaves": [
       {"op": "Atom", "ref": "5x5x7@9d68374"},
-      {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "5x5x8@2554eb2"},
-        "allocA": [1, 1, 1, 1, 1],
-        "allocB": [1, 1, 1, 1, 1],
-        "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
-        "leaves": [
-          {"op": "Atom", "ref": "naive-1x1x1"}
-        ]
-      }
+      {"op": "Atom", "ref": "5x5x8@2554eb2"}
     ]
   },
   "n": [10, 20, 29],
@@ -32,6 +23,7 @@
     "R",
     "C"
   ],
+  "fields_not": [],
   "scheme_type": "stub",
   "verified": true,
   "additions": 122694,

@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[7, 6], allocB=[10, 9], allocC=[13, 12], leaves=[Recombination(base=2x2x2, allocA=[4, 3], allocB=[5, 5], allocC=[7, 6], leaves=[4x5x7, Recombination(base=3x5x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), 4x5x6, 3x5x6]), Recombination(base=2x2x2, allocA=[3, 3], allocB=[5, 5], allocC=[7, 6], leaves=[Recombination(base=3x5x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), 3x5x6]), 7x10x12, 6x9x13, 7x9x12, KronProduct(2x2x2, 3x5x6), Recombination(base=2x2x2, allocA=[4, 3], allocB=[5, 4], allocC=[7, 6], leaves=[4x5x7, Recombination(base=3x5x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), 4x5x6, Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), 4x4x6, 3x5x6, 4x4x7])])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[7, 6], allocB=[10, 9], allocC=[13, 12], leaves=[7x10x13, 6x10x13, 7x10x12, 6x9x13, 7x9x12, 6x10x12, 7x9x13])",
   "lineage_compact": "R[2x2x2; 7,6 | 10,9 | 13,12]",
   "lineage": {
     "op": "Recombination",
@@ -8,90 +8,13 @@
     "allocB": [10, 9],
     "allocC": [13, 12],
     "leaves": [
-      {
-        "op": "Recombination",
-        "base": {"op": "@ref", "id": "L0"},
-        "allocA": [4, 3],
-        "allocB": [5, 5],
-        "allocC": [7, 6],
-        "leaves": [
-          {"op": "Atom", "ref": "4x5x7@4c05684afe2d51e73f7471365c76fe0a1929f0712452ad433f4b4378d0126811"},
-          {
-            "op": "Recombination",
-            "base": {"op": "Atom", "ref": "3x5x7@5908efd"},
-            "allocA": [1, 1, 1],
-            "allocB": [1, 1, 1, 1, 1],
-            "allocC": [1, 1, 1, 1, 1, 1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          },
-          {"op": "Atom", "ref": "4x5x6@8aa8e60"},
-          {"op": "Atom", "ref": "3x5x6@14be9c3"}
-        ]
-      },
-      {
-        "op": "Recombination",
-        "base": {"op": "@ref", "id": "L0"},
-        "allocA": [3, 3],
-        "allocB": [5, 5],
-        "allocC": [7, 6],
-        "leaves": [
-          {
-            "op": "Recombination",
-            "base": {"op": "Atom", "ref": "3x5x7@5908efd"},
-            "allocA": [1, 1, 1],
-            "allocB": [1, 1, 1, 1, 1],
-            "allocC": [1, 1, 1, 1, 1, 1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          },
-          {"op": "Atom", "ref": "3x5x6@14be9c3"}
-        ]
-      },
-      {"op": "Atom", "ref": "7x10x12@6bea6f4"},
-      {"op": "Atom", "ref": "6x9x13@9f65e87"},
-      {"op": "Atom", "ref": "7x9x12@bed063c"},
-      {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-        "inner": {"op": "Atom", "ref": "3x5x6@14be9c3"}
-      },
-      {
-        "op": "Recombination",
-        "base": {"op": "@ref", "id": "L0"},
-        "allocA": [4, 3],
-        "allocB": [5, 4],
-        "allocC": [7, 6],
-        "leaves": [
-          {"op": "Atom", "ref": "4x5x7@4c05684afe2d51e73f7471365c76fe0a1929f0712452ad433f4b4378d0126811"},
-          {
-            "op": "Recombination",
-            "base": {"op": "Atom", "ref": "3x5x7@5908efd"},
-            "allocA": [1, 1, 1],
-            "allocB": [1, 1, 1, 1, 1],
-            "allocC": [1, 1, 1, 1, 1, 1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          },
-          {"op": "Atom", "ref": "4x5x6@8aa8e60"},
-          {
-            "op": "Recombination",
-            "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
-            "allocA": [1, 1, 1],
-            "allocB": [1, 1, 1, 1],
-            "allocC": [1, 1, 1, 1, 1, 1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          },
-          {"op": "Atom", "ref": "4x4x6@5bb1a46"},
-          {"op": "Atom", "ref": "3x5x6@14be9c3"},
-          {"op": "Atom", "ref": "4x4x7@d4e8670"}
-        ]
-      }
+      {"op": "Atom", "ref": "7x10x13@3adfdbdbeed04f619788d59f9caaefb39e09f832cf4162e18a3122eb560ef1d5"},
+      {"op": "Atom", "ref": "6x10x13@d18d56d"},
+      {"op": "Atom", "ref": "7x10x12@6bea6f4b4ef470b9d6ebdd14fa9857364d1e6ae7b4f8734cb825809b952b572e"},
+      {"op": "Atom", "ref": "6x9x13@9f65e87df64efe24742613c24e087aada1c59984957223611bedf4d18afa9315"},
+      {"op": "Atom", "ref": "7x9x12@bed063c73a7f87c3b1bf763560cecaae35794afbce8ea40815675812519a32a3"},
+      {"op": "Atom", "ref": "6x10x12@30a83f6"},
+      {"op": "Atom", "ref": "7x9x13@2b59a4fb1be37da90050ebc9c4fdb2e049be6eafff934d91369c0bf1a57c14d5"}
     ]
   },
   "n": [13, 19, 25],

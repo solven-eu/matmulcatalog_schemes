@@ -1,5 +1,5 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(5x6x8, ⟨5,8,6⟩), Recombination(base=2x2x2, allocA=[3, 2], allocB=[4, 4], allocC=[7, 7], leaves=[Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), 2x4x7]))",
+  "lineage_str": "ConcatCols(OrientAs(5x6x8, ⟨5,8,6⟩), Recombination(base=2x2x2, allocA=[3, 2], allocB=[4, 4], allocC=[7, 7], leaves=[3x4x7, 2x4x7]))",
   "lineage_compact": "5x6x8→⟨5,8,6⟩ +p R[2x2x2; 3,2 | 4,4 | 7,7]",
   "lineage": {
     "op": "ConcatCols",
@@ -18,16 +18,7 @@
       "allocB": [4, 4],
       "allocC": [7, 7],
       "leaves": [
-        {
-          "op": "Recombination",
-          "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
-          "allocA": [1, 1, 1],
-          "allocB": [1, 1, 1, 1],
-          "allocC": [1, 1, 1, 1, 1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        },
+        {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
         {"op": "Atom", "ref": "2x4x7@7a1bd74"}
       ]
     }
@@ -40,6 +31,10 @@
     "Q",
     "R",
     "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
   ],
   "scheme_type": "stub",
   "verified": true,

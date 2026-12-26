@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=Transpose(2x3x4, perm=\"ABC->ACB\"), allocA=[3, 2], allocB=[4, 4, 4, 4], allocC=[7, 7, 7], leaves=[2x4x7, Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])])",
+  "lineage_str": "Recombination(base=Transpose(2x3x4, perm=\"ABC->ACB\"), allocA=[3, 2], allocB=[4, 4, 4, 4], allocC=[7, 7, 7], leaves=[2x4x7, 3x4x7])",
   "lineage_compact": "R[2x3x4^ABC->ACB; 3,2 | 4,4,4,4 | 7,7,7]",
   "lineage": {
     "op": "Recombination",
@@ -13,16 +13,7 @@
     "allocC": [7, 7, 7],
     "leaves": [
       {"op": "Atom", "ref": "2x4x7@7a1bd74"},
-      {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
-        "allocA": [1, 1, 1],
-        "allocB": [1, 1, 1, 1],
-        "allocC": [1, 1, 1, 1, 1, 1, 1],
-        "leaves": [
-          {"op": "Atom", "ref": "naive-1x1x1"}
-        ]
-      }
+      {"op": "Atom", "ref": "3x4x7@ac0e1ad"}
     ]
   },
   "n": [5, 16, 21],
@@ -33,6 +24,10 @@
     "Q",
     "R",
     "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
   ],
   "scheme_type": "stub",
   "verified": true,

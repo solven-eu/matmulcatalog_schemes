@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[5, 6], allocB=[12, 14], allocC=[14, 14], leaves=[ConcatCols(SumInner(OrientAs(Recombination(base=2x6x6, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨6,6,2⟩), OrientAs(2x6x8, ⟨6,8,2⟩)), OrientAs(Serendipitous(2x4x7 ⊗ ⟨3,3,2⟩), ⟨6,14,12⟩)), Serendipitous(2x4x7 ⊗ ⟨3,3,2⟩), Recombination(base=2x2x2, allocA=[3, 2], allocB=[6, 6], allocC=[7, 7], leaves=[ConcatCols(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), OrientAs(3x4x6, ⟨3,6,4⟩)), Recombination(base=2x6x7, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])]), Recombination(base=2x2x2, allocA=[3, 2], allocB=[7, 7], allocC=[7, 7], leaves=[3x7x7, Recombination(base=2x7x7, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])])])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[5, 6], allocB=[12, 14], allocC=[14, 14], leaves=[6x14x14, 6x12x14, 5x12x14, 5x14x14])",
   "lineage_compact": "R[2x2x2; 5,6 | 12,14 | 14,14]",
   "lineage": {
     "op": "Recombination",
@@ -8,122 +8,10 @@
     "allocB": [12, 14],
     "allocC": [14, 14],
     "leaves": [
-      {
-        "op": "ConcatCols",
-        "left": {
-          "op": "SumInner",
-          "left": {
-            "op": "OrientAs",
-            "n": 6,
-            "m": 6,
-            "p": 2,
-            "axisMap": "mpn",
-            "child": {
-              "op": "Recombination",
-              "base": {"op": "Atom", "ref": "2x6x6@7fdebe7"},
-              "allocA": [1, 1],
-              "allocB": [1, 1, 1, 1, 1, 1],
-              "allocC": [1, 1, 1, 1, 1, 1],
-              "leaves": [
-                {"op": "Atom", "ref": "naive-1x1x1"}
-              ]
-            }
-          },
-          "right": {
-            "op": "OrientAs",
-            "n": 6,
-            "m": 8,
-            "p": 2,
-            "axisMap": "mpn",
-            "child": {"op": "Atom", "ref": "2x6x8@c299d3c"}
-          }
-        },
-        "right": {
-          "op": "OrientAs",
-          "n": 6,
-          "m": 14,
-          "p": 12,
-          "axisMap": "npm",
-          "child": {
-            "op": "SerendipitousProduct",
-            "n2": 3,
-            "m2": 3,
-            "p2": 2,
-            "base": {"op": "Atom", "ref": "2x4x7@bd4f4b32aeac118787713525801ac95e5a87f1c24c472c0b52dd26e659057a61"}
-          }
-        }
-      },
-      {
-        "op": "SerendipitousProduct",
-        "n2": 3,
-        "m2": 3,
-        "p2": 2,
-        "base": {"op": "Atom", "ref": "2x4x7@bd4f4b32aeac118787713525801ac95e5a87f1c24c472c0b52dd26e659057a61"}
-      },
-      {
-        "op": "Recombination",
-        "base": {"op": "@ref", "id": "L0"},
-        "allocA": [3, 2],
-        "allocB": [6, 6],
-        "allocC": [7, 7],
-        "leaves": [
-          {
-            "op": "ConcatCols",
-            "left": {
-              "op": "Project",
-              "keepN": [0, 1, 2],
-              "keepM": [1, 2, 3, 4, 5, 6],
-              "keepP": [0, 1, 2],
-              "child": {
-                "op": "OrientAs",
-                "n": 3,
-                "m": 7,
-                "p": 3,
-                "axisMap": "mpn",
-                "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-              }
-            },
-            "right": {
-              "op": "OrientAs",
-              "n": 3,
-              "m": 6,
-              "p": 4,
-              "axisMap": "npm",
-              "child": {"op": "Atom", "ref": "3x4x6@c197868"}
-            }
-          },
-          {
-            "op": "Recombination",
-            "base": {"op": "Atom", "ref": "2x6x7@498433d"},
-            "allocA": [1, 1],
-            "allocB": [1, 1, 1, 1, 1, 1],
-            "allocC": [1, 1, 1, 1, 1, 1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          }
-        ]
-      },
-      {
-        "op": "Recombination",
-        "base": {"op": "@ref", "id": "L0"},
-        "allocA": [3, 2],
-        "allocB": [7, 7],
-        "allocC": [7, 7],
-        "leaves": [
-          {"op": "Atom", "ref": "3x7x7@1e6a476"},
-          {
-            "op": "Recombination",
-            "base": {"op": "Atom", "ref": "2x7x7@0328f2c"},
-            "allocA": [1, 1],
-            "allocB": [1, 1, 1, 1, 1, 1, 1],
-            "allocC": [1, 1, 1, 1, 1, 1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          }
-        ]
-      }
+      {"op": "Atom", "ref": "6x14x14@447ae3aefbf03e2f27f6f0a717c1bc433e0efce9bff7cf5c687c52e3d875b271"},
+      {"op": "Atom", "ref": "6x12x14@9fe2174"},
+      {"op": "Atom", "ref": "5x12x14@8ff1a45afdd5751c5d572fb74ca60baa4f68ef8e6e4201300ec687aad8692475"},
+      {"op": "Atom", "ref": "5x14x14@df3b8a4b8d6a3d83f28df4a28ecea7655624121b8c014937cc2cf8a49a2b0a37"}
     ]
   },
   "n": [11, 26, 28],

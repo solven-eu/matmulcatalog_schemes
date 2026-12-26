@@ -1,5 +1,5 @@
 {
-  "lineage_str": "SumInner(5x5x12, Recombination(base=2x2x2, allocA=[3, 2], allocB=[3, 3], allocC=[6, 6], leaves=[Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatCols(2x3x3, 2x3x3)]))",
+  "lineage_str": "SumInner(5x5x12, Recombination(base=2x2x2, allocA=[3, 2], allocB=[3, 3], allocC=[6, 6], leaves=[3x3x6, 2x3x6]))",
   "lineage_compact": "5x5x12 +m R[2x2x2; 3,2 | 3,3 | 6,6]",
   "lineage": {
     "op": "SumInner",
@@ -11,18 +11,8 @@
       "allocB": [3, 3],
       "allocC": [6, 6],
       "leaves": [
-        {
-          "op": "Project",
-          "keepN": [0, 1, 2],
-          "keepM": [0, 1, 2],
-          "keepP": [1, 2, 3, 4, 5, 6],
-          "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-        },
-        {
-          "op": "ConcatCols",
-          "left": {"op": "Atom", "ref": "2x3x3@497eea7"},
-          "right": {"op": "Atom", "ref": "2x3x3@497eea7"}
-        }
+        {"op": "Atom", "ref": "3x3x6@d246191"},
+        {"op": "Atom", "ref": "2x3x6@f1f8d6e"}
       ]
     }
   },
@@ -5487,6 +5477,10 @@
     "Q",
     "R",
     "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
   ],
   "verified": true,
   "additions": 9102,

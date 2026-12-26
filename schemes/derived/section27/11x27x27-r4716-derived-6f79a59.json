@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x3x3, allocA=[6, 5], allocB=[9, 9, 9], allocC=[9, 9, 9], leaves=[ConcatCols(OrientAs(4x5x9, ⟨5,9,4⟩), OrientAs(5x5x9, ⟨5,9,5⟩)), 6x9x9])",
+  "lineage_str": "Recombination(base=2x3x3, allocA=[6, 5], allocB=[9, 9, 9], allocC=[9, 9, 9], leaves=[5x9x9, 6x9x9])",
   "lineage_compact": "R[2x3x3; 6,5 | 9,9,9 | 9,9,9]",
   "lineage": {
     "op": "Recombination",
@@ -8,26 +8,8 @@
     "allocB": [9, 9, 9],
     "allocC": [9, 9, 9],
     "leaves": [
-      {
-        "op": "ConcatCols",
-        "left": {
-          "op": "OrientAs",
-          "n": 5,
-          "m": 9,
-          "p": 4,
-          "axisMap": "mpn",
-          "child": {"op": "Atom", "ref": "4x5x9@ec019d6"}
-        },
-        "right": {
-          "op": "OrientAs",
-          "n": 5,
-          "m": 9,
-          "p": 5,
-          "axisMap": "mpn",
-          "child": {"op": "Atom", "ref": "5x5x9@0972b0d"}
-        }
-      },
-      {"op": "Atom", "ref": "6x9x9@1d3cee7"}
+      {"op": "Atom", "ref": "5x9x9@b18407eb1dfc4c4a7634a1b98e2c9f07a2ebd0f2c90346ee0a0f282d72cea76a"},
+      {"op": "Atom", "ref": "6x9x9@1d3cee7c3dbe3454b4839126e60597ffc9637212d8c2459bffce9512597dd89f"}
     ]
   },
   "n": [11, 27, 27],
@@ -38,6 +20,10 @@
     "Q",
     "R",
     "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
   ],
   "scheme_type": "stub",
   "verified": true

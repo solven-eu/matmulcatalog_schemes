@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=AxisSplit<1,2,1>=2 :: CANONICAL, allocA=[4], allocB=[1, 16], allocC=[25], leaves=[naive-4x1x25, KronProduct(2x4x5, 2x4x5)])",
+  "lineage_str": "Recombination(base=AxisSplit<1,2,1>=2 :: CANONICAL, allocA=[4], allocB=[1, 16], allocC=[25], leaves=[naive-4x1x25, 4x16x25])",
   "lineage_compact": "R[AxisSplit<1,2,1>=2 :: CANONICAL; 4 | 1,16 | 25]",
   "lineage": {
     "op": "Recombination",
@@ -9,11 +9,7 @@
     "allocC": [25],
     "leaves": [
       {"op": "Atom", "ref": "naive-4x1x25"},
-      {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x4x5@6216e15"},
-        "inner": {"op": "Atom", "ref": "2x4x5@6216e15"}
-      }
+      {"op": "Atom", "ref": "4x16x25@addec7ce27331507bd08da482cee669d2ecad53e2f1f4f75e09d11a2011bec3f"}
     ]
   },
   "n": [4, 17, 25],

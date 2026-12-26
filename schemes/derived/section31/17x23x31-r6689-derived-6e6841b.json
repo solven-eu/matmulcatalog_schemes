@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 8], allocB=[11, 12], allocC=[16, 15], leaves=[Project(9x13x16, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]), 9x11x16, 8x11x15, OrientAs(Serendipitous(OrientAs(3x4x5, ⟨4,3,5⟩) ⊗ ⟨3,3,3⟩), ⟨9,12,15⟩), 8x12x16])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 8], allocB=[11, 12], allocC=[16, 15], leaves=[9x12x16, 9x11x16, 8x11x15, Transpose(12x9x15, perm=\"ABC->BAC\"), 8x12x16])",
   "lineage_compact": "R[2x2x2; 9,8 | 11,12 | 16,15]",
   "lineage": {
     "op": "Recombination",
@@ -8,37 +8,15 @@
     "allocB": [11, 12],
     "allocC": [16, 15],
     "leaves": [
+      {"op": "Atom", "ref": "9x12x16@e8cfd25"},
+      {"op": "Atom", "ref": "9x11x16@e3f219796ea85e058f3a39553acf6a5f1a79708a55ff5c2b23776a099c3dccd3"},
+      {"op": "Atom", "ref": "8x11x15@923fb177c4b9e2180701c4c7c23e4e43478f1bd76748b0b4d30835f4128c49f3"},
       {
-        "op": "Project",
-        "keepN": [0, 1, 2, 3, 4, 5, 6, 7, 8],
-        "keepM": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
-        "keepP": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
-        "child": {"op": "Atom", "ref": "9x13x16@4b0ebf7"}
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "12x9x15@935e7bc"}
       },
-      {"op": "Atom", "ref": "9x11x16@e3f2197"},
-      {"op": "Atom", "ref": "8x11x15@2b9aec6"},
-      {
-        "op": "OrientAs",
-        "n": 9,
-        "m": 12,
-        "p": 15,
-        "axisMap": "mnp",
-        "child": {
-          "op": "SerendipitousProduct",
-          "n2": 3,
-          "m2": 3,
-          "p2": 3,
-          "base": {
-            "op": "OrientAs",
-            "n": 4,
-            "m": 3,
-            "p": 5,
-            "axisMap": "mnp",
-            "child": {"op": "Atom", "ref": "3x4x5@cd8003c"}
-          }
-        }
-      },
-      {"op": "Atom", "ref": "8x12x16@68ba3d7"}
+      {"op": "Atom", "ref": "8x12x16@68ba3d7eb1a95b5dfd75e55773f0495b60a01f079836aa36a35e1318ec33787f"}
     ]
   },
   "n": [17, 23, 31],

@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[4, 3], allocB=[9, 8], allocC=[10, 10], leaves=[4x9x10, ConcatCols(SumInner(Recombination(base=Transpose(2x3x4, perm=\"ABC->BAC\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1]), OrientAs(Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨3,7,4⟩)), KronProduct(naive-1x3x1, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]))), ConcatCols(OrientAs(Recombination(base=3x5x8, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨3,8,5⟩), OrientAs(Recombination(base=3x5x8, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨3,8,5⟩)), KronProduct(2x2x2, 2x4x5)])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[4, 3], allocB=[9, 8], allocC=[10, 10], leaves=[4x9x10, 3x9x10, Transpose(3x10x8, perm=\"ABC->ACB\"), Transpose(4x10x8, perm=\"ABC->ACB\")])",
   "lineage_compact": "R[2x2x2; 4,3 | 9,8 | 10,10]",
   "lineage": {
     "op": "Recombination",
@@ -8,96 +8,17 @@
     "allocB": [9, 8],
     "allocC": [10, 10],
     "leaves": [
-      {"op": "Atom", "ref": "4x9x10@cdbf4b3"},
+      {"op": "Atom", "ref": "4x9x10@cdbf4b32a769888fe16bc8ae569ac4248415b61693c20dfda3c1bc6d9d73f059"},
+      {"op": "Atom", "ref": "3x9x10@21b40c74e0823f06a6b1478a037678966f7df026b492017714d6925c73757f4c"},
       {
-        "op": "ConcatCols",
-        "left": {
-          "op": "SumInner",
-          "left": {
-            "op": "Recombination",
-            "base": {
-              "op": "Transpose",
-              "perm": "ABC->BAC",
-              "child": {"op": "Atom", "ref": "2x3x4@89186e6423a2858785511dc533b2d2d5a6468e9d5265e45bca02948ed46ef171"}
-            },
-            "allocA": [1, 1, 1],
-            "allocB": [1, 1],
-            "allocC": [1, 1, 1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          },
-          "right": {
-            "op": "OrientAs",
-            "n": 3,
-            "m": 7,
-            "p": 4,
-            "axisMap": "npm",
-            "child": {
-              "op": "Recombination",
-              "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
-              "allocA": [1, 1, 1],
-              "allocB": [1, 1, 1, 1],
-              "allocC": [1, 1, 1, 1, 1, 1, 1],
-              "leaves": [
-                {"op": "Atom", "ref": "naive-1x1x1"}
-              ]
-            }
-          }
-        },
-        "right": {
-          "op": "KronProduct",
-          "outer": {"op": "Atom", "ref": "naive-1x3x1"},
-          "inner": {
-            "op": "Project",
-            "keepN": [0, 1, 2],
-            "keepM": [0, 1, 2],
-            "keepP": [1, 2, 3, 4, 5, 6],
-            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-          }
-        }
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "3x10x8@32077a3"}
       },
       {
-        "op": "ConcatCols",
-        "left": {
-          "op": "OrientAs",
-          "n": 3,
-          "m": 8,
-          "p": 5,
-          "axisMap": "npm",
-          "child": {
-            "op": "Recombination",
-            "base": {"op": "Atom", "ref": "3x5x8@8be898b"},
-            "allocA": [1, 1, 1],
-            "allocB": [1, 1, 1, 1, 1],
-            "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          }
-        },
-        "right": {
-          "op": "OrientAs",
-          "n": 3,
-          "m": 8,
-          "p": 5,
-          "axisMap": "npm",
-          "child": {
-            "op": "Recombination",
-            "base": {"op": "Atom", "ref": "3x5x8@8be898b"},
-            "allocA": [1, 1, 1],
-            "allocB": [1, 1, 1, 1, 1],
-            "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          }
-        }
-      },
-      {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-        "inner": {"op": "Atom", "ref": "2x4x5@6216e15"}
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "4x10x8@a38cd5c"}
       }
     ]
   },
@@ -109,6 +30,10 @@
     "Q",
     "R",
     "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
   ],
   "scheme_type": "stub",
   "verified": true

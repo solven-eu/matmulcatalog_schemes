@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[4, 4], allocB=[12, 11], allocC=[15, 14], leaves=[OrientAs(KronProduct(Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1]), Recombination(base=Transpose(2x4x5, perm=\"ABC->BCA\"), allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1], leaves=[naive-1x1x1])), ⟨4,12,15⟩), 4x12x14, 4x11x15, 4x11x14])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[4, 4], allocB=[12, 11], allocC=[15, 14], leaves=[Transpose(12x15x4, perm=\"ABC->CAB\"), 4x12x14, 4x11x15, 4x11x14])",
   "lineage_compact": "R[2x2x2; 4,4 | 12,11 | 15,14]",
   "lineage": {
     "op": "Recombination",
@@ -9,46 +9,13 @@
     "allocC": [15, 14],
     "leaves": [
       {
-        "op": "OrientAs",
-        "n": 4,
-        "m": 12,
-        "p": 15,
-        "axisMap": "pnm",
-        "child": {
-          "op": "KronProduct",
-          "outer": {
-            "op": "Recombination",
-            "base": {
-              "op": "Transpose",
-              "perm": "ABC->CBA",
-              "child": {"op": "Atom", "ref": "2x3x3@497eea7516980c20e35ba6344c58711a9e9a68af3f51f6e7558b469c5cd104a9"}
-            },
-            "allocA": [1, 1, 1],
-            "allocB": [1, 1, 1],
-            "allocC": [1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          },
-          "inner": {
-            "op": "Recombination",
-            "base": {
-              "op": "Transpose",
-              "perm": "ABC->BCA",
-              "child": {"op": "Atom", "ref": "2x4x5@6216e1524c45656324cbdfd4107eab950cdff4a85a8c97d03d92c1adf609a69f"}
-            },
-            "allocA": [1, 1, 1, 1],
-            "allocB": [1, 1, 1, 1, 1],
-            "allocC": [1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          }
-        }
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "12x15x4@17da851"}
       },
-      {"op": "Atom", "ref": "4x12x14@62715f7"},
-      {"op": "Atom", "ref": "4x11x15@17ba1de"},
-      {"op": "Atom", "ref": "4x11x14@caa1522"}
+      {"op": "Atom", "ref": "4x12x14@62715f731940103ce080ab6e3485524eb99e9dfd8e4de71a2ce7ed11730386bc"},
+      {"op": "Atom", "ref": "4x11x15@17ba1de8c75449673c10e2caae60ed5e78b153c7d8a2845c87bfaf2e2f3ef7a4"},
+      {"op": "Atom", "ref": "4x11x14@57c73e9b9895eb83b038dcf8ed9575396a5b049e434426d4ee67e2abdff69042"}
     ]
   },
   "n": [8, 23, 29],

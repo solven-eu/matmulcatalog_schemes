@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[10, 12], allocB=[12, 14], allocC=[14, 15], leaves=[Serendipitous(OrientAs(3x3x7, ⟨3,7,3⟩) ⊗ ⟨4,2,5⟩), 10x12x14, KronProduct(2x2x2, 5x7x7), KronProduct(2x4x5, Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), 10x14x15, Serendipitous(OrientAs(2x4x7, ⟨4,2,7⟩) ⊗ ⟨3,7,2⟩)])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[10, 12], allocB=[12, 14], allocC=[14, 15], leaves=[12x14x15, 10x12x14, 10x14x14, 12x12x15, 10x14x15, 12x14x14])",
   "lineage_compact": "R[2x2x2; 10,12 | 12,14 | 14,15]",
   "lineage": {
     "op": "Recombination",
@@ -8,59 +8,12 @@
     "allocB": [12, 14],
     "allocC": [14, 15],
     "leaves": [
-      {
-        "op": "SerendipitousProduct",
-        "n2": 4,
-        "m2": 2,
-        "p2": 5,
-        "base": {
-          "op": "OrientAs",
-          "n": 3,
-          "m": 7,
-          "p": 3,
-          "axisMap": "mpn",
-          "child": {"op": "Atom", "ref": "3x3x7@438169e"}
-        }
-      },
-      {"op": "Atom", "ref": "10x12x14@107b016"},
-      {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-        "inner": {"op": "Atom", "ref": "5x7x7@fb1a527"}
-      },
-      {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x4x5@6216e15"},
-        "inner": {
-          "op": "Project",
-          "keepN": [1, 2, 3, 4, 5, 6],
-          "keepM": [0, 1, 2],
-          "keepP": [0, 1, 2],
-          "child": {
-            "op": "OrientAs",
-            "n": 7,
-            "m": 3,
-            "p": 3,
-            "axisMap": "pnm",
-            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-          }
-        }
-      },
-      {"op": "Atom", "ref": "10x14x15@31eeee1"},
-      {
-        "op": "SerendipitousProduct",
-        "n2": 3,
-        "m2": 7,
-        "p2": 2,
-        "base": {
-          "op": "OrientAs",
-          "n": 4,
-          "m": 2,
-          "p": 7,
-          "axisMap": "mnp",
-          "child": {"op": "Atom", "ref": "2x4x7@b97b60c"}
-        }
-      }
+      {"op": "Atom", "ref": "12x14x15@cccfcafa74a46e40c02d24c50ed70c2263fbc135b425c4ae8d6200b1eba3fe18"},
+      {"op": "Atom", "ref": "10x12x14@107b0160330c9316529c42e1b06e7b9a160ddf2b93234e3345edaa75f3906739"},
+      {"op": "Atom", "ref": "10x14x14@e20c2d1"},
+      {"op": "Atom", "ref": "12x12x15@1368ab8"},
+      {"op": "Atom", "ref": "10x14x15@31eeee1d991cc9986c1517eb6813a5c1704a0969ff1bcbed51383b7a04c48f0f"},
+      {"op": "Atom", "ref": "12x14x14@855b9f20aff91c09af5839b7b851e29e493eca31e2450103c5d4884b650b51c1"}
     ]
   },
   "n": [22, 26, 29],

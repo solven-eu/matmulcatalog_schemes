@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=AxisSplit<1,2,1>=2 :: CANONICAL, allocA=[9], allocB=[2, 18], allocC=[21], leaves=[ConcatCols(OrientAs(2x9x9, ⟨9,2,9⟩), OrientAs(2x9x12, ⟨9,2,12⟩)), KronProduct(3x3x7, Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]))])",
+  "lineage_str": "Recombination(base=AxisSplit<1,2,1>=2 :: CANONICAL, allocA=[9], allocB=[2, 18], allocC=[21], leaves=[Transpose(2x9x21, perm=\"ABC->BAC\"), 9x18x21])",
   "lineage_compact": "R[AxisSplit<1,2,1>=2 :: CANONICAL; 9 | 2,18 | 21]",
   "lineage": {
     "op": "Recombination",
@@ -9,42 +9,11 @@
     "allocC": [21],
     "leaves": [
       {
-        "op": "ConcatCols",
-        "left": {
-          "op": "OrientAs",
-          "n": 9,
-          "m": 2,
-          "p": 9,
-          "axisMap": "pnm",
-          "child": {"op": "Atom", "ref": "2x9x9@f233ae8"}
-        },
-        "right": {
-          "op": "OrientAs",
-          "n": 9,
-          "m": 2,
-          "p": 12,
-          "axisMap": "mnp",
-          "child": {"op": "Atom", "ref": "2x9x12@67d65e7"}
-        }
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "2x9x21@c8054c2ee3db98f20647bc86dcede15e1ea4a1c05cc78c0ee20c28c0cc13a404"}
       },
-      {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "3x3x7@00460b6"},
-        "inner": {
-          "op": "Project",
-          "keepN": [0, 1, 2],
-          "keepM": [1, 2, 3, 4, 5, 6],
-          "keepP": [0, 1, 2],
-          "child": {
-            "op": "OrientAs",
-            "n": 3,
-            "m": 7,
-            "p": 3,
-            "axisMap": "mpn",
-            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-          }
-        }
-      }
+      {"op": "Atom", "ref": "9x18x21@48c05365dda98ff884b668677e22f4f7b25ee348c1bda159c0fe749023105825"}
     ]
   },
   "n": [9, 20, 21],

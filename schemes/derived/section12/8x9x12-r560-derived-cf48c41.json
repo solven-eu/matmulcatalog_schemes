@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[3, 3, 2], allocB=[3, 3, 3], allocC=[6, 6], leaves=[Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatCols(Recombination(base=2x3x3, allocA=[1, 1], allocB=[1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=2x3x3, allocA=[1, 1], allocB=[1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]))])",
+  "lineage_str": "Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[3, 3, 2], allocB=[3, 3, 3], allocC=[6, 6], leaves=[3x3x6, 2x3x6])",
   "lineage_compact": "R[2x3x3^ABC->CBA; 3,3,2 | 3,3,3 | 6,6]",
   "lineage": {
     "op": "Recombination",
@@ -12,36 +12,8 @@
     "allocB": [3, 3, 3],
     "allocC": [6, 6],
     "leaves": [
-      {
-        "op": "Project",
-        "keepN": [0, 1, 2],
-        "keepM": [0, 1, 2],
-        "keepP": [1, 2, 3, 4, 5, 6],
-        "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-      },
-      {
-        "op": "ConcatCols",
-        "left": {
-          "op": "Recombination",
-          "base": {"op": "@ref", "id": "L0"},
-          "allocA": [1, 1],
-          "allocB": [1, 1, 1],
-          "allocC": [1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        },
-        "right": {
-          "op": "Recombination",
-          "base": {"op": "@ref", "id": "L0"},
-          "allocA": [1, 1],
-          "allocB": [1, 1, 1],
-          "allocC": [1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        }
-      }
+      {"op": "Atom", "ref": "3x3x6@d246191"},
+      {"op": "Atom", "ref": "2x3x6@f1f8d6e"}
     ]
   },
   "n": [8, 9, 12],
@@ -6777,6 +6749,10 @@
     "Q",
     "R",
     "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
   ],
   "verified": true,
   "additions": 21916,

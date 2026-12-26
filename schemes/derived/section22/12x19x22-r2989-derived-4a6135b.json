@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 6], allocB=[9, 10], allocC=[10, 12], leaves=[KronProduct(2x2x2, 3x5x6), 6x9x10, Transpose(6x12x9, perm=\"ABC->ACB\"), KronProduct(2x2x2, 3x5x5)])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 6], allocB=[9, 10], allocC=[10, 12], leaves=[6x10x12, 6x9x10, Transpose(6x12x9, perm=\"ABC->ACB\"), Transpose(10x10x6, perm=\"ABC->CAB\")])",
   "lineage_compact": "R[2x2x2; 6,6 | 9,10 | 10,12]",
   "lineage": {
     "op": "Recombination",
@@ -8,21 +8,17 @@
     "allocB": [9, 10],
     "allocC": [10, 12],
     "leaves": [
-      {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-        "inner": {"op": "Atom", "ref": "3x5x6@14be9c3"}
-      },
-      {"op": "Atom", "ref": "6x9x10@ceb0594"},
+      {"op": "Atom", "ref": "6x10x12@30a83f6"},
+      {"op": "Atom", "ref": "6x9x10@ceb05940641376c36db2c6a15837551b20b7df8376ad85086743c16c7c4374df"},
       {
         "op": "Transpose",
         "perm": "ABC->ACB",
         "child": {"op": "Atom", "ref": "6x12x9@99de852"}
       },
       {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-        "inner": {"op": "Atom", "ref": "3x5x5@263818a"}
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "10x10x6@297509e"}
       }
     ]
   },

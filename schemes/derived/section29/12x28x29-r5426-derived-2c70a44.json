@@ -1,0 +1,34 @@
+{
+  "lineage_str": "Recombination(base=AxisSplit<1,2,1>=2 :: CANONICAL, allocA=[12], allocB=[4, 24], allocC=[29], leaves=[Transpose(4x12x29, perm=\"ABC->BAC\"), Transpose(12x29x24, perm=\"ABC->ACB\")])",
+  "lineage_compact": "R[AxisSplit<1,2,1>=2 :: CANONICAL; 12 | 4,24 | 29]",
+  "lineage": {
+    "op": "Recombination",
+    "base": {"op": "Atom", "ref": "AxisSplit<1,2,1>=2 :: CANONICAL"},
+    "allocA": [12],
+    "allocB": [4, 24],
+    "allocC": [29],
+    "leaves": [
+      {
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "4x12x29@ed8e325853f56ad54a068746868e8ada87ccc45167ac5c0db06646ba24bdac5e"}
+      },
+      {
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "12x29x24@b2bcee7dfc9064c5c23b0897b0970e05612d476d02a6dec04f82f47f49dfc12c"}
+      }
+    ]
+  },
+  "n": [12, 28, 29],
+  "m": 5426,
+  "hash": "2c70a44f8b2ae58724df6416e0b2a7ed0a31d65948a31a0da2e26f3ceba02d11",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-25"},
+  "scheme_type": "stub",
+  "verified": true
+}

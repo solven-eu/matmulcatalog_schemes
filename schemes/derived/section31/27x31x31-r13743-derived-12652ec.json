@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[9, 9, 9], allocB=[9, 10, 12], allocC=[16, 15], leaves=[Serendipitous(3x4x5 ⊗ ⟨3,3,3⟩), Project(9x13x16, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]), 9x9x16, 9x10x16, 9x9x15, 9x10x15])",
+  "lineage_str": "Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[9, 9, 9], allocB=[9, 10, 12], allocC=[16, 15], leaves=[Transpose(12x9x15, perm=\"ABC->BAC\"), 9x12x16, 9x9x16, 9x10x16, 9x9x15, 9x10x15])",
   "lineage_compact": "R[2x3x3^ABC->CBA; 9,9,9 | 9,10,12 | 16,15]",
   "lineage": {
     "op": "Recombination",
@@ -13,23 +13,15 @@
     "allocC": [16, 15],
     "leaves": [
       {
-        "op": "SerendipitousProduct",
-        "n2": 3,
-        "m2": 3,
-        "p2": 3,
-        "base": {"op": "Atom", "ref": "3x4x5@cd8003c"}
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "12x9x15@935e7bc"}
       },
-      {
-        "op": "Project",
-        "keepN": [0, 1, 2, 3, 4, 5, 6, 7, 8],
-        "keepM": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
-        "keepP": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
-        "child": {"op": "Atom", "ref": "9x13x16@4b0ebf7"}
-      },
-      {"op": "Atom", "ref": "9x9x16@d889f18"},
-      {"op": "Atom", "ref": "9x10x16@b172bc2"},
-      {"op": "Atom", "ref": "9x9x15@19f51a1"},
-      {"op": "Atom", "ref": "9x10x15@118674a"}
+      {"op": "Atom", "ref": "9x12x16@e8cfd25"},
+      {"op": "Atom", "ref": "9x9x16@d889f18d346c1b2cabcb32e84d1c086c058abfb765ae6819b954e367d8a1e757"},
+      {"op": "Atom", "ref": "9x10x16@b172bc22c0bb6a760100f6b4f7561f268fa256b92f194ba25a74a696cdbad2d2"},
+      {"op": "Atom", "ref": "9x9x15@19f51a1dfbcb29df15a525eae55360e7fd8278e76fcd444e40bb5af46f849b27"},
+      {"op": "Atom", "ref": "9x10x15@118674ac65529895d883936a045e2e7f0b42d98b1f21c305e888e7e300bd799b"}
     ]
   },
   "n": [27, 31, 31],
@@ -39,6 +31,10 @@
     "Q",
     "R",
     "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
   ],
   "scheme_type": "stub",
   "verified": true

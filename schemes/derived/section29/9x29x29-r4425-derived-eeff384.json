@@ -1,0 +1,31 @@
+{
+  "lineage_str": "Recombination(base=AxisSplit<1,2,1>=2 :: CANONICAL, allocA=[9], allocB=[5, 24], allocC=[29], leaves=[Transpose(5x9x29, perm=\"ABC->BAC\"), 9x24x29])",
+  "lineage_compact": "R[AxisSplit<1,2,1>=2 :: CANONICAL; 9 | 5,24 | 29]",
+  "lineage": {
+    "op": "Recombination",
+    "base": {"op": "Atom", "ref": "AxisSplit<1,2,1>=2 :: CANONICAL"},
+    "allocA": [9],
+    "allocB": [5, 24],
+    "allocC": [29],
+    "leaves": [
+      {
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "5x9x29@49448a5418d6e56ca76fd4fe0674eae4a52e99fce1e04a200e491ad8f169b334"}
+      },
+      {"op": "Atom", "ref": "9x24x29@281af4b12082d7091ba0168e3ff05924cd5b7011e8650ba6c5614073cd831193"}
+    ]
+  },
+  "n": [9, 29, 29],
+  "m": 4425,
+  "hash": "eeff384ff1beda94c5823268a4de8fe4f42476b56480229f31ae09233bb80041",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-25"},
+  "scheme_type": "stub",
+  "verified": true
+}

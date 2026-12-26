@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[4, 4], allocB=[15, 14], allocC=[16, 16], leaves=[Serendipitous(2x3x8 ⊗ ⟨2,5,2⟩), 4x14x16])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[4, 4], allocB=[15, 14], allocC=[16, 16], leaves=[4x15x16, 4x14x16])",
   "lineage_compact": "R[2x2x2; 4,4 | 15,14 | 16,16]",
   "lineage": {
     "op": "Recombination",
@@ -8,14 +8,8 @@
     "allocB": [15, 14],
     "allocC": [16, 16],
     "leaves": [
-      {
-        "op": "SerendipitousProduct",
-        "n2": 2,
-        "m2": 5,
-        "p2": 2,
-        "base": {"op": "Atom", "ref": "2x3x8@68085a4"}
-      },
-      {"op": "Atom", "ref": "4x14x16@7a020f9"}
+      {"op": "Atom", "ref": "4x15x16@34d793b294811c16d6d105f136e22938f424c3e4c75d9133545cb2939cdedb7b"},
+      {"op": "Atom", "ref": "4x14x16@7a020f940c860ad523c1f19e2019b0d42a19687fde2533ba57c2b7bd90649edc"}
     ]
   },
   "n": [8, 29, 32],
@@ -28,5 +22,9 @@
     "Q",
     "R",
     "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
   ]
 }

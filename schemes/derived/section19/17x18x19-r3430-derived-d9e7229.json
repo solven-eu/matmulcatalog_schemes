@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[8, 9], allocB=[9, 9], allocC=[10, 9], leaves=[Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[3, 3, 3], allocB=[3, 3, 3], allocC=[4, 6], leaves=[Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), Recombination(base=3x3x4, allocA=[1, 1, 1], allocB=[1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1])]), 8x9x9, 9x9x9, 8x9x10])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[8, 9], allocB=[9, 9], allocC=[10, 9], leaves=[Transpose(10x9x9, perm=\"ABC->BCA\"), 8x9x9, 9x9x9, 8x9x10])",
   "lineage_compact": "R[2x2x2; 8,9 | 9,9 | 10,9]",
   "lineage": {
     "op": "Recombination",
@@ -9,38 +9,13 @@
     "allocC": [10, 9],
     "leaves": [
       {
-        "op": "Recombination",
-        "base": {
-          "op": "Transpose",
-          "perm": "ABC->CBA",
-          "child": {"op": "Atom", "ref": "2x3x3@497eea7516980c20e35ba6344c58711a9e9a68af3f51f6e7558b469c5cd104a9"}
-        },
-        "allocA": [3, 3, 3],
-        "allocB": [3, 3, 3],
-        "allocC": [4, 6],
-        "leaves": [
-          {
-            "op": "Project",
-            "keepN": [0, 1, 2],
-            "keepM": [0, 1, 2],
-            "keepP": [1, 2, 3, 4, 5, 6],
-            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-          },
-          {
-            "op": "Recombination",
-            "base": {"op": "Atom", "ref": "3x3x4@a5da05f9c305b9f4f041c45b66def9b2ca0fc2d330bf4974bb1c2e863fec89d5"},
-            "allocA": [1, 1, 1],
-            "allocB": [1, 1, 1],
-            "allocC": [1, 1, 1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          }
-        ]
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "10x9x9@8c34f5c"}
       },
       {"op": "Atom", "ref": "8x9x9@975a495"},
-      {"op": "Atom", "ref": "9x9x9@5f3a796"},
-      {"op": "Atom", "ref": "8x9x10@cba9048"}
+      {"op": "Atom", "ref": "9x9x9@5f3a79612381fae0f8cffa5adab648f60792ce506f73345031ccc16584d20d0f"},
+      {"op": "Atom", "ref": "8x9x10@cba9048f94d07a80603ecd60297a7f8498bc9c9a6d3b5e92f2cfef394b7602b7"}
     ]
   },
   "n": [17, 18, 19],
@@ -51,6 +26,10 @@
     "Q",
     "R",
     "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
   ],
   "scheme_type": "stub",
   "verified": true

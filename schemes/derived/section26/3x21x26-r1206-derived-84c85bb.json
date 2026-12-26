@@ -1,5 +1,5 @@
 {
-  "lineage_str": "ConcatCols(SumInner(OrientAs(3x5x6, ⟨3,6,5⟩), SumInner(OrientAs(Recombination(base=3x5x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨3,7,5⟩), OrientAs(Recombination(base=3x5x8, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨3,8,5⟩))), Recombination(base=2x3x3, allocA=[2, 1], allocB=[7, 7, 7], allocC=[7, 7, 7], leaves=[naive-1x7x7, Recombination(base=2x7x7, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])]))",
+  "lineage_str": "ConcatCols(SumInner(OrientAs(3x5x6, ⟨3,6,5⟩), SumInner(OrientAs(Recombination(base=3x5x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨3,7,5⟩), OrientAs(Recombination(base=3x5x8, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨3,8,5⟩))), Recombination(base=2x3x3, allocA=[2, 1], allocB=[7, 7, 7], allocC=[7, 7, 7], leaves=[naive-1x7x7, 2x7x7]))",
   "lineage_compact": "3x5x6→⟨3,6,5⟩ +m R[3x5x7; 1,1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1]→⟨3,7,5⟩ +m R[3x5x8; 1,1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1,1]→⟨3,8,5⟩ +p R[2x3x3; 2,1 | 7,7,7 | 7,7,7]",
   "lineage": {
     "op": "ConcatCols",
@@ -59,16 +59,7 @@
       "allocC": [7, 7, 7],
       "leaves": [
         {"op": "Atom", "ref": "naive-1x7x7"},
-        {
-          "op": "Recombination",
-          "base": {"op": "Atom", "ref": "2x7x7@0328f2c"},
-          "allocA": [1, 1],
-          "allocB": [1, 1, 1, 1, 1, 1, 1],
-          "allocC": [1, 1, 1, 1, 1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        }
+        {"op": "Atom", "ref": "2x7x7@0328f2cdfe0b67a36200ae51a2618478b7a8aa633628d9623414f8de1e05e1c8"}
       ]
     }
   },
@@ -83,6 +74,7 @@
     "R",
     "C"
   ],
+  "fields_not": [],
   "scheme_type": "stub",
   "verified": true
 }

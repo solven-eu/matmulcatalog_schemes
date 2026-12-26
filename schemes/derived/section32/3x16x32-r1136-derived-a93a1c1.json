@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=AxisSplit<1,1,2>=2 :: CANONICAL, allocA=[3], allocB=[16], allocC=[16, 16], leaves=[ConcatCols(SumInner(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), SumInner(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), SumInner(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), SumInner(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), 3x4x6)))), OrientAs(3x10x16, ⟨3,16,10⟩))])",
+  "lineage_str": "Recombination(base=AxisSplit<1,1,2>=2 :: CANONICAL, allocA=[3], allocB=[16], allocC=[16, 16], leaves=[3x16x16])",
   "lineage_compact": "R[AxisSplit<1,1,2>=2 :: CANONICAL; 3 | 16 | 16,16]",
   "lineage": {
     "op": "Recombination",
@@ -8,58 +8,7 @@
     "allocB": [16],
     "allocC": [16, 16],
     "leaves": [
-      {
-        "op": "ConcatCols",
-        "left": {
-          "op": "SumInner",
-          "left": {
-            "op": "Project",
-            "keepN": [0, 1, 2],
-            "keepM": [0, 1, 2],
-            "keepP": [1, 2, 3, 4, 5, 6],
-            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-          },
-          "right": {
-            "op": "SumInner",
-            "left": {
-              "op": "Project",
-              "keepN": [0, 1, 2],
-              "keepM": [0, 1, 2],
-              "keepP": [1, 2, 3, 4, 5, 6],
-              "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-            },
-            "right": {
-              "op": "SumInner",
-              "left": {
-                "op": "Project",
-                "keepN": [0, 1, 2],
-                "keepM": [0, 1, 2],
-                "keepP": [1, 2, 3, 4, 5, 6],
-                "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-              },
-              "right": {
-                "op": "SumInner",
-                "left": {
-                  "op": "Project",
-                  "keepN": [0, 1, 2],
-                  "keepM": [0, 1, 2],
-                  "keepP": [1, 2, 3, 4, 5, 6],
-                  "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-                },
-                "right": {"op": "Atom", "ref": "3x4x6@c197868"}
-              }
-            }
-          }
-        },
-        "right": {
-          "op": "OrientAs",
-          "n": 3,
-          "m": 16,
-          "p": 10,
-          "axisMap": "npm",
-          "child": {"op": "Atom", "ref": "3x10x16@6cc036e"}
-        }
-      }
+      {"op": "Atom", "ref": "3x16x16@9154dc84c930038d242970c5ad8a69e0c40c9c419ae8fe4fb10c77086a9170c4"}
     ]
   },
   "n": [3, 16, 32],

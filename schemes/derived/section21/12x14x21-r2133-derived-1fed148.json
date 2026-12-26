@@ -54,6 +54,18 @@
           "p": 3,
           "axisMap": "npm",
           "child": {"op": "Atom", "ref": "2x3x4@91c6b69"}
+        },
+        "innerPins": {
+          "3x2x3": {
+            "op": "Transpose",
+            "perm": "ABC->CAB",
+            "child": {"op": "Atom", "ref": "2x3x3@497eea7"}
+          },
+          "3x4x3": {
+            "op": "Transpose",
+            "perm": "ABC->BCA",
+            "child": {"op": "Atom", "ref": "3x3x4@a5da05f"}
+          }
         }
       }
     ]

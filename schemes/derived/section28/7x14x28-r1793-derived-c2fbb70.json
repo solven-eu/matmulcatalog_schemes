@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[4, 3], allocB=[7, 7], allocC=[14, 14], leaves=[ConcatCols(OrientAs(4x6x7, ⟨4,7,6⟩), 4x7x8), 3x7x14])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[4, 3], allocB=[7, 7], allocC=[14, 14], leaves=[4x7x14, 3x7x14])",
   "lineage_compact": "R[2x2x2; 4,3 | 7,7 | 14,14]",
   "lineage": {
     "op": "Recombination",
@@ -8,19 +8,8 @@
     "allocB": [7, 7],
     "allocC": [14, 14],
     "leaves": [
-      {
-        "op": "ConcatCols",
-        "left": {
-          "op": "OrientAs",
-          "n": 4,
-          "m": 7,
-          "p": 6,
-          "axisMap": "npm",
-          "child": {"op": "Atom", "ref": "4x6x7@436f709"}
-        },
-        "right": {"op": "Atom", "ref": "4x7x8@281318d"}
-      },
-      {"op": "Atom", "ref": "3x7x14@77b3583"}
+      {"op": "Atom", "ref": "4x7x14@194d8ab"},
+      {"op": "Atom", "ref": "3x7x14@77b358335a2d5b44058a872390286739ea3a1e08a87c248d6e2aff827da51f30"}
     ]
   },
   "n": [7, 14, 28],
@@ -34,6 +23,7 @@
     "R",
     "C"
   ],
+  "fields_not": [],
   "scheme_type": "stub",
   "verified": true,
   "additions": 39004,

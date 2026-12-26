@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 5], allocB=[6, 5], allocC=[9, 8], leaves=[KronProduct(Recombination(base=2x3x3, allocA=[1, 1], allocB=[1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=Transpose(2x3x3, perm=\"ABC->BAB\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1])), OrientAs(5x6x9, ⟨6,5,9⟩), 5x6x8, 5x5x9])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 5], allocB=[6, 5], allocC=[9, 8], leaves=[6x6x9, Transpose(5x6x9, perm=\"ABC->BAC\"), 5x6x8, 5x5x9])",
   "lineage_compact": "R[2x2x2; 6,5 | 6,5 | 9,8]",
   "lineage": {
     "op": "Recombination",
@@ -8,43 +8,14 @@
     "allocB": [6, 5],
     "allocC": [9, 8],
     "leaves": [
+      {"op": "Atom", "ref": "6x6x9@f6dd434"},
       {
-        "op": "KronProduct",
-        "outer": {
-          "op": "Recombination",
-          "base": {"op": "Atom", "ref": "2x3x3@497eea7516980c20e35ba6344c58711a9e9a68af3f51f6e7558b469c5cd104a9", "id": "L0"},
-          "allocA": [1, 1],
-          "allocB": [1, 1, 1],
-          "allocC": [1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        },
-        "inner": {
-          "op": "Recombination",
-          "base": {
-            "op": "Transpose",
-            "perm": "ABC->BAB",
-            "child": {"op": "@ref", "id": "L0"}
-          },
-          "allocA": [1, 1, 1],
-          "allocB": [1, 1],
-          "allocC": [1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        }
-      },
-      {
-        "op": "OrientAs",
-        "n": 6,
-        "m": 5,
-        "p": 9,
-        "axisMap": "mnp",
-        "child": {"op": "Atom", "ref": "5x6x9@39b9662"}
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "5x6x9@39b966281b2a9e67a3e9e70ce0f45b1ff9419effe732ca81372f8cc1187bec17"}
       },
       {"op": "Atom", "ref": "5x6x8@b476d2a"},
-      {"op": "Atom", "ref": "5x5x9@0972b0d"}
+      {"op": "Atom", "ref": "5x5x9@0972b0d16f2da06bad6d036fc8788520d4e086f32e148dda5c2b42e7f775a237"}
     ]
   },
   "n": [11, 11, 17],
@@ -58,6 +29,7 @@
     "R",
     "C"
   ],
+  "fields_not": [],
   "scheme_type": "stub",
   "verified": true,
   "additions": 34442,

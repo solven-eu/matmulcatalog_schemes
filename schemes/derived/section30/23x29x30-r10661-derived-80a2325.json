@@ -1,0 +1,33 @@
+{
+  "lineage_str": "Recombination(base=naive-1x1x2, allocA=[23], allocB=[29], allocC=[6, 24], leaves=[Transpose(6x23x29, perm=\"ABC->BCA\"), Transpose(23x24x29, perm=\"ABC->ACB\")])",
+  "lineage_compact": "R[naive-1x1x2; 23 | 29 | 6,24]",
+  "lineage": {
+    "op": "Recombination",
+    "base": {"op": "Atom", "ref": "naive-1x1x2"},
+    "allocA": [23],
+    "allocB": [29],
+    "allocC": [6, 24],
+    "leaves": [
+      {
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "6x23x29@54d29a75a8543eaa8ecca6ea9f790a3de48dd6b3a55334250dc2ff4f056b795b"}
+      },
+      {
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "23x24x29@1ac7dfd62d4441e317ea6e676012b680d9496c36bffbaab580ed83f491e1d110"}
+      }
+    ]
+  },
+  "n": [23, 29, 30],
+  "m": 10661,
+  "hash": "80a23252cd5e6c91dd487552a072ede7afbc37e2a885fc70a9a7cea1c7d98ef4",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-25"},
+  "scheme_type": "stub"
+}

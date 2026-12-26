@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 6], allocB=[10, 9], allocC=[12, 11], leaves=[KronProduct(2x2x2, 3x5x6), Recombination(base=2x2x2, allocA=[3, 3], allocB=[5, 5], allocC=[6, 5], leaves=[3x5x6, Recombination(base=3x5x5, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1])]), Transpose(6x12x9, perm=\"ABC->ACB\"), 6x9x11])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 6], allocB=[10, 9], allocC=[12, 11], leaves=[6x10x12, Transpose(10x11x6, perm=\"ABC->CAB\"), Transpose(6x12x9, perm=\"ABC->ACB\"), 6x9x11])",
   "lineage_compact": "R[2x2x2; 6,6 | 10,9 | 12,11]",
   "lineage": {
     "op": "Recombination",
@@ -8,37 +8,18 @@
     "allocB": [10, 9],
     "allocC": [12, 11],
     "leaves": [
+      {"op": "Atom", "ref": "6x10x12@30a83f6"},
       {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-        "inner": {"op": "Atom", "ref": "3x5x6@14be9c3"}
-      },
-      {
-        "op": "Recombination",
-        "base": {"op": "@ref", "id": "L0"},
-        "allocA": [3, 3],
-        "allocB": [5, 5],
-        "allocC": [6, 5],
-        "leaves": [
-          {"op": "Atom", "ref": "3x5x6@14be9c3"},
-          {
-            "op": "Recombination",
-            "base": {"op": "Atom", "ref": "3x5x5@263818a8fc3dab9f6fa0d9adb7a25e543286906c6e7dd8e8d3a40c3eb160910b"},
-            "allocA": [1, 1, 1],
-            "allocB": [1, 1, 1, 1, 1],
-            "allocC": [1, 1, 1, 1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          }
-        ]
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "10x11x6@5b16f09"}
       },
       {
         "op": "Transpose",
         "perm": "ABC->ACB",
         "child": {"op": "Atom", "ref": "6x12x9@99de852"}
       },
-      {"op": "Atom", "ref": "6x9x11@634a6fe"}
+      {"op": "Atom", "ref": "6x9x11@634a6feaea8fb2fc07c6d81396711e549bd4e6525914ce09d95af6936288525d"}
     ]
   },
   "n": [12, 19, 23],

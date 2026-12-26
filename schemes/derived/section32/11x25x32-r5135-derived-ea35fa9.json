@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 5], allocB=[13, 12], allocC=[16, 16], leaves=[6x13x16, Recombination(base=2x3x3, allocA=[3, 2], allocB=[5, 4, 4], allocC=[6, 5, 5], leaves=[Recombination(base=2x4x6, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), 3x5x6, 3x5x5, 3x4x5, 3x4x6, 2x5x5, 2x4x5, 2x5x6]), 5x12x16, Serendipitous(2x3x8 ⊗ ⟨3,4,2⟩)])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 5], allocB=[13, 12], allocC=[16, 16], leaves=[6x13x16, 5x13x16, 5x12x16, 6x12x16])",
   "lineage_compact": "R[2x2x2; 6,5 | 13,12 | 16,16]",
   "lineage": {
     "op": "Recombination",
@@ -8,41 +8,10 @@
     "allocB": [13, 12],
     "allocC": [16, 16],
     "leaves": [
-      {"op": "Atom", "ref": "6x13x16@00f491c"},
-      {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "2x3x3@497eea7516980c20e35ba6344c58711a9e9a68af3f51f6e7558b469c5cd104a9"},
-        "allocA": [3, 2],
-        "allocB": [5, 4, 4],
-        "allocC": [6, 5, 5],
-        "leaves": [
-          {
-            "op": "Recombination",
-            "base": {"op": "Atom", "ref": "2x4x6@bddc04d"},
-            "allocA": [1, 1],
-            "allocB": [1, 1, 1, 1],
-            "allocC": [1, 1, 1, 1, 1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          },
-          {"op": "Atom", "ref": "3x5x6@14be9c3"},
-          {"op": "Atom", "ref": "3x5x5@263818a"},
-          {"op": "Atom", "ref": "3x4x5@6bc7fbe"},
-          {"op": "Atom", "ref": "3x4x6@c197868"},
-          {"op": "Atom", "ref": "2x5x5@67f5fb7"},
-          {"op": "Atom", "ref": "2x4x5@6216e15"},
-          {"op": "Atom", "ref": "2x5x6@7387644"}
-        ]
-      },
-      {"op": "Atom", "ref": "5x12x16@5903344"},
-      {
-        "op": "SerendipitousProduct",
-        "n2": 3,
-        "m2": 4,
-        "p2": 2,
-        "base": {"op": "Atom", "ref": "2x3x8@68085a4"}
-      }
+      {"op": "Atom", "ref": "6x13x16@00f491cfb60c843fe8716b3e1881216d40df5261107ec5be5f9e1cea58c0c4f1"},
+      {"op": "Atom", "ref": "5x13x16@c6fde7a1cb90bf534f7a2187b4cb0af8a841d81ca7c9629c17540246cf6f0ab4"},
+      {"op": "Atom", "ref": "5x12x16@590334426aec3b41d53a71c99f16450bdc1dcbde44df588b9a95b225567bb599"},
+      {"op": "Atom", "ref": "6x12x16@968f850b906fa2716d2c0b0327cac8fe2469d84e2ba36490f0fa26b54f4b7e29"}
     ]
   },
   "n": [11, 25, 32],
@@ -52,6 +21,10 @@
     "Q",
     "R",
     "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
   ],
   "scheme_type": "stub",
   "verified": true

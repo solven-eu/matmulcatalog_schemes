@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x3x3, allocA=[7, 7], allocB=[5, 5, 4], allocC=[7, 6, 6], leaves=[OrientAs(4x7x7, ⟨7,4,7⟩), OrientAs(5x7x7, ⟨7,5,7⟩), OrientAs(5x6x7, ⟨7,5,6⟩), OrientAs(Recombination(base=4x6x7, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨7,4,6⟩)])",
+  "lineage_str": "Recombination(base=2x3x3, allocA=[7, 7], allocB=[5, 5, 4], allocC=[7, 6, 6], leaves=[Transpose(4x7x7, perm=\"ABC->CAB\"), Transpose(5x7x7, perm=\"ABC->CAB\"), Transpose(5x6x7, perm=\"ABC->CAB\"), Transpose(4x6x7, perm=\"ABC->CAB\")])",
   "lineage_compact": "R[2x3x3; 7,7 | 5,5,4 | 7,6,6]",
   "lineage": {
     "op": "Recombination",
@@ -9,45 +9,24 @@
     "allocC": [7, 6, 6],
     "leaves": [
       {
-        "op": "OrientAs",
-        "n": 7,
-        "m": 4,
-        "p": 7,
-        "axisMap": "pnm",
+        "op": "Transpose",
+        "perm": "ABC->CAB",
         "child": {"op": "Atom", "ref": "4x7x7@b57b3ce"}
       },
       {
-        "op": "OrientAs",
-        "n": 7,
-        "m": 5,
-        "p": 7,
-        "axisMap": "pnm",
+        "op": "Transpose",
+        "perm": "ABC->CAB",
         "child": {"op": "Atom", "ref": "5x7x7@fb1a527"}
       },
       {
-        "op": "OrientAs",
-        "n": 7,
-        "m": 5,
-        "p": 6,
-        "axisMap": "pnm",
+        "op": "Transpose",
+        "perm": "ABC->CAB",
         "child": {"op": "Atom", "ref": "5x6x7@b7666c1"}
       },
       {
-        "op": "OrientAs",
-        "n": 7,
-        "m": 4,
-        "p": 6,
-        "axisMap": "pnm",
-        "child": {
-          "op": "Recombination",
-          "base": {"op": "Atom", "ref": "4x6x7@436f709"},
-          "allocA": [1, 1, 1, 1],
-          "allocB": [1, 1, 1, 1, 1, 1],
-          "allocC": [1, 1, 1, 1, 1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        }
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "4x6x7@436f709"}
       }
     ]
   },
@@ -62,6 +41,7 @@
     "R",
     "C"
   ],
+  "fields_not": [],
   "scheme_type": "stub",
   "verified": true,
   "additions": 71866,

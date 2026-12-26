@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 10], allocB=[12, 14], allocC=[14, 15], leaves=[Serendipitous(OrientAs(7x2x3, ⟨2,7,3⟩) ⊗ ⟨5,2,5⟩), KronProduct(2x2x2, 5x6x7), Serendipitous(3x4x5 ⊗ ⟨3,3,3⟩), KronProduct(2x2x2, 5x7x7), 9x14x15, 10x12x15, 9x14x14])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 10], allocB=[12, 14], allocC=[14, 15], leaves=[10x14x15, 10x12x14, Transpose(12x9x15, perm=\"ABC->BAC\"), 10x14x14, 9x14x15, 10x12x15, 9x14x14])",
   "lineage_compact": "R[2x2x2; 9,10 | 12,14 | 14,15]",
   "lineage": {
     "op": "Recombination",
@@ -8,39 +8,16 @@
     "allocB": [12, 14],
     "allocC": [14, 15],
     "leaves": [
+      {"op": "Atom", "ref": "10x14x15@31eeee1d991cc9986c1517eb6813a5c1704a0969ff1bcbed51383b7a04c48f0f"},
+      {"op": "Atom", "ref": "10x12x14@107b0160330c9316529c42e1b06e7b9a160ddf2b93234e3345edaa75f3906739"},
       {
-        "op": "SerendipitousProduct",
-        "n2": 5,
-        "m2": 2,
-        "p2": 5,
-        "base": {
-          "op": "OrientAs",
-          "n": 2,
-          "m": 7,
-          "p": 3,
-          "axisMap": "mnp",
-          "child": {"op": "Atom", "ref": "7x2x3@7d96426"}
-        }
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "12x9x15@935e7bc"}
       },
-      {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-        "inner": {"op": "Atom", "ref": "5x6x7@b7666c1"}
-      },
-      {
-        "op": "SerendipitousProduct",
-        "n2": 3,
-        "m2": 3,
-        "p2": 3,
-        "base": {"op": "Atom", "ref": "3x4x5@cd8003c"}
-      },
-      {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-        "inner": {"op": "Atom", "ref": "5x7x7@fb1a527"}
-      },
+      {"op": "Atom", "ref": "10x14x14@e20c2d1"},
       {"op": "Atom", "ref": "9x14x15@192d056"},
-      {"op": "Atom", "ref": "10x12x15@83aca77"},
+      {"op": "Atom", "ref": "10x12x15@83aca779dcf89739f3d1c50b31eead9b1dcf14ec71eb98c27d7f4f4cc002890a"},
       {"op": "Atom", "ref": "9x14x14@66e0542"}
     ]
   },

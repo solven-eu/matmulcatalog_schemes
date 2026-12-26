@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[2, 2], allocB=[5, 5], allocC=[12, 11], leaves=[OrientAs(ConcatRows(OrientAs(2x5x6, ⟨6,2,5⟩), OrientAs(2x5x6, ⟨6,2,5⟩)), ⟨2,5,12⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x5x11-r86.json,sha256=d5837041090d9d546f867c7559a1216259d72749419071f38a8a4a812ee8ef13)])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[2, 2], allocB=[5, 5], allocC=[12, 11], leaves=[Transpose(12x2x5, perm=\"ABC->BCA\"), 2x5x11])",
   "lineage_compact": "R[2x2x2; 2,2 | 5,5 | 12,11]",
   "lineage": {
     "op": "Recombination",
@@ -9,32 +9,11 @@
     "allocC": [12, 11],
     "leaves": [
       {
-        "op": "OrientAs",
-        "n": 2,
-        "m": 5,
-        "p": 12,
-        "axisMap": "mpn",
-        "child": {
-          "op": "ConcatRows",
-          "top": {
-            "op": "OrientAs",
-            "n": 6,
-            "m": 2,
-            "p": 5,
-            "axisMap": "pnm",
-            "child": {"op": "Atom", "ref": "2x5x6@7387644"}
-          },
-          "bottom": {
-            "op": "OrientAs",
-            "n": 6,
-            "m": 2,
-            "p": 5,
-            "axisMap": "pnm",
-            "child": {"op": "Atom", "ref": "2x5x6@7387644"}
-          }
-        }
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "12x2x5@3b485b0"}
       },
-      {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x5x11-r86.json,sha256=d5837041090d9d546f867c7559a1216259d72749419071f38a8a4a812ee8ef13)"}
+      {"op": "Atom", "ref": "2x5x11@467d2ba65f3c83f4b2971ca5d97ba71fb7820258dac8f413ad68c439a14e3288"}
     ]
   },
   "n": [4, 10, 23],
@@ -48,6 +27,7 @@
     "R",
     "C"
   ],
+  "fields_not": [],
   "contribution": {"found": "2026-12-22"},
   "scheme_type": "stub"
 }

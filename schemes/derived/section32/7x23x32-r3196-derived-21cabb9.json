@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x4x4, allocA=[3, 4], allocB=[6, 6, 6, 5], allocC=[8, 8, 8, 8], leaves=[KronProduct(2x2x2, 2x3x4), 3x5x8, ConcatCols(OrientAs(3x3x6, ⟨3,6,3⟩), OrientAs(3x5x6, ⟨3,6,5⟩)), 4x5x8])",
+  "lineage_str": "Recombination(base=2x4x4, allocA=[3, 4], allocB=[6, 6, 6, 5], allocC=[8, 8, 8, 8], leaves=[4x6x8, 3x5x8, 3x6x8, 4x5x8])",
   "lineage_compact": "R[2x4x4; 3,4 | 6,6,6,5 | 8,8,8,8]",
   "lineage": {
     "op": "Recombination",
@@ -8,31 +8,9 @@
     "allocB": [6, 6, 6, 5],
     "allocC": [8, 8, 8, 8],
     "leaves": [
-      {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-        "inner": {"op": "Atom", "ref": "2x3x4@91c6b69"}
-      },
+      {"op": "Atom", "ref": "4x6x8@8e51fb5"},
       {"op": "Atom", "ref": "3x5x8@8be898b"},
-      {
-        "op": "ConcatCols",
-        "left": {
-          "op": "OrientAs",
-          "n": 3,
-          "m": 6,
-          "p": 3,
-          "axisMap": "mpn",
-          "child": {"op": "Atom", "ref": "3x3x6@d246191"}
-        },
-        "right": {
-          "op": "OrientAs",
-          "n": 3,
-          "m": 6,
-          "p": 5,
-          "axisMap": "npm",
-          "child": {"op": "Atom", "ref": "3x5x6@14be9c3"}
-        }
-      },
+      {"op": "Atom", "ref": "3x6x8@1cb5362"},
       {"op": "Atom", "ref": "4x5x8@ed19319"}
     ]
   },

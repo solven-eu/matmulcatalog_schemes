@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[10, 10], allocB=[16, 15], allocC=[16, 16], leaves=[10x16x16, Serendipitous(OrientAs(3x4x5, ⟨5,3,4⟩) ⊗ ⟨2,5,4⟩)])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[10, 10], allocB=[16, 15], allocC=[16, 16], leaves=[10x16x16, 10x15x16])",
   "lineage_compact": "R[2x2x2; 10,10 | 16,15 | 16,16]",
   "lineage": {
     "op": "Recombination",
@@ -8,21 +8,8 @@
     "allocB": [16, 15],
     "allocC": [16, 16],
     "leaves": [
-      {"op": "Atom", "ref": "10x16x16@61b6658"},
-      {
-        "op": "SerendipitousProduct",
-        "n2": 2,
-        "m2": 5,
-        "p2": 4,
-        "base": {
-          "op": "OrientAs",
-          "n": 5,
-          "m": 3,
-          "p": 4,
-          "axisMap": "pnm",
-          "child": {"op": "Atom", "ref": "3x4x5@cd8003c"}
-        }
-      }
+      {"op": "Atom", "ref": "10x16x16@61b665866dfd0de3f83228c28decfbec6236cdf3b8b355fd25626d659373afec"},
+      {"op": "Atom", "ref": "10x15x16@dbb8f95"}
     ]
   },
   "n": [20, 31, 32],
@@ -32,6 +19,10 @@
     "Q",
     "R",
     "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
   ],
   "scheme_type": "stub",
   "verified": true,

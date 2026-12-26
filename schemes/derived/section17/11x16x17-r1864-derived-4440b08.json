@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=3x4x4, allocA=[3, 4, 4], allocB=[4, 4, 4, 4], allocC=[5, 4, 4, 4], leaves=[Recombination(base=3x4x5, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=4x4x5, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=4x4x4, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=3x4x4, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1])])",
+  "lineage_str": "Recombination(base=3x4x4, allocA=[3, 4, 4], allocB=[4, 4, 4, 4], allocC=[5, 4, 4, 4], leaves=[3x4x5, 4x4x5, 4x4x4, 3x4x4])",
   "lineage_compact": "R[3x4x4; 3,4,4 | 4,4,4,4 | 5,4,4,4]",
   "lineage": {
     "op": "Recombination",
@@ -8,46 +8,10 @@
     "allocB": [4, 4, 4, 4],
     "allocC": [5, 4, 4, 4],
     "leaves": [
-      {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "3x4x5@6bc7fbe"},
-        "allocA": [1, 1, 1],
-        "allocB": [1, 1, 1, 1],
-        "allocC": [1, 1, 1, 1, 1],
-        "leaves": [
-          {"op": "Atom", "ref": "naive-1x1x1"}
-        ]
-      },
-      {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "4x4x5@c3a71f1"},
-        "allocA": [1, 1, 1, 1],
-        "allocB": [1, 1, 1, 1],
-        "allocC": [1, 1, 1, 1, 1],
-        "leaves": [
-          {"op": "Atom", "ref": "naive-1x1x1"}
-        ]
-      },
-      {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "4x4x4@929db4e"},
-        "allocA": [1, 1, 1, 1],
-        "allocB": [1, 1, 1, 1],
-        "allocC": [1, 1, 1, 1],
-        "leaves": [
-          {"op": "Atom", "ref": "naive-1x1x1"}
-        ]
-      },
-      {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "3x4x4@644bd5e"},
-        "allocA": [1, 1, 1],
-        "allocB": [1, 1, 1, 1],
-        "allocC": [1, 1, 1, 1],
-        "leaves": [
-          {"op": "Atom", "ref": "naive-1x1x1"}
-        ]
-      }
+      {"op": "Atom", "ref": "3x4x5@6bc7fbe"},
+      {"op": "Atom", "ref": "4x4x5@c3a71f1"},
+      {"op": "Atom", "ref": "4x4x4@929db4e"},
+      {"op": "Atom", "ref": "3x4x4@644bd5e"}
     ]
   },
   "n": [11, 16, 17],
@@ -58,6 +22,10 @@
     "Q",
     "R",
     "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
   ],
   "scheme_type": "stub",
   "verified": true,

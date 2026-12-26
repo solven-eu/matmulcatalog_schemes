@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x3x3, allocA=[7, 6], allocB=[6, 6, 6], allocC=[9, 9, 9], leaves=[KronProduct(2x3x3, Recombination(base=Transpose(2x3x3, perm=\"ABC->CAB\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1])), OrientAs(6x7x9, ⟨7,6,9⟩)])",
+  "lineage_str": "Recombination(base=2x3x3, allocA=[7, 6], allocB=[6, 6, 6], allocC=[9, 9, 9], leaves=[6x6x9, Transpose(6x7x9, perm=\"ABC->BAC\")])",
   "lineage_compact": "R[2x3x3; 7,6 | 6,6,6 | 9,9,9]",
   "lineage": {
     "op": "Recombination",
@@ -8,31 +8,11 @@
     "allocB": [6, 6, 6],
     "allocC": [9, 9, 9],
     "leaves": [
+      {"op": "Atom", "ref": "6x6x9@f6dd434"},
       {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x3x3@497eea7"},
-        "inner": {
-          "op": "Recombination",
-          "base": {
-            "op": "Transpose",
-            "perm": "ABC->CAB",
-            "child": {"op": "@ref", "id": "L0"}
-          },
-          "allocA": [1, 1, 1],
-          "allocB": [1, 1],
-          "allocC": [1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        }
-      },
-      {
-        "op": "OrientAs",
-        "n": 7,
-        "m": 6,
-        "p": 9,
-        "axisMap": "mnp",
-        "child": {"op": "Atom", "ref": "6x7x9@d42e06b"}
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "6x7x9@d42e06bb02efb06b8c80cb7372151f7ee68a69528e944c332971fa8353cea265"}
       }
     ]
   },
@@ -47,6 +27,7 @@
     "R",
     "C"
   ],
+  "fields_not": [],
   "scheme_type": "stub",
   "verified": true,
   "additions": 117992,

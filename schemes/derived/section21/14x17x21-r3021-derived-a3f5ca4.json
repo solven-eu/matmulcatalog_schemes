@@ -79,6 +79,14 @@
           "p": 3,
           "axisMap": "pnm",
           "child": {"op": "Atom", "ref": "3x3x4@fed2992"}
+        },
+        "innerPins": {
+          "2x3x3": {"op": "Atom", "ref": "2x3x3@497eea7"},
+          "6x3x3": {
+            "op": "Transpose",
+            "perm": "ABC->CAB",
+            "child": {"op": "Atom", "ref": "3x3x6@d246191"}
+          }
         }
       },
       {
@@ -86,7 +94,11 @@
         "n2": 3,
         "m2": 3,
         "p2": 3,
-        "base": {"op": "Atom", "ref": "2x3x4@391d337"}
+        "base": {"op": "Atom", "ref": "2x3x4@391d337"},
+        "innerPins": {
+          "3x3x3": {"op": "Atom", "ref": "3x3x3@e134de1"},
+          "3x3x6": {"op": "Atom", "ref": "3x3x6@d246191"}
+        }
       },
       {
         "op": "SerendipitousProduct",
@@ -100,6 +112,14 @@
           "p": 3,
           "axisMap": "npm",
           "child": {"op": "Atom", "ref": "2x3x4@91c6b69"}
+        },
+        "innerPins": {
+          "4x2x4": {
+            "op": "Transpose",
+            "perm": "ABC->CAB",
+            "child": {"op": "Atom", "ref": "2x4x4@8e5986a"}
+          },
+          "4x4x4": {"op": "Atom", "ref": "4x4x4@929db4e"}
         }
       },
       {"op": "Atom", "ref": "6x9x9@1d3cee7"}

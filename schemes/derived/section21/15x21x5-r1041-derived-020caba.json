@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[5, 5, 5], allocB=[7, 7, 7], allocC=[3, 2], leaves=[OrientAs(Recombination(base=2x5x7, allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨5,7,2⟩), OrientAs(Recombination(base=3x5x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨5,7,3⟩)])",
+  "lineage_str": "Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[5, 5, 5], allocB=[7, 7, 7], allocC=[3, 2], leaves=[Transpose(2x5x7, perm=\"ABC->BCA\"), Transpose(3x5x7, perm=\"ABC->BCA\")])",
   "lineage_compact": "R[2x3x3^ABC->CBA; 5,5,5 | 7,7,7 | 3,2]",
   "lineage": {
     "op": "Recombination",
@@ -13,38 +13,14 @@
     "allocC": [3, 2],
     "leaves": [
       {
-        "op": "OrientAs",
-        "n": 5,
-        "m": 7,
-        "p": 2,
-        "axisMap": "mpn",
-        "child": {
-          "op": "Recombination",
-          "base": {"op": "Atom", "ref": "2x5x7@258f126"},
-          "allocA": [1, 1],
-          "allocB": [1, 1, 1, 1, 1],
-          "allocC": [1, 1, 1, 1, 1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        }
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "2x5x7@258f126"}
       },
       {
-        "op": "OrientAs",
-        "n": 5,
-        "m": 7,
-        "p": 3,
-        "axisMap": "mpn",
-        "child": {
-          "op": "Recombination",
-          "base": {"op": "Atom", "ref": "3x5x7@5908efd"},
-          "allocA": [1, 1, 1],
-          "allocB": [1, 1, 1, 1, 1],
-          "allocC": [1, 1, 1, 1, 1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        }
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "3x5x7@5908efd"}
       }
     ]
   },
@@ -59,6 +35,7 @@
     "R",
     "C"
   ],
+  "fields_not": [],
   "scheme_type": "stub",
   "verified": true,
   "additions": 49312,

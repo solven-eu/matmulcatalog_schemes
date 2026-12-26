@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x4x4, allocA=[2, 3], allocB=[4, 4, 4, 5], allocC=[8, 8, 8, 7], leaves=[3x4x8, 2x4x8, Recombination(base=3x5x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=2x5x7, allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), 2x5x8, Recombination(base=3x5x8, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1])])",
+  "lineage_str": "Recombination(base=2x4x4, allocA=[2, 3], allocB=[4, 4, 4, 5], allocC=[8, 8, 8, 7], leaves=[3x4x8, 2x4x8, 3x5x7, 2x5x7, 3x4x7, 2x5x8, 3x5x8])",
   "lineage_compact": "R[2x4x4; 2,3 | 4,4,4,5 | 8,8,8,7]",
   "lineage": {
     "op": "Recombination",
@@ -10,47 +10,11 @@
     "leaves": [
       {"op": "Atom", "ref": "3x4x8@89c37df"},
       {"op": "Atom", "ref": "2x4x8@0426307"},
-      {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "3x5x7@5908efd"},
-        "allocA": [1, 1, 1],
-        "allocB": [1, 1, 1, 1, 1],
-        "allocC": [1, 1, 1, 1, 1, 1, 1],
-        "leaves": [
-          {"op": "Atom", "ref": "naive-1x1x1"}
-        ]
-      },
-      {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "2x5x7@258f126"},
-        "allocA": [1, 1],
-        "allocB": [1, 1, 1, 1, 1],
-        "allocC": [1, 1, 1, 1, 1, 1, 1],
-        "leaves": [
-          {"op": "Atom", "ref": "naive-1x1x1"}
-        ]
-      },
-      {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
-        "allocA": [1, 1, 1],
-        "allocB": [1, 1, 1, 1],
-        "allocC": [1, 1, 1, 1, 1, 1, 1],
-        "leaves": [
-          {"op": "Atom", "ref": "naive-1x1x1"}
-        ]
-      },
+      {"op": "Atom", "ref": "3x5x7@5908efd"},
+      {"op": "Atom", "ref": "2x5x7@258f126"},
+      {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
       {"op": "Atom", "ref": "2x5x8@0cda074"},
-      {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "3x5x8@8be898b"},
-        "allocA": [1, 1, 1],
-        "allocB": [1, 1, 1, 1, 1],
-        "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
-        "leaves": [
-          {"op": "Atom", "ref": "naive-1x1x1"}
-        ]
-      }
+      {"op": "Atom", "ref": "3x5x8@8be898b"}
     ]
   },
   "n": [5, 17, 31],
@@ -61,6 +25,10 @@
     "Q",
     "R",
     "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
   ],
   "scheme_type": "stub",
   "verified": true,

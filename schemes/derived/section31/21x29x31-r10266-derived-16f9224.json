@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 12], allocB=[14, 15], allocC=[15, 16], leaves=[12x15x16, 12x14x15, 9x14x16, KronProduct(2x5x5, Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), Serendipitous(OrientAs(3x4x5, ⟨3,5,4⟩) ⊗ ⟨3,3,4⟩), 12x14x16, 9x15x15])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 12], allocB=[14, 15], allocC=[15, 16], leaves=[12x15x16, 12x14x15, 9x14x16, 12x15x15, 9x15x16, 12x14x16, 9x15x15])",
   "lineage_compact": "R[2x2x2; 9,12 | 14,15 | 15,16]",
   "lineage": {
     "op": "Recombination",
@@ -8,42 +8,12 @@
     "allocB": [14, 15],
     "allocC": [15, 16],
     "leaves": [
-      {"op": "Atom", "ref": "12x15x16@337086a"},
-      {"op": "Atom", "ref": "12x14x15@cccfcaf"},
-      {"op": "Atom", "ref": "9x14x16@586a043"},
-      {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x5x5@67f5fb7"},
-        "inner": {
-          "op": "Project",
-          "keepN": [1, 2, 3, 4, 5, 6],
-          "keepM": [0, 1, 2],
-          "keepP": [0, 1, 2],
-          "child": {
-            "op": "OrientAs",
-            "n": 7,
-            "m": 3,
-            "p": 3,
-            "axisMap": "pnm",
-            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-          }
-        }
-      },
-      {
-        "op": "SerendipitousProduct",
-        "n2": 3,
-        "m2": 3,
-        "p2": 4,
-        "base": {
-          "op": "OrientAs",
-          "n": 3,
-          "m": 5,
-          "p": 4,
-          "axisMap": "npm",
-          "child": {"op": "Atom", "ref": "3x4x5@cd8003c"}
-        }
-      },
-      {"op": "Atom", "ref": "12x14x16@1500a76"},
+      {"op": "Atom", "ref": "12x15x16@337086a21ba3f20e60df701fa8bfb38590d30e068ab5a60fad6f28248ea33940"},
+      {"op": "Atom", "ref": "12x14x15@cccfcafa74a46e40c02d24c50ed70c2263fbc135b425c4ae8d6200b1eba3fe18"},
+      {"op": "Atom", "ref": "9x14x16@586a0434b97fdb262b4ca31f615b83e0732603ae62846b8a127dc30e05654166"},
+      {"op": "Atom", "ref": "12x15x15@c9a0037"},
+      {"op": "Atom", "ref": "9x15x16@ddceb24ab18f9cd8891efc8e62b9ae7477d1157a13c40a1db13c5a5fab7d242d"},
+      {"op": "Atom", "ref": "12x14x16@1500a7628564107e0ed1877c50815d6013a10620aaca75c8ec27bd0dd8b8cc00"},
       {"op": "Atom", "ref": "9x15x15@b24d3a3"}
     ]
   },
