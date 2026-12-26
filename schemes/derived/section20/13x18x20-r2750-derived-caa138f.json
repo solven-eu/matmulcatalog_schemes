@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=AxisSplit<2,1,1>=2 :: CANONICAL, allocA=[4, 9], allocB=[18], allocC=[20], leaves=[Serendipitous(2x3x10 ⊗ ⟨2,6,2⟩), ConcatCols(SumInner(OrientAs(2x9x9, ⟨9,9,2⟩), OrientAs(2x9x9, ⟨9,9,2⟩)), KronProduct(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2])))])",
+  "lineage_str": "Recombination(base=AxisSplit<2,1,1>=2 :: CANONICAL, allocA=[4, 9], allocB=[18], allocC=[20], leaves=[4x18x20, 9x18x20])",
   "lineage_compact": "R[AxisSplit<2,1,1>=2 :: CANONICAL; 4,9 | 18 | 20]",
   "lineage": {
     "op": "Recombination",
@@ -8,59 +8,8 @@
     "allocB": [18],
     "allocC": [20],
     "leaves": [
-      {
-        "op": "SerendipitousProduct",
-        "n2": 2,
-        "m2": 6,
-        "p2": 2,
-        "base": {"op": "Atom", "ref": "2x3x10@60807c7"}
-      },
-      {
-        "op": "ConcatCols",
-        "left": {
-          "op": "SumInner",
-          "left": {
-            "op": "OrientAs",
-            "n": 9,
-            "m": 9,
-            "p": 2,
-            "axisMap": "mpn",
-            "child": {"op": "Atom", "ref": "2x9x9@f233ae8"}
-          },
-          "right": {
-            "op": "OrientAs",
-            "n": 9,
-            "m": 9,
-            "p": 2,
-            "axisMap": "mpn",
-            "child": {"op": "Atom", "ref": "2x9x9@f233ae8"}
-          }
-        },
-        "right": {
-          "op": "KronProduct",
-          "outer": {
-            "op": "Project",
-            "keepN": [0, 1, 2],
-            "keepM": [0, 1, 2],
-            "keepP": [1, 2, 3, 4, 5, 6],
-            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-          },
-          "inner": {
-            "op": "Project",
-            "keepN": [0, 1, 2],
-            "keepM": [1, 2, 3, 4, 5, 6],
-            "keepP": [0, 1, 2],
-            "child": {
-              "op": "OrientAs",
-              "n": 3,
-              "m": 7,
-              "p": 3,
-              "axisMap": "mpn",
-              "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-            }
-          }
-        }
-      }
+      {"op": "Atom", "ref": "4x18x20@5ed01133f1bedaf92607dcb680cf280cd3d462d2e31ad216984ceeb82b13d5f1"},
+      {"op": "Atom", "ref": "9x18x20@0f9c4dcdb86fbe942514360a23e6567d274dba768bca45a12014f2ff1d34ccfb"}
     ]
   },
   "n": [13, 18, 20],

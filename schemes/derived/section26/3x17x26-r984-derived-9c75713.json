@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=naive-1x2x2, allocA=[3], allocB=[8, 9], allocC=[12, 14], leaves=[Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x8x12-r214.json,sha256=d0b01d57ab3ba552bf0f56a289cf17bbf9086dcef9f40225159ec874d335bcbb), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x8x14-r250.json,sha256=422acddbba348899693bbbb4d13c2370350d9a929d1ef2cd71cbdbff7ed3e0b9), OrientAs(ConcatCols(SumInner(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2])), ConcatCols(SumInner(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2])), SumInner(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2])))), ⟨3,9,12⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x9x14-r280.json,sha256=8a356ec86b5c486f7986f26951bd8e2696525372ca480afd82be21c051d6be30)])",
+  "lineage_str": "Recombination(base=naive-1x2x2, allocA=[3], allocB=[8, 9], allocC=[12, 14], leaves=[3x8x12, 3x8x14, Transpose(3x12x9, perm=\"ABC->ACB\"), 3x9x14])",
   "lineage_compact": "R[naive-1x2x2; 3 | 8,9 | 12,14]",
   "lineage": {
     "op": "Recombination",
@@ -8,115 +8,14 @@
     "allocB": [8, 9],
     "allocC": [12, 14],
     "leaves": [
-      {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x8x12-r214.json,sha256=d0b01d57ab3ba552bf0f56a289cf17bbf9086dcef9f40225159ec874d335bcbb)"},
-      {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x8x14-r250.json,sha256=422acddbba348899693bbbb4d13c2370350d9a929d1ef2cd71cbdbff7ed3e0b9)"},
+      {"op": "Atom", "ref": "3x8x12@2b7d3c0400e696d9429b967707d91df18406fc71ef9f169d8564eeda50baf287"},
+      {"op": "Atom", "ref": "3x8x14@29844f6d6c05f38f27ec38e61de8d4ae2381ffde3f7289b57aa6f18aeab85088"},
       {
-        "op": "OrientAs",
-        "n": 3,
-        "m": 9,
-        "p": 12,
-        "axisMap": "npm",
-        "child": {
-          "op": "ConcatCols",
-          "left": {
-            "op": "SumInner",
-            "left": {
-              "op": "Project",
-              "keepN": [0, 1, 2],
-              "keepM": [1, 2, 3, 4, 5, 6],
-              "keepP": [0, 1, 2],
-              "child": {
-                "op": "OrientAs",
-                "n": 3,
-                "m": 7,
-                "p": 3,
-                "axisMap": "mpn",
-                "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-              }
-            },
-            "right": {
-              "op": "Project",
-              "keepN": [0, 1, 2],
-              "keepM": [1, 2, 3, 4, 5, 6],
-              "keepP": [0, 1, 2],
-              "child": {
-                "op": "OrientAs",
-                "n": 3,
-                "m": 7,
-                "p": 3,
-                "axisMap": "mpn",
-                "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-              }
-            }
-          },
-          "right": {
-            "op": "ConcatCols",
-            "left": {
-              "op": "SumInner",
-              "left": {
-                "op": "Project",
-                "keepN": [0, 1, 2],
-                "keepM": [1, 2, 3, 4, 5, 6],
-                "keepP": [0, 1, 2],
-                "child": {
-                  "op": "OrientAs",
-                  "n": 3,
-                  "m": 7,
-                  "p": 3,
-                  "axisMap": "mpn",
-                  "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-                }
-              },
-              "right": {
-                "op": "Project",
-                "keepN": [0, 1, 2],
-                "keepM": [1, 2, 3, 4, 5, 6],
-                "keepP": [0, 1, 2],
-                "child": {
-                  "op": "OrientAs",
-                  "n": 3,
-                  "m": 7,
-                  "p": 3,
-                  "axisMap": "mpn",
-                  "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-                }
-              }
-            },
-            "right": {
-              "op": "SumInner",
-              "left": {
-                "op": "Project",
-                "keepN": [0, 1, 2],
-                "keepM": [1, 2, 3, 4, 5, 6],
-                "keepP": [0, 1, 2],
-                "child": {
-                  "op": "OrientAs",
-                  "n": 3,
-                  "m": 7,
-                  "p": 3,
-                  "axisMap": "mpn",
-                  "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-                }
-              },
-              "right": {
-                "op": "Project",
-                "keepN": [0, 1, 2],
-                "keepM": [1, 2, 3, 4, 5, 6],
-                "keepP": [0, 1, 2],
-                "child": {
-                  "op": "OrientAs",
-                  "n": 3,
-                  "m": 7,
-                  "p": 3,
-                  "axisMap": "mpn",
-                  "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-                }
-              }
-            }
-          }
-        }
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "3x12x9@1c3f510"}
       },
-      {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x9x14-r280.json,sha256=8a356ec86b5c486f7986f26951bd8e2696525372ca480afd82be21c051d6be30)"}
+      {"op": "Atom", "ref": "3x9x14@67023b759b4ce06a0a76456b3daf8a6bb11d1fecbd3b97be00a305f9093412e6"}
     ]
   },
   "n": [3, 17, 26],

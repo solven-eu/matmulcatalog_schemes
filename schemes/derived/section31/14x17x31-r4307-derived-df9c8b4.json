@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[8, 6], allocB=[9, 8], allocC=[15, 16], leaves=[8x9x16, 8x9x15, Serendipitous(OrientAs(2x3x4, ⟨2,4,3⟩) ⊗ ⟨4,2,5⟩), OrientAs(Serendipitous(OrientAs(2x3x8, ⟨8,2,3⟩) ⊗ ⟨2,3,3⟩), ⟨6,9,16⟩), 8x8x16, KronProduct(2x4x5, OrientAs(2x3x3, ⟨3,2,3⟩))])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[8, 6], allocB=[9, 8], allocC=[15, 16], leaves=[8x9x16, 8x9x15, 8x8x15, Transpose(16x6x9, perm=\"ABC->BCA\"), 8x8x16, 6x8x15])",
   "lineage_compact": "R[2x2x2; 8,6 | 9,8 | 15,16]",
   "lineage": {
     "op": "Recombination",
@@ -8,56 +8,16 @@
     "allocB": [9, 8],
     "allocC": [15, 16],
     "leaves": [
-      {"op": "Atom", "ref": "8x9x16@7351588"},
-      {"op": "Atom", "ref": "8x9x15@c92bc67"},
+      {"op": "Atom", "ref": "8x9x16@7351588bbe6906c19e575c6949b5af4eb8f6e4bbd55f5dc120d72922f78a56b4"},
+      {"op": "Atom", "ref": "8x9x15@c92bc67a1d0c82c32d7e0bc6c86bdced33d15c25d6b1218def655b4d44e5a76e"},
+      {"op": "Atom", "ref": "8x8x15@30c4e0634b73ae7528780c5cccc470958386b3c8555bcfec5b8d95f96c8ab1a4"},
       {
-        "op": "SerendipitousProduct",
-        "n2": 4,
-        "m2": 2,
-        "p2": 5,
-        "base": {
-          "op": "OrientAs",
-          "n": 2,
-          "m": 4,
-          "p": 3,
-          "axisMap": "npm",
-          "child": {"op": "Atom", "ref": "2x3x4@91c6b69"}
-        }
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "16x6x9@c55717c"}
       },
-      {
-        "op": "OrientAs",
-        "n": 6,
-        "m": 9,
-        "p": 16,
-        "axisMap": "mpn",
-        "child": {
-          "op": "SerendipitousProduct",
-          "n2": 2,
-          "m2": 3,
-          "p2": 3,
-          "base": {
-            "op": "OrientAs",
-            "n": 8,
-            "m": 2,
-            "p": 3,
-            "axisMap": "pnm",
-            "child": {"op": "Atom", "ref": "2x3x8@68085a4"}
-          }
-        }
-      },
-      {"op": "Atom", "ref": "8x8x16@8384272"},
-      {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x4x5@6216e15"},
-        "inner": {
-          "op": "OrientAs",
-          "n": 3,
-          "m": 2,
-          "p": 3,
-          "axisMap": "pnm",
-          "child": {"op": "Atom", "ref": "2x3x3@497eea7"}
-        }
-      }
+      {"op": "Atom", "ref": "8x8x16@83842724b05a757681767e22f6cdc9b3af57ccf48119a746eb8695e35ddf05c2"},
+      {"op": "Atom", "ref": "6x8x15@5b7f879"}
     ]
   },
   "n": [14, 17, 31],

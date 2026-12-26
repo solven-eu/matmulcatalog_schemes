@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[6, 6, 6], allocB=[9, 9, 8], allocC=[16, 16], leaves=[6x8x16, Serendipitous(2x3x8 ⊗ ⟨3,3,2⟩)])",
+  "lineage_str": "Recombination(base=Transpose(2x3x3, perm=\"ABC->CBA\"), allocA=[6, 6, 6], allocB=[9, 9, 8], allocC=[16, 16], leaves=[6x8x16, Transpose(16x6x9, perm=\"ABC->BCA\")])",
   "lineage_compact": "R[2x3x3^ABC->CBA; 6,6,6 | 9,9,8 | 16,16]",
   "lineage": {
     "op": "Recombination",
@@ -12,13 +12,11 @@
     "allocB": [9, 9, 8],
     "allocC": [16, 16],
     "leaves": [
-      {"op": "Atom", "ref": "6x8x16@d67ed06"},
+      {"op": "Atom", "ref": "6x8x16@d67ed06fdb07ba583ebaf882842662702130787ff04d8faf313d20374df2b667"},
       {
-        "op": "SerendipitousProduct",
-        "n2": 3,
-        "m2": 3,
-        "p2": 2,
-        "base": {"op": "Atom", "ref": "2x3x8@68085a4"}
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "16x6x9@c55717c"}
       }
     ]
   },

@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 8], allocB=[15, 12], allocC=[15, 14], leaves=[9x15x15, Serendipitous(3x4x5 ⊗ ⟨3,3,3⟩), Serendipitous(OrientAs(7x2x3, ⟨2,3,7⟩) ⊗ ⟨4,5,2⟩), 9x12x14, 8x12x15])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 8], allocB=[15, 12], allocC=[15, 14], leaves=[9x15x15, Transpose(12x9x15, perm=\"ABC->BAC\"), Transpose(8x14x15, perm=\"ABC->ACB\"), 9x12x14, 8x12x15])",
   "lineage_compact": "R[2x2x2; 9,8 | 15,12 | 15,14]",
   "lineage": {
     "op": "Recombination",
@@ -10,28 +10,17 @@
     "leaves": [
       {"op": "Atom", "ref": "9x15x15@b24d3a3"},
       {
-        "op": "SerendipitousProduct",
-        "n2": 3,
-        "m2": 3,
-        "p2": 3,
-        "base": {"op": "Atom", "ref": "3x4x5@cd8003c"}
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "12x9x15@935e7bc"}
       },
       {
-        "op": "SerendipitousProduct",
-        "n2": 4,
-        "m2": 5,
-        "p2": 2,
-        "base": {
-          "op": "OrientAs",
-          "n": 2,
-          "m": 3,
-          "p": 7,
-          "axisMap": "mpn",
-          "child": {"op": "Atom", "ref": "7x2x3@7d96426"}
-        }
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "8x14x15@84f69a4115a45283f6bd7f69fcad26198f51be3ae180129b3b61bee6909ab6d7"}
       },
-      {"op": "Atom", "ref": "9x12x14@ffecb1f"},
-      {"op": "Atom", "ref": "8x12x15@d2e4dc6"}
+      {"op": "Atom", "ref": "9x12x14@ffecb1f3663e9ae24edcf52e113a59939dc3e3fba2f552fabd63cb11f353bac5"},
+      {"op": "Atom", "ref": "8x12x15@d2e4dc670a7102561f347031f2d4015ab5cb9b1f7a4553fa05bce5c8b993a8b3"}
     ]
   },
   "n": [17, 27, 29],

@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[8, 9], allocB=[12, 15], allocC=[12, 15], leaves=[9x15x15, KronProduct(Recombination(base=Transpose(2x3x4, perm=\"ABC->BAC\"), allocA=[1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1]), Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2])), 8x12x15, Serendipitous(OrientAs(3x4x5, ⟨3,5,4⟩) ⊗ ⟨3,3,3⟩), 8x15x15])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[8, 9], allocB=[12, 15], allocC=[12, 15], leaves=[9x15x15, Transpose(12x12x9, perm=\"ABC->CAB\"), 8x12x15, Transpose(12x9x15, perm=\"ABC->BCA\"), 8x15x15])",
   "lineage_compact": "R[2x2x2; 8,9 | 12,15 | 12,15]",
   "lineage": {
     "op": "Recombination",
@@ -10,52 +10,17 @@
     "leaves": [
       {"op": "Atom", "ref": "9x15x15@b24d3a3"},
       {
-        "op": "KronProduct",
-        "outer": {
-          "op": "Recombination",
-          "base": {
-            "op": "Transpose",
-            "perm": "ABC->BAC",
-            "child": {"op": "Atom", "ref": "2x3x4@89186e6423a2858785511dc533b2d2d5a6468e9d5265e45bca02948ed46ef171"}
-          },
-          "allocA": [1, 1, 1],
-          "allocB": [1, 1],
-          "allocC": [1, 1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        },
-        "inner": {
-          "op": "Project",
-          "keepN": [0, 1, 2],
-          "keepM": [1, 2, 3, 4, 5, 6],
-          "keepP": [0, 1, 2],
-          "child": {
-            "op": "OrientAs",
-            "n": 3,
-            "m": 7,
-            "p": 3,
-            "axisMap": "mpn",
-            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-          }
-        }
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "12x12x9@22b4f32"}
       },
-      {"op": "Atom", "ref": "8x12x15@d2e4dc6"},
+      {"op": "Atom", "ref": "8x12x15@d2e4dc670a7102561f347031f2d4015ab5cb9b1f7a4553fa05bce5c8b993a8b3"},
       {
-        "op": "SerendipitousProduct",
-        "n2": 3,
-        "m2": 3,
-        "p2": 3,
-        "base": {
-          "op": "OrientAs",
-          "n": 3,
-          "m": 5,
-          "p": 4,
-          "axisMap": "npm",
-          "child": {"op": "Atom", "ref": "3x4x5@cd8003c"}
-        }
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "12x9x15@935e7bc"}
       },
-      {"op": "Atom", "ref": "8x15x15@03740db"}
+      {"op": "Atom", "ref": "8x15x15@03740dba68a278d6e83dae900cc35861941f9bcb9c201163e5bd806869273bd2"}
     ]
   },
   "n": [17, 27, 27],

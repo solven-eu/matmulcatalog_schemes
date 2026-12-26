@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[10, 9], allocB=[9, 10], allocC=[12, 15], leaves=[Recombination(base=2x2x2, allocA=[5, 5], allocB=[5, 5], allocC=[8, 7], leaves=[Recombination(base=5x5x8, allocA=[1, 1, 1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), 5x5x7]), Project(10x9x13, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepP=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]), 10x10x12, 9x9x15])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[10, 9], allocB=[9, 10], allocC=[12, 15], leaves=[10x10x15, Transpose(10x12x9, perm=\"ABC->ACB\"), 10x10x12, 9x9x15])",
   "lineage_compact": "R[2x2x2; 10,9 | 9,10 | 12,15]",
   "lineage": {
     "op": "Recombination",
@@ -8,35 +8,14 @@
     "allocB": [9, 10],
     "allocC": [12, 15],
     "leaves": [
+      {"op": "Atom", "ref": "10x10x15@d9a3d2e"},
       {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
-        "allocA": [5, 5],
-        "allocB": [5, 5],
-        "allocC": [8, 7],
-        "leaves": [
-          {
-            "op": "Recombination",
-            "base": {"op": "Atom", "ref": "5x5x8@2554eb2"},
-            "allocA": [1, 1, 1, 1, 1],
-            "allocB": [1, 1, 1, 1, 1],
-            "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          },
-          {"op": "Atom", "ref": "5x5x7@9d68374"}
-        ]
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "10x12x9@636c3f5"}
       },
-      {
-        "op": "Project",
-        "keepN": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
-        "keepM": [0, 1, 2, 3, 4, 5, 6, 7, 8],
-        "keepP": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-        "child": {"op": "Atom", "ref": "10x9x13@8c62898"}
-      },
-      {"op": "Atom", "ref": "10x10x12@a606ebf"},
-      {"op": "Atom", "ref": "9x9x15@19f51a1"}
+      {"op": "Atom", "ref": "10x10x12@a606ebf15bbdeccc9e4940ee17985fe1d961a37ddd8065caeac4447ee5c565df"},
+      {"op": "Atom", "ref": "9x9x15@19f51a1dfbcb29df15a525eae55360e7fd8278e76fcd444e40bb5af46f849b27"}
     ]
   },
   "n": [19, 19, 27],

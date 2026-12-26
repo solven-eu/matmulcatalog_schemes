@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[4, 4], allocB=[9, 8], allocC=[13, 13], leaves=[4x9x13, ConcatCols(OrientAs(3x4x8, ⟨4,8,3⟩), KronProduct(2x2x2, 2x4x5))])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[4, 4], allocB=[9, 8], allocC=[13, 13], leaves=[4x9x13, 4x8x13])",
   "lineage_compact": "R[2x2x2; 4,4 | 9,8 | 13,13]",
   "lineage": {
     "op": "Recombination",
@@ -8,23 +8,8 @@
     "allocB": [9, 8],
     "allocC": [13, 13],
     "leaves": [
-      {"op": "Atom", "ref": "4x9x13@b1a732e"},
-      {
-        "op": "ConcatCols",
-        "left": {
-          "op": "OrientAs",
-          "n": 4,
-          "m": 8,
-          "p": 3,
-          "axisMap": "mpn",
-          "child": {"op": "Atom", "ref": "3x4x8@89c37df"}
-        },
-        "right": {
-          "op": "KronProduct",
-          "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-          "inner": {"op": "Atom", "ref": "2x4x5@6216e15"}
-        }
-      }
+      {"op": "Atom", "ref": "4x9x13@b1a732eb04601cec207b2ff3458974530689caec50191eb01cfc77026a73c8ce"},
+      {"op": "Atom", "ref": "4x8x13@70267ee821111198480e2011c7c284f48eb2fd9ce93e2cda514bb9a1818e1a50"}
     ]
   },
   "n": [8, 17, 26],

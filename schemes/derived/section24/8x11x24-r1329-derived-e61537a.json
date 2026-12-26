@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x4x4, allocA=[4, 4], allocB=[3, 3, 3, 2], allocC=[6, 6, 6, 6], leaves=[OrientAs(3x4x6, ⟨4,3,6⟩), OrientAs(Recombination(base=2x4x6, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨4,2,6⟩)])",
+  "lineage_str": "Recombination(base=2x4x4, allocA=[4, 4], allocB=[3, 3, 3, 2], allocC=[6, 6, 6, 6], leaves=[Transpose(3x4x6, perm=\"ABC->BAC\"), Transpose(2x4x6, perm=\"ABC->BAC\")])",
   "lineage_compact": "R[2x4x4; 4,4 | 3,3,3,2 | 6,6,6,6]",
   "lineage": {
     "op": "Recombination",
@@ -9,29 +9,14 @@
     "allocC": [6, 6, 6, 6],
     "leaves": [
       {
-        "op": "OrientAs",
-        "n": 4,
-        "m": 3,
-        "p": 6,
-        "axisMap": "mnp",
+        "op": "Transpose",
+        "perm": "ABC->BAC",
         "child": {"op": "Atom", "ref": "3x4x6@c197868"}
       },
       {
-        "op": "OrientAs",
-        "n": 4,
-        "m": 2,
-        "p": 6,
-        "axisMap": "mnp",
-        "child": {
-          "op": "Recombination",
-          "base": {"op": "Atom", "ref": "2x4x6@bddc04d"},
-          "allocA": [1, 1],
-          "allocB": [1, 1, 1, 1],
-          "allocC": [1, 1, 1, 1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        }
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "2x4x6@bddc04d"}
       }
     ]
   },

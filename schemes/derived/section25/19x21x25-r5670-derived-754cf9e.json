@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[10, 9], allocB=[12, 9], allocC=[12, 13], leaves=[Recombination(base=2x2x2, allocA=[5, 5], allocB=[6, 6], allocC=[7, 6], leaves=[5x6x7, 5x6x6]), 10x12x12, OrientAs(Project(OrientAs(9x10x13, ⟨10,13,9⟩), keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepM=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8]), ⟨10,9,12⟩), 9x12x13, ConcatCols(naive-10x9x1, Project(OrientAs(9x10x13, ⟨10,9,13⟩), keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepP=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])), OrientAs(KronProduct(2x3x3, Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), ⟨9,9,12⟩)])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[10, 9], allocB=[12, 9], allocC=[12, 13], leaves=[10x12x13, 10x12x12, Transpose(10x12x9, perm=\"ABC->ACB\"), 9x12x13, Transpose(9x10x13, perm=\"ABC->BAC\"), Transpose(12x9x9, perm=\"ABC->BCA\")])",
   "lineage_compact": "R[2x2x2; 10,9 | 12,9 | 12,13]",
   "lineage": {
     "op": "Recombination",
@@ -8,82 +8,23 @@
     "allocB": [12, 9],
     "allocC": [12, 13],
     "leaves": [
+      {"op": "Atom", "ref": "10x12x13@2f382de"},
+      {"op": "Atom", "ref": "10x12x12@b7f0cebf13ed198e1386e935b02c2a1d7faa1113a85a3a64909bcaa0496477d9"},
       {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
-        "allocA": [5, 5],
-        "allocB": [6, 6],
-        "allocC": [7, 6],
-        "leaves": [
-          {"op": "Atom", "ref": "5x6x7@b7666c1"},
-          {"op": "Atom", "ref": "5x6x6@653ce4e"}
-        ]
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "10x12x9@636c3f5"}
       },
-      {"op": "Atom", "ref": "10x12x12@b7f0ceb"},
+      {"op": "Atom", "ref": "9x12x13@3187d5e15bbe1cc70f1a9522f899cee679e0c1b01d650ed6f13b846009b1b579"},
       {
-        "op": "OrientAs",
-        "n": 10,
-        "m": 9,
-        "p": 12,
-        "axisMap": "npm",
-        "child": {
-          "op": "Project",
-          "keepN": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
-          "keepM": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-          "keepP": [0, 1, 2, 3, 4, 5, 6, 7, 8],
-          "child": {
-            "op": "OrientAs",
-            "n": 10,
-            "m": 13,
-            "p": 9,
-            "axisMap": "mpn",
-            "child": {"op": "Atom", "ref": "9x10x13@16f3df1"}
-          }
-        }
-      },
-      {"op": "Atom", "ref": "9x12x13@3187d5e"},
-      {
-        "op": "ConcatCols",
-        "left": {"op": "Atom", "ref": "naive-10x9x1"},
-        "right": {
-          "op": "Project",
-          "keepN": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
-          "keepM": [0, 1, 2, 3, 4, 5, 6, 7, 8],
-          "keepP": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-          "child": {
-            "op": "OrientAs",
-            "n": 10,
-            "m": 9,
-            "p": 13,
-            "axisMap": "mnp",
-            "child": {"op": "Atom", "ref": "9x10x13@16f3df1"}
-          }
-        }
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "9x10x13@5f4a173b29c53b7f1cbb7a29f9379207afdccbfaf7f692874d537fb9d2ce5f1f"}
       },
       {
-        "op": "OrientAs",
-        "n": 9,
-        "m": 9,
-        "p": 12,
-        "axisMap": "mpn",
-        "child": {
-          "op": "KronProduct",
-          "outer": {"op": "Atom", "ref": "2x3x3@497eea7"},
-          "inner": {
-            "op": "Project",
-            "keepN": [1, 2, 3, 4, 5, 6],
-            "keepM": [0, 1, 2],
-            "keepP": [0, 1, 2],
-            "child": {
-              "op": "OrientAs",
-              "n": 7,
-              "m": 3,
-              "p": 3,
-              "axisMap": "pnm",
-              "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-            }
-          }
-        }
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "12x9x9@d2732e5"}
       }
     ]
   },

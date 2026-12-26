@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[12, 11], allocB=[13, 12], allocC=[15, 15], leaves=[12x13x15, 11x13x15, 11x12x15, KronProduct(2x4x5, Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2]))])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[12, 11], allocB=[13, 12], allocC=[15, 15], leaves=[12x13x15, 11x13x15, 11x12x15, 12x12x15])",
   "lineage_compact": "R[2x2x2; 12,11 | 13,12 | 15,15]",
   "lineage": {
     "op": "Recombination",
@@ -8,27 +8,10 @@
     "allocB": [13, 12],
     "allocC": [15, 15],
     "leaves": [
-      {"op": "Atom", "ref": "12x13x15@aa49a7d"},
-      {"op": "Atom", "ref": "11x13x15@7b27934"},
-      {"op": "Atom", "ref": "11x12x15@cd07b18"},
-      {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x4x5@6216e15"},
-        "inner": {
-          "op": "Project",
-          "keepN": [1, 2, 3, 4, 5, 6],
-          "keepM": [0, 1, 2],
-          "keepP": [0, 1, 2],
-          "child": {
-            "op": "OrientAs",
-            "n": 7,
-            "m": 3,
-            "p": 3,
-            "axisMap": "pnm",
-            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-          }
-        }
-      }
+      {"op": "Atom", "ref": "12x13x15@aa49a7dcf995d5c2345b7f2eb16b839d4f58165e568e40d5baed18f47c032942"},
+      {"op": "Atom", "ref": "11x13x15@7b27934e05a0715337143a384624a1bb1e93e3b7df13799e1bd5afead2003ae4"},
+      {"op": "Atom", "ref": "11x12x15@cd07b18289ee6574a1f08940901dc804eae8e40b915bf002834062e5a1193b7e"},
+      {"op": "Atom", "ref": "12x12x15@1368ab8"}
     ]
   },
   "n": [23, 25, 30],

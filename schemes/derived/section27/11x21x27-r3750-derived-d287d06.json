@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x3x3, allocA=[6, 5], allocB=[7, 7, 7], allocC=[9, 9, 9], leaves=[ConcatCols(OrientAs(Recombination(base=3x5x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨5,7,3⟩), OrientAs(5x6x7, ⟨5,7,6⟩)), 6x7x9])",
+  "lineage_str": "Recombination(base=2x3x3, allocA=[6, 5], allocB=[7, 7, 7], allocC=[9, 9, 9], leaves=[5x7x9, 6x7x9])",
   "lineage_compact": "R[2x3x3; 6,5 | 7,7,7 | 9,9,9]",
   "lineage": {
     "op": "Recombination",
@@ -8,35 +8,8 @@
     "allocB": [7, 7, 7],
     "allocC": [9, 9, 9],
     "leaves": [
-      {
-        "op": "ConcatCols",
-        "left": {
-          "op": "OrientAs",
-          "n": 5,
-          "m": 7,
-          "p": 3,
-          "axisMap": "mpn",
-          "child": {
-            "op": "Recombination",
-            "base": {"op": "Atom", "ref": "3x5x7@5908efd"},
-            "allocA": [1, 1, 1],
-            "allocB": [1, 1, 1, 1, 1],
-            "allocC": [1, 1, 1, 1, 1, 1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          }
-        },
-        "right": {
-          "op": "OrientAs",
-          "n": 5,
-          "m": 7,
-          "p": 6,
-          "axisMap": "npm",
-          "child": {"op": "Atom", "ref": "5x6x7@b7666c1"}
-        }
-      },
-      {"op": "Atom", "ref": "6x7x9@d42e06b"}
+      {"op": "Atom", "ref": "5x7x9@078abe3"},
+      {"op": "Atom", "ref": "6x7x9@d42e06bb02efb06b8c80cb7372151f7ee68a69528e944c332971fa8353cea265"}
     ]
   },
   "n": [11, 21, 27],

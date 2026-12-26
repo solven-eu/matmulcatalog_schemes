@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[11, 12], allocB=[12, 11], allocC=[14, 15], leaves=[KronProduct(2x4x5, Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), 11x12x14, Recombination(base=2x2x2, allocA=[6, 5], allocB=[6, 5], allocC=[7, 7], leaves=[6x6x7, 5x6x7, 5x5x7]), 11x11x15])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[11, 12], allocB=[12, 11], allocC=[14, 15], leaves=[12x12x15, 11x12x14, 11x11x14, 11x11x15])",
   "lineage_compact": "R[2x2x2; 11,12 | 12,11 | 14,15]",
   "lineage": {
     "op": "Recombination",
@@ -8,38 +8,10 @@
     "allocB": [12, 11],
     "allocC": [14, 15],
     "leaves": [
-      {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x4x5@6216e15"},
-        "inner": {
-          "op": "Project",
-          "keepN": [1, 2, 3, 4, 5, 6],
-          "keepM": [0, 1, 2],
-          "keepP": [0, 1, 2],
-          "child": {
-            "op": "OrientAs",
-            "n": 7,
-            "m": 3,
-            "p": 3,
-            "axisMap": "pnm",
-            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-          }
-        }
-      },
-      {"op": "Atom", "ref": "11x12x14@203bcb7"},
-      {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
-        "allocA": [6, 5],
-        "allocB": [6, 5],
-        "allocC": [7, 7],
-        "leaves": [
-          {"op": "Atom", "ref": "6x6x7@ee0b97b"},
-          {"op": "Atom", "ref": "5x6x7@b7666c1"},
-          {"op": "Atom", "ref": "5x5x7@9d68374"}
-        ]
-      },
-      {"op": "Atom", "ref": "11x11x15@689370d"}
+      {"op": "Atom", "ref": "12x12x15@1368ab8"},
+      {"op": "Atom", "ref": "11x12x14@203bcb7196726d4e80d6dd403dce211c5015751479c7b23208a5dbf98dc6d854"},
+      {"op": "Atom", "ref": "11x11x14@c069f1f179d01eb1d2ee52cb5553610058558cf89815d4ba8131bcc2a7904d74"},
+      {"op": "Atom", "ref": "11x11x15@689370dae57ffda8dffdb1c6c616bac3a92bc5524feb22df1c5aaa9d0f3e66f5"}
     ]
   },
   "n": [23, 23, 29],

@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 9], allocB=[12, 12], allocC=[13, 16], leaves=[Project(9x13x16, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]), 9x12x13])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 9], allocB=[12, 12], allocC=[13, 16], leaves=[9x12x16, 9x12x13])",
   "lineage_compact": "R[2x2x2; 9,9 | 12,12 | 13,16]",
   "lineage": {
     "op": "Recombination",
@@ -8,14 +8,8 @@
     "allocB": [12, 12],
     "allocC": [13, 16],
     "leaves": [
-      {
-        "op": "Project",
-        "keepN": [0, 1, 2, 3, 4, 5, 6, 7, 8],
-        "keepM": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
-        "keepP": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
-        "child": {"op": "Atom", "ref": "9x13x16@4b0ebf7"}
-      },
-      {"op": "Atom", "ref": "9x12x13@3187d5e"}
+      {"op": "Atom", "ref": "9x12x16@e8cfd25"},
+      {"op": "Atom", "ref": "9x12x13@3187d5e15bbe1cc70f1a9522f899cee679e0c1b01d650ed6f13b846009b1b579"}
     ]
   },
   "n": [18, 24, 29],

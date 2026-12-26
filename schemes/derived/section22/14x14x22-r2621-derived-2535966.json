@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 8], allocB=[6, 8], allocC=[10, 12], leaves=[Serendipitous(OrientAs(2x3x4, ⟨2,4,3⟩) ⊗ ⟨4,2,4⟩), OrientAs(6x8x10, ⟨8,6,10⟩), KronProduct(2x2x2, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])), KronProduct(2x2x2, 4x4x5), KronProduct(2x2x2, 3x4x6)])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 8], allocB=[6, 8], allocC=[10, 12], leaves=[Transpose(12x8x8, perm=\"ABC->BCA\"), Transpose(6x8x10, perm=\"ABC->BAC\"), Transpose(12x6x6, perm=\"ABC->BCA\"), Transpose(10x8x8, perm=\"ABC->BCA\"), Transpose(12x8x6, perm=\"ABC->CBA\")])",
   "lineage_compact": "R[2x2x2; 6,8 | 6,8 | 10,12]",
   "lineage": {
     "op": "Recombination",
@@ -9,47 +9,29 @@
     "allocC": [10, 12],
     "leaves": [
       {
-        "op": "SerendipitousProduct",
-        "n2": 4,
-        "m2": 2,
-        "p2": 4,
-        "base": {
-          "op": "OrientAs",
-          "n": 2,
-          "m": 4,
-          "p": 3,
-          "axisMap": "npm",
-          "child": {"op": "Atom", "ref": "2x3x4@91c6b69"}
-        }
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "12x8x8@d29abd4"}
       },
       {
-        "op": "OrientAs",
-        "n": 8,
-        "m": 6,
-        "p": 10,
-        "axisMap": "mnp",
-        "child": {"op": "Atom", "ref": "6x8x10@d052dd5"}
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "6x8x10@d052dd5c826f4b6864330c377a4f5f19c0de479b6efc58ab7c59c6822b4d4424"}
       },
       {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-        "inner": {
-          "op": "Project",
-          "keepN": [0, 1, 2],
-          "keepM": [0, 1, 2],
-          "keepP": [1, 2, 3, 4, 5, 6],
-          "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-        }
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "12x6x6@040a5b7"}
       },
       {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-        "inner": {"op": "Atom", "ref": "4x4x5@c3a71f1"}
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "10x8x8@947f672"}
       },
       {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-        "inner": {"op": "Atom", "ref": "3x4x6@c197868"}
+        "op": "Transpose",
+        "perm": "ABC->CBA",
+        "child": {"op": "Atom", "ref": "12x8x6@ced9f71"}
       }
     ]
   },

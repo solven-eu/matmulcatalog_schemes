@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[4, 3], allocB=[4, 4], allocC=[11, 11], leaves=[4x4x11, ConcatCols(3x4x4, Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]))])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[4, 3], allocB=[4, 4], allocC=[11, 11], leaves=[4x4x11, 3x4x11])",
   "lineage_compact": "R[2x2x2; 4,3 | 4,4 | 11,11]",
   "lineage": {
     "op": "Recombination",
@@ -8,21 +8,8 @@
     "allocB": [4, 4],
     "allocC": [11, 11],
     "leaves": [
-      {"op": "Atom", "ref": "4x4x11@ad45ac5"},
-      {
-        "op": "ConcatCols",
-        "left": {"op": "Atom", "ref": "3x4x4@644bd5e"},
-        "right": {
-          "op": "Recombination",
-          "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
-          "allocA": [1, 1, 1],
-          "allocB": [1, 1, 1, 1],
-          "allocC": [1, 1, 1, 1, 1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        }
-      }
+      {"op": "Atom", "ref": "4x4x11@ad45ac50b20e3c23eab69243c2282a58a64146334a932af9c0cd0a8581c0caad"},
+      {"op": "Atom", "ref": "3x4x11@efd0901"}
     ]
   },
   "n": [7, 8, 22],

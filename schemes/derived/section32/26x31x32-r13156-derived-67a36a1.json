@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=naive-1x2x2, allocA=[26], allocB=[4, 27], allocC=[6, 26], leaves=[OrientAs(4x6x26, ⟨26,4,6⟩), OrientAs(4x26x26, ⟨26,4,26⟩), 26x27x6, OrientAs(26x26x27, ⟨26,27,26⟩)])",
+  "lineage_str": "Recombination(base=naive-1x2x2, allocA=[26], allocB=[4, 27], allocC=[6, 26], leaves=[Transpose(4x6x26, perm=\"ABC->CAB\"), Transpose(4x26x26, perm=\"ABC->CAB\"), Transpose(6x26x27, perm=\"ABC->BCA\"), Transpose(26x26x27, perm=\"ABC->BCA\")])",
   "lineage_compact": "R[naive-1x2x2; 26 | 4,27 | 6,26]",
   "lineage": {
     "op": "Recombination",
@@ -9,28 +9,23 @@
     "allocC": [6, 26],
     "leaves": [
       {
-        "op": "OrientAs",
-        "n": 26,
-        "m": 4,
-        "p": 6,
-        "axisMap": "pnm",
-        "child": {"op": "Atom", "ref": "4x6x26@f60b4fe73f2e43d2a55de6d8022edc85629df554d9e47629d4a0b40f08def553"}
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "4x6x26@b1c11ff4e5503e4b557b1ab1005ba02efc7e3a3aac3b75ead46fd3c0fac07a48"}
       },
       {
-        "op": "OrientAs",
-        "n": 26,
-        "m": 4,
-        "p": 26,
-        "axisMap": "pnm",
-        "child": {"op": "Atom", "ref": "4x26x26@1344650067dc31212d9e42a60bd65a366de32cbde90fcea791d216fce2b89ce6"}
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "4x26x26@38ac99f56afa328b96db61e84274d66461f793c3001d0dacaa608bb9ae62689b"}
       },
-      {"op": "Atom", "ref": "26x27x6@47dacd3c3eee1df330af205c5632b7111d2d430d349998ea749988518e1d9eca"},
       {
-        "op": "OrientAs",
-        "n": 26,
-        "m": 27,
-        "p": 26,
-        "axisMap": "mpn",
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "6x26x27@1c77064c6036b59f09ee3e45bbf30d4d6ae425d5ae0315b9e90c590fd34dc132"}
+      },
+      {
+        "op": "Transpose",
+        "perm": "ABC->BCA",
         "child": {"op": "Atom", "ref": "26x26x27@e36108b847d69cc69791dbce743fd4f7f0f460fd23396156c03a08481ae4ec86"}
       }
     ]

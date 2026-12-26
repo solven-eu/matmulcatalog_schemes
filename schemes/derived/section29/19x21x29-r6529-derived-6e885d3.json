@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 10], allocB=[9, 12], allocC=[14, 15], leaves=[10x12x15, ConcatCols(OrientAs(2x9x10, ⟨10,9,2⟩), Project(10x9x13, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepP=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])), 9x9x15, KronProduct(2x2x2, 5x6x7), Serendipitous(3x4x5 ⊗ ⟨3,3,3⟩), OrientAs(9x10x15, ⟨10,9,15⟩), 9x12x14])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 10], allocB=[9, 12], allocC=[14, 15], leaves=[10x12x15, Transpose(9x10x14, perm=\"ABC->BAC\"), 9x9x15, 10x12x14, Transpose(12x9x15, perm=\"ABC->BAC\"), Transpose(9x10x15, perm=\"ABC->BAC\"), 9x12x14])",
   "lineage_compact": "R[2x2x2; 9,10 | 9,12 | 14,15]",
   "lineage": {
     "op": "Recombination",
@@ -8,47 +8,25 @@
     "allocB": [9, 12],
     "allocC": [14, 15],
     "leaves": [
-      {"op": "Atom", "ref": "10x12x15@83aca77"},
+      {"op": "Atom", "ref": "10x12x15@83aca779dcf89739f3d1c50b31eead9b1dcf14ec71eb98c27d7f4f4cc002890a"},
       {
-        "op": "ConcatCols",
-        "left": {
-          "op": "OrientAs",
-          "n": 10,
-          "m": 9,
-          "p": 2,
-          "axisMap": "pmn",
-          "child": {"op": "Atom", "ref": "2x9x10@5e2f2fa"}
-        },
-        "right": {
-          "op": "Project",
-          "keepN": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
-          "keepM": [0, 1, 2, 3, 4, 5, 6, 7, 8],
-          "keepP": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-          "child": {"op": "Atom", "ref": "10x9x13@8c62898"}
-        }
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "9x10x14@35b9912545ba7d70d8efb51d961f098f9d3073bbf372492220b3aa1a09ae78dc"}
       },
-      {"op": "Atom", "ref": "9x9x15@19f51a1"},
+      {"op": "Atom", "ref": "9x9x15@19f51a1dfbcb29df15a525eae55360e7fd8278e76fcd444e40bb5af46f849b27"},
+      {"op": "Atom", "ref": "10x12x14@107b0160330c9316529c42e1b06e7b9a160ddf2b93234e3345edaa75f3906739"},
       {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-        "inner": {"op": "Atom", "ref": "5x6x7@b7666c1"}
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "12x9x15@935e7bc"}
       },
       {
-        "op": "SerendipitousProduct",
-        "n2": 3,
-        "m2": 3,
-        "p2": 3,
-        "base": {"op": "Atom", "ref": "3x4x5@cd8003c"}
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "9x10x15@118674ac65529895d883936a045e2e7f0b42d98b1f21c305e888e7e300bd799b"}
       },
-      {
-        "op": "OrientAs",
-        "n": 10,
-        "m": 9,
-        "p": 15,
-        "axisMap": "mnp",
-        "child": {"op": "Atom", "ref": "9x10x15@118674a"}
-      },
-      {"op": "Atom", "ref": "9x12x14@ffecb1f"}
+      {"op": "Atom", "ref": "9x12x14@ffecb1f3663e9ae24edcf52e113a59939dc3e3fba2f552fabd63cb11f353bac5"}
     ]
   },
   "n": [19, 21, 29],

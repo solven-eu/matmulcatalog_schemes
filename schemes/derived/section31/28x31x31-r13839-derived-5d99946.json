@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[12, 16], allocB=[16, 15], allocC=[15, 16], leaves=[KronProduct(4x4x4, 4x4x4), OrientAs(12x15x16, ⟨12,16,15⟩), KronProduct(2x5x5, Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), Serendipitous(4x5x5 ⊗ ⟨4,3,3⟩)])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[12, 16], allocB=[16, 15], allocC=[15, 16], leaves=[16x16x16, Transpose(12x15x16, perm=\"ABC->ACB\"), 12x15x15, Transpose(15x15x16, perm=\"ABC->CAB\")])",
   "lineage_compact": "R[2x2x2; 12,16 | 16,15 | 15,16]",
   "lineage": {
     "op": "Recombination",
@@ -8,43 +8,17 @@
     "allocB": [16, 15],
     "allocC": [15, 16],
     "leaves": [
+      {"op": "Atom", "ref": "16x16x16@379ec9780d3ac1f3ef3a4f8ef59100db4f13f4a276a944408b81034324718bfc"},
       {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "4x4x4@929db4e"},
-        "inner": {"op": "Atom", "ref": "4x4x4@929db4e"}
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "12x15x16@337086a21ba3f20e60df701fa8bfb38590d30e068ab5a60fad6f28248ea33940"}
       },
+      {"op": "Atom", "ref": "12x15x15@c9a0037"},
       {
-        "op": "OrientAs",
-        "n": 12,
-        "m": 16,
-        "p": 15,
-        "axisMap": "npm",
-        "child": {"op": "Atom", "ref": "12x15x16@337086a"}
-      },
-      {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x5x5@67f5fb7"},
-        "inner": {
-          "op": "Project",
-          "keepN": [1, 2, 3, 4, 5, 6],
-          "keepM": [0, 1, 2],
-          "keepP": [0, 1, 2],
-          "child": {
-            "op": "OrientAs",
-            "n": 7,
-            "m": 3,
-            "p": 3,
-            "axisMap": "pnm",
-            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-          }
-        }
-      },
-      {
-        "op": "SerendipitousProduct",
-        "n2": 4,
-        "m2": 3,
-        "p2": 3,
-        "base": {"op": "Atom", "ref": "4x5x5@54f4614"}
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "15x15x16@f60d2ce96a9978dd43cab2edc4cdf023e1092de0e8b6aa80ed109f9ae28e982a"}
       }
     ]
   },

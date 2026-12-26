@@ -21,6 +21,23 @@
           "p": 7,
           "axisMap": "mpn",
           "child": {"op": "Atom", "ref": "7x2x3@7d96426"}
+        },
+        "innerPins": {
+          "4x3x2": {
+            "op": "Transpose",
+            "perm": "ABC->CBA",
+            "child": {"op": "Atom", "ref": "2x3x4@91c6b69"}
+          },
+          "4x3x4": {
+            "op": "Transpose",
+            "perm": "ABC->CAB",
+            "child": {"op": "Atom", "ref": "3x4x4@644bd5e"}
+          },
+          "4x3x6": {
+            "op": "Transpose",
+            "perm": "ABC->BAC",
+            "child": {"op": "Atom", "ref": "3x4x6@c197868"}
+          }
         }
       },
       {"op": "Atom", "ref": "6x9x15@5fdb986"},
@@ -36,6 +53,15 @@
           "p": 7,
           "axisMap": "mpn",
           "child": {"op": "Atom", "ref": "7x2x3@7d96426"}
+        },
+        "innerPins": {
+          "3x3x2": {
+            "op": "Transpose",
+            "perm": "ABC->BCA",
+            "child": {"op": "Atom", "ref": "2x3x3@497eea7"}
+          },
+          "3x3x4": {"op": "Atom", "ref": "3x3x4@a5da05f"},
+          "3x3x6": {"op": "Atom", "ref": "3x3x6@d246191"}
         }
       }
     ]

@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x3x3, allocA=[2, 2], allocB=[5, 5, 4], allocC=[6, 6, 6], leaves=[Recombination(base=2x4x6, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), 2x5x6])",
+  "lineage_str": "Recombination(base=2x3x3, allocA=[2, 2], allocB=[5, 5, 4], allocC=[6, 6, 6], leaves=[2x4x6, 2x5x6])",
   "lineage_compact": "R[2x3x3; 2,2 | 5,5,4 | 6,6,6]",
   "lineage": {
     "op": "Recombination",
@@ -8,16 +8,7 @@
     "allocB": [5, 5, 4],
     "allocC": [6, 6, 6],
     "leaves": [
-      {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "2x4x6@bddc04d"},
-        "allocA": [1, 1],
-        "allocB": [1, 1, 1, 1],
-        "allocC": [1, 1, 1, 1, 1, 1],
-        "leaves": [
-          {"op": "Atom", "ref": "naive-1x1x1"}
-        ]
-      },
+      {"op": "Atom", "ref": "2x4x6@bddc04d"},
       {"op": "Atom", "ref": "2x5x6@7387644"}
     ]
   },

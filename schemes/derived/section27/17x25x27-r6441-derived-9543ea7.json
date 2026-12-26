@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[8, 9], allocB=[13, 12], allocC=[13, 14], leaves=[9x13x14, Recombination(base=2x3x3, allocA=[4, 4], allocB=[5, 4, 4], allocC=[5, 4, 4], leaves=[4x4x5, 4x5x5, Recombination(base=4x4x4, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1])]), 8x12x13, 8x12x14, 9x12x13])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[8, 9], allocB=[13, 12], allocC=[13, 14], leaves=[9x13x14, 8x13x13, 8x12x13, 8x12x14, 9x12x13])",
   "lineage_compact": "R[2x2x2; 8,9 | 13,12 | 13,14]",
   "lineage": {
     "op": "Recombination",
@@ -8,31 +8,11 @@
     "allocB": [13, 12],
     "allocC": [13, 14],
     "leaves": [
-      {"op": "Atom", "ref": "9x13x14@3386a90"},
-      {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "2x3x3@497eea7516980c20e35ba6344c58711a9e9a68af3f51f6e7558b469c5cd104a9"},
-        "allocA": [4, 4],
-        "allocB": [5, 4, 4],
-        "allocC": [5, 4, 4],
-        "leaves": [
-          {"op": "Atom", "ref": "4x4x5@c3a71f1"},
-          {"op": "Atom", "ref": "4x5x5@54f4614"},
-          {
-            "op": "Recombination",
-            "base": {"op": "Atom", "ref": "4x4x4@929db4e407faf85e6ff69a5ab89dbd7c6917d95bdf82e156d5692acc9703527b"},
-            "allocA": [1, 1, 1, 1],
-            "allocB": [1, 1, 1, 1],
-            "allocC": [1, 1, 1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          }
-        ]
-      },
-      {"op": "Atom", "ref": "8x12x13@f0b186c"},
+      {"op": "Atom", "ref": "9x13x14@3386a90b0d0e4751e0e5db5248adb6c8d9b8f4ded666a08f49c41c2a9de1bf2b"},
+      {"op": "Atom", "ref": "8x13x13@a98110bbc6c07586e911c395f3988e3d378f1ed0c6193f4210c211300b53048b"},
+      {"op": "Atom", "ref": "8x12x13@f0b186c63285ede5ff9c3e9be1948f7cfa44f42d85a39074bc4f23e995a80591"},
       {"op": "Atom", "ref": "8x12x14@2c75f0e"},
-      {"op": "Atom", "ref": "9x12x13@3187d5e"}
+      {"op": "Atom", "ref": "9x12x13@3187d5e15bbe1cc70f1a9522f899cee679e0c1b01d650ed6f13b846009b1b579"}
     ]
   },
   "n": [17, 25, 27],

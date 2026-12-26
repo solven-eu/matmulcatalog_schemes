@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[10, 9], allocB=[13, 12], allocC=[13, 12], leaves=[Recombination(base=2x2x2, allocA=[5, 5], allocB=[7, 6], allocC=[7, 6], leaves=[5x7x7, OrientAs(5x6x7, ⟨5,7,6⟩), 5x6x6]), Recombination(base=2x2x2, allocA=[5, 5], allocB=[6, 6], allocC=[7, 6], leaves=[5x6x7, 5x6x6]), OrientAs(9x12x13, ⟨9,13,12⟩), 10x12x12])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[10, 9], allocB=[13, 12], allocC=[13, 12], leaves=[10x13x13, 10x12x13, Transpose(9x12x13, perm=\"ABC->ACB\"), 10x12x12])",
   "lineage_compact": "R[2x2x2; 10,9 | 13,12 | 13,12]",
   "lineage": {
     "op": "Recombination",
@@ -8,45 +8,14 @@
     "allocB": [13, 12],
     "allocC": [13, 12],
     "leaves": [
+      {"op": "Atom", "ref": "10x13x13@87e29fb"},
+      {"op": "Atom", "ref": "10x12x13@2f382de"},
       {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
-        "allocA": [5, 5],
-        "allocB": [7, 6],
-        "allocC": [7, 6],
-        "leaves": [
-          {"op": "Atom", "ref": "5x7x7@fb1a527"},
-          {
-            "op": "OrientAs",
-            "n": 5,
-            "m": 7,
-            "p": 6,
-            "axisMap": "npm",
-            "child": {"op": "Atom", "ref": "5x6x7@b7666c1"}
-          },
-          {"op": "Atom", "ref": "5x6x6@653ce4e"}
-        ]
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "9x12x13@3187d5e15bbe1cc70f1a9522f899cee679e0c1b01d650ed6f13b846009b1b579"}
       },
-      {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
-        "allocA": [5, 5],
-        "allocB": [6, 6],
-        "allocC": [7, 6],
-        "leaves": [
-          {"op": "Atom", "ref": "5x6x7@b7666c1"},
-          {"op": "Atom", "ref": "5x6x6@653ce4e"}
-        ]
-      },
-      {
-        "op": "OrientAs",
-        "n": 9,
-        "m": 13,
-        "p": 12,
-        "axisMap": "npm",
-        "child": {"op": "Atom", "ref": "9x12x13@3187d5e"}
-      },
-      {"op": "Atom", "ref": "10x12x12@b7f0ceb"}
+      {"op": "Atom", "ref": "10x12x12@b7f0cebf13ed198e1386e935b02c2a1d7faa1113a85a3a64909bcaa0496477d9"}
     ]
   },
   "n": [19, 25, 25],

@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=naive-1x2x2, allocA=[3], allocB=[3, 14], allocC=[12, 18], leaves=[OrientAs(ConcatRows(Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2]), Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), ⟨3,3,12⟩), OrientAs(18x3x3, ⟨3,3,18⟩), OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x12x14-r374.json,sha256=f72251d76719b2b08715f1987d4a381e8a6da5c29d4d283da64ac75530f1f599), ⟨3,14,12⟩), 3x14x18])",
+  "lineage_str": "Recombination(base=naive-1x2x2, allocA=[3], allocB=[3, 14], allocC=[12, 18], leaves=[Transpose(12x3x3, perm=\"ABC->BCA\"), Transpose(18x3x3, perm=\"ABC->BCA\"), Transpose(3x12x14, perm=\"ABC->ACB\"), 3x14x18])",
   "lineage_compact": "R[naive-1x2x2; 3 | 3,14 | 12,18]",
   "lineage": {
     "op": "Recombination",
@@ -9,58 +9,19 @@
     "allocC": [12, 18],
     "leaves": [
       {
-        "op": "OrientAs",
-        "n": 3,
-        "m": 3,
-        "p": 12,
-        "axisMap": "mpn",
-        "child": {
-          "op": "ConcatRows",
-          "top": {
-            "op": "Project",
-            "keepN": [1, 2, 3, 4, 5, 6],
-            "keepM": [0, 1, 2],
-            "keepP": [0, 1, 2],
-            "child": {
-              "op": "OrientAs",
-              "n": 7,
-              "m": 3,
-              "p": 3,
-              "axisMap": "pnm",
-              "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-            }
-          },
-          "bottom": {
-            "op": "Project",
-            "keepN": [1, 2, 3, 4, 5, 6],
-            "keepM": [0, 1, 2],
-            "keepP": [0, 1, 2],
-            "child": {
-              "op": "OrientAs",
-              "n": 7,
-              "m": 3,
-              "p": 3,
-              "axisMap": "pnm",
-              "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-            }
-          }
-        }
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "12x3x3@96c115e"}
       },
       {
-        "op": "OrientAs",
-        "n": 3,
-        "m": 3,
-        "p": 18,
-        "axisMap": "mpn",
+        "op": "Transpose",
+        "perm": "ABC->BCA",
         "child": {"op": "Atom", "ref": "18x3x3@649a59c804eb5f613dfb0f62e2e831a3b484c8a344a451af585b55c35090a76e"}
       },
       {
-        "op": "OrientAs",
-        "n": 3,
-        "m": 14,
-        "p": 12,
-        "axisMap": "npm",
-        "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x12x14-r374.json,sha256=f72251d76719b2b08715f1987d4a381e8a6da5c29d4d283da64ac75530f1f599)"}
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "3x12x14@0838d70e0d3644755d9511398bd840186a6f02f9d4d8e48d86cf85fa7a3f9bc3"}
       },
       {"op": "Atom", "ref": "3x14x18@2b8c3da540320c0aaa74ac9952d149bdec13c8a72b745f46f823f666f5a6285f"}
     ]

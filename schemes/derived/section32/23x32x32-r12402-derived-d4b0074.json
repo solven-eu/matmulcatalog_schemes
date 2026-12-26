@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[12, 11], allocB=[16, 16], allocC=[16, 16], leaves=[12x16x16, Recombination(base=3x4x4, allocA=[3, 4, 4], allocB=[4, 4, 4, 4], allocC=[4, 4, 4, 4], leaves=[Recombination(base=3x4x4, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=4x4x4, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1])])])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[12, 11], allocB=[16, 16], allocC=[16, 16], leaves=[12x16x16, 11x16x16])",
   "lineage_compact": "R[2x2x2; 12,11 | 16,16 | 16,16]",
   "lineage": {
     "op": "Recombination",
@@ -8,36 +8,8 @@
     "allocB": [16, 16],
     "allocC": [16, 16],
     "leaves": [
-      {"op": "Atom", "ref": "12x16x16@1b69229"},
-      {
-        "op": "Recombination",
-        "base": {"op": "Atom", "ref": "3x4x4@644bd5e392bf1f36813d1789373cc4a6c05b27122dbfbe9149e7345f3fa86c05", "id": "L0"},
-        "allocA": [3, 4, 4],
-        "allocB": [4, 4, 4, 4],
-        "allocC": [4, 4, 4, 4],
-        "leaves": [
-          {
-            "op": "Recombination",
-            "base": {"op": "@ref", "id": "L0"},
-            "allocA": [1, 1, 1],
-            "allocB": [1, 1, 1, 1],
-            "allocC": [1, 1, 1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          },
-          {
-            "op": "Recombination",
-            "base": {"op": "Atom", "ref": "4x4x4@929db4e407faf85e6ff69a5ab89dbd7c6917d95bdf82e156d5692acc9703527b"},
-            "allocA": [1, 1, 1, 1],
-            "allocB": [1, 1, 1, 1],
-            "allocC": [1, 1, 1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          }
-        ]
-      }
+      {"op": "Atom", "ref": "12x16x16@1b69229e9941d3c3a6a4ac4f514a6355d4609aacbeb40a9569eb82ec15a50aaf"},
+      {"op": "Atom", "ref": "11x16x16@f8bb9b38548ed90435eed76c457ca37fe2b9cbefbdd6aa4b0133f52d67c2505d"}
     ]
   },
   "n": [23, 32, 32],

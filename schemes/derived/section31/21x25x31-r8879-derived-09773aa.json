@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 12], allocB=[12, 13], allocC=[16, 15], leaves=[12x13x16, Project(9x13x16, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]), 9x13x16, KronProduct(2x4x5, Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), 9x13x15])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 12], allocB=[12, 13], allocC=[16, 15], leaves=[12x13x16, 9x12x16, 9x13x16, 12x12x15, 9x13x15])",
   "lineage_compact": "R[2x2x2; 9,12 | 12,13 | 16,15]",
   "lineage": {
     "op": "Recombination",
@@ -8,34 +8,11 @@
     "allocB": [12, 13],
     "allocC": [16, 15],
     "leaves": [
-      {"op": "Atom", "ref": "12x13x16@e43c6d5"},
-      {
-        "op": "Project",
-        "keepN": [0, 1, 2, 3, 4, 5, 6, 7, 8],
-        "keepM": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
-        "keepP": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
-        "child": {"op": "Atom", "ref": "9x13x16@4b0ebf7"}
-      },
-      {"op": "Atom", "ref": "9x13x16@c77e651"},
-      {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x4x5@6216e15"},
-        "inner": {
-          "op": "Project",
-          "keepN": [1, 2, 3, 4, 5, 6],
-          "keepM": [0, 1, 2],
-          "keepP": [0, 1, 2],
-          "child": {
-            "op": "OrientAs",
-            "n": 7,
-            "m": 3,
-            "p": 3,
-            "axisMap": "pnm",
-            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-          }
-        }
-      },
-      {"op": "Atom", "ref": "9x13x15@809638d"}
+      {"op": "Atom", "ref": "12x13x16@e43c6d53d8e2b36857626d664d4e7e6b90249b5ceb3e36a54f5d3db79304c52a"},
+      {"op": "Atom", "ref": "9x12x16@e8cfd25"},
+      {"op": "Atom", "ref": "9x13x16@c77e6516a47df4b2a23090f5fd8036d8d260a88079ee8c02c9fc723c7c0ce316"},
+      {"op": "Atom", "ref": "12x12x15@1368ab8"},
+      {"op": "Atom", "ref": "9x13x15@809638d84222438d43400ea9d32ef8fe57cd93591c4429845e3dc4c754b68a2e"}
     ]
   },
   "n": [21, 25, 31],

@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=naive-1x2x2, allocA=[3], allocB=[7, 10], allocC=[16, 15], leaves=[Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x7x16-r250.json,sha256=45b615c7c3ffb8a39e2d22cdae42668dca26a1d9b0470b125541c8aaac5dd8e0), OrientAs(SumInner(ConcatCols(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), OrientAs(3x4x6, ⟨3,6,4⟩)), OrientAs(3x7x9, ⟨3,9,7⟩)), ⟨3,7,15⟩), Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/3x10x16_m355_ZT.json,sha256=c388769add9ec558b89b0eb11ad238af02f68d89018c09c182e8b3651821f297), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x10x15-r334.json,sha256=f8ddd57b8e7049d2efb002fb2b3a8b4d4aef567eba2e3e3a3f583bd1970f1432)])",
+  "lineage_str": "Recombination(base=naive-1x2x2, allocA=[3], allocB=[7, 10], allocC=[16, 15], leaves=[3x7x16, Transpose(3x15x7, perm=\"ABC->ACB\"), 3x10x16, 3x10x15])",
   "lineage_compact": "R[naive-1x2x2; 3 | 7,10 | 16,15]",
   "lineage": {
     "op": "Recombination",
@@ -8,52 +8,14 @@
     "allocB": [7, 10],
     "allocC": [16, 15],
     "leaves": [
-      {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x7x16-r250.json,sha256=45b615c7c3ffb8a39e2d22cdae42668dca26a1d9b0470b125541c8aaac5dd8e0)"},
+      {"op": "Atom", "ref": "3x7x16@642d01564bc1ee5cfc9aa34092ce184059c4682635bdb667dc987bd4b653311e"},
       {
-        "op": "OrientAs",
-        "n": 3,
-        "m": 7,
-        "p": 15,
-        "axisMap": "npm",
-        "child": {
-          "op": "SumInner",
-          "left": {
-            "op": "ConcatCols",
-            "left": {
-              "op": "Project",
-              "keepN": [0, 1, 2],
-              "keepM": [1, 2, 3, 4, 5, 6],
-              "keepP": [0, 1, 2],
-              "child": {
-                "op": "OrientAs",
-                "n": 3,
-                "m": 7,
-                "p": 3,
-                "axisMap": "mpn",
-                "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-              }
-            },
-            "right": {
-              "op": "OrientAs",
-              "n": 3,
-              "m": 6,
-              "p": 4,
-              "axisMap": "npm",
-              "child": {"op": "Atom", "ref": "3x4x6@c197868"}
-            }
-          },
-          "right": {
-            "op": "OrientAs",
-            "n": 3,
-            "m": 9,
-            "p": 7,
-            "axisMap": "npm",
-            "child": {"op": "Atom", "ref": "3x7x9@50734ab40b4aadd348fc76b37cfec45ce109c581b742372f93c3f103dbe7e3b7"}
-          }
-        }
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "3x15x7@3d6fc34"}
       },
-      {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/3x10x16_m355_ZT.json,sha256=c388769add9ec558b89b0eb11ad238af02f68d89018c09c182e8b3651821f297)"},
-      {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x10x15-r334.json,sha256=f8ddd57b8e7049d2efb002fb2b3a8b4d4aef567eba2e3e3a3f583bd1970f1432)"}
+      {"op": "Atom", "ref": "3x10x16@6cc036e6ec07c4d57291594fe056b3ded4650941ca7d684f71fff52ce31a9b71"},
+      {"op": "Atom", "ref": "3x10x15@85065d89d82594b332b0c1c76ad78ec71e5c9deb9baf0f308f89e216c86671f6"}
     ]
   },
   "n": [3, 17, 31],

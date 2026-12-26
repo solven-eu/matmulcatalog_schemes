@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=naive-1x1x2, allocA=[23], allocB=[23], allocC=[4, 24], leaves=[OrientAs(4x23x23, ⟨23,23,4⟩), 23x23x24])",
+  "lineage_str": "Recombination(base=naive-1x1x2, allocA=[23], allocB=[23], allocC=[4, 24], leaves=[Transpose(4x23x23, perm=\"ABC->BCA\"), 23x23x24])",
   "lineage_compact": "R[naive-1x1x2; 23 | 23 | 4,24]",
   "lineage": {
     "op": "Recombination",
@@ -9,14 +9,11 @@
     "allocC": [4, 24],
     "leaves": [
       {
-        "op": "OrientAs",
-        "n": 23,
-        "m": 23,
-        "p": 4,
-        "axisMap": "mpn",
-        "child": {"op": "Atom", "ref": "4x23x23@5fe25f2476ddd8083b375f93b3ffffe77d332187169245788c1148af76b565b0"}
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "4x23x23@99af73f01aed36c4fc498a171ce46b4f88051cd4f5d5277f7a37899721ea0c5f"}
       },
-      {"op": "Atom", "ref": "23x23x24@6cabaed8a3659fd0ab591bea61b8a171cf82a666162a15757006bec60e93165b"}
+      {"op": "Atom", "ref": "23x23x24@3e23c8836d6a25016a21883b3fe04204af5ad11e9f844404819e2e29610419d6"}
     ]
   },
   "n": [23, 23, 28],

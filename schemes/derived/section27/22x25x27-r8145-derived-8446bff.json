@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x3x3, allocA=[11, 11], allocB=[9, 8, 8], allocC=[9, 9, 9], leaves=[OrientAs(8x9x11, ⟨11,8,9⟩), Recombination(base=2x3x3, allocA=[6, 5], allocB=[3, 3, 3], allocC=[3, 3, 3], leaves=[OrientAs(3x3x5, ⟨5,3,3⟩), Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])])])",
+  "lineage_str": "Recombination(base=2x3x3, allocA=[11, 11], allocB=[9, 8, 8], allocC=[9, 9, 9], leaves=[Transpose(8x9x11, perm=\"ABC->CAB\"), 11x9x9])",
   "lineage_compact": "R[2x3x3; 11,11 | 9,8,8 | 9,9,9]",
   "lineage": {
     "op": "Recombination",
@@ -9,44 +9,11 @@
     "allocC": [9, 9, 9],
     "leaves": [
       {
-        "op": "OrientAs",
-        "n": 11,
-        "m": 8,
-        "p": 9,
-        "axisMap": "pnm",
-        "child": {"op": "Atom", "ref": "8x9x11@fa59ef2"}
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "8x9x11@fa59ef2d13ca3daeaec10c2bd578df6f0aaecabeb33bdd24fc33e27fbabce56e"}
       },
-      {
-        "op": "Recombination",
-        "base": {"op": "@ref", "id": "L0"},
-        "allocA": [6, 5],
-        "allocB": [3, 3, 3],
-        "allocC": [3, 3, 3],
-        "leaves": [
-          {
-            "op": "OrientAs",
-            "n": 5,
-            "m": 3,
-            "p": 3,
-            "axisMap": "pnm",
-            "child": {"op": "Atom", "ref": "3x3x5@3895b40"}
-          },
-          {
-            "op": "Project",
-            "keepN": [1, 2, 3, 4, 5, 6],
-            "keepM": [0, 1, 2],
-            "keepP": [0, 1, 2],
-            "child": {
-              "op": "OrientAs",
-              "n": 7,
-              "m": 3,
-              "p": 3,
-              "axisMap": "pnm",
-              "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
-            }
-          }
-        ]
-      }
+      {"op": "Atom", "ref": "11x9x9@42f9097"}
     ]
   },
   "n": [22, 25, 27],

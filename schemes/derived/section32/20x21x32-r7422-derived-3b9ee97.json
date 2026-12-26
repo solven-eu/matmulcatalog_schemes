@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 11], allocB=[9, 12], allocC=[16, 16], leaves=[11x12x16, OrientAs(9x11x16, ⟨11,9,16⟩), 9x9x16, Project(9x13x16, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15])])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 11], allocB=[9, 12], allocC=[16, 16], leaves=[11x12x16, Transpose(9x11x16, perm=\"ABC->BAC\"), 9x9x16, 9x12x16])",
   "lineage_compact": "R[2x2x2; 9,11 | 9,12 | 16,16]",
   "lineage": {
     "op": "Recombination",
@@ -8,23 +8,14 @@
     "allocB": [9, 12],
     "allocC": [16, 16],
     "leaves": [
-      {"op": "Atom", "ref": "11x12x16@b69da16"},
+      {"op": "Atom", "ref": "11x12x16@b69da160466793a94dc0c2120945733cc9abdba4e14a1c3bc124ac71a461ffea"},
       {
-        "op": "OrientAs",
-        "n": 11,
-        "m": 9,
-        "p": 16,
-        "axisMap": "mnp",
-        "child": {"op": "Atom", "ref": "9x11x16@e3f2197"}
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "9x11x16@e3f219796ea85e058f3a39553acf6a5f1a79708a55ff5c2b23776a099c3dccd3"}
       },
-      {"op": "Atom", "ref": "9x9x16@d889f18"},
-      {
-        "op": "Project",
-        "keepN": [0, 1, 2, 3, 4, 5, 6, 7, 8],
-        "keepM": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
-        "keepP": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
-        "child": {"op": "Atom", "ref": "9x13x16@4b0ebf7"}
-      }
+      {"op": "Atom", "ref": "9x9x16@d889f18d346c1b2cabcb32e84d1c086c058abfb765ae6819b954e367d8a1e757"},
+      {"op": "Atom", "ref": "9x12x16@e8cfd25"}
     ]
   },
   "n": [20, 21, 32],

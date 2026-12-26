@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[4, 4], allocB=[9, 10], allocC=[12, 11], leaves=[KronProduct(2x2x2, 2x5x6), KronProduct(2x3x3, 2x3x4), 4x9x11, Recombination(base=2x2x2, allocA=[2, 2], allocB=[5, 5], allocC=[6, 5], leaves=[2x5x6, Recombination(base=2x5x5, allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1], leaves=[naive-1x1x1])])])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[4, 4], allocB=[9, 10], allocC=[12, 11], leaves=[4x10x12, Transpose(4x12x9, perm=\"ABC->ACB\"), 4x9x11, 4x10x11])",
   "lineage_compact": "R[2x2x2; 4,4 | 9,10 | 12,11]",
   "lineage": {
     "op": "Recombination",
@@ -8,37 +8,14 @@
     "allocB": [9, 10],
     "allocC": [12, 11],
     "leaves": [
+      {"op": "Atom", "ref": "4x10x12@abb8b62"},
       {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
-        "inner": {"op": "Atom", "ref": "2x5x6@7387644"}
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "4x12x9@760bc34"}
       },
-      {
-        "op": "KronProduct",
-        "outer": {"op": "Atom", "ref": "2x3x3@497eea7"},
-        "inner": {"op": "Atom", "ref": "2x3x4@91c6b69"}
-      },
-      {"op": "Atom", "ref": "4x9x11@58d6c5a"},
-      {
-        "op": "Recombination",
-        "base": {"op": "@ref", "id": "L0"},
-        "allocA": [2, 2],
-        "allocB": [5, 5],
-        "allocC": [6, 5],
-        "leaves": [
-          {"op": "Atom", "ref": "2x5x6@7387644"},
-          {
-            "op": "Recombination",
-            "base": {"op": "Atom", "ref": "2x5x5@5e3b69e8989d3ac4c5bd80eb8f6c01e25797d0be4096286bc5fa0f762c281e2f"},
-            "allocA": [1, 1],
-            "allocB": [1, 1, 1, 1, 1],
-            "allocC": [1, 1, 1, 1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          }
-        ]
-      }
+      {"op": "Atom", "ref": "4x9x11@58d6c5a6b01a42b00bfbce1ff4e479a068da5360d35093b1af64220c0efd5fc8"},
+      {"op": "Atom", "ref": "4x10x11@6bb4624155f387fda353265692493040005f3c5b6cd187940d4001ac81a5ef42"}
     ]
   },
   "n": [8, 19, 23],

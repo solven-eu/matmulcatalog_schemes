@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 9], allocB=[12, 11], allocC=[16, 16], leaves=[Project(9x13x16, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]), Serendipitous(2x3x8 ⊗ ⟨3,4,2⟩), 9x11x16, 6x11x16])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 9], allocB=[12, 11], allocC=[16, 16], leaves=[9x12x16, 6x12x16, 9x11x16, 6x11x16])",
   "lineage_compact": "R[2x2x2; 6,9 | 12,11 | 16,16]",
   "lineage": {
     "op": "Recombination",
@@ -8,22 +8,10 @@
     "allocB": [12, 11],
     "allocC": [16, 16],
     "leaves": [
-      {
-        "op": "Project",
-        "keepN": [0, 1, 2, 3, 4, 5, 6, 7, 8],
-        "keepM": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
-        "keepP": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
-        "child": {"op": "Atom", "ref": "9x13x16@4b0ebf7"}
-      },
-      {
-        "op": "SerendipitousProduct",
-        "n2": 3,
-        "m2": 4,
-        "p2": 2,
-        "base": {"op": "Atom", "ref": "2x3x8@68085a4"}
-      },
-      {"op": "Atom", "ref": "9x11x16@e3f2197"},
-      {"op": "Atom", "ref": "6x11x16@1a952cb"}
+      {"op": "Atom", "ref": "9x12x16@e8cfd25"},
+      {"op": "Atom", "ref": "6x12x16@968f850b906fa2716d2c0b0327cac8fe2469d84e2ba36490f0fa26b54f4b7e29"},
+      {"op": "Atom", "ref": "9x11x16@e3f219796ea85e058f3a39553acf6a5f1a79708a55ff5c2b23776a099c3dccd3"},
+      {"op": "Atom", "ref": "6x11x16@1a952cb7f36134a356bc504197c50daebea0862986cb095eea2268f6718f2765"}
     ]
   },
   "n": [15, 23, 32],

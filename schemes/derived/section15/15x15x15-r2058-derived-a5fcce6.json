@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x3x3, allocA=[8, 7], allocB=[5, 5, 5], allocC=[5, 5, 5], leaves=[OrientAs(5x5x7, ⟨7,5,5⟩), ConcatRows(2x5x5, OrientAs(5x5x6, ⟨6,5,5⟩))])",
+  "lineage_str": "Recombination(base=2x3x3, allocA=[8, 7], allocB=[5, 5, 5], allocC=[5, 5, 5], leaves=[Transpose(5x5x7, perm=\"ABC->CAB\"), Transpose(5x5x8, perm=\"ABC->CAB\")])",
   "lineage_compact": "R[2x3x3; 8,7 | 5,5,5 | 5,5,5]",
   "lineage": {
     "op": "Recombination",
@@ -9,24 +9,14 @@
     "allocC": [5, 5, 5],
     "leaves": [
       {
-        "op": "OrientAs",
-        "n": 7,
-        "m": 5,
-        "p": 5,
-        "axisMap": "pnm",
+        "op": "Transpose",
+        "perm": "ABC->CAB",
         "child": {"op": "Atom", "ref": "5x5x7@9d68374"}
       },
       {
-        "op": "ConcatRows",
-        "top": {"op": "Atom", "ref": "2x5x5@67f5fb7"},
-        "bottom": {
-          "op": "OrientAs",
-          "n": 6,
-          "m": 5,
-          "p": 5,
-          "axisMap": "pnm",
-          "child": {"op": "Atom", "ref": "5x5x6@3420f61"}
-        }
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "5x5x8@2554eb2"}
       }
     ]
   },

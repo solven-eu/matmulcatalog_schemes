@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 7], allocB=[12, 14], allocC=[15, 16], leaves=[Recombination(base=2x2x2, allocA=[4, 3], allocB=[7, 7], allocC=[8, 8], leaves=[Recombination(base=4x7x8, allocA=[1, 1, 1, 1], allocB=[1, 1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ConcatCols(OrientAs(Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨3,7,4⟩), OrientAs(Recombination(base=3x4x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨3,7,4⟩))]), 7x12x15, Serendipitous(2x3x8 ⊗ ⟨3,4,2⟩), 7x14x15, 6x14x16, 7x12x16, Serendipitous(OrientAs(7x2x3, ⟨2,7,3⟩) ⊗ ⟨3,2,5⟩)])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 7], allocB=[12, 14], allocC=[15, 16], leaves=[7x14x16, 7x12x15, 6x12x16, 7x14x15, 6x14x16, 7x12x16, 6x14x15])",
   "lineage_compact": "R[2x2x2; 6,7 | 12,14 | 15,16]",
   "lineage": {
     "op": "Recombination",
@@ -8,87 +8,13 @@
     "allocB": [12, 14],
     "allocC": [15, 16],
     "leaves": [
-      {
-        "op": "Recombination",
-        "base": {"op": "@ref", "id": "L0"},
-        "allocA": [4, 3],
-        "allocB": [7, 7],
-        "allocC": [8, 8],
-        "leaves": [
-          {
-            "op": "Recombination",
-            "base": {"op": "Atom", "ref": "4x7x8@281318d"},
-            "allocA": [1, 1, 1, 1],
-            "allocB": [1, 1, 1, 1, 1, 1, 1],
-            "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
-            "leaves": [
-              {"op": "Atom", "ref": "naive-1x1x1"}
-            ]
-          },
-          {
-            "op": "ConcatCols",
-            "left": {
-              "op": "OrientAs",
-              "n": 3,
-              "m": 7,
-              "p": 4,
-              "axisMap": "npm",
-              "child": {
-                "op": "Recombination",
-                "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
-                "allocA": [1, 1, 1],
-                "allocB": [1, 1, 1, 1],
-                "allocC": [1, 1, 1, 1, 1, 1, 1],
-                "leaves": [
-                  {"op": "Atom", "ref": "naive-1x1x1"}
-                ]
-              }
-            },
-            "right": {
-              "op": "OrientAs",
-              "n": 3,
-              "m": 7,
-              "p": 4,
-              "axisMap": "npm",
-              "child": {
-                "op": "Recombination",
-                "base": {"op": "Atom", "ref": "3x4x7@ac0e1ad"},
-                "allocA": [1, 1, 1],
-                "allocB": [1, 1, 1, 1],
-                "allocC": [1, 1, 1, 1, 1, 1, 1],
-                "leaves": [
-                  {"op": "Atom", "ref": "naive-1x1x1"}
-                ]
-              }
-            }
-          }
-        ]
-      },
-      {"op": "Atom", "ref": "7x12x15@110f0ab"},
-      {
-        "op": "SerendipitousProduct",
-        "n2": 3,
-        "m2": 4,
-        "p2": 2,
-        "base": {"op": "Atom", "ref": "2x3x8@68085a4"}
-      },
-      {"op": "Atom", "ref": "7x14x15@504ea1e"},
-      {"op": "Atom", "ref": "6x14x16@935e447"},
-      {"op": "Atom", "ref": "7x12x16@684a56e"},
-      {
-        "op": "SerendipitousProduct",
-        "n2": 3,
-        "m2": 2,
-        "p2": 5,
-        "base": {
-          "op": "OrientAs",
-          "n": 2,
-          "m": 7,
-          "p": 3,
-          "axisMap": "mnp",
-          "child": {"op": "Atom", "ref": "7x2x3@7d96426"}
-        }
-      }
+      {"op": "Atom", "ref": "7x14x16@8fd831c54157a14c7d5405719d627294310961d2fa30ba932e13562dde606fb1"},
+      {"op": "Atom", "ref": "7x12x15@110f0ab0245590cb725a6a241d33b290192236bd203536ef833f633733b4987f"},
+      {"op": "Atom", "ref": "6x12x16@968f850b906fa2716d2c0b0327cac8fe2469d84e2ba36490f0fa26b54f4b7e29"},
+      {"op": "Atom", "ref": "7x14x15@504ea1e5fd8be140acc04eb6c2f4c5540e852d4d00b51e5e8c3ff383e6f0d12d"},
+      {"op": "Atom", "ref": "6x14x16@935e44707b12ad65855b2c6de2f161f99e51c136643b38b4d47da54630f77cf7"},
+      {"op": "Atom", "ref": "7x12x16@684a56e92c67ebc69cde0c494de1ee9c472fd04dc8a41f103851b3ccd8a897c4"},
+      {"op": "Atom", "ref": "6x14x15@d668c8d4a36e0e444fb5966cb367a4307b24fddd8fbce0e7e1f297621f38c2ba"}
     ]
   },
   "n": [13, 26, 31],
