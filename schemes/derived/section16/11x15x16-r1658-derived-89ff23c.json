@@ -1,21 +1,5 @@
 {
-  "lineage_str": "Recombination(base=Transpose(2x3x3, perm=\"ABC->BBA\"), allocA=[4, 4, 3], allocB=[5, 5, 5], allocC=[8, 8], leaves=[4x5x8-r118-perminov_ZT-ed19319, 3x5x8-r90-perminov_ZT-8be898b])",
-  "lineage_compact": "R[2x3x3^ABC->BBA; 4,4,3 | 5,5,5 | 8,8]",
-  "lineage": {
-    "op": "Recombination",
-    "base": {
-      "op": "Transpose",
-      "perm": "ABC->BBA",
-      "child": {"op": "Atom", "ref": "2x3x3@497eea7516980c20e35ba6344c58711a9e9a68af3f51f6e7558b469c5cd104a9"}
-    },
-    "allocA": [4, 4, 3],
-    "allocB": [5, 5, 5],
-    "allocC": [8, 8],
-    "leaves": [
-      {"op": "Atom", "ref": "4x5x8-r118-perminov_ZT-ed19319"},
-      {"op": "Atom", "ref": "3x5x8-r90-perminov_ZT-8be898b"}
-    ]
-  },
+  "lineage_unreproducible": {"reason": "the recorded lineage no longer rebuilds these matrices (its moving leaves now resolve to other schemes); the matrices are kept as the only record of this scheme, the lineage is kept as text for history only and is not a recipe", "checked": "2026-12-26", "replay": "SAME_RANK: replays to r1658 (stored r1658), content 56fe3c5 instead of 89ff23c", "lineage_compact": "R[2x3x3^ABC->BBA; 4,4,3 | 5,5,5 | 8,8]"},
   "n": [11, 15, 16],
   "m": 1658,
   "u_sparse": {

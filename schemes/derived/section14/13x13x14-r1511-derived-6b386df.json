@@ -1,29 +1,5 @@
 {
-  "lineage_str": "Recombination(base=Transpose(2x3x3, perm=\"ABC->BBA\"), allocA=[5, 4, 4], allocB=[5, 4, 4], allocC=[7, 7], leaves=[OrientAs(4x5x7-r104-perminov_ZT-4a1b410, ⟨5,4,7⟩), 5x5x7-r127-perminov_ZT-9d68374, 4x4x7-r85-alphaevolve-d4e8670])",
-  "lineage_compact": "R[2x3x3^ABC->BBA; 5,4,4 | 5,4,4 | 7,7]",
-  "lineage": {
-    "op": "Recombination",
-    "base": {
-      "op": "Transpose",
-      "perm": "ABC->BBA",
-      "child": {"op": "Atom", "ref": "2x3x3@497eea7516980c20e35ba6344c58711a9e9a68af3f51f6e7558b469c5cd104a9"}
-    },
-    "allocA": [5, 4, 4],
-    "allocB": [5, 4, 4],
-    "allocC": [7, 7],
-    "leaves": [
-      {
-        "op": "OrientAs",
-        "n": 5,
-        "m": 4,
-        "p": 7,
-        "axisMap": "mnp",
-        "child": {"op": "Atom", "ref": "4x5x7-r104-perminov_ZT-4a1b410"}
-      },
-      {"op": "Atom", "ref": "5x5x7-r127-perminov_ZT-9d68374"},
-      {"op": "Atom", "ref": "4x4x7-r85-alphaevolve-d4e8670"}
-    ]
-  },
+  "lineage_unreproducible": {"reason": "the recorded lineage no longer rebuilds these matrices (its moving leaves now resolve to other schemes); the matrices are kept as the only record of this scheme, the lineage is kept as text for history only and is not a recipe", "checked": "2026-12-26", "replay": "SAME_RANK: replays to r1511 (stored r1511), content 68e5a3a instead of 6b386df", "lineage_compact": "R[2x3x3^ABC->BBA; 5,4,4 | 5,4,4 | 7,7]"},
   "n": [13, 13, 14],
   "m": 1511,
   "u_sparse": {

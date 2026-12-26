@@ -1,49 +1,5 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(ConcatRows(Recombination(base=Transpose(2x4x5, perm=\"ABC->CAB\"), allocA=[1, 1, 1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1]), OrientAs(2x4x8-r51-alphaevolve-0426307, ⟨8,2,4⟩)), ⟨2,13,4⟩), OrientAs(2x11x13-r221-hk71-bc65a68, ⟨2,13,11⟩))",
-  "lineage_compact": "R[2x4x5^ABC->CAB; 1,1,1,1,1 | 1,1 | 1,1,1,1] +n 2x4x8-r51-alphaevolve-0426307→⟨8,2,4⟩→⟨2,13,4⟩ +p 2x11x13-r221-hk71-bc65a68→⟨2,13,11⟩",
-  "lineage": {
-    "op": "ConcatCols",
-    "left": {
-      "op": "OrientAs",
-      "n": 2,
-      "m": 13,
-      "p": 4,
-      "axisMap": "mnp",
-      "child": {
-        "op": "ConcatRows",
-        "top": {
-          "op": "Recombination",
-          "base": {
-            "op": "Transpose",
-            "perm": "ABC->CAB",
-            "child": {"op": "Atom", "ref": "2x4x5@6216e1524c45656324cbdfd4107eab950cdff4a85a8c97d03d92c1adf609a69f"}
-          },
-          "allocA": [1, 1, 1, 1, 1],
-          "allocB": [1, 1],
-          "allocC": [1, 1, 1, 1],
-          "leaves": [
-            {"op": "Atom", "ref": "naive-1x1x1"}
-          ]
-        },
-        "bottom": {
-          "op": "OrientAs",
-          "n": 8,
-          "m": 2,
-          "p": 4,
-          "axisMap": "pnm",
-          "child": {"op": "Atom", "ref": "2x4x8-r51-alphaevolve-0426307"}
-        }
-      }
-    },
-    "right": {
-      "op": "OrientAs",
-      "n": 2,
-      "m": 13,
-      "p": 11,
-      "axisMap": "npm",
-      "child": {"op": "Atom", "ref": "2x11x13-r221-hk71-bc65a68"}
-    }
-  },
+  "lineage_unreproducible": {"reason": "the recorded lineage no longer rebuilds these matrices (its moving leaves now resolve to other schemes); the matrices are kept as the only record of this scheme, the lineage is kept as text for history only and is not a recipe", "checked": "2026-12-26", "replay": "BETTER: replays to r293 (stored r304), content dad6502 instead of 78bbb86", "lineage_compact": "R[2x4x5^ABC->CAB; 1,1,1,1,1 | 1,1 | 1,1,1,1] +n 2x4x8-r51-alphaevolve-0426307→⟨8,2,4⟩→⟨2,13,4⟩ +p 2x11x13-r221-hk71-bc65a68→⟨2,13,11⟩"},
   "n": [2, 13, 15],
   "m": 304,
   "u_sparse": {
