@@ -1,0 +1,49 @@
+{
+  "lineage_str": "Recombination(base=2x3x4, allocA=[3, 4], allocB=[3, 3, 3], allocC=[5, 6, 6, 6], leaves=[OrientAs(3x4x6, ⟨4,3,6⟩), OrientAs(3x4x5, ⟨4,3,5⟩), 3x3x6, 3x3x5])",
+  "lineage_compact": "R[2x3x4; 3,4 | 3,3,3 | 5,6,6,6]",
+  "lineage": {
+    "op": "Recombination",
+    "base": {"op": "Atom", "ref": "2x3x4@4814a6cd4598ae7b01ac2778c2293b1af08971ee24398f54a76a756e01b520b0"},
+    "allocA": [3, 4],
+    "allocB": [3, 3, 3],
+    "allocC": [5, 6, 6, 6],
+    "leaves": [
+      {
+        "op": "OrientAs",
+        "n": 4,
+        "m": 3,
+        "p": 6,
+        "axisMap": "mnp",
+        "child": {"op": "Atom", "ref": "3x4x6@c1978684ff0f1dfec470f9b9e468e0874af004bc698ade1ebde8ecd21a160447"}
+      },
+      {
+        "op": "OrientAs",
+        "n": 4,
+        "m": 3,
+        "p": 5,
+        "axisMap": "mnp",
+        "child": {"op": "Atom", "ref": "3x4x5@6bc7fbe6fd386c409ad56effa3a0ce7845ff2bc393482367c9e80c4b2e8861ec"}
+      },
+      {"op": "Atom", "ref": "3x3x6@d2461919580707709f0b8fde0e5196043bce1a1acc790e71fb6be353928206f6"},
+      {"op": "Atom", "ref": "3x3x5@3895b40cff82ad2a5971d5a69c73bfc0bfca96d6026ffebce7fe6926014ff3c2"}
+    ]
+  },
+  "n": [7, 9, 23],
+  "m": 939,
+  "hash": "4eaa8ecfd46e897b167bc237a22c77f419a56562717660e1dada477240513e04",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Rank first published by Aviv Orly, https://github.com/solven-eu/matmulcatalog/issues/46 (2026-12-09, explicit scheme in a gist, CC BY 4.0). This stub re-derives it as a lineage of catalog atoms (no coefficient copied); the rank is his, not a discovery of this engine.",
+  "reproduces_issue": "https://github.com/solven-eu/matmulcatalog/issues/46"
+}

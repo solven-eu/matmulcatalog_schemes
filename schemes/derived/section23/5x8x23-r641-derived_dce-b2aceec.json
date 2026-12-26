@@ -1,0 +1,51 @@
+{
+  "lineage_str": "DCE(Recombination(base=2x2x2, allocA=[3, 2], allocB=[4, 4], allocC=[11, 12], leaves=[OrientAs(12x2x4, ⟨2,4,12⟩), 2x4x11, AxisPermute[approximate](3x4x12, permA=[2, 0, 1], permB=[0, 1, 2, 3], permC=[0, 11, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]), 3x4x11]))",
+  "lineage_compact": "R[2x2x2; 3,2 | 4,4 | 11,12]",
+  "lineage": {
+    "op": "DCE",
+    "child": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "2x2x2@e498eb765d2b42757781b5e256bb19d73cf41c6395314a6b5186b7091cca1884"},
+      "allocA": [3, 2],
+      "allocB": [4, 4],
+      "allocC": [11, 12],
+      "leaves": [
+        {
+          "op": "OrientAs",
+          "n": 2,
+          "m": 4,
+          "p": 12,
+          "axisMap": "mpn",
+          "child": {"op": "Atom", "ref": "12x2x4@cda6ab90607bde4cebbcbe0408b51a15a4feebd548444ec6239962ce9c8ca6d1"}
+        },
+        {"op": "Atom", "ref": "2x4x11@a786a03eeb1c528051413f57b493bc045528eded9d9a580096169a853aed5da6"},
+        {
+          "op": "AxisPermute",
+          "permA": [2, 0, 1],
+          "permB": [0, 1, 2, 3],
+          "permC": [0, 11, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+          "approximate": true,
+          "child": {"op": "Atom", "ref": "3x4x12@c8bc3d9e131777b8d503fbf623e73ee9d15a58939935989b31a22e5233dac819"}
+        },
+        {"op": "Atom", "ref": "3x4x11@ee6c7d9f46bee016902d4bc356f7e2ddd68ebdf2a5208802116a1a7143d74d26"}
+      ]
+    }
+  },
+  "n": [5, 8, 23],
+  "m": 641,
+  "hash": "b2aceecadea55830ab065d117cc8ca65d1c455001a975e4c9c55eed27dc90f8d",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Rank over Z and F2 first published by Aviv Orly, https://github.com/solven-eu/matmulcatalog/issues/35 (2026-12-09, explicit scheme in a gist, CC BY 4.0). This stub re-derives it as a lineage of catalog atoms (no coefficient copied); the rank is his, not a discovery of this engine.",
+  "reproduces_issue": "https://github.com/solven-eu/matmulcatalog/issues/35"
+}

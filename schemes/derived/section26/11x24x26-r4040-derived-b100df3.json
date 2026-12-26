@@ -1,0 +1,42 @@
+{
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 5], allocB=[12, 12], allocC=[12, 14], leaves=[6x12x14, 6x12x12, OrientAs(12x12x5, ⟨5,12,12⟩), 5x12x14])",
+  "lineage_compact": "R[2x2x2; 6,5 | 12,12 | 12,14]",
+  "lineage": {
+    "op": "Recombination",
+    "base": {"op": "Atom", "ref": "2x2x2@37b6062dbbcf6ae212bc8b2d76b4096e623c179822acb3ba634b0db07b282df0"},
+    "allocA": [6, 5],
+    "allocB": [12, 12],
+    "allocC": [12, 14],
+    "leaves": [
+      {"op": "Atom", "ref": "6x12x14@9fe2174e7caa812fa63a21b50c5f506ee645d558b868f536d0d877d9c32fec0d"},
+      {"op": "Atom", "ref": "6x12x12@6a65bc52971723f2b3eac0be6c4fb954697105aa013fb7d96a401db8be5176ac"},
+      {
+        "op": "OrientAs",
+        "n": 5,
+        "m": 12,
+        "p": 12,
+        "axisMap": "pnm",
+        "child": {"op": "Atom", "ref": "12x12x5@17cca134cf9c7cc16fd739a333ee424b87601a3434063ad94ad4caa23e4188b2"}
+      },
+      {"op": "Atom", "ref": "5x12x14@8ff1a45afdd5751c5d572fb74ca60baa4f68ef8e6e4201300ec687aad8692475"}
+    ]
+  },
+  "n": [11, 24, 26],
+  "m": 4040,
+  "hash": "b100df3866a1775a012b78d1bb36b5654abde7713adf454989ebd3209df82cf3",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Below the 4041 Aviv Orly posted over F3 for this format in https://github.com/solven-eu/matmulcatalog/issues/35 (2026-12-09, CC BY 4.0), the best rank we knew of over F3 (lower ranks hold over Q only); a lineage of catalog atoms. A bound, not an optimum.",
+  "reproduces_issue": "https://github.com/solven-eu/matmulcatalog/issues/35"
+}

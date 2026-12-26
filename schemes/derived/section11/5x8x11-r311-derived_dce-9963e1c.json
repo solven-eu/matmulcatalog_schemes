@@ -1,0 +1,52 @@
+{
+  "lineage_str": "DCE(Recombination(base=OrientAs(2x2x2, ⟨2,2,2⟩), allocA=[3, 2], allocB=[4, 4], allocC=[6, 5], leaves=[AxisPermute[approximate](3x4x6, permA=[2, 0, 1], permB=[0, 1, 2, 3], permC=[0, 5, 1, 2, 3, 4]), 3x4x5, 2x4x5, 2x4x6]))",
+  "lineage_compact": "R[2x2x2→⟨2,2,2⟩; 3,2 | 4,4 | 6,5]",
+  "lineage": {
+    "op": "DCE",
+    "child": {
+      "op": "Recombination",
+      "base": {
+        "op": "OrientAs",
+        "n": 2,
+        "m": 2,
+        "p": 2,
+        "axisMap": "pnm",
+        "child": {"op": "Atom", "ref": "2x2x2@e90d23337d823949fcf71c23b56406f55946e881a129787214c711ea96ba2d6f"}
+      },
+      "allocA": [3, 2],
+      "allocB": [4, 4],
+      "allocC": [6, 5],
+      "leaves": [
+        {
+          "op": "AxisPermute",
+          "permA": [2, 0, 1],
+          "permB": [0, 1, 2, 3],
+          "permC": [0, 5, 1, 2, 3, 4],
+          "approximate": true,
+          "child": {"op": "Atom", "ref": "3x4x6@c1978684ff0f1dfec470f9b9e468e0874af004bc698ade1ebde8ecd21a160447"}
+        },
+        {"op": "Atom", "ref": "3x4x5@6bc7fbe6fd386c409ad56effa3a0ce7845ff2bc393482367c9e80c4b2e8861ec"},
+        {"op": "Atom", "ref": "2x4x5@6216e1524c45656324cbdfd4107eab950cdff4a85a8c97d03d92c1adf609a69f"},
+        {"op": "Atom", "ref": "2x4x6@bddc04dab8dbe565c44fd9fb830f8cb54b807efd52e36c29c641c157187aa29d"}
+      ]
+    }
+  },
+  "n": [5, 8, 11],
+  "m": 311,
+  "hash": "9963e1c361e6102960d52011c36c46b993b1aee5d2831f2de7d0285a143edae5",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Rank first published by Aviv Orly, https://github.com/solven-eu/matmulcatalog/issues/34 (2026-12-09, explicit scheme in a gist, CC BY 4.0). This stub re-derives it as a lineage of catalog atoms (no coefficient copied); the rank is his, not a discovery of this engine.",
+  "reproduces_issue": "https://github.com/solven-eu/matmulcatalog/issues/34"
+}

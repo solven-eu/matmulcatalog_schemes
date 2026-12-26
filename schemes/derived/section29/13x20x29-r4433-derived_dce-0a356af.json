@@ -1,0 +1,44 @@
+{
+  "lineage_str": "DCE(Recombination(base=2x2x2, allocA=[7, 6], allocB=[10, 10], allocC=[14, 15], leaves=[6x10x15, 6x10x14, AxisPermute[approximate](7x10x15, permA=[0, 1, 2, 3, 4, 5, 6], permB=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], permC=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 14, 11, 12, 13]), 7x10x14]))",
+  "lineage_compact": "R[2x2x2; 7,6 | 10,10 | 14,15]",
+  "lineage": {
+    "op": "DCE",
+    "child": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "2x2x2@e498eb765d2b42757781b5e256bb19d73cf41c6395314a6b5186b7091cca1884"},
+      "allocA": [7, 6],
+      "allocB": [10, 10],
+      "allocC": [14, 15],
+      "leaves": [
+        {"op": "Atom", "ref": "6x10x15@183864aa571d4138d3e374783f855a22891fc98da0dff4980ad15ce0d5611736"},
+        {"op": "Atom", "ref": "6x10x14@741665775a72b2014496f63985ea19a264e72414b69c8cbc6f1948842419cc3a"},
+        {
+          "op": "AxisPermute",
+          "permA": [0, 1, 2, 3, 4, 5, 6],
+          "permB": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+          "permC": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 14, 11, 12, 13],
+          "approximate": true,
+          "child": {"op": "Atom", "ref": "7x10x15@8331cd64967a2ab03b642a1251984c4c00f82e8c5a1590b55cdb8b1796d46975"}
+        },
+        {"op": "Atom", "ref": "7x10x14@3434a68b91c8c50d50edccec00157f2d1a0ad235e8eb4ba6754ca13860084ac5"}
+      ]
+    }
+  },
+  "n": [13, 20, 29],
+  "m": 4433,
+  "hash": "0a356af59af16c12557af0d5ca0ea656a9bb15349565927f301ba2acb1fc059c",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Rank over Z and F2 first published by Aviv Orly, https://github.com/solven-eu/matmulcatalog/issues/34 (2026-12-09, explicit scheme in a gist, CC BY 4.0). This stub re-derives it as a lineage of catalog atoms (no coefficient copied); the rank is his, not a discovery of this engine.",
+  "reproduces_issue": "https://github.com/solven-eu/matmulcatalog/issues/34"
+}
