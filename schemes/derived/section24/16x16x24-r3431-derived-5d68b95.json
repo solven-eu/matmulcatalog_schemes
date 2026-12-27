@@ -1,0 +1,39 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(KronProduct(2x4x4, 4x4x4), ⟨16,16,8⟩), KronProduct(4x4x4, 4x4x4))",
+  "lineage_compact": "2x4x4 ⊗ 4x4x4→⟨16,16,8⟩ +p 4x4x4 ⊗ 4x4x4",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 16,
+      "m": 16,
+      "p": 8,
+      "axisMap": "mpn",
+      "child": {
+        "op": "KronProduct",
+        "outer": {"op": "Atom", "ref": "2x4x4@515bd64"},
+        "inner": {"op": "Atom", "ref": "4x4x4@258e5b7"}
+      }
+    },
+    "right": {
+      "op": "KronProduct",
+      "outer": {"op": "Atom", "ref": "4x4x4@258e5b7"},
+      "inner": {"op": "Atom", "ref": "4x4x4@258e5b7"}
+    }
+  },
+  "n": [16, 16, 24],
+  "m": 3431,
+  "hash": "5d68b95df88ffdfb0461f7e709ee1d822031773d0f90575e4e6f61f184762eab",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

@@ -1,0 +1,37 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/9x13x16_m1167_ZT.json,sha256=c8c684f6aea363f1060774ee66376a52e14361f6dc10cdc3294fef84e177d4dc), ⟨13,16,9⟩), OrientAs(Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/12x13x16_m1516_Z.json,sha256=d9d480774a548301fbc99692be4f3ce312df82d9bcef2e101bb82d0d00c92016), ⟨13,16,12⟩))",
+  "lineage_compact": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/9x13x16_m1167_ZT.json,sha256=c8c684f6aea363f1060774ee66376a52e14361f6dc10cdc3294fef84e177d4dc)→⟨13,16,9⟩ +p Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/12x13x16_m1516_Z.json,sha256=d9d480774a548301fbc99692be4f3ce312df82d9bcef2e101bb82d0d00c92016)→⟨13,16,12⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 13,
+      "m": 16,
+      "p": 9,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/9x13x16_m1167_ZT.json,sha256=c8c684f6aea363f1060774ee66376a52e14361f6dc10cdc3294fef84e177d4dc)"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 13,
+      "m": 16,
+      "p": 12,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/12x13x16_m1516_Z.json,sha256=d9d480774a548301fbc99692be4f3ce312df82d9bcef2e101bb82d0d00c92016)"}
+    }
+  },
+  "n": [13, 16, 21],
+  "m": 2683,
+  "hash": "d545d42d6591fe7117688fec64ef9461cb2d6ba612c9884ac5bc5086a9cdeeef",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

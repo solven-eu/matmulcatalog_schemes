@@ -1,0 +1,33 @@
+{
+  "lineage_str": "ConcatCols(Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/6x10x15_m594_ZT.json,sha256=f978cbfb302042365b23b1f3d8855c7edba57c6343363e590d5dce3c21aa1bb2), KronProduct(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), 3x5x8))",
+  "lineage_compact": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/6x10x15_m594_ZT.json,sha256=f978cbfb302042365b23b1f3d8855c7edba57c6343363e590d5dce3c21aa1bb2) +p 2x2x3 ∖[||0] ⊗ 3x5x8",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/6x10x15_m594_ZT.json,sha256=f978cbfb302042365b23b1f3d8855c7edba57c6343363e590d5dce3c21aa1bb2)"},
+    "right": {
+      "op": "KronProduct",
+      "outer": {
+        "op": "Project",
+        "keepN": [0, 1],
+        "keepM": [0, 1],
+        "keepP": [1, 2],
+        "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+      },
+      "inner": {"op": "Atom", "ref": "3x5x8@8be898b"}
+    }
+  },
+  "n": [6, 10, 31],
+  "m": 1224,
+  "hash": "966f30046cfb75197e77d6955ada125c0185db145f30f23cfc69e5e7b21ae1ac",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

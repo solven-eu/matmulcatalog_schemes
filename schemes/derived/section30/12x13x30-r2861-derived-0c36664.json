@@ -1,0 +1,40 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Recombination(base=2x2x2, allocA=[5, 5], allocB=[6, 6], allocC=[7, 6], leaves=[5x6x7, 5x6x6]), ⟨12,13,10⟩), 12x13x20)",
+  "lineage_compact": "R[2x2x2; 5,5 | 6,6 | 7,6]→⟨12,13,10⟩ +p 12x13x20",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 12,
+      "m": 13,
+      "p": 10,
+      "axisMap": "mpn",
+      "child": {
+        "op": "Recombination",
+        "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
+        "allocA": [5, 5],
+        "allocB": [6, 6],
+        "allocC": [7, 6],
+        "leaves": [
+          {"op": "Atom", "ref": "5x6x7@b7666c1"},
+          {"op": "Atom", "ref": "5x6x6@653ce4e"}
+        ]
+      }
+    },
+    "right": {"op": "Atom", "ref": "12x13x20@d7044b9138dfae4285c445513911f4139d5cb3a924e9d6f6fb229b468c9aac13"}
+  },
+  "n": [12, 13, 30],
+  "m": 2861,
+  "hash": "0c36664316471b6b7d7004faa409da3329854250dcf9c4f9ca73c7bda8971c4e",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

@@ -1,0 +1,48 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(SumInner(OrientAs(5x5x12, ⟨12,5,5⟩), OrientAs(5x5x12, ⟨12,5,5⟩)), ⟨5,10,12⟩), Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Z,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-5x10x15_m517.json,sha256=69d5ff603e5bfb29a6f37868d1a9d6bed5d9126bccea8bd4f04c1c3b2388f340))",
+  "lineage_compact": "5x5x12→⟨12,5,5⟩ +m 5x5x12→⟨12,5,5⟩→⟨5,10,12⟩ +p Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Z,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-5x10x15_m517.json,sha256=69d5ff603e5bfb29a6f37868d1a9d6bed5d9126bccea8bd4f04c1c3b2388f340)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 5,
+      "m": 10,
+      "p": 12,
+      "axisMap": "pmn",
+      "child": {
+        "op": "SumInner",
+        "left": {
+          "op": "OrientAs",
+          "n": 12,
+          "m": 5,
+          "p": 5,
+          "axisMap": "pnm",
+          "child": {"op": "Atom", "ref": "5x5x12@61a6cb73ffb0451138a26505460e4ea9df814407f80a9ab158d38bccaa7deadb"}
+        },
+        "right": {
+          "op": "OrientAs",
+          "n": 12,
+          "m": 5,
+          "p": 5,
+          "axisMap": "pnm",
+          "child": {"op": "Atom", "ref": "5x5x12@61a6cb73ffb0451138a26505460e4ea9df814407f80a9ab158d38bccaa7deadb"}
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Z,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-5x10x15_m517.json,sha256=69d5ff603e5bfb29a6f37868d1a9d6bed5d9126bccea8bd4f04c1c3b2388f340)"}
+  },
+  "n": [5, 10, 27],
+  "m": 925,
+  "hash": "955708784e0fb86f0506a691937cb3b63f9c02af2e20da67952b0cc9d8176230",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

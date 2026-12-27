@@ -1,0 +1,57 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(ConcatRows(OrientAs(2x5x6, ⟨6,2,5⟩), OrientAs(Recombination(base=2x5x7, allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨7,2,5⟩)), ⟨5,13,2⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/5x13x18-r780.json,sha256=f3f5d9bbdcaa5ab5c6334db3777e42df78326926d14cc58d5e68e50423d56434))",
+  "lineage_compact": "2x5x6→⟨6,2,5⟩ +n R[2x5x7; 1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1]→⟨7,2,5⟩→⟨5,13,2⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/5x13x18-r780.json,sha256=f3f5d9bbdcaa5ab5c6334db3777e42df78326926d14cc58d5e68e50423d56434)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 5,
+      "m": 13,
+      "p": 2,
+      "axisMap": "pnm",
+      "child": {
+        "op": "ConcatRows",
+        "top": {
+          "op": "OrientAs",
+          "n": 6,
+          "m": 2,
+          "p": 5,
+          "axisMap": "pnm",
+          "child": {"op": "Atom", "ref": "2x5x6@7387644"}
+        },
+        "bottom": {
+          "op": "OrientAs",
+          "n": 7,
+          "m": 2,
+          "p": 5,
+          "axisMap": "pnm",
+          "child": {
+            "op": "Recombination",
+            "base": {"op": "Atom", "ref": "2x5x7@258f126"},
+            "allocA": [1, 1],
+            "allocB": [1, 1, 1, 1, 1],
+            "allocC": [1, 1, 1, 1, 1, 1, 1],
+            "leaves": [
+              {"op": "Atom", "ref": "naive-1x1x1"}
+            ]
+          }
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/5x13x18-r780.json,sha256=f3f5d9bbdcaa5ab5c6334db3777e42df78326926d14cc58d5e68e50423d56434)"}
+  },
+  "n": [5, 13, 20],
+  "m": 882,
+  "hash": "da26f3fe8888ec181b0127e4f0206e9785c6304d95a88ab11738bddfa087237f",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

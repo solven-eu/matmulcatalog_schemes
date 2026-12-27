@@ -1,0 +1,34 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(ConcatCols(3x5x6, 3x5x7), ⟨3,13,5⟩), Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/3x13x14_m408_ZT.json,sha256=506458763c71d82663959f1777efa78dbeab842afac73fa87506b19c5c897da4))",
+  "lineage_compact": "3x5x6 +p 3x5x7→⟨3,13,5⟩ +p Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/3x13x14_m408_ZT.json,sha256=506458763c71d82663959f1777efa78dbeab842afac73fa87506b19c5c897da4)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 13,
+      "p": 5,
+      "axisMap": "npm",
+      "child": {
+        "op": "ConcatCols",
+        "left": {"op": "Atom", "ref": "3x5x6@14be9c3"},
+        "right": {"op": "Atom", "ref": "3x5x7@5908efd"}
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/3x13x14_m408_ZT.json,sha256=506458763c71d82663959f1777efa78dbeab842afac73fa87506b19c5c897da4)"}
+  },
+  "n": [3, 13, 19],
+  "m": 555,
+  "hash": "9278f159e5ff1d1c81c2bbb30f54872081e6d782507f82afe72cbd6e8cb2e1aa",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

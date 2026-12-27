@@ -1,0 +1,43 @@
+{
+  "lineage_str": "ConcatCols(Recombination(base=2x2x2, allocA=[3, 2], allocB=[5, 5], allocC=[8, 8], leaves=[3x5x8, 2x5x8]), Recombination(base=2x2x2, allocA=[3, 2], allocB=[5, 5], allocC=[8, 8], leaves=[3x5x8, 2x5x8]))",
+  "lineage_compact": "R[2x2x2; 3,2 | 5,5 | 8,8] +p R[2x2x2; 3,2 | 5,5 | 8,8]",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
+      "allocA": [3, 2],
+      "allocB": [5, 5],
+      "allocC": [8, 8],
+      "leaves": [
+        {"op": "Atom", "ref": "3x5x8@8be898b"},
+        {"op": "Atom", "ref": "2x5x8@0cda074"}
+      ]
+    },
+    "right": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
+      "allocA": [3, 2],
+      "allocB": [5, 5],
+      "allocC": [8, 8],
+      "leaves": [
+        {"op": "Atom", "ref": "3x5x8@8be898b"},
+        {"op": "Atom", "ref": "2x5x8@0cda074"}
+      ]
+    }
+  },
+  "n": [5, 10, 32],
+  "m": 1098,
+  "hash": "cd7753fbf45ad8075d4a5444da198d01098a76c7a0a4667179d542a49a5f2ba6",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

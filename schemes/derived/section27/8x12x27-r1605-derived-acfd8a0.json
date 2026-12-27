@@ -1,0 +1,32 @@
+{
+  "lineage_str": "ConcatCols(KronProduct(2x3x3, 4x4x4), KronProduct(2x3x3, 4x4x5))",
+  "lineage_compact": "2x3x3 ⊗ 4x4x4 +p 2x3x3 ⊗ 4x4x5",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "KronProduct",
+      "outer": {"op": "Atom", "ref": "2x3x3@0ef6ae7"},
+      "inner": {"op": "Atom", "ref": "4x4x4@258e5b7"}
+    },
+    "right": {
+      "op": "KronProduct",
+      "outer": {"op": "Atom", "ref": "2x3x3@0ef6ae7"},
+      "inner": {"op": "Atom", "ref": "4x4x5@e7a8ee8"}
+    }
+  },
+  "n": [8, 12, 27],
+  "m": 1605,
+  "hash": "acfd8a0f5d2466a05267a3866c5e5bf5ce4d588d808c77bbbdbf8924f81e8b40",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

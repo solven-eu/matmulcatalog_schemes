@@ -1,0 +1,38 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(5x11x23, ⟨11,23,5⟩), OrientAs(Upstream(repo=tungsten-lang/metaflip-gf2,class=F2,commit=4c7404ca79fab43ea9176ea944e75ccab6023093,path=coefficients/11x20x23.txt.gz,sha256=d335878c9febb33bdbccd103d282d9c3c1f36e5b630e1403dc68c63d8eef2109), ⟨11,23,20⟩))",
+  "lineage_compact": "5x11x23→⟨11,23,5⟩ +p Upstream(repo=tungsten-lang/metaflip-gf2,class=F2,commit=4c7404ca79fab43ea9176ea944e75ccab6023093,path=coefficients/11x20x23.txt.gz,sha256=d335878c9febb33bdbccd103d282d9c3c1f36e5b630e1403dc68c63d8eef2109)→⟨11,23,20⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 11,
+      "m": 23,
+      "p": 5,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "5x11x23@050baeaf36e2a95f429306e7f2ff1403176a4805137a22b73e431767c94c336f"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 11,
+      "m": 23,
+      "p": 20,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=tungsten-lang/metaflip-gf2,class=F2,commit=4c7404ca79fab43ea9176ea944e75ccab6023093,path=coefficients/11x20x23.txt.gz,sha256=d335878c9febb33bdbccd103d282d9c3c1f36e5b630e1403dc68c63d8eef2109)"}
+    }
+  },
+  "n": [11, 23, 25],
+  "m": 3840,
+  "hash": "0a006b5291dbedf5ae3555bbe7902d9787c37340b891e0963ef02032b6414580",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

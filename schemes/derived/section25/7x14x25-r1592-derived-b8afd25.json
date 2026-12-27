@@ -1,0 +1,41 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(ConcatCols(OrientAs(4x6x7, ⟨4,7,6⟩), 4x7x8), ⟨7,14,4⟩), 7x14x21)",
+  "lineage_compact": "4x6x7→⟨4,7,6⟩ +p 4x7x8→⟨7,14,4⟩ +p 7x14x21",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 7,
+      "m": 14,
+      "p": 4,
+      "axisMap": "mpn",
+      "child": {
+        "op": "ConcatCols",
+        "left": {
+          "op": "OrientAs",
+          "n": 4,
+          "m": 7,
+          "p": 6,
+          "axisMap": "npm",
+          "child": {"op": "Atom", "ref": "4x6x7@436f709"}
+        },
+        "right": {"op": "Atom", "ref": "4x7x8@281318dd6b9340461f41f03eacf16013af2898b464528e70f9819fadb650ddbd"}
+      }
+    },
+    "right": {"op": "Atom", "ref": "7x14x21@ecdbe8a860a39fb14f80d5a78035a13b27ff7d937885685d1d15a6292ec436ac"}
+  },
+  "n": [7, 14, 25],
+  "m": 1592,
+  "hash": "b8afd251da36631137909f4926da0c32d877affc1176a39b6f5c2fef5aa93432",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

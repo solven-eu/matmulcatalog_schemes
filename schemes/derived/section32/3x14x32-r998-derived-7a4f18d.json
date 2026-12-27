@@ -1,0 +1,50 @@
+{
+  "lineage_str": "ConcatCols(SumInner(OrientAs(3x5x6, ⟨3,6,5⟩), OrientAs(Recombination(base=3x5x8, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨3,8,5⟩)), 3x14x27)",
+  "lineage_compact": "3x5x6→⟨3,6,5⟩ +m R[3x5x8; 1,1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1,1]→⟨3,8,5⟩ +p 3x14x27",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "SumInner",
+      "left": {
+        "op": "OrientAs",
+        "n": 3,
+        "m": 6,
+        "p": 5,
+        "axisMap": "npm",
+        "child": {"op": "Atom", "ref": "3x5x6@14be9c3"}
+      },
+      "right": {
+        "op": "OrientAs",
+        "n": 3,
+        "m": 8,
+        "p": 5,
+        "axisMap": "npm",
+        "child": {
+          "op": "Recombination",
+          "base": {"op": "Atom", "ref": "3x5x8@8be898b"},
+          "allocA": [1, 1, 1],
+          "allocB": [1, 1, 1, 1, 1],
+          "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
+          "leaves": [
+            {"op": "Atom", "ref": "naive-1x1x1"}
+          ]
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "3x14x27@755f8227d8aea6da5a228b7b59bfc77280b20b500f676075ea57f69252267ad6"}
+  },
+  "n": [3, 14, 32],
+  "m": 998,
+  "hash": "7a4f18d4002621b56cf291fe43fd3c02e5abaa398bbc1228550ae0c7f428601d",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

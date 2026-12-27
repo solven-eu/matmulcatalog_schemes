@@ -1,0 +1,42 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(KronProduct(2x3x4, 4x4x4), ⟨8,16,12⟩), OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/8x15x16-r1176.json,sha256=fad19707e62102f24d32123bd6d4184867f1d90e661691bf8487d92f0a7a2768), ⟨8,16,15⟩))",
+  "lineage_compact": "2x3x4 ⊗ 4x4x4→⟨8,16,12⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/8x15x16-r1176.json,sha256=fad19707e62102f24d32123bd6d4184867f1d90e661691bf8487d92f0a7a2768)→⟨8,16,15⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 8,
+      "m": 16,
+      "p": 12,
+      "axisMap": "npm",
+      "child": {
+        "op": "KronProduct",
+        "outer": {"op": "Atom", "ref": "2x3x4@6b333d5"},
+        "inner": {"op": "Atom", "ref": "4x4x4@258e5b7"}
+      }
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 8,
+      "m": 16,
+      "p": 15,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/8x15x16-r1176.json,sha256=fad19707e62102f24d32123bd6d4184867f1d90e661691bf8487d92f0a7a2768)"}
+    }
+  },
+  "n": [8, 16, 27],
+  "m": 2116,
+  "hash": "e6559df0f12ac2c761dfbc609036272178c76888ee63c55d99102418c577ef4d",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

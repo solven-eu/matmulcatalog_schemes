@@ -1,0 +1,28 @@
+{
+  "lineage_str": "ConcatCols(KronProduct(2x2x2, 4x4x4), Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/8x8x9_m390_ZT.json,sha256=dec060eab8ee1febafce7d3822fc7aaf08f1078a8cf0228e968be21601afd2f0))",
+  "lineage_compact": "2x2x2 ⊗ 4x4x4 +p Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/8x8x9_m390_ZT.json,sha256=dec060eab8ee1febafce7d3822fc7aaf08f1078a8cf0228e968be21601afd2f0)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "KronProduct",
+      "outer": {"op": "Atom", "ref": "2x2x2@89207d8"},
+      "inner": {"op": "Atom", "ref": "4x4x4@258e5b7"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/8x8x9_m390_ZT.json,sha256=dec060eab8ee1febafce7d3822fc7aaf08f1078a8cf0228e968be21601afd2f0)"}
+  },
+  "n": [8, 8, 17],
+  "m": 719,
+  "hash": "344857754a290a88441c50628b38bad94f1ae105c0e5f43b58acbe35905cce56",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

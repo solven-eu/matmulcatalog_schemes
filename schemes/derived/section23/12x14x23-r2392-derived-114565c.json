@@ -1,0 +1,46 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(ConcatCols(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x8x12-r144.json,sha256=392cbc2572a47f2440a3a467983d90f3e5ecb5596edad0cd8647439bc05c7474), ⟨8,12,2⟩), KronProduct(2x3x3, 4x4x4)), ⟨12,14,8⟩), Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/12x14x15_m1543_Z.json,sha256=46f51e5bcfd25a2c5bf9e9903a0f23d717ee5e40bef437960a65188ab2758b21))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x8x12-r144.json,sha256=392cbc2572a47f2440a3a467983d90f3e5ecb5596edad0cd8647439bc05c7474)→⟨8,12,2⟩ +p 2x3x3 ⊗ 4x4x4→⟨12,14,8⟩ +p Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/12x14x15_m1543_Z.json,sha256=46f51e5bcfd25a2c5bf9e9903a0f23d717ee5e40bef437960a65188ab2758b21)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 12,
+      "m": 14,
+      "p": 8,
+      "axisMap": "mpn",
+      "child": {
+        "op": "ConcatCols",
+        "left": {
+          "op": "OrientAs",
+          "n": 8,
+          "m": 12,
+          "p": 2,
+          "axisMap": "mpn",
+          "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x8x12-r144.json,sha256=392cbc2572a47f2440a3a467983d90f3e5ecb5596edad0cd8647439bc05c7474)"}
+        },
+        "right": {
+          "op": "KronProduct",
+          "outer": {"op": "Atom", "ref": "2x3x3@0ef6ae7"},
+          "inner": {"op": "Atom", "ref": "4x4x4@258e5b7"}
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/12x14x15_m1543_Z.json,sha256=46f51e5bcfd25a2c5bf9e9903a0f23d717ee5e40bef437960a65188ab2758b21)"}
+  },
+  "n": [12, 14, 23],
+  "m": 2392,
+  "hash": "114565cda98bd128fa7e1e60451ba3256e0d083e11a1503a938805e98a622bdb",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

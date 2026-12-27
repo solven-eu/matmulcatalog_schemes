@@ -1,0 +1,30 @@
+{
+  "lineage_str": "KronProduct(Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/3x3x9_m63_Z.json,sha256=bd0c4be3aedfe1f428d2bc3d744754ec1bb743232380c69cad07122de968302c), OrientAs(Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/3x7x9_m141_ZT.json,sha256=c626fbc84ba0cc2571511aaf514b8222f1a9e96cede33f657567185222a2b7c2), ⟨7,9,3⟩))",
+  "lineage_compact": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/3x3x9_m63_Z.json,sha256=bd0c4be3aedfe1f428d2bc3d744754ec1bb743232380c69cad07122de968302c) ⊗ Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/3x7x9_m141_ZT.json,sha256=c626fbc84ba0cc2571511aaf514b8222f1a9e96cede33f657567185222a2b7c2)→⟨7,9,3⟩",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/3x3x9_m63_Z.json,sha256=bd0c4be3aedfe1f428d2bc3d744754ec1bb743232380c69cad07122de968302c)"},
+    "inner": {
+      "op": "OrientAs",
+      "n": 7,
+      "m": 9,
+      "p": 3,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/3x7x9_m141_ZT.json,sha256=c626fbc84ba0cc2571511aaf514b8222f1a9e96cede33f657567185222a2b7c2)"}
+    }
+  },
+  "n": [21, 27, 27],
+  "m": 8883,
+  "hash": "fd1bcd0d8ee827c4ae792009b8889b0d729d58ea44d5b700e7b27d55aad28b95",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

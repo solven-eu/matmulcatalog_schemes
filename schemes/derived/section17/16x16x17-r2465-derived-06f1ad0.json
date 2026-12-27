@@ -1,0 +1,28 @@
+{
+  "lineage_str": "ConcatCols(naive-16x16x1, KronProduct(4x4x4, 4x4x4))",
+  "lineage_compact": "naive-16x16x1 +p 4x4x4 ⊗ 4x4x4",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {"op": "Atom", "ref": "naive-16x16x1"},
+    "right": {
+      "op": "KronProduct",
+      "outer": {"op": "Atom", "ref": "4x4x4@258e5b7"},
+      "inner": {"op": "Atom", "ref": "4x4x4@258e5b7"}
+    }
+  },
+  "n": [16, 16, 17],
+  "m": 2465,
+  "hash": "06f1ad0c898edc824c37b86d82a99dbafea54f2dd1db350bf2a0bc3f86daf787",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

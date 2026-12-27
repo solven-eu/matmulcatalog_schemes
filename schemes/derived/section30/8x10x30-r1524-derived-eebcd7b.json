@@ -1,0 +1,30 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/6x8x10_m327_ZT.json,sha256=f5e664c6a8e49d13007e0d00578ec797a59930f43538dc218229e73ea0e21997), ⟨8,10,6⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/8x10x24-r1197.json,sha256=3c25052c1f674da3e52f9ea2219b873b310bef7f40b4005dabe3416e27fb6dad))",
+  "lineage_compact": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/6x8x10_m327_ZT.json,sha256=f5e664c6a8e49d13007e0d00578ec797a59930f43538dc218229e73ea0e21997)→⟨8,10,6⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/8x10x24-r1197.json,sha256=3c25052c1f674da3e52f9ea2219b873b310bef7f40b4005dabe3416e27fb6dad)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 8,
+      "m": 10,
+      "p": 6,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/6x8x10_m327_ZT.json,sha256=f5e664c6a8e49d13007e0d00578ec797a59930f43538dc218229e73ea0e21997)"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/8x10x24-r1197.json,sha256=3c25052c1f674da3e52f9ea2219b873b310bef7f40b4005dabe3416e27fb6dad)"}
+  },
+  "n": [8, 10, 30],
+  "m": 1524,
+  "hash": "eebcd7b6bb07be0946a0ef3ac1b079684378545219cd8b23b969f0e1fa8d73f1",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

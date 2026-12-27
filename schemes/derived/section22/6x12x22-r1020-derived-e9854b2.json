@@ -1,0 +1,43 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(ConcatCols(KronProduct(2x2x2, 2x3x3), KronProduct(2x2x2, 2x3x3)), ⟨6,12,4⟩), 6x12x18)",
+  "lineage_compact": "2x2x2 ⊗ 2x3x3 +p 2x2x2 ⊗ 2x3x3→⟨6,12,4⟩ +p 6x12x18",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 6,
+      "m": 12,
+      "p": 4,
+      "axisMap": "mpn",
+      "child": {
+        "op": "ConcatCols",
+        "left": {
+          "op": "KronProduct",
+          "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+          "inner": {"op": "Atom", "ref": "2x3x3@497eea7"}
+        },
+        "right": {
+          "op": "KronProduct",
+          "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+          "inner": {"op": "Atom", "ref": "2x3x3@497eea7"}
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "6x12x18@a6b365877387271f1f6778242b0b3161dec002fefb3dbbae0f2217a5ef632a03"}
+  },
+  "n": [6, 12, 22],
+  "m": 1020,
+  "hash": "e9854b20fc00a5c33d88237727a420b2214e27ca91ef366cb09be71beab59060",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

@@ -1,0 +1,35 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=tungsten-lang/metaflip-gf2,class=F2,commit=4c7404ca79fab43ea9176ea944e75ccab6023093,path=coefficients/11x16x16.txt.gz,sha256=3846bead22072d77567bc9e6df7b40aaddb2b764bfb2346811e1993a28e101e7), ⟨16,16,11⟩), KronProduct(4x4x4, 4x4x4))",
+  "lineage_compact": "Upstream(repo=tungsten-lang/metaflip-gf2,class=F2,commit=4c7404ca79fab43ea9176ea944e75ccab6023093,path=coefficients/11x16x16.txt.gz,sha256=3846bead22072d77567bc9e6df7b40aaddb2b764bfb2346811e1993a28e101e7)→⟨16,16,11⟩ +p 4x4x4 ⊗ 4x4x4",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 16,
+      "m": 16,
+      "p": 11,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=tungsten-lang/metaflip-gf2,class=F2,commit=4c7404ca79fab43ea9176ea944e75ccab6023093,path=coefficients/11x16x16.txt.gz,sha256=3846bead22072d77567bc9e6df7b40aaddb2b764bfb2346811e1993a28e101e7)"}
+    },
+    "right": {
+      "op": "KronProduct",
+      "outer": {"op": "Atom", "ref": "4x4x4@258e5b7"},
+      "inner": {"op": "Atom", "ref": "4x4x4@258e5b7"}
+    }
+  },
+  "n": [16, 16, 27],
+  "m": 3913,
+  "hash": "7392f139c6baa93acfe304c166cd139a622fca02d297af700d7d8a17341b4df4",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

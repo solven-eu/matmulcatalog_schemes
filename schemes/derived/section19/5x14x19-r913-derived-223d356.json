@@ -1,0 +1,41 @@
+{
+  "lineage_str": "ConcatCols(SumInner(OrientAs(2x5x5, ⟨5,2,5⟩), OrientAs(5x5x12, ⟨5,12,5⟩)), Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/5x14x14_m669_Z.json,sha256=ca6f6e7d92a00d712df3c02aedbcbe45bad01c3df489da87911954c67f473b71))",
+  "lineage_compact": "2x5x5→⟨5,2,5⟩ +m 5x5x12→⟨5,12,5⟩ +p Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/5x14x14_m669_Z.json,sha256=ca6f6e7d92a00d712df3c02aedbcbe45bad01c3df489da87911954c67f473b71)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "SumInner",
+      "left": {
+        "op": "OrientAs",
+        "n": 5,
+        "m": 2,
+        "p": 5,
+        "axisMap": "pnm",
+        "child": {"op": "Atom", "ref": "2x5x5@67f5fb7"}
+      },
+      "right": {
+        "op": "OrientAs",
+        "n": 5,
+        "m": 12,
+        "p": 5,
+        "axisMap": "mpn",
+        "child": {"op": "Atom", "ref": "5x5x12@61a6cb73ffb0451138a26505460e4ea9df814407f80a9ab158d38bccaa7deadb"}
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/5x14x14_m669_Z.json,sha256=ca6f6e7d92a00d712df3c02aedbcbe45bad01c3df489da87911954c67f473b71)"}
+  },
+  "n": [5, 14, 19],
+  "m": 913,
+  "hash": "223d356725c4a2ff3cc8ceb6ca5270c66ab29ed9f1ed886894405f6b839a7f79",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

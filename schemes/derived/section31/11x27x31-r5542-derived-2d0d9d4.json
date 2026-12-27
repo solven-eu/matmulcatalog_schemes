@@ -1,0 +1,37 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/10x11x27-r1822.json,sha256=29ac1d3f97a1a19f5a87a8be525be5d62c4bf0629f02be3f6cacd41d73f713e5), ⟨11,27,10⟩), OrientAs(Upstream(repo=gsidebottom/mat_mul,class=Z,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=products/11x21x27_3720_integer/11x21x27_m3720.json.gz,sha256=356de1860ee486c236788df345638c0f7fed0d50c635a4e99576f73841077c3b), ⟨11,27,21⟩))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/10x11x27-r1822.json,sha256=29ac1d3f97a1a19f5a87a8be525be5d62c4bf0629f02be3f6cacd41d73f713e5)→⟨11,27,10⟩ +p Upstream(repo=gsidebottom/mat_mul,class=Z,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=products/11x21x27_3720_integer/11x21x27_m3720.json.gz,sha256=356de1860ee486c236788df345638c0f7fed0d50c635a4e99576f73841077c3b)→⟨11,27,21⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 11,
+      "m": 27,
+      "p": 10,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/10x11x27-r1822.json,sha256=29ac1d3f97a1a19f5a87a8be525be5d62c4bf0629f02be3f6cacd41d73f713e5)"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 11,
+      "m": 27,
+      "p": 21,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=gsidebottom/mat_mul,class=Z,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=products/11x21x27_3720_integer/11x21x27_m3720.json.gz,sha256=356de1860ee486c236788df345638c0f7fed0d50c635a4e99576f73841077c3b)"}
+    }
+  },
+  "n": [11, 27, 31],
+  "m": 5542,
+  "hash": "2d0d9d464ff5b4cbd909675b247c33f682031a5c1dc3354ee95a6cf6f1e108ec",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}
