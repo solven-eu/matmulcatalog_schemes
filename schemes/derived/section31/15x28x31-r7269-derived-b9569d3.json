@@ -32,7 +32,11 @@
         "6x4x6": {
           "op": "Transpose",
           "perm": "ABC->CAB",
-          "child": {"op": "Atom", "ref": "4x6x6@80c5f5a"}
+          "child": {
+            "op": "KronProduct",
+            "outer": {"op": "Atom", "ref": "2x2x2@e90d23337d823949fcf71c23b56406f55946e881a129787214c711ea96ba2d6f"},
+            "inner": {"op": "Atom", "ref": "2x3x3@497eea7"}
+          }
         }
       }
     }

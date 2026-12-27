@@ -1,0 +1,62 @@
+{
+  "lineage_str": "ConcatCols(Recombination(base=Transpose(2x5x5, perm=\"ABC->CBA\"), allocA=[5, 5, 5, 6, 6], allocB=[6, 6, 6, 5, 6], allocC=[2, 2], leaves=[Transpose(2x5x6, perm=\"ABC->BCA\"), Transpose(2x6x6, perm=\"ABC->BCA\"), Transpose(2x5x5, perm=\"ABC->BCA\")]), SumInner(naive-27x1x28, Project(27x28x29, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27], keepP=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28])))",
+  "lineage_compact": "R[2x5x5^ABC->CBA; 5,5,5,6,6 | 6,6,6,5,6 | 2,2] +p naive-27x1x28 +m 27x28x29 ∖[||0]",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "Recombination",
+      "base": {
+        "op": "Transpose",
+        "perm": "ABC->CBA",
+        "child": {"op": "Atom", "ref": "2x5x5@5e3b69e8989d3ac4c5bd80eb8f6c01e25797d0be4096286bc5fa0f762c281e2f"}
+      },
+      "allocA": [5, 5, 5, 6, 6],
+      "allocB": [6, 6, 6, 5, 6],
+      "allocC": [2, 2],
+      "leaves": [
+        {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "2x5x6@7387644"}
+        },
+        {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "2x6x6@7fdebe7be7e21deb5bcdac78cc6cb92dc59282ec27f49b98fbe945365169c1f3"}
+        },
+        {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "2x5x5@67f5fb7"}
+        }
+      ]
+    },
+    "right": {
+      "op": "SumInner",
+      "left": {"op": "Atom", "ref": "naive-27x1x28"},
+      "right": {
+        "op": "Project",
+        "keepN": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26],
+        "keepM": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27],
+        "keepP": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28],
+        "child": {"op": "Atom", "ref": "27x28x29@1457a7692d874342a3ba14f5683c49b95075f96a0492b1d0a867e7241a37684f"}
+      }
+    }
+  },
+  "n": [27, 29, 32],
+  "m": 13201,
+  "hash": "edcd9fcf5f8891eb5c605a5c933d41b6e5639ea2f8e034ee1a31b1e5f487118a",
+  "fields": [
+    "F2",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F3",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub",
+  "verified": true
+}

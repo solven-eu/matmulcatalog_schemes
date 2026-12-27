@@ -1,0 +1,48 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(ConcatCols(OrientAs(2x5x7, ⟨2,7,5⟩), OrientAs(2x6x7, ⟨2,7,6⟩)), ⟨7,11,2⟩), Upstream(repo=MerlijnW70/fmm-schemes,class=ZT,commit=e4c499ff6bd5ac7d7d58d35eccce9947c56888ec,path=schemes/7x11x15_m769_ZT.json,sha256=8ea92fa31571277efba2e0aec226c11b63171878fd138b2565ad5cc426ce5b52))",
+  "lineage_compact": "2x5x7→⟨2,7,5⟩ +p 2x6x7→⟨2,7,6⟩→⟨7,11,2⟩ +p Upstream(repo=MerlijnW70/fmm-schemes,class=ZT,commit=e4c499ff6bd5ac7d7d58d35eccce9947c56888ec,path=schemes/7x11x15_m769_ZT.json,sha256=8ea92fa31571277efba2e0aec226c11b63171878fd138b2565ad5cc426ce5b52)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 7,
+      "m": 11,
+      "p": 2,
+      "axisMap": "mpn",
+      "child": {
+        "op": "ConcatCols",
+        "left": {
+          "op": "OrientAs",
+          "n": 2,
+          "m": 7,
+          "p": 5,
+          "axisMap": "npm",
+          "child": {"op": "Atom", "ref": "2x5x7@258f126"}
+        },
+        "right": {
+          "op": "OrientAs",
+          "n": 2,
+          "m": 7,
+          "p": 6,
+          "axisMap": "npm",
+          "child": {"op": "Atom", "ref": "2x6x7@498433d"}
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=MerlijnW70/fmm-schemes,class=ZT,commit=e4c499ff6bd5ac7d7d58d35eccce9947c56888ec,path=schemes/7x11x15_m769_ZT.json,sha256=8ea92fa31571277efba2e0aec226c11b63171878fd138b2565ad5cc426ce5b52)"}
+  },
+  "n": [7, 11, 17],
+  "m": 889,
+  "hash": "40291985b8418eada579e158fe736848fa49c479b6134e1595553cd5dfca9e7b",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

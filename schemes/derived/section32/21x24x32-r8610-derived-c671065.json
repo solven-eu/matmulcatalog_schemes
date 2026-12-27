@@ -1,0 +1,43 @@
+{
+  "lineage_str": "Serendipitous(3x4x8 ⊗ ⟨7,6,4⟩)",
+  "lineage_compact": "3x4x8 ⊗ˢ⟨7,6,4⟩",
+  "lineage": {
+    "op": "SerendipitousProduct",
+    "n2": 7,
+    "m2": 6,
+    "p2": 4,
+    "base": {"op": "Atom", "ref": "3x4x8@0d952e321fd874cbab0b49a84eb3408ae87f52db68d04cccb2457177076bc113"},
+    "innerPins": {
+      "7x6x12": {
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "12x7x6@d5ac228"}
+      },
+      "7x6x4": {
+        "op": "Transpose",
+        "perm": "ABC->CBA",
+        "child": {"op": "Atom", "ref": "4x6x7@436f709"}
+      },
+      "7x6x8": {
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "6x7x8@186f4c6e03f3643568bd7dd8ad0676fa2f834d5153ae081b3b343797b806e77d"}
+      }
+    }
+  },
+  "n": [21, 24, 32],
+  "m": 8610,
+  "hash": "c671065f572e8b5d9a22ebc95a8af4da0b15bf3e6ff68892c06169c108f90553",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

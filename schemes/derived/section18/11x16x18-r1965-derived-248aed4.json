@@ -1,0 +1,37 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Project(2x11x17, keepN=[0, 1], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16]), ⟨11,16,2⟩), Upstream(repo=tungsten-lang/metaflip-gf2,class=F2,commit=4c7404ca79fab43ea9176ea944e75ccab6023093,path=coefficients/11x16x16.txt.gz,sha256=3846bead22072d77567bc9e6df7b40aaddb2b764bfb2346811e1993a28e101e7))",
+  "lineage_compact": "2x11x17 ∖[||9]→⟨11,16,2⟩ +p Upstream(repo=tungsten-lang/metaflip-gf2,class=F2,commit=4c7404ca79fab43ea9176ea944e75ccab6023093,path=coefficients/11x16x16.txt.gz,sha256=3846bead22072d77567bc9e6df7b40aaddb2b764bfb2346811e1993a28e101e7)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 11,
+      "m": 16,
+      "p": 2,
+      "axisMap": "mpn",
+      "child": {
+        "op": "Project",
+        "keepN": [0, 1],
+        "keepM": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+        "keepP": [0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16],
+        "child": {"op": "Atom", "ref": "2x11x17@aa0c3599defe1b30fce815ffc7a06d55dbac8710f6e1cebb740fb3029d32472b"}
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=tungsten-lang/metaflip-gf2,class=F2,commit=4c7404ca79fab43ea9176ea944e75ccab6023093,path=coefficients/11x16x16.txt.gz,sha256=3846bead22072d77567bc9e6df7b40aaddb2b764bfb2346811e1993a28e101e7)"}
+  },
+  "n": [11, 16, 18],
+  "m": 1965,
+  "hash": "248aed4c85d70337009c1824c256bb720996b6dd87f2ad06b744339aa27e10d6",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

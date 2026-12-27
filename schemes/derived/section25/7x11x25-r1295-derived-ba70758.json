@@ -1,0 +1,70 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Recombination(base=2x2x2, allocA=[5, 5], allocB=[6, 5], allocC=[4, 3], leaves=[OrientAs(4x5x6, ⟨5,6,4⟩), OrientAs(3x5x6, ⟨5,6,3⟩), OrientAs(4x5x5, ⟨5,5,4⟩), OrientAs(3x5x5, ⟨5,5,3⟩)]), ⟨7,11,10⟩), Upstream(repo=MerlijnW70/fmm-schemes,class=ZT,commit=e4c499ff6bd5ac7d7d58d35eccce9947c56888ec,path=schemes/7x11x15_m769_ZT.json,sha256=8ea92fa31571277efba2e0aec226c11b63171878fd138b2565ad5cc426ce5b52))",
+  "lineage_compact": "R[2x2x2; 5,5 | 6,5 | 4,3]→⟨7,11,10⟩ +p Upstream(repo=MerlijnW70/fmm-schemes,class=ZT,commit=e4c499ff6bd5ac7d7d58d35eccce9947c56888ec,path=schemes/7x11x15_m769_ZT.json,sha256=8ea92fa31571277efba2e0aec226c11b63171878fd138b2565ad5cc426ce5b52)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 7,
+      "m": 11,
+      "p": 10,
+      "axisMap": "pmn",
+      "child": {
+        "op": "Recombination",
+        "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
+        "allocA": [5, 5],
+        "allocB": [6, 5],
+        "allocC": [4, 3],
+        "leaves": [
+          {
+            "op": "OrientAs",
+            "n": 5,
+            "m": 6,
+            "p": 4,
+            "axisMap": "mpn",
+            "child": {"op": "Atom", "ref": "4x5x6@8aa8e60"}
+          },
+          {
+            "op": "OrientAs",
+            "n": 5,
+            "m": 6,
+            "p": 3,
+            "axisMap": "mpn",
+            "child": {"op": "Atom", "ref": "3x5x6@14be9c3"}
+          },
+          {
+            "op": "OrientAs",
+            "n": 5,
+            "m": 5,
+            "p": 4,
+            "axisMap": "mpn",
+            "child": {"op": "Atom", "ref": "4x5x5@54f4614"}
+          },
+          {
+            "op": "OrientAs",
+            "n": 5,
+            "m": 5,
+            "p": 3,
+            "axisMap": "mpn",
+            "child": {"op": "Atom", "ref": "3x5x5@263818a"}
+          }
+        ]
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=MerlijnW70/fmm-schemes,class=ZT,commit=e4c499ff6bd5ac7d7d58d35eccce9947c56888ec,path=schemes/7x11x15_m769_ZT.json,sha256=8ea92fa31571277efba2e0aec226c11b63171878fd138b2565ad5cc426ce5b52)"}
+  },
+  "n": [7, 11, 25],
+  "m": 1295,
+  "hash": "ba707580d3e189c252d779ea6c7b08c241b54b335d13d2638af845830277dede",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

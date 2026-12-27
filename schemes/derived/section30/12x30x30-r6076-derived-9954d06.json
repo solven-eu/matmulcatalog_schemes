@@ -1,0 +1,44 @@
+{
+  "lineage_str": "KronProduct(2x2x2, Serendipitous(3x5x5 ⊗ ⟨2,3,3⟩))",
+  "lineage_compact": "2x2x2 ⊗ 3x5x5 ⊗ˢ⟨2,3,3⟩",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x2x2@89207d8"},
+    "inner": {
+      "op": "SerendipitousProduct",
+      "n2": 2,
+      "m2": 3,
+      "p2": 3,
+      "base": {"op": "Atom", "ref": "3x5x5@263818a8fc3dab9f6fa0d9adb7a25e543286906c6e7dd8e8d3a40c3eb160910b"},
+      "innerPins": {
+        "2x3x3": {"op": "Atom", "ref": "2x3x3@497eea7"},
+        "2x3x6": {"op": "Atom", "ref": "2x3x6@f1f8d6e"},
+        "2x6x3": {
+          "op": "Transpose",
+          "perm": "ABC->ACB",
+          "child": {"op": "Atom", "ref": "2x3x6@f1f8d6e"}
+        },
+        "4x3x3": {
+          "op": "Transpose",
+          "perm": "ABC->CAB",
+          "child": {"op": "Atom", "ref": "3x3x4@a5da05f"}
+        }
+      }
+    }
+  },
+  "n": [12, 30, 30],
+  "m": 6076,
+  "hash": "9954d060fce1d6d94b152c3e8b803ff4ad85170d5a9bc4049c0db6c6672ee5fe",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

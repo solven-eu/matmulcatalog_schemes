@@ -1,0 +1,90 @@
+{
+  "lineage_str": "ConcatRows(Serendipitous(OrientAs(2x3x11, ⟨3,11,2⟩) ⊗ ⟨3,2,3⟩), Serendipitous(OrientAs(2x4x11, ⟨4,11,2⟩) ⊗ ⟨3,2,3⟩))",
+  "lineage_compact": "2x3x11→⟨3,11,2⟩ ⊗ˢ⟨3,2,3⟩ +n 2x4x11→⟨4,11,2⟩ ⊗ˢ⟨3,2,3⟩",
+  "lineage": {
+    "op": "ConcatRows",
+    "top": {
+      "op": "SerendipitousProduct",
+      "n2": 3,
+      "m2": 2,
+      "p2": 3,
+      "base": {
+        "op": "OrientAs",
+        "n": 3,
+        "m": 11,
+        "p": 2,
+        "axisMap": "mpn",
+        "child": {"op": "Atom", "ref": "2x3x11@af163c4"}
+      },
+      "innerPins": {
+        "3x10x3": {
+          "op": "Transpose",
+          "perm": "ABC->CAB",
+          "child": {"op": "Atom", "ref": "10x3x3@79abb2c"}
+        },
+        "3x2x3": {
+          "op": "Transpose",
+          "perm": "ABC->CAB",
+          "child": {"op": "Atom", "ref": "2x3x3@497eea7"}
+        },
+        "3x4x3": {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "3x3x4@a5da05f"}
+        },
+        "3x6x3": {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "3x3x6@d246191"}
+        }
+      }
+    },
+    "bottom": {
+      "op": "SerendipitousProduct",
+      "n2": 3,
+      "m2": 2,
+      "p2": 3,
+      "base": {
+        "op": "OrientAs",
+        "n": 4,
+        "m": 11,
+        "p": 2,
+        "axisMap": "mpn",
+        "child": {"op": "Atom", "ref": "2x4x11@0ae9c5e"}
+      },
+      "innerPins": {
+        "3x2x3": {
+          "op": "Transpose",
+          "perm": "ABC->CAB",
+          "child": {"op": "Atom", "ref": "2x3x3@497eea7"}
+        },
+        "3x4x3": {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "3x3x4@a5da05f"}
+        },
+        "3x6x3": {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "3x3x6@d246191"}
+        }
+      }
+    }
+  },
+  "n": [21, 22, 6],
+  "m": 1715,
+  "hash": "ed8df14ba6207eb7a5b3521abcee04a9dc6955735f605221225c2f3e54f6cc8b",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub",
+  "verified": true
+}

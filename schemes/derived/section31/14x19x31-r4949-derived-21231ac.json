@@ -1,0 +1,30 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r19/4x14x19-r711.json,sha256=c850c036d44f664385d650d3b6150178a947c71cc682c8565e31697678566c95), ⟨14,19,4⟩), Upstream(repo=aviv-stack/matmul-explicit-schemes,class=ZT,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r07/orly_2026-14x19x27_m4238.json,sha256=47d24a9a04f17be4b61beea1537a49f4b61df851a914d29db31f80df57a6d712))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r19/4x14x19-r711.json,sha256=c850c036d44f664385d650d3b6150178a947c71cc682c8565e31697678566c95)→⟨14,19,4⟩ +p Upstream(repo=aviv-stack/matmul-explicit-schemes,class=ZT,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r07/orly_2026-14x19x27_m4238.json,sha256=47d24a9a04f17be4b61beea1537a49f4b61df851a914d29db31f80df57a6d712)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 14,
+      "m": 19,
+      "p": 4,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r19/4x14x19-r711.json,sha256=c850c036d44f664385d650d3b6150178a947c71cc682c8565e31697678566c95)"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=aviv-stack/matmul-explicit-schemes,class=ZT,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r07/orly_2026-14x19x27_m4238.json,sha256=47d24a9a04f17be4b61beea1537a49f4b61df851a914d29db31f80df57a6d712)"}
+  },
+  "n": [14, 19, 31],
+  "m": 4949,
+  "hash": "21231ac66b98532cc8959abc56584f77d78d75975ac6c7e8b3013d9f42886d4e",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

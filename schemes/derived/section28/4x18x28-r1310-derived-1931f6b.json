@@ -15,7 +15,11 @@
       },
       "2x3x4": {"op": "Atom", "ref": "2x3x4@91c6b69"},
       "2x3x6": {"op": "Atom", "ref": "2x3x6@f1f8d6e"},
-      "2x3x8": {"op": "Atom", "ref": "2x3x8@ae5ad01"}
+      "2x3x8": {
+        "op": "ConcatCols",
+        "left": {"op": "Atom", "ref": "2x3x3@497eea7"},
+        "right": {"op": "Atom", "ref": "2x3x5@7eef941d6ad0129c10e3bdd59633b4f7c3bbebdc1dcfd9529b2148f56a0e9c9e"}
+      }
     }
   },
   "n": [4, 18, 28],

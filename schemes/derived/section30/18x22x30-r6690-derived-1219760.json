@@ -1,0 +1,62 @@
+{
+  "lineage_str": "KronProduct(OrientAs(2x3x3, ⟨3,2,3⟩), OrientAs(Recombination(base=2x2x2, allocA=[5, 5], allocB=[6, 5], allocC=[3, 3], leaves=[OrientAs(3x5x6, ⟨5,6,3⟩), OrientAs(3x5x5, ⟨5,5,3⟩)]), ⟨6,11,10⟩))",
+  "lineage_compact": "2x3x3→⟨3,2,3⟩ ⊗ R[2x2x2; 5,5 | 6,5 | 3,3]→⟨6,11,10⟩",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 2,
+      "p": 3,
+      "axisMap": "pnm",
+      "child": {"op": "Atom", "ref": "2x3x3@0ef6ae7"}
+    },
+    "inner": {
+      "op": "OrientAs",
+      "n": 6,
+      "m": 11,
+      "p": 10,
+      "axisMap": "pmn",
+      "child": {
+        "op": "Recombination",
+        "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
+        "allocA": [5, 5],
+        "allocB": [6, 5],
+        "allocC": [3, 3],
+        "leaves": [
+          {
+            "op": "OrientAs",
+            "n": 5,
+            "m": 6,
+            "p": 3,
+            "axisMap": "mpn",
+            "child": {"op": "Atom", "ref": "3x5x6@14be9c3"}
+          },
+          {
+            "op": "OrientAs",
+            "n": 5,
+            "m": 5,
+            "p": 3,
+            "axisMap": "mpn",
+            "child": {"op": "Atom", "ref": "3x5x5@263818a"}
+          }
+        ]
+      }
+    }
+  },
+  "n": [18, 22, 30],
+  "m": 6690,
+  "hash": "1219760749bec6c5b40de2edb47b80715a932e17d2a7438d7e9f1bbf6be9c9bf",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

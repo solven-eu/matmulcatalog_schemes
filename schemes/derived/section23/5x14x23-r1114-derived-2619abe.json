@@ -1,0 +1,41 @@
+{
+  "lineage_str": "ConcatCols(SumInner(OrientAs(2x5x5, ⟨5,2,5⟩), OrientAs(5x5x12, ⟨5,12,5⟩)), 5x14x18)",
+  "lineage_compact": "2x5x5→⟨5,2,5⟩ +m 5x5x12→⟨5,12,5⟩ +p 5x14x18",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "SumInner",
+      "left": {
+        "op": "OrientAs",
+        "n": 5,
+        "m": 2,
+        "p": 5,
+        "axisMap": "pnm",
+        "child": {"op": "Atom", "ref": "2x5x5@67f5fb7"}
+      },
+      "right": {
+        "op": "OrientAs",
+        "n": 5,
+        "m": 12,
+        "p": 5,
+        "axisMap": "mpn",
+        "child": {"op": "Atom", "ref": "5x5x12@61a6cb73ffb0451138a26505460e4ea9df814407f80a9ab158d38bccaa7deadb"}
+      }
+    },
+    "right": {"op": "Atom", "ref": "5x14x18@1658269a301256fcfea6dd32e50634eb7278594a04a50e7704c7eafaaf0ca01e"}
+  },
+  "n": [5, 14, 23],
+  "m": 1114,
+  "hash": "2619abebde5117e674e41da11c0519a41b7adeb051ffda80922c61e487bf2b72",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

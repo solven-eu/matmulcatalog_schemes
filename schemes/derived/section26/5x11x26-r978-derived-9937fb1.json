@@ -1,0 +1,63 @@
+{
+  "lineage_str": "ConcatCols(SumInner(OrientAs(2x4x5, ⟨5,4,2⟩), OrientAs(Recombination(base=2x5x7, allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨5,7,2⟩)), Recombination(base=2x4x4, allocA=[3, 2], allocB=[3, 3, 3, 2], allocC=[6, 6, 6, 6], leaves=[2x3x6, 3x3x6, 2x2x6]))",
+  "lineage_compact": "2x4x5→⟨5,4,2⟩ +m R[2x5x7; 1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1]→⟨5,7,2⟩ +p R[2x4x4; 3,2 | 3,3,3,2 | 6,6,6,6]",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "SumInner",
+      "left": {
+        "op": "OrientAs",
+        "n": 5,
+        "m": 4,
+        "p": 2,
+        "axisMap": "pmn",
+        "child": {"op": "Atom", "ref": "2x4x5@6216e15"}
+      },
+      "right": {
+        "op": "OrientAs",
+        "n": 5,
+        "m": 7,
+        "p": 2,
+        "axisMap": "mpn",
+        "child": {
+          "op": "Recombination",
+          "base": {"op": "Atom", "ref": "2x5x7@258f126"},
+          "allocA": [1, 1],
+          "allocB": [1, 1, 1, 1, 1],
+          "allocC": [1, 1, 1, 1, 1, 1, 1],
+          "leaves": [
+            {"op": "Atom", "ref": "naive-1x1x1"}
+          ]
+        }
+      }
+    },
+    "right": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "2x4x4@8cad2d94115a935be395d08eb6a36fef1ac953f78fad3b453f5298e97fcefeb2"},
+      "allocA": [3, 2],
+      "allocB": [3, 3, 3, 2],
+      "allocC": [6, 6, 6, 6],
+      "leaves": [
+        {"op": "Atom", "ref": "2x3x6@f1f8d6e"},
+        {"op": "Atom", "ref": "3x3x6@d246191"},
+        {"op": "Atom", "ref": "2x2x6@950a4ab"}
+      ]
+    }
+  },
+  "n": [5, 11, 26],
+  "m": 978,
+  "hash": "9937fb196fbfa0a2d6e4d949a8ea8fd0d33430e7801338e5b0824f54caf3c6a8",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub",
+  "verified": true
+}

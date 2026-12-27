@@ -1,0 +1,37 @@
+{
+  "lineage_str": "ConcatCols(KronProduct(2x2x2, 3x5x6), KronProduct(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), 3x5x7))",
+  "lineage_compact": "2x2x2 ⊗ 3x5x6 +p 2x2x3 ∖[||0] ⊗ 3x5x7",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "KronProduct",
+      "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+      "inner": {"op": "Atom", "ref": "3x5x6@14be9c3"}
+    },
+    "right": {
+      "op": "KronProduct",
+      "outer": {
+        "op": "Project",
+        "keepN": [0, 1],
+        "keepM": [0, 1],
+        "keepP": [1, 2],
+        "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+      },
+      "inner": {"op": "Atom", "ref": "3x5x7@5908efd"}
+    }
+  },
+  "n": [6, 10, 26],
+  "m": 1029,
+  "hash": "386547ecfce1e5ecb4f4a9671dc73d8f66349ec6b4911acafb15bec54a1c7c3f",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

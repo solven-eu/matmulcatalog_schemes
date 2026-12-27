@@ -1,0 +1,35 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/2x16x16_m377_Z.json,sha256=0c11d52347f1e7d3a436826a4d05367ed2e5ef3e6366db683fc13ec2623a30f3), ⟨16,16,2⟩), KronProduct(4x4x4, 4x4x4))",
+  "lineage_compact": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/2x16x16_m377_Z.json,sha256=0c11d52347f1e7d3a436826a4d05367ed2e5ef3e6366db683fc13ec2623a30f3)→⟨16,16,2⟩ +p 4x4x4 ⊗ 4x4x4",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 16,
+      "m": 16,
+      "p": 2,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/2x16x16_m377_Z.json,sha256=0c11d52347f1e7d3a436826a4d05367ed2e5ef3e6366db683fc13ec2623a30f3)"}
+    },
+    "right": {
+      "op": "KronProduct",
+      "outer": {"op": "Atom", "ref": "4x4x4@258e5b7"},
+      "inner": {"op": "Atom", "ref": "4x4x4@258e5b7"}
+    }
+  },
+  "n": [16, 16, 18],
+  "m": 2586,
+  "hash": "b2d2dfc5d2888bfef2e74fb9442aea2a90935662d1d95cf3450ba228beb47151",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}

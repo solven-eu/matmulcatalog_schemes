@@ -33,7 +33,18 @@
       "8x10x8": {
         "op": "Transpose",
         "perm": "ABC->CAB",
-        "child": {"op": "Atom", "ref": "10x8x8@947f672"}
+        "child": {
+          "op": "KronProduct",
+          "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+          "inner": {
+            "op": "OrientAs",
+            "n": 5,
+            "m": 4,
+            "p": 4,
+            "axisMap": "pnm",
+            "child": {"op": "Atom", "ref": "4x4x5@b15b96710ae3e5cc5f3214cf8f930318543e093baf1877f358aec3f06133f2fb"}
+          }
+        }
       }
     }
   },

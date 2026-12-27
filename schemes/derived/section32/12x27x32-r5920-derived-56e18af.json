@@ -1,0 +1,56 @@
+{
+  "lineage_str": "KronProduct(2x3x4, OrientAs(Serendipitous(OrientAs(2x3x4, ⟨2,4,3⟩) ⊗ ⟨3,2,3⟩), ⟨6,9,8⟩))",
+  "lineage_compact": "2x3x4 ⊗ 2x3x4→⟨2,4,3⟩ ⊗ˢ⟨3,2,3⟩→⟨6,9,8⟩",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x3x4@6b333d5"},
+    "inner": {
+      "op": "OrientAs",
+      "n": 6,
+      "m": 9,
+      "p": 8,
+      "axisMap": "npm",
+      "child": {
+        "op": "SerendipitousProduct",
+        "n2": 3,
+        "m2": 2,
+        "p2": 3,
+        "base": {
+          "op": "OrientAs",
+          "n": 2,
+          "m": 4,
+          "p": 3,
+          "axisMap": "npm",
+          "child": {"op": "Atom", "ref": "2x3x4@91c6b69"}
+        },
+        "innerPins": {
+          "3x2x3": {
+            "op": "Transpose",
+            "perm": "ABC->CAB",
+            "child": {"op": "Atom", "ref": "2x3x3@497eea7"}
+          },
+          "3x4x3": {
+            "op": "Transpose",
+            "perm": "ABC->BCA",
+            "child": {"op": "Atom", "ref": "3x3x4@a5da05f"}
+          }
+        }
+      }
+    }
+  },
+  "n": [12, 27, 32],
+  "m": 5920,
+  "hash": "56e18afb739fc64111f9aebdc94a7bd9eb5f596b2b7875fe5046b8dcb0cd0a91",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub"
+}
