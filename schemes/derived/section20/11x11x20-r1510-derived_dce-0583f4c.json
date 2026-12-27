@@ -1,0 +1,79 @@
+{
+  "lineage_str": "DCE(Recombination(base=OrientAs(2x2x2, ⟨2,2,2⟩), allocA=[5, 6], allocB=[6, 5], allocC=[12, 8], leaves=[OrientAs(5x6x8, ⟨6,5,8⟩), 5x5x12, 6x6x8, Isotropy(OrientAs(12x6x6, ⟨6,6,12⟩), P=[[0, 0, 1, 0, 0, 1], [0, 1, 0, 0, 0, 0], [0, 0, 1, 0, 0, 0], [0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 1, 0], [1, 0, 0, 0, 0, 0]], Q=[[1, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0], [0, 0, 1, 0, 0, 0], [0, 0, 0, 1, 0, 1], [0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, 1]], R=null), 5x6x8]))",
+  "lineage_compact": "R[2x2x2→⟨2,2,2⟩; 5,6 | 6,5 | 12,8]",
+  "lineage": {
+    "op": "DCE",
+    "child": {
+      "op": "Recombination",
+      "base": {
+        "op": "OrientAs",
+        "n": 2,
+        "m": 2,
+        "p": 2,
+        "axisMap": "pnm",
+        "child": {"op": "Atom", "ref": "2x2x2@e498eb765d2b42757781b5e256bb19d73cf41c6395314a6b5186b7091cca1884"}
+      },
+      "allocA": [5, 6],
+      "allocB": [6, 5],
+      "allocC": [12, 8],
+      "leaves": [
+        {
+          "op": "OrientAs",
+          "n": 6,
+          "m": 5,
+          "p": 8,
+          "axisMap": "mnp",
+          "child": {"op": "Atom", "ref": "5x6x8@b476d2afd20e9b4effbb0759af6a1a44601b0c8ce828fd372f1f12c97be160a8"}
+        },
+        {"op": "Atom", "ref": "5x5x12@61a6cb73ffb0451138a26505460e4ea9df814407f80a9ab158d38bccaa7deadb"},
+        {"op": "Atom", "ref": "6x6x8@f9733874576fb1ea4498e91dec20e36c4fe05a9993972faf9e477f5fa358a63c"},
+        {
+          "op": "Isotropy",
+          "P": [
+            [0, 0, 1, 0, 0, 1],
+            [0, 1, 0, 0, 0, 0],
+            [0, 0, 1, 0, 0, 0],
+            [0, 0, 0, 1, 0, 0],
+            [0, 0, 0, 0, 1, 0],
+            [1, 0, 0, 0, 0, 0]
+          ],
+          "Q": [
+            [1, 0, 0, 0, 0, 0],
+            [0, 1, 0, 0, 0, 0],
+            [0, 0, 1, 0, 0, 0],
+            [0, 0, 0, 1, 0, 1],
+            [0, 0, 0, 0, 1, 0],
+            [0, 0, 0, 0, 0, 1]
+          ],
+          "child": {
+            "op": "OrientAs",
+            "n": 6,
+            "m": 6,
+            "p": 12,
+            "axisMap": "mpn",
+            "child": {"op": "Atom", "ref": "12x6x6@040a5b75894db38273ba796c929f82fb89fa9f1bb2f16f46ee88437b40efa589"}
+          }
+        },
+        {"op": "Atom", "ref": "5x6x8@b476d2afd20e9b4effbb0759af6a1a44601b0c8ce828fd372f1f12c97be160a8"}
+      ]
+    }
+  },
+  "n": [11, 11, 20],
+  "m": 1510,
+  "hash": "0583f4c98fdb9310d3a1a1eb314c68d66be22ded6ea3bdb7f448ab7e3571a73b",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Rank first published by Aviv Orly, https://github.com/solven-eu/matmulcatalog/issues/32 (2026-12-09, explicit scheme in a gist, CC BY 4.0). This stub re-derives it as a lineage of catalog atoms (no coefficient copied); the rank is his, not a discovery of this engine.",
+  "reproduces_issue": "https://github.com/solven-eu/matmulcatalog/issues/32"
+}

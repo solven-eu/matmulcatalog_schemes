@@ -1,0 +1,53 @@
+{
+  "lineage_str": "DCE(Recombination(base=OrientAs(2x2x2, ⟨2,2,2⟩), allocA=[2, 3], allocB=[4, 3], allocC=[6, 7], leaves=[AxisPermute[approximate](3x4x7, permA=[0, 1, 2], permB=[0, 3, 1, 2], permC=[0, 1, 2, 3, 4, 5, 6]), 2x4x6, 2x4x7, 3x3x6, 2x3x7]))",
+  "lineage_compact": "R[2x2x2→⟨2,2,2⟩; 2,3 | 4,3 | 6,7]",
+  "lineage": {
+    "op": "DCE",
+    "child": {
+      "op": "Recombination",
+      "base": {
+        "op": "OrientAs",
+        "n": 2,
+        "m": 2,
+        "p": 2,
+        "axisMap": "pnm",
+        "child": {"op": "Atom", "ref": "2x2x2@511df05a3ffd9cf84f7ee974aeef13b93dd09878bccf8186f5323563ced1804a"}
+      },
+      "allocA": [2, 3],
+      "allocB": [4, 3],
+      "allocC": [6, 7],
+      "leaves": [
+        {
+          "op": "AxisPermute",
+          "permA": [0, 1, 2],
+          "permB": [0, 3, 1, 2],
+          "permC": [0, 1, 2, 3, 4, 5, 6],
+          "approximate": true,
+          "child": {"op": "Atom", "ref": "3x4x7@ac0e1ad89643fa7e0bacda21c38e173a36c63334ab067ca1cce61a5b1b794914"}
+        },
+        {"op": "Atom", "ref": "2x4x6@bddc04dab8dbe565c44fd9fb830f8cb54b807efd52e36c29c641c157187aa29d"},
+        {"op": "Atom", "ref": "2x4x7@7a1bd749e00d274d4bc3a4343b9cdbf2a21363fff794d33142baf8bc07735660"},
+        {"op": "Atom", "ref": "3x3x6@d2461919580707709f0b8fde0e5196043bce1a1acc790e71fb6be353928206f6"},
+        {"op": "Atom", "ref": "2x3x7@344ed0db666b345faf0376e9530152484a2d764dfd97115507e100a6969f0fe7"}
+      ]
+    }
+  },
+  "n": [5, 7, 13],
+  "m": 324,
+  "hash": "09ef78abb1a522093fcb7e5e97f6cbb58b14d66d5ac37a978971a1f763673179",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Rank first published by Aviv Orly, https://github.com/solven-eu/matmulcatalog/issues/35 (2026-12-09, explicit scheme in a gist, CC BY 4.0). This stub re-derives it as a lineage of catalog atoms (no coefficient copied); the rank is his, not a discovery of this engine.",
+  "reproduces_issue": "https://github.com/solven-eu/matmulcatalog/issues/35"
+}

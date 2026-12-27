@@ -1,0 +1,59 @@
+{
+  "lineage_str": "DCE(Recombination(base=2x2x2, allocA=[6, 5], allocB=[5, 6], allocC=[7, 8], leaves=[AxisPermute[approximate](OrientAs(6x6x8, ⟨6,6,8⟩), permA=[0, 1, 2, 3, 4, 5], permB=[5, 0, 1, 2, 3, 4], permC=[0, 1, 2, 3, 7, 4, 5, 6]), OrientAs(5x6x7, ⟨6,5,7⟩), 5x6x7, 5x5x8, 5x6x8]))",
+  "lineage_compact": "R[2x2x2; 6,5 | 5,6 | 7,8]",
+  "lineage": {
+    "op": "DCE",
+    "child": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "2x2x2@37b6062dbbcf6ae212bc8b2d76b4096e623c179822acb3ba634b0db07b282df0"},
+      "allocA": [6, 5],
+      "allocB": [5, 6],
+      "allocC": [7, 8],
+      "leaves": [
+        {
+          "op": "AxisPermute",
+          "permA": [0, 1, 2, 3, 4, 5],
+          "permB": [5, 0, 1, 2, 3, 4],
+          "permC": [0, 1, 2, 3, 7, 4, 5, 6],
+          "approximate": true,
+          "child": {
+            "op": "OrientAs",
+            "n": 6,
+            "m": 6,
+            "p": 8,
+            "axisMap": "mnp",
+            "child": {"op": "Atom", "ref": "6x6x8@f9733874576fb1ea4498e91dec20e36c4fe05a9993972faf9e477f5fa358a63c"}
+          }
+        },
+        {
+          "op": "OrientAs",
+          "n": 6,
+          "m": 5,
+          "p": 7,
+          "axisMap": "mnp",
+          "child": {"op": "Atom", "ref": "5x6x7@b7666c1f81d405b8e59240d77c3aae7d68f8da0f7d9691e8c235d7a8265abbbd"}
+        },
+        {"op": "Atom", "ref": "5x6x7@b7666c1f81d405b8e59240d77c3aae7d68f8da0f7d9691e8c235d7a8265abbbd"},
+        {"op": "Atom", "ref": "5x5x8@2554eb2f4fcc478aee5fc2087091a01a15d9b9d753c42b4d8324ac4cf0bbcb5c"},
+        {"op": "Atom", "ref": "5x6x8@b476d2afd20e9b4effbb0759af6a1a44601b0c8ce828fd372f1f12c97be160a8"}
+      ]
+    }
+  },
+  "n": [11, 11, 15],
+  "m": 1168,
+  "hash": "a5f5e0f591fe6b62ed0db4ca87fb9eeaeee902e29b2d746f1c59601cdd5e636a",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Rank over Z and F2 first published by Aviv Orly, https://github.com/solven-eu/matmulcatalog/issues/33 (2026-12-09, explicit scheme in a gist, CC BY 4.0). This stub re-derives it as a lineage of catalog atoms (no coefficient copied); the rank is his, not a discovery of this engine.",
+  "reproduces_issue": "https://github.com/solven-eu/matmulcatalog/issues/33"
+}
