@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(4x21x23, ⟨21,23,4⟩), 21x23x23)",
-  "lineage_compact": "4x21x23→⟨21,23,4⟩ +p 21x23x23",
+  "lineage_str": "ConcatCols(OrientAs(Recombination(base=2x4x4, allocA=[2, 2], allocB=[5, 5, 5, 6], allocC=[6, 6, 6, 5], leaves=[2x5x6, 2x5x5, 2x6x6]), ⟨21,23,4⟩), 21x23x23)",
+  "lineage_compact": "R[2x4x4; 2,2 | 5,5,5,6 | 6,6,6,5]→⟨21,23,4⟩ +p 21x23x23",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -9,7 +9,18 @@
       "m": 23,
       "p": 4,
       "axisMap": "mpn",
-      "child": {"op": "Atom", "ref": "4x21x23@1827500689be93e61fa81e778456f6b70e9bfcb827787f7e566618b0daf93b19"}
+      "child": {
+        "op": "Recombination",
+        "base": {"op": "Atom", "ref": "2x4x4@8cad2d94115a935be395d08eb6a36fef1ac953f78fad3b453f5298e97fcefeb2"},
+        "allocA": [2, 2],
+        "allocB": [5, 5, 5, 6],
+        "allocC": [6, 6, 6, 5],
+        "leaves": [
+          {"op": "Atom", "ref": "2x5x6@7387644"},
+          {"op": "Atom", "ref": "2x5x5@67f5fb7"},
+          {"op": "Atom", "ref": "2x6x6@5791b427f07f2e6988005a43cd1fe33f5cacdbad2a76b85a75c354a075455f3f"}
+        ]
+      }
     },
     "right": {"op": "Atom", "ref": "21x23x23@f5838d443db9dae143d84a73a45e9a7b2468672324c634513a10d454732cb3e5"}
   },

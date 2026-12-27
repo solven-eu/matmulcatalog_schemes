@@ -1,0 +1,33 @@
+{
+  "lineage_str": "ConcatCols(2x4x5, ConcatCols(2x4x5, ConcatCols(2x4x8, 2x4x11)))",
+  "lineage_compact": "2x4x5 +p 2x4x5 +p 2x4x8 +p 2x4x11",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {"op": "Atom", "ref": "2x4x5@6216e15"},
+    "right": {
+      "op": "ConcatCols",
+      "left": {"op": "Atom", "ref": "2x4x5@6216e15"},
+      "right": {
+        "op": "ConcatCols",
+        "left": {"op": "Atom", "ref": "2x4x8@0426307"},
+        "right": {"op": "Atom", "ref": "2x4x11@a786a03"}
+      }
+    }
+  },
+  "n": [2, 4, 29],
+  "m": 185,
+  "hash": "2e89b28a318dbd727de0fbae335ff4393f2a5a531a4538af016ae0feb32f2383",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub",
+  "verified": true
+}

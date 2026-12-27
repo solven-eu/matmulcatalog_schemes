@@ -26,7 +26,18 @@
         "child": {"op": "Atom", "ref": "3x3x4@a5da05f"}
       },
       "3x4x6": {"op": "Atom", "ref": "3x4x6@c197868"},
-      "3x4x9": {"op": "Atom", "ref": "3x4x9@96717c9"},
+      "3x4x9": {
+        "op": "ConcatCols",
+        "left": {
+          "op": "OrientAs",
+          "n": 3,
+          "m": 4,
+          "p": 2,
+          "axisMap": "mpn",
+          "child": {"op": "Atom", "ref": "2x3x4@89186e6423a2858785511dc533b2d2d5a6468e9d5265e45bca02948ed46ef171"}
+        },
+        "right": {"op": "Atom", "ref": "3x4x7@ac0e1ad"}
+      },
       "6x4x3": {
         "op": "Transpose",
         "perm": "ABC->CBA",

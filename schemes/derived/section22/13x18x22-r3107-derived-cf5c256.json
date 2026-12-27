@@ -1,5 +1,5 @@
 {
-  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 7], allocB=[9, 9], allocC=[10, 12], leaves=[7x9x12, 7x9x10, Transpose(6x12x9, perm=\"ABC->ACB\"), 6x9x10])",
+  "lineage_str": "Recombination(base=2x2x2, allocA=[6, 7], allocB=[9, 9], allocC=[10, 12], leaves=[7x9x12, 7x9x10, 6x9x12, 6x9x10])",
   "lineage_compact": "R[2x2x2; 6,7 | 9,9 | 10,12]",
   "lineage": {
     "op": "Recombination",
@@ -10,11 +10,7 @@
     "leaves": [
       {"op": "Atom", "ref": "7x9x12@bed063c"},
       {"op": "Atom", "ref": "7x9x10@08ee9fa"},
-      {
-        "op": "Transpose",
-        "perm": "ABC->ACB",
-        "child": {"op": "Atom", "ref": "6x12x9@99de852"}
-      },
+      {"op": "Atom", "ref": "6x9x12@45a8a82"},
       {"op": "Atom", "ref": "6x9x10@ceb0594"}
     ]
   },

@@ -1,0 +1,70 @@
+{
+  "lineage_str": "SumInner(ConcatCols(OrientAs(2x5x6, ⟨6,2,5⟩), OrientAs(Recombination(base=2x6x6, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨6,2,6⟩)), Recombination(base=2x4x4, allocA=[3, 3], allocB=[6, 6, 6, 6], allocC=[3, 3, 3, 2], leaves=[Transpose(3x3x6, perm=\"ABC->BCA\"), Transpose(2x3x6, perm=\"ABC->BCA\")]))",
+  "lineage_compact": "2x5x6→⟨6,2,5⟩ +p R[2x6x6; 1,1 | 1,1,1,1,1,1 | 1,1,1,1,1,1]→⟨6,2,6⟩ +m R[2x4x4; 3,3 | 6,6,6,6 | 3,3,3,2]",
+  "lineage": {
+    "op": "SumInner",
+    "left": {
+      "op": "ConcatCols",
+      "left": {
+        "op": "OrientAs",
+        "n": 6,
+        "m": 2,
+        "p": 5,
+        "axisMap": "pnm",
+        "child": {"op": "Atom", "ref": "2x5x6@7387644"}
+      },
+      "right": {
+        "op": "OrientAs",
+        "n": 6,
+        "m": 2,
+        "p": 6,
+        "axisMap": "pnm",
+        "child": {
+          "op": "Recombination",
+          "base": {"op": "Atom", "ref": "2x6x6@7fdebe7"},
+          "allocA": [1, 1],
+          "allocB": [1, 1, 1, 1, 1, 1],
+          "allocC": [1, 1, 1, 1, 1, 1],
+          "leaves": [
+            {"op": "Atom", "ref": "naive-1x1x1"}
+          ]
+        }
+      }
+    },
+    "right": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "2x4x4@8cad2d94115a935be395d08eb6a36fef1ac953f78fad3b453f5298e97fcefeb2"},
+      "allocA": [3, 3],
+      "allocB": [6, 6, 6, 6],
+      "allocC": [3, 3, 3, 2],
+      "leaves": [
+        {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "3x3x6@d246191"}
+        },
+        {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "2x3x6@f1f8d6e"}
+        }
+      ]
+    }
+  },
+  "n": [6, 26, 11],
+  "m": 1093,
+  "hash": "90e19b25d024abffc82cbb0945415d829eb09ae4f30590efc281c09cd083f902",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub",
+  "verified": true
+}

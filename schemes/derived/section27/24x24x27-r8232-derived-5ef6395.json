@@ -1,0 +1,47 @@
+{
+  "lineage_str": "Serendipitous(OrientAs(2x3x8, ⟨2,8,3⟩) ⊗ ⟨12,3,9⟩)",
+  "lineage_compact": "2x3x8→⟨2,8,3⟩ ⊗ˢ⟨12,3,9⟩",
+  "lineage": {
+    "op": "SerendipitousProduct",
+    "n2": 12,
+    "m2": 3,
+    "p2": 9,
+    "base": {
+      "op": "OrientAs",
+      "n": 2,
+      "m": 8,
+      "p": 3,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "2x3x8@68085a4"}
+    },
+    "innerPins": {
+      "12x3x9": {
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "3x12x9@1c3f510"}
+      },
+      "12x6x9": {
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "6x12x9@99de852"}
+      },
+      "12x9x9": {"op": "Atom", "ref": "12x9x9@d2732e5"}
+    }
+  },
+  "n": [24, 24, 27],
+  "m": 8232,
+  "hash": "5ef6395739211f0bd0a3f09574317026070f9a7294ae5ea19534f5c0752c377f",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub",
+  "verified": true
+}

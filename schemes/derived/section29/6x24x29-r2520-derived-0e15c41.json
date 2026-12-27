@@ -1,0 +1,49 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(6x14x24, ⟨6,24,14⟩), KronProduct(2x4x5, Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2])))",
+  "lineage_compact": "6x14x24→⟨6,24,14⟩ +p 2x4x5 ⊗ 3x3x7→⟨3,7,3⟩ ∖[|0|]",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 6,
+      "m": 24,
+      "p": 14,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "6x14x24@f614eac1863bd59bfd60f5f83cd4dba3bec0e733bf3474e22f27168a1825aabd"}
+    },
+    "right": {
+      "op": "KronProduct",
+      "outer": {"op": "Atom", "ref": "2x4x5@6216e15"},
+      "inner": {
+        "op": "Project",
+        "keepN": [0, 1, 2],
+        "keepM": [1, 2, 3, 4, 5, 6],
+        "keepP": [0, 1, 2],
+        "child": {
+          "op": "OrientAs",
+          "n": 3,
+          "m": 7,
+          "p": 3,
+          "axisMap": "mpn",
+          "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+        }
+      }
+    }
+  },
+  "n": [6, 24, 29],
+  "m": 2520,
+  "hash": "0e15c417d7e3fc764b937bdc065d7d1f764a26a8ef60c009625b2ec00a207069",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub",
+  "verified": true
+}

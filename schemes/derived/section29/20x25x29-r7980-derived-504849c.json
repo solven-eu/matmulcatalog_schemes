@@ -1,6 +1,6 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(9x20x25, ⟨20,25,9⟩), OrientAs(20x20x25, ⟨20,25,20⟩))",
-  "lineage_compact": "9x20x25→⟨20,25,9⟩ +p 20x20x25→⟨20,25,20⟩",
+  "lineage_str": "ConcatCols(OrientAs(Serendipitous(OrientAs(3x5x10, ⟨3,10,5⟩) ⊗ ⟨3,2,5⟩), ⟨20,25,9⟩), OrientAs(20x20x25, ⟨20,25,20⟩))",
+  "lineage_compact": "3x5x10→⟨3,10,5⟩ ⊗ˢ⟨3,2,5⟩→⟨20,25,9⟩ +p 20x20x25→⟨20,25,20⟩",
   "lineage": {
     "op": "ConcatCols",
     "left": {
@@ -9,7 +9,38 @@
       "m": 25,
       "p": 9,
       "axisMap": "mpn",
-      "child": {"op": "Atom", "ref": "9x20x25@c936d770700ee72501cea8516bf352f3ac34321b9e6b5de0af1acb5631e4e6de"}
+      "child": {
+        "op": "SerendipitousProduct",
+        "n2": 3,
+        "m2": 2,
+        "p2": 5,
+        "base": {
+          "op": "OrientAs",
+          "n": 3,
+          "m": 10,
+          "p": 5,
+          "axisMap": "npm",
+          "child": {"op": "Atom", "ref": "3x5x10@99b91ecaac626504b5abdb8beac06ba6d954459765480a3f7ddaccc59bc89ed6"}
+        },
+        "innerPins": {
+          "3x2x5": {
+            "op": "Transpose",
+            "perm": "ABC->BAC",
+            "child": {"op": "Atom", "ref": "2x3x5@31f79a75ace1b7c9df4bf6fda28ec54ab81a610071d84749ee0345090178a8f8"}
+          },
+          "3x4x5": {"op": "Atom", "ref": "3x4x5@6bc7fbe"},
+          "3x6x5": {
+            "op": "Transpose",
+            "perm": "ABC->ACB",
+            "child": {"op": "Atom", "ref": "3x5x6@14be9c3"}
+          },
+          "3x8x5": {
+            "op": "Transpose",
+            "perm": "ABC->ACB",
+            "child": {"op": "Atom", "ref": "3x5x8@8be898b"}
+          }
+        }
+      }
     },
     "right": {
       "op": "OrientAs",

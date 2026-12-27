@@ -1,0 +1,47 @@
+{
+  "lineage_str": "ConcatCols(naive-8x14x1, Serendipitous(OrientAs(7x2x3, ⟨2,7,3⟩) ⊗ ⟨4,2,10⟩))",
+  "lineage_compact": "naive-8x14x1 +p 7x2x3→⟨2,7,3⟩ ⊗ˢ⟨4,2,10⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {"op": "Atom", "ref": "naive-8x14x1"},
+    "right": {
+      "op": "SerendipitousProduct",
+      "n2": 4,
+      "m2": 2,
+      "p2": 10,
+      "base": {
+        "op": "OrientAs",
+        "n": 2,
+        "m": 7,
+        "p": 3,
+        "axisMap": "mnp",
+        "child": {"op": "Atom", "ref": "7x2x3@7d96426"}
+      },
+      "innerPins": {
+        "4x2x10": {
+          "op": "Transpose",
+          "perm": "ABC->CBA",
+          "child": {"op": "Atom", "ref": "10x2x4@bc8477a"}
+        },
+        "4x4x10": {"op": "Atom", "ref": "4x4x10@022a32bea6baafd4404d524816a2e3865cedb871b208035fe521884374164a92"},
+        "4x6x10": {"op": "Atom", "ref": "4x6x10@9b10faa"}
+      }
+    }
+  },
+  "n": [8, 14, 31],
+  "m": 2141,
+  "hash": "9f06fe1c9ebb4f2153f13e95fa62cdcb6aca748fd6e7506860a93c8c8ffc7aae",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub",
+  "verified": true
+}

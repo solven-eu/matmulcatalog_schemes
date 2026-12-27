@@ -1,6 +1,6 @@
 {
-  "lineage_str": "SumInner(OrientAs(2x23x28, ⟨23,2,28⟩), 23x24x28)",
-  "lineage_compact": "2x23x28→⟨23,2,28⟩ +m 23x24x28",
+  "lineage_str": "SumInner(OrientAs(2x23x28, ⟨23,2,28⟩), ConcatCols(23x24x4, 23x24x24))",
+  "lineage_compact": "2x23x28→⟨23,2,28⟩ +m 23x24x4 +p 23x24x24",
   "lineage": {
     "op": "SumInner",
     "left": {
@@ -11,7 +11,11 @@
       "axisMap": "mnp",
       "child": {"op": "Atom", "ref": "2x23x28@79828db34210dddd995864356c449abc3396a6e2374770ae1d62b7c263218503"}
     },
-    "right": {"op": "Atom", "ref": "23x24x28@8438ff28e826dfe7d347534f5b36acbf52a767234388cfe6f4c82db6d78d0dcd"}
+    "right": {
+      "op": "ConcatCols",
+      "left": {"op": "Atom", "ref": "23x24x4@be90e9d55503e89e1713f6b74075d7610b2bafa32bd4d3438eafcb9c343aa221"},
+      "right": {"op": "Atom", "ref": "23x24x24@9857086d442431e052b442822586a8d9ec3c03f42740b39549a27936694c752b"}
+    }
   },
   "n": [23, 26, 28],
   "m": 8876,

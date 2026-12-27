@@ -1,0 +1,40 @@
+{
+  "lineage_str": "ConcatCols(SumInner(5x5x7, 5x6x7), Recombination(base=2x4x4, allocA=[3, 2], allocB=[3, 3, 3, 2], allocC=[6, 6, 6, 6], leaves=[2x3x6, 3x3x6, 2x2x6]))",
+  "lineage_compact": "5x5x7 +m 5x6x7 +p R[2x4x4; 3,2 | 3,3,3,2 | 6,6,6,6]",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "SumInner",
+      "left": {"op": "Atom", "ref": "5x5x7@9d68374"},
+      "right": {"op": "Atom", "ref": "5x6x7@b7666c1"}
+    },
+    "right": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "2x4x4@8cad2d94115a935be395d08eb6a36fef1ac953f78fad3b453f5298e97fcefeb2"},
+      "allocA": [3, 2],
+      "allocB": [3, 3, 3, 2],
+      "allocC": [6, 6, 6, 6],
+      "leaves": [
+        {"op": "Atom", "ref": "2x3x6@f1f8d6e"},
+        {"op": "Atom", "ref": "3x3x6@d246191"},
+        {"op": "Atom", "ref": "2x2x6@950a4ab"}
+      ]
+    }
+  },
+  "n": [5, 11, 31],
+  "m": 1168,
+  "hash": "809ddd0ebeabb85746ac17af7a75a6e8f4c8bbbb4a21dd28fb22aba99d8942bd",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-26"},
+  "scheme_type": "stub",
+  "verified": true
+}
