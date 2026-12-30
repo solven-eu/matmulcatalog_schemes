@@ -1,0 +1,30 @@
+{
+  "lineage_str": "SumInner(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/10x21x32-r3872.json,sha256=426ed2d7af592452664e90a4b0cc20f2ef333d157e07370bbaf42e15faf45b20), ⟨21,10,32⟩), Upstream(repo=waydelyle/fmm-49-tensor-records-and-obstructions,class=Z,commit=13dc82f37386299fbb5157e73528dca8877eb3e3,path=certificates/global_49/21x21x32_m7416_Z.json.gz,sha256=a82cc11dac59f1e7273d012a83770e7c5eddb781698d65a352215c621ce026c3))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/10x21x32-r3872.json,sha256=426ed2d7af592452664e90a4b0cc20f2ef333d157e07370bbaf42e15faf45b20)→⟨21,10,32⟩ +m Upstream(repo=waydelyle/fmm-49-tensor-records-and-obstructions,class=Z,commit=13dc82f37386299fbb5157e73528dca8877eb3e3,path=certificates/global_49/21x21x32_m7416_Z.json.gz,sha256=a82cc11dac59f1e7273d012a83770e7c5eddb781698d65a352215c621ce026c3)",
+  "lineage": {
+    "op": "SumInner",
+    "left": {
+      "op": "OrientAs",
+      "n": 21,
+      "m": 10,
+      "p": 32,
+      "axisMap": "mnp",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/10x21x32-r3872.json,sha256=426ed2d7af592452664e90a4b0cc20f2ef333d157e07370bbaf42e15faf45b20)"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=waydelyle/fmm-49-tensor-records-and-obstructions,class=Z,commit=13dc82f37386299fbb5157e73528dca8877eb3e3,path=certificates/global_49/21x21x32_m7416_Z.json.gz,sha256=a82cc11dac59f1e7273d012a83770e7c5eddb781698d65a352215c621ce026c3)"}
+  },
+  "n": [21, 31, 32],
+  "m": 11288,
+  "hash": "06f6deeb51ddc1367521027bc94fe3cf84f3be1e1c1c0959c12e212d4fb27736",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

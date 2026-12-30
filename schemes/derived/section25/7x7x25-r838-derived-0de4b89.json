@@ -1,0 +1,41 @@
+{
+  "lineage_str": "ConcatCols(Recombination(base=2x2x2, allocA=[4, 3], allocB=[4, 3], allocC=[6, 5], leaves=[4x4x6, 3x4x6, 4x4x5, 3x3x6, Transpose(3x4x5, perm=\"ABC->BAC\")]), Upstream(repo=waydelyle/fmm-ternary-records,class=ZT,commit=6c40c11b583eb8cf668a392a6bb04e80383ead52,path=witnesses/7x7x14_m462_ZT.json,sha256=a372c90abfe42faa38a9394b89361778a116b06c1680926678520a3e1c404aa6))",
+  "lineage_compact": "R[2x2x2; 4,3 | 4,3 | 6,5] +p Upstream(repo=waydelyle/fmm-ternary-records,class=ZT,commit=6c40c11b583eb8cf668a392a6bb04e80383ead52,path=witnesses/7x7x14_m462_ZT.json,sha256=a372c90abfe42faa38a9394b89361778a116b06c1680926678520a3e1c404aa6)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
+      "allocA": [4, 3],
+      "allocB": [4, 3],
+      "allocC": [6, 5],
+      "leaves": [
+        {"op": "Atom", "ref": "4x4x6@5bb1a46"},
+        {"op": "Atom", "ref": "3x4x6@c197868"},
+        {"op": "Atom", "ref": "4x4x5@c3a71f1"},
+        {"op": "Atom", "ref": "3x3x6@d246191"},
+        {
+          "op": "Transpose",
+          "perm": "ABC->BAC",
+          "child": {"op": "Atom", "ref": "3x4x5@6bc7fbe"}
+        }
+      ]
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=waydelyle/fmm-ternary-records,class=ZT,commit=6c40c11b583eb8cf668a392a6bb04e80383ead52,path=witnesses/7x7x14_m462_ZT.json,sha256=a372c90abfe42faa38a9394b89361778a116b06c1680926678520a3e1c404aa6)"}
+  },
+  "n": [7, 7, 25],
+  "m": 838,
+  "hash": "0de4b899a414031d135094a524f08b708a9ce5e7548b4b6ce877277b4486d28d",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

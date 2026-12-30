@@ -1,0 +1,31 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x5x21-r236.json,sha256=f69a67fd69743dd49e36a651f1a05c439edb503aeaeea00e6627f4015bf9b4b6), ⟨5,21,3⟩), Upstream(repo=waydelyle/fmm-49-tensor-records-and-obstructions,class=Q,commit=13dc82f37386299fbb5157e73528dca8877eb3e3,path=certificates/global_49/5x21x24_m1609_Q.json.gz,sha256=677d4cbe313f1fd8f8ad418d75939e16d63ed2d7d38c02f4866a894336970045))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x5x21-r236.json,sha256=f69a67fd69743dd49e36a651f1a05c439edb503aeaeea00e6627f4015bf9b4b6)→⟨5,21,3⟩ +p Upstream(repo=waydelyle/fmm-49-tensor-records-and-obstructions,class=Q,commit=13dc82f37386299fbb5157e73528dca8877eb3e3,path=certificates/global_49/5x21x24_m1609_Q.json.gz,sha256=677d4cbe313f1fd8f8ad418d75939e16d63ed2d7d38c02f4866a894336970045)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 5,
+      "m": 21,
+      "p": 3,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/3x5x21-r236.json,sha256=f69a67fd69743dd49e36a651f1a05c439edb503aeaeea00e6627f4015bf9b4b6)"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=waydelyle/fmm-49-tensor-records-and-obstructions,class=Q,commit=13dc82f37386299fbb5157e73528dca8877eb3e3,path=certificates/global_49/5x21x24_m1609_Q.json.gz,sha256=677d4cbe313f1fd8f8ad418d75939e16d63ed2d7d38c02f4866a894336970045)"}
+  },
+  "n": [5, 21, 27],
+  "m": 1845,
+  "hash": "760be7eb29a0ed8467617cbff34a376ee6987c0d2913aaa2c72a8638d01f6428",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}
