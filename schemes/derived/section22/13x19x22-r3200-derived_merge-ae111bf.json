@@ -1,0 +1,46 @@
+{
+  "lineage_str": "MergeShared(saves=1, Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r16/13x19x22-r3201.json,sha256=2492905423bb005f806dad17f6cebff4cfeae5c1fcbe7966382e3009b1501ad9))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r16/13x19x22-r3201.json,sha256=2492905423bb005f806dad17f6cebff4cfeae5c1fcbe7966382e3009b1501ad9)^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [],
+    "groups": [
+      {
+        "axis": "V",
+        "products": [742, 820, 2787, 2865],
+        "scale": [1, 1, 1, 1],
+        "basisW": [742, 820, 2865],
+        "basisU": [742, 820, 2787, 2865],
+        "coefW": [
+          [1, 0, 0],
+          [0, 1, 0],
+          [0, 0, 1]
+        ],
+        "coefU": [
+          [1, 0, 2, 0],
+          [0, 1, 0, 0],
+          [0, 0, 0, 1]
+        ]
+      }
+    ],
+    "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r16/13x19x22-r3201.json,sha256=2492905423bb005f806dad17f6cebff4cfeae5c1fcbe7966382e3009b1501ad9)"}
+  },
+  "n": [13, 19, 22],
+  "m": 3200,
+  "hash": "ae111bfccca9c1a40f99f4ab58c116ad19f9ba2581e8014ed569f5e70e2a4ce4",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Below every rank we know for this format and field on 2026-12-30 (this catalog, FMM, Perminov, upstream digests). The base is Orly's pinned scheme at 3201; the 1 saved products are products that already share a factor direction and whose slice has lower rank (MergeShared, recorded), found by the shared-products census. A bound, not an optimum.",
+  "base_attribution": "Aviv Orly 2026 (pinned ⟨13,19,22⟩:3201, known/section22/13x19x22-r3201-orly_2026-fc9f0ac)"
+}

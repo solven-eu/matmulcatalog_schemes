@@ -1,0 +1,72 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(ConcatRows(3x3x3, ConcatRows(Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2]), Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2]))), ⟨3,15,3⟩), OrientAs(Upstream(repo=waydelyle/fmm-49-tensor-records-and-obstructions,class=ZT,commit=13dc82f37386299fbb5157e73528dca8877eb3e3,path=certificates/ternary_2/3x14x15_m462_ZT.json,sha256=66073c58a7ed3b55b95fcc84e8f9bb2d917ae6c64fb41d3b76dc3e6c95fd6ff5), ⟨3,15,14⟩))",
+  "lineage_compact": "3x3x3 +n 3x3x7→⟨7,3,3⟩ ∖[0||] +n 3x3x7→⟨7,3,3⟩ ∖[0||]→⟨3,15,3⟩ +p Upstream(repo=waydelyle/fmm-49-tensor-records-and-obstructions,class=ZT,commit=13dc82f37386299fbb5157e73528dca8877eb3e3,path=certificates/ternary_2/3x14x15_m462_ZT.json,sha256=66073c58a7ed3b55b95fcc84e8f9bb2d917ae6c64fb41d3b76dc3e6c95fd6ff5)→⟨3,15,14⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 15,
+      "p": 3,
+      "axisMap": "pnm",
+      "child": {
+        "op": "ConcatRows",
+        "top": {"op": "Atom", "ref": "3x3x3@e134de1"},
+        "bottom": {
+          "op": "ConcatRows",
+          "top": {
+            "op": "Project",
+            "keepN": [1, 2, 3, 4, 5, 6],
+            "keepM": [0, 1, 2],
+            "keepP": [0, 1, 2],
+            "child": {
+              "op": "OrientAs",
+              "n": 7,
+              "m": 3,
+              "p": 3,
+              "axisMap": "pnm",
+              "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+            }
+          },
+          "bottom": {
+            "op": "Project",
+            "keepN": [1, 2, 3, 4, 5, 6],
+            "keepM": [0, 1, 2],
+            "keepP": [0, 1, 2],
+            "child": {
+              "op": "OrientAs",
+              "n": 7,
+              "m": 3,
+              "p": 3,
+              "axisMap": "pnm",
+              "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+            }
+          }
+        }
+      }
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 15,
+      "p": 14,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=waydelyle/fmm-49-tensor-records-and-obstructions,class=ZT,commit=13dc82f37386299fbb5157e73528dca8877eb3e3,path=certificates/ternary_2/3x14x15_m462_ZT.json,sha256=66073c58a7ed3b55b95fcc84e8f9bb2d917ae6c64fb41d3b76dc3e6c95fd6ff5)"}
+    }
+  },
+  "n": [3, 15, 17],
+  "m": 565,
+  "hash": "ce975ea0f3a431d55f36d92b4fef2ca4a4ef55b8935027fbfe738af9865dea7e",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

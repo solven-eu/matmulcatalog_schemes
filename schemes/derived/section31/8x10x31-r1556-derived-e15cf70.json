@@ -1,0 +1,48 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(KronProduct(2x2x2, Recombination(base=Transpose(2x4x5, perm=\"ABC->ACB\"), allocA=[1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1])), ⟨8,10,4⟩), Upstream(repo=waydelyle/fmm-49-tensor-records-and-obstructions,class=Q,commit=13dc82f37386299fbb5157e73528dca8877eb3e3,path=certificates/global_49/8x10x27_m1332_Q.json.gz,sha256=240ec00f19567849c58a347a9d8b66f855a289cd2c169042ed71c63434613776))",
+  "lineage_compact": "2x2x2 ⊗ R[2x4x5^ABC->ACB; 1,1 | 1,1,1,1,1 | 1,1,1,1]→⟨8,10,4⟩ +p Upstream(repo=waydelyle/fmm-49-tensor-records-and-obstructions,class=Q,commit=13dc82f37386299fbb5157e73528dca8877eb3e3,path=certificates/global_49/8x10x27_m1332_Q.json.gz,sha256=240ec00f19567849c58a347a9d8b66f855a289cd2c169042ed71c63434613776)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 8,
+      "m": 10,
+      "p": 4,
+      "axisMap": "pmn",
+      "child": {
+        "op": "KronProduct",
+        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+        "inner": {
+          "op": "Recombination",
+          "base": {
+            "op": "Transpose",
+            "perm": "ABC->ACB",
+            "child": {"op": "Atom", "ref": "2x4x5@6216e1524c45656324cbdfd4107eab950cdff4a85a8c97d03d92c1adf609a69f"}
+          },
+          "allocA": [1, 1],
+          "allocB": [1, 1, 1, 1, 1],
+          "allocC": [1, 1, 1, 1],
+          "leaves": [
+            {"op": "Atom", "ref": "naive-1x1x1"}
+          ]
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=waydelyle/fmm-49-tensor-records-and-obstructions,class=Q,commit=13dc82f37386299fbb5157e73528dca8877eb3e3,path=certificates/global_49/8x10x27_m1332_Q.json.gz,sha256=240ec00f19567849c58a347a9d8b66f855a289cd2c169042ed71c63434613776)"}
+  },
+  "n": [8, 10, 31],
+  "m": 1556,
+  "hash": "e15cf70d6f900bc383f1e1b3ca5fcd4eb5b851efc31c1398934e0331500b35aa",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}
