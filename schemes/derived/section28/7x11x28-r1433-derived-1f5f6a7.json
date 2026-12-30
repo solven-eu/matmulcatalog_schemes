@@ -1,0 +1,40 @@
+{
+  "lineage_str": "ConcatCols(Recombination(base=2x3x3, allocA=[3, 4], allocB=[4, 3, 4], allocC=[4, 4, 4], leaves=[Transpose(3x4x4, perm=\"ABC->CAB\"), 3x3x4, 4x4x4, 3x4x4]), Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Z,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-7x11x16_m818.json,sha256=b2689430ebc19a660b92c8d01f8dee5c371d02dedafed1836d09f54ae3fc410c))",
+  "lineage_compact": "R[2x3x3; 3,4 | 4,3,4 | 4,4,4] +p Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Z,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-7x11x16_m818.json,sha256=b2689430ebc19a660b92c8d01f8dee5c371d02dedafed1836d09f54ae3fc410c)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "2x3x3@0ef6ae7a8696d907a2dd318fbe817d83fa3bae9049b2061b31c3522cb28c1d4c"},
+      "allocA": [3, 4],
+      "allocB": [4, 3, 4],
+      "allocC": [4, 4, 4],
+      "leaves": [
+        {
+          "op": "Transpose",
+          "perm": "ABC->CAB",
+          "child": {"op": "Atom", "ref": "3x4x4@4b631ff"}
+        },
+        {"op": "Atom", "ref": "3x3x4@718d01f"},
+        {"op": "Atom", "ref": "4x4x4@258e5b7"},
+        {"op": "Atom", "ref": "3x4x4@4b631ff"}
+      ]
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Z,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-7x11x16_m818.json,sha256=b2689430ebc19a660b92c8d01f8dee5c371d02dedafed1836d09f54ae3fc410c)"}
+  },
+  "n": [7, 11, 28],
+  "m": 1433,
+  "hash": "1f5f6a70f6c0a994812a82d59a7f9271322e536e40e118e8fac7b4d1c5a14efa",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

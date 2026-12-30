@@ -1,0 +1,51 @@
+{
+  "lineage_str": "ConcatCols(Recombination(base=2x2x2, allocA=[6, 5], allocB=[6, 5], allocC=[7, 7], leaves=[6x6x7, 5x6x7, 5x5x7]), Recombination(base=3x3x4, allocA=[4, 4, 3], allocB=[4, 3, 4], allocC=[4, 4, 4, 4], leaves=[4x4x4, 3x4x4, 3x3x4, Transpose(3x4x4, perm=\"ABC->CAB\")]))",
+  "lineage_compact": "R[2x2x2; 6,5 | 6,5 | 7,7] +p R[3x3x4; 4,4,3 | 4,3,4 | 4,4,4,4]",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
+      "allocA": [6, 5],
+      "allocB": [6, 5],
+      "allocC": [7, 7],
+      "leaves": [
+        {"op": "Atom", "ref": "6x6x7@ee0b97b"},
+        {"op": "Atom", "ref": "5x6x7@b7666c1"},
+        {"op": "Atom", "ref": "5x5x7@9d68374"}
+      ]
+    },
+    "right": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "3x3x4@718d01fdc3be70cc5c9ab492c8db771ac9df293d05d2b8e95db5e1f764f2c466"},
+      "allocA": [4, 4, 3],
+      "allocB": [4, 3, 4],
+      "allocC": [4, 4, 4, 4],
+      "leaves": [
+        {"op": "Atom", "ref": "4x4x4@258e5b7"},
+        {"op": "Atom", "ref": "3x4x4@4b631ff"},
+        {"op": "Atom", "ref": "3x3x4@718d01f"},
+        {
+          "op": "Transpose",
+          "perm": "ABC->CAB",
+          "child": {"op": "Atom", "ref": "3x4x4@4b631ff"}
+        }
+      ]
+    }
+  },
+  "n": [11, 11, 30],
+  "m": 2312,
+  "hash": "d9f55dda7098c167418722982412b490c2d9aec6e55ab73cd3ca7bcfb4d595af",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

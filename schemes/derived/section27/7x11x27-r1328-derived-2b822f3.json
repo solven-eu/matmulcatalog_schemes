@@ -1,0 +1,68 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(SumInner(Recombination(base=3x5x7, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ConcatCols(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), OrientAs(3x4x6, ⟨3,6,4⟩))), ⟨7,11,3⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/7x11x24-r1155.json,sha256=0a7ba8e5f69ac8e6670c23971996b1b6fead1e5a553b83a65cb7f53a9083ed4f))",
+  "lineage_compact": "R[3x5x7; 1,1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1] +m 3x3x7→⟨3,7,3⟩ ∖[|0|] +p 3x4x6→⟨3,6,4⟩→⟨7,11,3⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/7x11x24-r1155.json,sha256=0a7ba8e5f69ac8e6670c23971996b1b6fead1e5a553b83a65cb7f53a9083ed4f)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 7,
+      "m": 11,
+      "p": 3,
+      "axisMap": "pmn",
+      "child": {
+        "op": "SumInner",
+        "left": {
+          "op": "Recombination",
+          "base": {"op": "Atom", "ref": "3x5x7@5908efd"},
+          "allocA": [1, 1, 1],
+          "allocB": [1, 1, 1, 1, 1],
+          "allocC": [1, 1, 1, 1, 1, 1, 1],
+          "leaves": [
+            {"op": "Atom", "ref": "naive-1x1x1"}
+          ]
+        },
+        "right": {
+          "op": "ConcatCols",
+          "left": {
+            "op": "Project",
+            "keepN": [0, 1, 2],
+            "keepM": [1, 2, 3, 4, 5, 6],
+            "keepP": [0, 1, 2],
+            "child": {
+              "op": "OrientAs",
+              "n": 3,
+              "m": 7,
+              "p": 3,
+              "axisMap": "mpn",
+              "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+            }
+          },
+          "right": {
+            "op": "OrientAs",
+            "n": 3,
+            "m": 6,
+            "p": 4,
+            "axisMap": "npm",
+            "child": {"op": "Atom", "ref": "3x4x6@c197868"}
+          }
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/7x11x24-r1155.json,sha256=0a7ba8e5f69ac8e6670c23971996b1b6fead1e5a553b83a65cb7f53a9083ed4f)"}
+  },
+  "n": [7, 11, 27],
+  "m": 1328,
+  "hash": "2b822f3ffc724667f6376e40e0e30871cc607ba94e040f2af1bd3235540b6d25",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

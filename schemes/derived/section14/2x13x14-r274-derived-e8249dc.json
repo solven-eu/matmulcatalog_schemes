@@ -1,0 +1,98 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(ConcatCols(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), ConcatCols(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), ConcatCols(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), ConcatCols(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), ConcatCols(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), ConcatCols(naive-2x2x1, Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]))))))), ⟨2,13,2⟩), OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x12x13-r228.json,sha256=bfc33fc0de9eb900e7f8a9975c41e97bcadbc9838ff805f13f39ec5a750176e3), ⟨2,13,12⟩))",
+  "lineage_compact": "2x2x3 ∖[||0] +p 2x2x3 ∖[||0] +p 2x2x3 ∖[||0] +p 2x2x3 ∖[||0] +p 2x2x3 ∖[||0] +p naive-2x2x1 +p 2x2x3 ∖[||0]→⟨2,13,2⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x12x13-r228.json,sha256=bfc33fc0de9eb900e7f8a9975c41e97bcadbc9838ff805f13f39ec5a750176e3)→⟨2,13,12⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 2,
+      "m": 13,
+      "p": 2,
+      "axisMap": "mpn",
+      "child": {
+        "op": "ConcatCols",
+        "left": {
+          "op": "Project",
+          "keepN": [0, 1],
+          "keepM": [0, 1],
+          "keepP": [1, 2],
+          "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+        },
+        "right": {
+          "op": "ConcatCols",
+          "left": {
+            "op": "Project",
+            "keepN": [0, 1],
+            "keepM": [0, 1],
+            "keepP": [1, 2],
+            "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+          },
+          "right": {
+            "op": "ConcatCols",
+            "left": {
+              "op": "Project",
+              "keepN": [0, 1],
+              "keepM": [0, 1],
+              "keepP": [1, 2],
+              "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+            },
+            "right": {
+              "op": "ConcatCols",
+              "left": {
+                "op": "Project",
+                "keepN": [0, 1],
+                "keepM": [0, 1],
+                "keepP": [1, 2],
+                "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+              },
+              "right": {
+                "op": "ConcatCols",
+                "left": {
+                  "op": "Project",
+                  "keepN": [0, 1],
+                  "keepM": [0, 1],
+                  "keepP": [1, 2],
+                  "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+                },
+                "right": {
+                  "op": "ConcatCols",
+                  "left": {"op": "Atom", "ref": "naive-2x2x1"},
+                  "right": {
+                    "op": "Project",
+                    "keepN": [0, 1],
+                    "keepM": [0, 1],
+                    "keepP": [1, 2],
+                    "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 2,
+      "m": 13,
+      "p": 12,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x12x13-r228.json,sha256=bfc33fc0de9eb900e7f8a9975c41e97bcadbc9838ff805f13f39ec5a750176e3)"}
+    }
+  },
+  "n": [2, 13, 14],
+  "m": 274,
+  "hash": "e8249dc2a87c2faa2b162ca30fad8543c5df21c7a7fc972332bc7cfcf6120f7b",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

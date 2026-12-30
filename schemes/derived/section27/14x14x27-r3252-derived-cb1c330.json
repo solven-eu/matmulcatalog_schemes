@@ -1,0 +1,47 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=MerlijnW70/fmm-schemes,class=ZT,commit=e4c499ff6bd5ac7d7d58d35eccce9947c56888ec,path=schemes/11x14x14_m1367_ZT.json,sha256=773ef6af9eac81b9a534d2eef619040485096792efc0c7f411e84fe5e96635d4), ⟨14,14,11⟩), Recombination(base=4x4x4, allocA=[3, 3, 4, 4], allocB=[4, 4, 3, 3], allocC=[4, 4, 4, 4], leaves=[3x3x4, 3x4x4, 4x4x4, Transpose(3x4x4, perm=\"ABC->CAB\")]))",
+  "lineage_compact": "Upstream(repo=MerlijnW70/fmm-schemes,class=ZT,commit=e4c499ff6bd5ac7d7d58d35eccce9947c56888ec,path=schemes/11x14x14_m1367_ZT.json,sha256=773ef6af9eac81b9a534d2eef619040485096792efc0c7f411e84fe5e96635d4)→⟨14,14,11⟩ +p R[4x4x4; 3,3,4,4 | 4,4,3,3 | 4,4,4,4]",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 14,
+      "m": 14,
+      "p": 11,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=MerlijnW70/fmm-schemes,class=ZT,commit=e4c499ff6bd5ac7d7d58d35eccce9947c56888ec,path=schemes/11x14x14_m1367_ZT.json,sha256=773ef6af9eac81b9a534d2eef619040485096792efc0c7f411e84fe5e96635d4)"}
+    },
+    "right": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "4x4x4@258e5b742a965bc136b44e611764442f715fc56d62753327fe64069757bdb62d"},
+      "allocA": [3, 3, 4, 4],
+      "allocB": [4, 4, 3, 3],
+      "allocC": [4, 4, 4, 4],
+      "leaves": [
+        {"op": "Atom", "ref": "3x3x4@718d01f"},
+        {"op": "Atom", "ref": "3x4x4@4b631ff"},
+        {"op": "Atom", "ref": "4x4x4@258e5b7"},
+        {
+          "op": "Transpose",
+          "perm": "ABC->CAB",
+          "child": {"op": "Atom", "ref": "3x4x4@4b631ff"}
+        }
+      ]
+    }
+  },
+  "n": [14, 14, 27],
+  "m": 3252,
+  "hash": "cb1c33042d90912ee5952f5c08737218003f0c2e7b361b5bd1243da8f2e9e6e9",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

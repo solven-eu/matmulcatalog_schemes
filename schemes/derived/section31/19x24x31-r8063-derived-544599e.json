@@ -1,0 +1,38 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=chandanshukla1989/fmm_decompositions,class=Z,commit=56f9ff444724f72bc38c08e24cc34256bc326130,path=tensorDecomposition/10x19x24_rank2723.json,sha256=17325a4af9811b47cae4f5b053f06f8d4763cb221f26268b8f64084c91a6fdf9), ⟨19,24,10⟩), OrientAs(19x21x24, ⟨19,24,21⟩))",
+  "lineage_compact": "Upstream(repo=chandanshukla1989/fmm_decompositions,class=Z,commit=56f9ff444724f72bc38c08e24cc34256bc326130,path=tensorDecomposition/10x19x24_rank2723.json,sha256=17325a4af9811b47cae4f5b053f06f8d4763cb221f26268b8f64084c91a6fdf9)→⟨19,24,10⟩ +p 19x21x24→⟨19,24,21⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 19,
+      "m": 24,
+      "p": 10,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=chandanshukla1989/fmm_decompositions,class=Z,commit=56f9ff444724f72bc38c08e24cc34256bc326130,path=tensorDecomposition/10x19x24_rank2723.json,sha256=17325a4af9811b47cae4f5b053f06f8d4763cb221f26268b8f64084c91a6fdf9)"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 19,
+      "m": 24,
+      "p": 21,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "19x21x24@fe586a272af38a71a535171941c1a0a41794d16e233b58903d8d78ae6a48a9b5"}
+    }
+  },
+  "n": [19, 24, 31],
+  "m": 8063,
+  "hash": "544599e5c8acb3f0fb5a1e499b1179abbbbe8e9af1c29e9de929881b9451ef47",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

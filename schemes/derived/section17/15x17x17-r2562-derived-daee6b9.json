@@ -1,0 +1,43 @@
+{
+  "lineage_str": "Recombination(base=4x4x4, allocA=[3, 4, 4, 4], allocB=[5, 4, 4, 4], allocC=[4, 4, 4, 5], leaves=[3x4x4, 4x4x5, Transpose(4x4x5, perm=\"ABC->BCA\"), 4x4x4, Transpose(3x4x5, perm=\"ABC->ACB\"), 3x4x5, 4x5x5])",
+  "lineage_compact": "R[4x4x4; 3,4,4,4 | 5,4,4,4 | 4,4,4,5]",
+  "lineage": {
+    "op": "Recombination",
+    "base": {"op": "Atom", "ref": "4x4x4@258e5b742a965bc136b44e611764442f715fc56d62753327fe64069757bdb62d"},
+    "allocA": [3, 4, 4, 4],
+    "allocB": [5, 4, 4, 4],
+    "allocC": [4, 4, 4, 5],
+    "leaves": [
+      {"op": "Atom", "ref": "3x4x4@4b631ff"},
+      {"op": "Atom", "ref": "4x4x5@e7a8ee8"},
+      {
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "4x4x5@e7a8ee8"}
+      },
+      {"op": "Atom", "ref": "4x4x4@258e5b7"},
+      {
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "3x4x5@6ff64e1"}
+      },
+      {"op": "Atom", "ref": "3x4x5@6ff64e1"},
+      {"op": "Atom", "ref": "4x5x5@d3a75ba"}
+    ]
+  },
+  "n": [15, 17, 17],
+  "m": 2562,
+  "hash": "daee6b98958e085d818ccdffd6c7ca6d351d0fbbcc258f5609b0af5ec57ed76f",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

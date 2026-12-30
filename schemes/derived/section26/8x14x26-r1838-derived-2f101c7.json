@@ -1,0 +1,41 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=MerlijnW70/fmm-schemes,class=ZT,commit=e4c499ff6bd5ac7d7d58d35eccce9947c56888ec,path=schemes/8x10x14_m724_ZT.json,sha256=9f119ffde234ae4d020deeff7a9c2d035a1e9fdb25a8df914075edbb64735569), ⟨8,14,10⟩), Recombination(base=4x4x4, allocA=[2, 2, 2, 2], allocB=[4, 4, 3, 3], allocC=[4, 4, 4, 4], leaves=[2x3x4, 2x4x4]))",
+  "lineage_compact": "Upstream(repo=MerlijnW70/fmm-schemes,class=ZT,commit=e4c499ff6bd5ac7d7d58d35eccce9947c56888ec,path=schemes/8x10x14_m724_ZT.json,sha256=9f119ffde234ae4d020deeff7a9c2d035a1e9fdb25a8df914075edbb64735569)→⟨8,14,10⟩ +p R[4x4x4; 2,2,2,2 | 4,4,3,3 | 4,4,4,4]",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 8,
+      "m": 14,
+      "p": 10,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=MerlijnW70/fmm-schemes,class=ZT,commit=e4c499ff6bd5ac7d7d58d35eccce9947c56888ec,path=schemes/8x10x14_m724_ZT.json,sha256=9f119ffde234ae4d020deeff7a9c2d035a1e9fdb25a8df914075edbb64735569)"}
+    },
+    "right": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "4x4x4@258e5b742a965bc136b44e611764442f715fc56d62753327fe64069757bdb62d"},
+      "allocA": [2, 2, 2, 2],
+      "allocB": [4, 4, 3, 3],
+      "allocC": [4, 4, 4, 4],
+      "leaves": [
+        {"op": "Atom", "ref": "2x3x4@6b333d5"},
+        {"op": "Atom", "ref": "2x4x4@515bd64"}
+      ]
+    }
+  },
+  "n": [8, 14, 26],
+  "m": 1838,
+  "hash": "2f101c7813600c690aab3091bfff4bbeb1118691395829580c183ff3f32448c7",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

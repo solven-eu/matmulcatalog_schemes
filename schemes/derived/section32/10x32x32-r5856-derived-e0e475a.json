@@ -1,0 +1,31 @@
+{
+  "lineage_str": "KronProduct(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x8x8-r96.json,sha256=1b08344099b71af3a92c8fbed38925dca95c875fc0fe465ba4af31d5c6deaeb3), OrientAs(4x4x5, ⟨5,4,4⟩))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x8x8-r96.json,sha256=1b08344099b71af3a92c8fbed38925dca95c875fc0fe465ba4af31d5c6deaeb3) ⊗ 4x4x5→⟨5,4,4⟩",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x8x8-r96.json,sha256=1b08344099b71af3a92c8fbed38925dca95c875fc0fe465ba4af31d5c6deaeb3)"},
+    "inner": {
+      "op": "OrientAs",
+      "n": 5,
+      "m": 4,
+      "p": 4,
+      "axisMap": "pnm",
+      "child": {"op": "Atom", "ref": "4x4x5@c3a71f1"}
+    }
+  },
+  "n": [10, 32, 32],
+  "m": 5856,
+  "hash": "e0e475aa98cb0433ef21a489a5bfcd7a49bc80c4775474377adfe1fb9b1c12d1",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

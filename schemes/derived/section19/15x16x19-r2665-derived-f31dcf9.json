@@ -1,0 +1,41 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(3x15x16, ⟨15,16,3⟩), Recombination(base=4x4x4, allocA=[4, 4, 4, 3], allocB=[4, 4, 4, 4], allocC=[4, 4, 4, 4], leaves=[4x4x4, 3x4x4]))",
+  "lineage_compact": "3x15x16→⟨15,16,3⟩ +p R[4x4x4; 4,4,4,3 | 4,4,4,4 | 4,4,4,4]",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 15,
+      "m": 16,
+      "p": 3,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "3x15x16@c7890cc"}
+    },
+    "right": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "4x4x4@743622ef376f55635025464ce1d1a611136b0a7112c176e83323eebc5a6b4977"},
+      "allocA": [4, 4, 4, 3],
+      "allocB": [4, 4, 4, 4],
+      "allocC": [4, 4, 4, 4],
+      "leaves": [
+        {"op": "Atom", "ref": "4x4x4@258e5b7"},
+        {"op": "Atom", "ref": "3x4x4@4b631ff"}
+      ]
+    }
+  },
+  "n": [15, 16, 19],
+  "m": 2665,
+  "hash": "f31dcf93cc5393e289927c0044b3c40e1adfc935036b30c1ec60dcf56231b137",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

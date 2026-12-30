@@ -1,0 +1,31 @@
+{
+  "lineage_str": "SumInner(OrientAs(Upstream(repo=gsidebottom/mat_mul,class=Z,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=products/3x16x28_991_integer/3x16x28_m991.json.gz,sha256=f119a7684e16993872e99ac474dbd6b1aebe6a2d790f30b5fce298b61fd2d8c2), ⟨16,3,28⟩), 16x20x28)",
+  "lineage_compact": "Upstream(repo=gsidebottom/mat_mul,class=Z,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=products/3x16x28_991_integer/3x16x28_m991.json.gz,sha256=f119a7684e16993872e99ac474dbd6b1aebe6a2d790f30b5fce298b61fd2d8c2)→⟨16,3,28⟩ +m 16x20x28",
+  "lineage": {
+    "op": "SumInner",
+    "left": {
+      "op": "OrientAs",
+      "n": 16,
+      "m": 3,
+      "p": 28,
+      "axisMap": "mnp",
+      "child": {"op": "Atom", "ref": "Upstream(repo=gsidebottom/mat_mul,class=Z,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=products/3x16x28_991_integer/3x16x28_m991.json.gz,sha256=f119a7684e16993872e99ac474dbd6b1aebe6a2d790f30b5fce298b61fd2d8c2)"}
+    },
+    "right": {"op": "Atom", "ref": "16x20x28@9b9fd88c97b87fa83cf95d913456839752fe4400c6d9a7071655af446a6908e9"}
+  },
+  "n": [16, 23, 28],
+  "m": 5879,
+  "hash": "dd070ee3cc2e3d57b9d0b075bfaee12d8dfe35383eaf408e01b8dd103512c3e4",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

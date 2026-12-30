@@ -1,0 +1,34 @@
+{
+  "lineage_str": "ConcatCols(Recombination(base=2x2x2, allocA=[4, 3], allocB=[4, 4], allocC=[4, 4], leaves=[3x4x4, 4x4x4]), Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/7x8x11-r422.json,sha256=afb2e6afef4697fa98cc308f7e961d38671bf9cd00205dabc9b6446b8e5209b6))",
+  "lineage_compact": "R[2x2x2; 4,3 | 4,4 | 4,4] +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/7x8x11-r422.json,sha256=afb2e6afef4697fa98cc308f7e961d38671bf9cd00205dabc9b6446b8e5209b6)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "2x2x2@89207d8e0b060a4b390efca352393f981015466eaf0abb3a1a87df055b1a5a71"},
+      "allocA": [4, 3],
+      "allocB": [4, 4],
+      "allocC": [4, 4],
+      "leaves": [
+        {"op": "Atom", "ref": "3x4x4@4b631ff"},
+        {"op": "Atom", "ref": "4x4x4@258e5b7"}
+      ]
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/7x8x11-r422.json,sha256=afb2e6afef4697fa98cc308f7e961d38671bf9cd00205dabc9b6446b8e5209b6)"}
+  },
+  "n": [7, 8, 19],
+  "m": 724,
+  "hash": "c92083ef82c88283a4cd495bb5f9241dc8c4efe003f0a8b4c37ae5f7a45b2d30",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

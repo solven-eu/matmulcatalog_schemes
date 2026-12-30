@@ -1,0 +1,45 @@
+{
+  "lineage_str": "Recombination(base=OrientAs(2x3x3, ⟨3,2,3⟩), allocA=[9, 8, 8], allocB=[13, 13], allocC=[9, 9, 9], leaves=[Transpose(8x9x13, perm=\"ABC->ACB\"), Transpose(9x9x13, perm=\"ABC->BCA\")])",
+  "lineage_compact": "R[2x3x3→⟨3,2,3⟩; 9,8,8 | 13,13 | 9,9,9]",
+  "lineage": {
+    "op": "Recombination",
+    "base": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 2,
+      "p": 3,
+      "axisMap": "pnm",
+      "child": {"op": "Atom", "ref": "2x3x3@0ef6ae7a8696d907a2dd318fbe817d83fa3bae9049b2061b31c3522cb28c1d4c"}
+    },
+    "allocA": [9, 8, 8],
+    "allocB": [13, 13],
+    "allocC": [9, 9, 9],
+    "leaves": [
+      {
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "8x9x13@f83b28dcfce4e391b57a3be626e8dda765843339c9a0dc7b29f673bbd0012080"}
+      },
+      {
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "9x9x13@9eff7f13c236dd0b9930f48d8370b8be6450eb75adfa197e42f2fda07d3b4256"}
+      }
+    ]
+  },
+  "n": [25, 26, 27],
+  "m": 9633,
+  "hash": "519c28448934ff1c4d1cb9823cab74207fe211e223ce4edcfbc1c90cb4c31f9b",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

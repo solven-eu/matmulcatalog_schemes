@@ -1,0 +1,41 @@
+{
+  "lineage_str": "KronProduct(2x3x4, OrientAs(Recombination(base=2x2x2, allocA=[4, 4], allocB=[4, 4], allocC=[5, 4], leaves=[4x4x4, 4x4x5]), ⟨8,9,8⟩))",
+  "lineage_compact": "2x3x4 ⊗ R[2x2x2; 4,4 | 4,4 | 5,4]→⟨8,9,8⟩",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x3x4@6b333d5"},
+    "inner": {
+      "op": "OrientAs",
+      "n": 8,
+      "m": 9,
+      "p": 8,
+      "axisMap": "mpn",
+      "child": {
+        "op": "Recombination",
+        "base": {"op": "Atom", "ref": "2x2x2@89207d8e0b060a4b390efca352393f981015466eaf0abb3a1a87df055b1a5a71"},
+        "allocA": [4, 4],
+        "allocB": [4, 4],
+        "allocC": [5, 4],
+        "leaves": [
+          {"op": "Atom", "ref": "4x4x4@258e5b7"},
+          {"op": "Atom", "ref": "4x4x5@e7a8ee8"}
+        ]
+      }
+    }
+  },
+  "n": [16, 27, 32],
+  "m": 7620,
+  "hash": "151783133e49ea891bb44cf8c82763158c614369fc296e86a5f8a7a9c886c2a7",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

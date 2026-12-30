@@ -1,0 +1,41 @@
+{
+  "lineage_str": "Recombination(base=2x2x2, allocA=[9, 16], allocB=[16, 15], allocC=[16, 15], leaves=[Transpose(15x15x16, perm=\"ABC->CAB\"), 16x16x16, 9x15x16, 9x16x16, Transpose(9x15x16, perm=\"ABC->ACB\")])",
+  "lineage_compact": "R[2x2x2; 9,16 | 16,15 | 16,15]",
+  "lineage": {
+    "op": "Recombination",
+    "base": {"op": "Atom", "ref": "2x2x2@89207d8e0b060a4b390efca352393f981015466eaf0abb3a1a87df055b1a5a71"},
+    "allocA": [9, 16],
+    "allocB": [16, 15],
+    "allocC": [16, 15],
+    "leaves": [
+      {
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "15x15x16@cd10c0fe9b0e19ecd8f0f6a654aa8b37bbad7560436c7b5bdd65f0fc1e61fd24"}
+      },
+      {"op": "Atom", "ref": "16x16x16@d9d28d83ee4643cd064734e29deceeb4c101f7f699da317da63cabca0a36e202"},
+      {"op": "Atom", "ref": "9x15x16@54fd27f74797b49169ada5978ffca2f5220217832414f192f71dcdd0698bbe97"},
+      {"op": "Atom", "ref": "9x16x16@6feb3dd4310ae8dc446eaded31688f5b3ff94d55333814432d26c7231fd4e1d3"},
+      {
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "9x15x16@54fd27f74797b49169ada5978ffca2f5220217832414f192f71dcdd0698bbe97"}
+      }
+    ]
+  },
+  "n": [25, 31, 31],
+  "m": 12586,
+  "hash": "806ac92ac4eabaf4fae29fa81a0ef81a5b1c05f1809d19d79440ef7ab7d55b24",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

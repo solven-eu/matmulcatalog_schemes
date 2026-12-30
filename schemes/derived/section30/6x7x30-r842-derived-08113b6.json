@@ -1,0 +1,49 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Recombination(base=2x2x2, allocA=[6, 6], allocB=[4, 3], allocC=[3, 3], leaves=[Transpose(3x4x6, perm=\"ABC->CBA\"), Transpose(3x3x6, perm=\"ABC->CAB\")]), ⟨6,7,12⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/6x7x18-r506.json,sha256=7d5871e5e04ac6ef7b21d88a12eaddfc6356611347bae0cb91af5da7b7197fd0))",
+  "lineage_compact": "R[2x2x2; 6,6 | 4,3 | 3,3]→⟨6,7,12⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/6x7x18-r506.json,sha256=7d5871e5e04ac6ef7b21d88a12eaddfc6356611347bae0cb91af5da7b7197fd0)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 6,
+      "m": 7,
+      "p": 12,
+      "axisMap": "pmn",
+      "child": {
+        "op": "Recombination",
+        "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
+        "allocA": [6, 6],
+        "allocB": [4, 3],
+        "allocC": [3, 3],
+        "leaves": [
+          {
+            "op": "Transpose",
+            "perm": "ABC->CBA",
+            "child": {"op": "Atom", "ref": "3x4x6@c197868"}
+          },
+          {
+            "op": "Transpose",
+            "perm": "ABC->CAB",
+            "child": {"op": "Atom", "ref": "3x3x6@d246191"}
+          }
+        ]
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/6x7x18-r506.json,sha256=7d5871e5e04ac6ef7b21d88a12eaddfc6356611347bae0cb91af5da7b7197fd0)"}
+  },
+  "n": [6, 7, 30],
+  "m": 842,
+  "hash": "08113b6d17fe5f43c5ca6f04f9206ddcfbf3093860ef158706399d81efc0a17e",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

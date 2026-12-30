@@ -1,0 +1,67 @@
+{
+  "lineage_str": "RecombinationWithPair(base=2x2x2, pairs=[[0, 1], [2, 3], [4, 5]], solo=[6], leaves=[Recombination(base=4x4x4, allocA=[3, 3, 3, 4], allocB=[4, 3, 3, 3], allocC=[3, 3, 3, 4], leaves=[3x3x3, 3x3x4, Transpose(3x3x4, perm=\"ABC->BCA\"), Transpose(3x4x4, perm=\"ABC->BCA\"), Transpose(3x3x4, perm=\"ABC->CAB\"), 3x4x4, Transpose(3x4x4, perm=\"ABC->CAB\"), 4x4x4])])",
+  "lineage_compact": "R*[2x2x2; 13,13 | 13,13 | 13,13; pairs=[[0, 1], [2, 3], [4, 5]]]",
+  "lineage": {
+    "op": "RecombinationWithPair",
+    "base": {"op": "Atom", "ref": "2x2x2@89207d8e0b060a4b390efca352393f981015466eaf0abb3a1a87df055b1a5a71"},
+    "allocA": [13, 13],
+    "allocB": [13, 13],
+    "allocC": [13, 13],
+    "pairs": [
+      [0, 1],
+      [2, 3],
+      [4, 5]
+    ],
+    "solo": [6],
+    "leaves": [
+      {
+        "op": "Recombination",
+        "base": {"op": "Atom", "ref": "4x4x4@258e5b742a965bc136b44e611764442f715fc56d62753327fe64069757bdb62d"},
+        "allocA": [3, 3, 3, 4],
+        "allocB": [4, 3, 3, 3],
+        "allocC": [3, 3, 3, 4],
+        "leaves": [
+          {"op": "Atom", "ref": "3x3x3@e134de1"},
+          {"op": "Atom", "ref": "3x3x4@718d01f"},
+          {
+            "op": "Transpose",
+            "perm": "ABC->BCA",
+            "child": {"op": "Atom", "ref": "3x3x4@718d01f"}
+          },
+          {
+            "op": "Transpose",
+            "perm": "ABC->BCA",
+            "child": {"op": "Atom", "ref": "3x4x4@4b631ff"}
+          },
+          {
+            "op": "Transpose",
+            "perm": "ABC->CAB",
+            "child": {"op": "Atom", "ref": "3x3x4@718d01f"}
+          },
+          {"op": "Atom", "ref": "3x4x4@4b631ff"},
+          {
+            "op": "Transpose",
+            "perm": "ABC->CAB",
+            "child": {"op": "Atom", "ref": "3x4x4@4b631ff"}
+          },
+          {"op": "Atom", "ref": "4x4x4@258e5b7"}
+        ]
+      }
+    ]
+  },
+  "n": [26, 26, 26],
+  "m": 9514,
+  "hash": "b7d124ac5ecbcd60abf51110362955d77c0b3ec3d8e19618660e9a8e60f48b33",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

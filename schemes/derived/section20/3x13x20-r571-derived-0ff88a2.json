@@ -1,0 +1,42 @@
+{
+  "lineage_str": "ConcatCols(SumInner(OrientAs(3x4x6, ⟨3,6,4⟩), OrientAs(3x4x7, ⟨3,7,4⟩)), 3x13x16)",
+  "lineage_compact": "3x4x6→⟨3,6,4⟩ +m 3x4x7→⟨3,7,4⟩ +p 3x13x16",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "SumInner",
+      "left": {
+        "op": "OrientAs",
+        "n": 3,
+        "m": 6,
+        "p": 4,
+        "axisMap": "npm",
+        "child": {"op": "Atom", "ref": "3x4x6@c197868"}
+      },
+      "right": {
+        "op": "OrientAs",
+        "n": 3,
+        "m": 7,
+        "p": 4,
+        "axisMap": "npm",
+        "child": {"op": "Atom", "ref": "3x4x7@ac0e1ad"}
+      }
+    },
+    "right": {"op": "Atom", "ref": "3x13x16@17b4185"}
+  },
+  "n": [3, 13, 20],
+  "m": 571,
+  "hash": "0ff88a2521083fb412550389bab4ff2277e1853ad105106d4ce5db0ae7b59c2b",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

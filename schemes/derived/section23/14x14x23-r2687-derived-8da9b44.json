@@ -1,0 +1,61 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Serendipitous(OrientAs(2x3x7, ⟨3,2,7⟩) ⊗ ⟨3,7,2⟩), ⟨14,14,9⟩), TA_lita_npz(n=14,r=1586))",
+  "lineage_compact": "2x3x7→⟨3,2,7⟩ ⊗ˢ⟨3,7,2⟩→⟨14,14,9⟩ +p TA_lita_npz(n=14,r=1586)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 14,
+      "m": 14,
+      "p": 9,
+      "axisMap": "mpn",
+      "child": {
+        "op": "SerendipitousProduct",
+        "n2": 3,
+        "m2": 7,
+        "p2": 2,
+        "base": {
+          "op": "OrientAs",
+          "n": 3,
+          "m": 2,
+          "p": 7,
+          "axisMap": "mnp",
+          "child": {"op": "Atom", "ref": "2x3x7@129ebee"}
+        },
+        "innerPins": {
+          "3x7x2": {
+            "op": "Transpose",
+            "perm": "ABC->BCA",
+            "child": {"op": "Atom", "ref": "2x3x7@344ed0d"}
+          },
+          "3x7x4": {
+            "op": "Transpose",
+            "perm": "ABC->ACB",
+            "child": {"op": "Atom", "ref": "3x4x7@ac0e1ad"}
+          },
+          "3x7x6": {
+            "op": "Transpose",
+            "perm": "ABC->ACB",
+            "child": {"op": "Atom", "ref": "3x6x7@2512d29"}
+          }
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "TA_lita_npz(n=14,r=1586)"}
+  },
+  "n": [14, 14, 23],
+  "m": 2687,
+  "hash": "8da9b44bc0acef6baed5e9c181dcf292bfeaa87feb48d30b289e1e525e08c91f",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}
