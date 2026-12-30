@@ -1,0 +1,114 @@
+{
+  "lineage_str": "MergeShared(saves=2, MergeShared(saves=2, Recombination(base=OrientAs(2x2x2, ⟨2,2,2⟩), allocA=[3, 4], allocB=[7, 6], allocC=[6, 7], leaves=[Isotropy(4x7x7, P=[[1, 0, 0, 0], [0, 0, -1, 1], [0, 1, 0, 0], [0, 0, 0, 1]], Q=[[1, 0, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0, 0], [0, 0, 0, 0, -1, 0, 0], [0, 0, 1, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 1, 0, 1], [0, 0, 0, 0, 0, 1, 0]], R=[[1, 0, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 1], [0, 0, 1, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 0, 1, 0]]), OrientAs(3x6x7, ⟨3,7,6⟩), 3x7x7, 4x6x6, 3x6x7])))",
+  "lineage_compact": "R[2x2x2→⟨2,2,2⟩; 3,4 | 7,6 | 6,7]^merge^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [],
+    "groups": [
+      {
+        "axis": "U",
+        "products": [83, 641],
+        "scale": [1, 1],
+        "basisV": [83, 641],
+        "basisW": [83],
+        "coefV": [
+          [1, 1]
+        ],
+        "coefW": [
+          [1]
+        ]
+      },
+      {
+        "axis": "U",
+        "products": [89, 647],
+        "scale": [1, 1],
+        "basisV": [89, 647],
+        "basisW": [89],
+        "coefV": [
+          [1, 1]
+        ],
+        "coefW": [
+          [1]
+        ]
+      }
+    ],
+    "child": {
+      "op": "MergeShared",
+      "drop": [7, 133],
+      "groups": [],
+      "child": {
+        "op": "Recombination",
+        "base": {
+          "op": "OrientAs",
+          "n": 2,
+          "m": 2,
+          "p": 2,
+          "axisMap": "pnm",
+          "child": {"op": "Atom", "ref": "2x2x2@511df05a3ffd9cf84f7ee974aeef13b93dd09878bccf8186f5323563ced1804a"}
+        },
+        "allocA": [3, 4],
+        "allocB": [7, 6],
+        "allocC": [6, 7],
+        "leaves": [
+          {
+            "op": "Isotropy",
+            "P": [
+              [1, 0, 0, 0],
+              [0, 0, -1, 1],
+              [0, 1, 0, 0],
+              [0, 0, 0, 1]
+            ],
+            "Q": [
+              [1, 0, 0, 0, 0, 0, 0],
+              [0, 1, 0, 0, 0, 0, 0],
+              [0, 0, 0, 0, -1, 0, 0],
+              [0, 0, 1, 0, 0, 0, 0],
+              [0, 0, 0, 1, 0, 0, 0],
+              [0, 0, 0, 0, 1, 0, 1],
+              [0, 0, 0, 0, 0, 1, 0]
+            ],
+            "R": [
+              [1, 0, 0, 0, 0, 0, 0],
+              [0, 1, 0, 0, 0, 0, 0],
+              [0, 0, 0, 0, 0, 0, 1],
+              [0, 0, 1, 0, 0, 0, 0],
+              [0, 0, 0, 1, 0, 0, 0],
+              [0, 0, 0, 0, 1, 0, 0],
+              [0, 0, 0, 0, 0, 1, 0]
+            ],
+            "child": {"op": "Atom", "ref": "4x7x7@25634367b5ce326b4e29b8edfd8bb7f420300861816da233a803c9d75ed06e10"}
+          },
+          {
+            "op": "OrientAs",
+            "n": 3,
+            "m": 7,
+            "p": 6,
+            "axisMap": "npm",
+            "child": {"op": "Atom", "ref": "3x6x7@2512d29134a08506f2d802403f07c99a96b0e43a263acb56513e4b8ff866b357"}
+          },
+          {"op": "Atom", "ref": "3x7x7@669ef59ac4cf192c66ec0fa08515f9c17973d10414a0c61bd9f7239747ed45e9"},
+          {"op": "Atom", "ref": "4x6x6@80c5f5aca4e82bc6e6503e8da7ad31155b067b68ced2ee19cd5e1b07a9657303"},
+          {"op": "Atom", "ref": "3x6x7@2512d29134a08506f2d802403f07c99a96b0e43a263acb56513e4b8ff866b357"}
+        ]
+      }
+    }
+  },
+  "n": [7, 13, 13],
+  "m": 793,
+  "hash": "538e966f3961ee91d742267a646dac7aa816f190389f59148bbc8d6ff023f046",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Rank first published by Aviv Orly, https://github.com/solven-eu/matmulcatalog/issues/33 (2026-12-09, explicit scheme in a gist, CC BY 4.0). This stub re-derives it as a lineage of catalog atoms (no coefficient copied); the rank is his, not a discovery of this engine.",
+  "reproduces_issue": "https://github.com/solven-eu/matmulcatalog/issues/33"
+}

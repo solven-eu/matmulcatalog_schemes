@@ -1,0 +1,63 @@
+{
+  "lineage_str": "MergeShared(saves=1, MergeShared(saves=1, Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r17/14x30x32-r7298.json,sha256=1f3f3768b2c1a5026f8484103342a319c62a97501f98bb657d8d0dc5a9762b09)))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r17/14x30x32-r7298.json,sha256=1f3f3768b2c1a5026f8484103342a319c62a97501f98bb657d8d0dc5a9762b09)^merge^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [],
+    "groups": [
+      {
+        "axis": "W",
+        "products": [1885, 5608, 6549],
+        "scale": [1, 1, 1],
+        "basisU": [1885, 5608, 6549],
+        "basisV": [1885, 5608],
+        "coefU": [
+          [1, 0, -1],
+          [0, 1, 1]
+        ],
+        "coefV": [
+          [1, 0],
+          [0, 1]
+        ]
+      }
+    ],
+    "child": {
+      "op": "MergeShared",
+      "drop": [],
+      "groups": [
+        {
+          "axis": "V",
+          "products": [2293, 5991],
+          "scale": [1, 1],
+          "basisW": [2293],
+          "basisU": [2293, 5991],
+          "coefW": [
+            [1]
+          ],
+          "coefU": [
+            [1, 1]
+          ]
+        }
+      ],
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r17/14x30x32-r7298.json,sha256=1f3f3768b2c1a5026f8484103342a319c62a97501f98bb657d8d0dc5a9762b09)"}
+    }
+  },
+  "n": [14, 30, 32],
+  "m": 7296,
+  "hash": "9c12124de036db23e93da57ba202d3786a843878617ecd289c4dfdff2318b351",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Below every rank we know for this format and field on 2026-12-30 (this catalog, FMM, Perminov, upstream digests). The base is Orly's pinned scheme at 7298; the 2 saved products are products that already share a factor direction and whose slice has lower rank (MergeShared, recorded), found by the shared-products census. A bound, not an optimum.",
+  "base_attribution": "Aviv Orly 2026 (pinned ⟨14,30,32⟩:7298, known/section32/14x30x32-r7298-orly_2026-fc37130)"
+}
