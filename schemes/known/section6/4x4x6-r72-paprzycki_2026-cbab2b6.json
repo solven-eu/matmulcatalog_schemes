@@ -1,0 +1,38 @@
+{
+  "lineage_str": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=52c63919434c2beca3ca75b2e28707decf68e805,path=schemes/4x4x6_m72_Q.json,sha256=8ed6bed55dc7e265f9c28c6d08f95768a302c39f3e7a034e171bf0fd1ae697ab)",
+  "lineage_compact": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=52c63919434c2beca3ca75b2e28707decf68e805,path=schemes/4x4x6_m72_Q.json,sha256=8ed6bed55dc7e265f9c28c6d08f95768a302c39f3e7a034e171bf0fd1ae697ab)",
+  "lineage": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=52c63919434c2beca3ca75b2e28707decf68e805,path=schemes/4x4x6_m72_Q.json,sha256=8ed6bed55dc7e265f9c28c6d08f95768a302c39f3e7a034e171bf0fd1ae697ab)"},
+  "n": [4, 4, 6],
+  "m": 72,
+  "hash": "cbab2b6786bebaab5cc6f2809e99e4749ceed47212cfb1ae416817997a9abcf2",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "scheme_type": "stub",
+  "commutative": false,
+  "source": "Paprzycki 2026",
+  "year": 2026,
+  "source_paper_url": "https://github.com/compxed/fmm-4x4x6",
+  "source_scheme_url": "https://github.com/compxed/fmm-4x4x6/blob/52c63919434c2beca3ca75b2e28707decf68e805/schemes/4x4x6_m72_Q.json",
+  "original_source_path": "schemes/4x4x6_m72_Q.json",
+  "upstream_mirror": "https://github.com/solven-eu/fmm-4x4x6",
+  "discovery": true,
+  "discovery_note": "Bartosz Paprzycki, A 72-product algorithm for 4 x 4 by 4 x 6 matrix multiplication, 2026, github.com/compxed/fmm-4x4x6 — no licence (pinned only); submitted as issue #120 (https://github.com/solven-eu/matmulcatalog/issues/120). Pinned 2026-12-27 by ImportUpstreamSchemeRepos --pin-large (exact identity over Q on the pinned bytes; coefficients in Z[1/2], denominators 2 and 4, so valid over Q, R, C and F₃ (every odd characteristic), not over Z or F₂ as written; non-commutative bilinear, no product of entries is commuted). Audited 2026-12-27 against every source we know for ⟨4,4,6⟩ in every orientation and every field: FMM-Lille live page 4x4x6.html (2026-12-27): 73 (Smirnov 2023); Perminov status.json (live, 2026-12-27): Q 73 / Z 73 / ZT 73; this catalog (any field, every orientation): 73 (Smirnov 2023 / Kauers & Wood 2025 / Stapleton 2026 / Perminov serendipitous); every other wired repository: none. 72 is strictly below all of them over Q, R, C and F₃ (the prior 73 is held by integer schemes, valid in every characteristic), so discovery: true, credited to Paprzycki 2026 (first public text file in commit 49e53b8, 2026-12-27 07:26 UTC; JSON at the pinned 52c6391). The 72 is a new base construction (48 triangle products from three sign matrices + 12 two-product correction blocks, a one-parameter family specialised at t = 1; CONSTRUCTION.md), not a recombination of catalogued schemes. The upstream README asserts neither optimality nor priority: 72 is an upper bound, not a proven rank.",
+  "verified": true,
+  "verification": "exact identity (Verifier.isExactNonCubic) + random matmul spot-check, run by ImportUpstreamSchemeRepos --pin-large on the pinned bytes (sha256 8ed6bed55dc7e265f9c28c6d08f95768a302c39f3e7a034e171bf0fd1ae697ab)",
+  "notes": "Held upstream, not here: pin-only repository (no licence we read as covering its coefficients, so none is copied). The lineage atom pins commit 52c63919434c2beca3ca75b2e28707decf68e805 and the sha256 of the raw file; replay fetches it from the origin or the solven-eu mirror fork and refuses any other bytes. Bartosz Paprzycki, A 72-product algorithm for 4 x 4 by 4 x 6 matrix multiplication, 2026, github.com/compxed/fmm-4x4x6 — no licence (pinned only).",
+  "upstream_index": "https://raw.githubusercontent.com/compxed/fmm-4x4x6/52c63919434c2beca3ca75b2e28707decf68e805/matmulcatalog-index.json",
+  "upstream_licence": "none",
+  "upstream_citation": "Bartosz Paprzycki, A 72-product algorithm for 4 x 4 by 4 x 6 matrix multiplication, 2026, https://github.com/compxed/fmm-4x4x6",
+  "upstream_sha256": "8ed6bed55dc7e265f9c28c6d08f95768a302c39f3e7a034e171bf0fd1ae697ab",
+  "upstream_construction": "48 triangle products and 12 two-product correction blocks at t = 1",
+  "upstream_note": "Exact over Z[1/2], with input order preserved.",
+  "upstream_contribution": {"published": "2026-12-27", "evidence": "https://github.com/compxed/fmm-4x4x6/blob/49e53b83493c3ffd8424a4236d8399a7ed3f7e5b/schemes/4x4x6_72.txt"}
+}
