@@ -1,0 +1,159 @@
+{
+  "lineage_str": "MergeShared(saves=6, MergeShared(saves=1, Recombination(base=2x2x2, allocA=[4, 3], allocB=[3, 4], allocC=[8, 8], leaves=[3x3x8, Isotropy(4x4x8, P=[[3, 2, 0, 4], [20, 0, 0, 0], [-6, 16, 0, -8], [6, 4, 20, 8]], Q=[[-2, -2, 1, 0], [1, 0, 0, 1], [0, 1, 0, 0], [0, 0, 1, 0]], R=[[1, 0, 1, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0, 0], [0, 0, 0, 0, 0, 1, 1, 1], [0, 0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 0, 0, -1, 0], [0, 0, -1, 0, 0, 0, 1, 0]]), OrientAs(3x4x8, ⟨4,3,8⟩), 3x4x8])))",
+  "lineage_compact": "R[2x2x2; 4,3 | 3,4 | 8,8]^merge^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [],
+    "groups": [
+      {
+        "axis": "V",
+        "products": [56, 68, 150, 162],
+        "scale": [1, 1, 1, 1],
+        "basisW": [56, 68, 150],
+        "basisU": [56, 68, 150, 162],
+        "coefW": [
+          [1, 0, 0],
+          [0, 1, 0],
+          [0, 0, 1]
+        ],
+        "coefU": [
+          [1, 0, 0, 2],
+          [0, 1, 0, -1],
+          [0, 0, 1, 2]
+        ]
+      },
+      {
+        "axis": "V",
+        "products": [80, 174],
+        "scale": [1, 1],
+        "basisW": [80],
+        "basisU": [80, 174],
+        "coefW": [
+          [1]
+        ],
+        "coefU": [
+          [1, -1]
+        ]
+      },
+      {
+        "axis": "V",
+        "products": [126, 221],
+        "scale": [1, 1],
+        "basisW": [126],
+        "basisU": [126, 221],
+        "coefW": [
+          [1]
+        ],
+        "coefU": [
+          [1, -1]
+        ]
+      },
+      {
+        "axis": "V",
+        "products": [132, 227],
+        "scale": [1, 1],
+        "basisW": [132],
+        "basisU": [132, 227],
+        "coefW": [
+          [1]
+        ],
+        "coefU": [
+          [1, -1]
+        ]
+      },
+      {
+        "axis": "V",
+        "products": [136, 231],
+        "scale": [1, 1],
+        "basisW": [136],
+        "basisU": [136, 231],
+        "coefW": [
+          [1]
+        ],
+        "coefU": [
+          [1, -1]
+        ]
+      },
+      {
+        "axis": "V",
+        "products": [144, 239],
+        "scale": [1, 1],
+        "basisW": [144],
+        "basisU": [144, 239],
+        "coefW": [
+          [1]
+        ],
+        "coefU": [
+          [1, -1]
+        ]
+      }
+    ],
+    "child": {
+      "op": "MergeShared",
+      "drop": [88],
+      "groups": [],
+      "child": {
+        "op": "Recombination",
+        "base": {"op": "Atom", "ref": "2x2x2@18678bab163cb42c240e36b948d35b636677ecfbef9c59c484ef94ca395dcdcf"},
+        "allocA": [4, 3],
+        "allocB": [3, 4],
+        "allocC": [8, 8],
+        "leaves": [
+          {"op": "Atom", "ref": "3x3x8@01a9570583f976083bd5b122a963d224941b56b43256c80e7994e5ab8ed58df3"},
+          {
+            "op": "Isotropy",
+            "P": [
+              [3, 2, 0, 4],
+              [20, 0, 0, 0],
+              [-6, 16, 0, -8],
+              [6, 4, 20, 8]
+            ],
+            "Q": [
+              [-2, -2, 1, 0],
+              [1, 0, 0, 1],
+              [0, 1, 0, 0],
+              [0, 0, 1, 0]
+            ],
+            "R": [
+              [1, 0, 1, 0, 0, 0, 0, 0],
+              [0, 1, 0, 0, 0, 0, 0, 0],
+              [0, 0, 0, 0, 1, 0, 0, 0],
+              [0, 0, 0, 1, 0, 0, 0, 0],
+              [0, 0, 0, 0, 0, 1, 1, 1],
+              [0, 0, 0, 0, 0, 1, 0, 0],
+              [0, 0, 0, 0, 0, 0, -1, 0],
+              [0, 0, -1, 0, 0, 0, 1, 0]
+            ],
+            "child": {"op": "Atom", "ref": "4x4x8@6a277a8248cf6903a515ff63c9f93054a34ce9d56c92360a39998820456c3a02"}
+          },
+          {
+            "op": "OrientAs",
+            "n": 4,
+            "m": 3,
+            "p": 8,
+            "axisMap": "mnp",
+            "child": {"op": "Atom", "ref": "3x4x8@06fb8f8221a9b3c995bac0bc8ea0a1b137010988472b841304742916551f0fe6"}
+          },
+          {"op": "Atom", "ref": "3x4x8@06fb8f8221a9b3c995bac0bc8ea0a1b137010988472b841304742916551f0fe6"}
+        ]
+      }
+    }
+  },
+  "n": [7, 7, 16],
+  "m": 534,
+  "hash": "26682cfcc5bf192e5903ca6be7a4ab2c9cf94ef78412dcb1e466785609ae1c18",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Below every rank we know for this format and field on 2026-12-30 (this catalog incl. its FMM, Perminov and Aviv Orly pins; FMM/Perminov comparison tables; Orly's releases r01-r10 and issues #32-#47). A kin-row reduction of an uneven block recombination (leaf changes of basis + recorded MergeShared). A bound, not an optimum."
+}

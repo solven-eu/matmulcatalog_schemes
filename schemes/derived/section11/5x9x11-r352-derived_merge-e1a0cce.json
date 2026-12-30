@@ -1,0 +1,102 @@
+{
+  "lineage_str": "MergeShared(saves=1, Recombination(base=2x2x2, allocA=[2, 3], allocB=[4, 5], allocC=[5, 6], leaves=[Isotropy(3x5x6, P=[[0, 0, 1], [1, 0, 1], [0, 1, 0]], Q=[[1, 0, 0, 0, 0], [0, 0, 0, 1, 0], [0, 1, 0, 0, 0], [0, 0, 1, 0, 0], [0, 0, 0, 0, 1]], R=[[1, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0], [0, 0, 0, 0, 1, 0], [0, 0, 1, 0, 0, 0], [0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 1, 1]]), 2x4x5, 2x5x5, Isotropy(3x4x6, P=[[1, 0, 1], [1, 0, 0], [0, 1, 0]], Q=[[1, 0, 0, 1], [0, 1, 0, -1], [0, 0, 0, -1], [0, 0, 1, 0]], R=[[1, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0], [0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 0, 1], [0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 1, 0]]), 2x5x6, 3x5x5]))",
+  "lineage_compact": "R[2x2x2; 2,3 | 4,5 | 5,6]^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [],
+    "groups": [
+      {
+        "axis": "U",
+        "products": [5, 55, 167],
+        "scale": [1, 1, 1],
+        "basisV": [5, 55, 167],
+        "basisW": [5, 55],
+        "coefV": [
+          [1, 0, "1/2"],
+          [0, 1, 0]
+        ],
+        "coefW": [
+          [1, 0],
+          [0, 1]
+        ]
+      }
+    ],
+    "child": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "2x2x2@511df05a3ffd9cf84f7ee974aeef13b93dd09878bccf8186f5323563ced1804a"},
+      "allocA": [2, 3],
+      "allocB": [4, 5],
+      "allocC": [5, 6],
+      "leaves": [
+        {
+          "op": "Isotropy",
+          "P": [
+            [0, 0, 1],
+            [1, 0, 1],
+            [0, 1, 0]
+          ],
+          "Q": [
+            [1, 0, 0, 0, 0],
+            [0, 0, 0, 1, 0],
+            [0, 1, 0, 0, 0],
+            [0, 0, 1, 0, 0],
+            [0, 0, 0, 0, 1]
+          ],
+          "R": [
+            [1, 0, 0, 0, 0, 0],
+            [0, 1, 0, 0, 0, 0],
+            [0, 0, 0, 0, 1, 0],
+            [0, 0, 1, 0, 0, 0],
+            [0, 0, 0, 1, 0, 0],
+            [0, 0, 0, 0, 1, 1]
+          ],
+          "child": {"op": "Atom", "ref": "3x5x6@14be9c3dfa770a18656d8a9d2a6fd1a44160be1d35357a3a25f63bb657dde36a"}
+        },
+        {"op": "Atom", "ref": "2x4x5@6216e1524c45656324cbdfd4107eab950cdff4a85a8c97d03d92c1adf609a69f"},
+        {"op": "Atom", "ref": "2x5x5@8aea8c8e0d2e515fe0f5ae849f6ab9fb8df5f49d982356a4beb01cf12a4c9272"},
+        {
+          "op": "Isotropy",
+          "P": [
+            [1, 0, 1],
+            [1, 0, 0],
+            [0, 1, 0]
+          ],
+          "Q": [
+            [1, 0, 0, 1],
+            [0, 1, 0, -1],
+            [0, 0, 0, -1],
+            [0, 0, 1, 0]
+          ],
+          "R": [
+            [1, 0, 0, 0, 0, 0],
+            [0, 1, 0, 0, 0, 0],
+            [0, 0, 1, 0, 0, 0],
+            [0, 0, 0, 0, 0, 1],
+            [0, 0, 0, 1, 0, 0],
+            [0, 0, 0, 0, 1, 0]
+          ],
+          "child": {"op": "Atom", "ref": "3x4x6@c1978684ff0f1dfec470f9b9e468e0874af004bc698ade1ebde8ecd21a160447"}
+        },
+        {"op": "Atom", "ref": "2x5x6@7387644c00edd448523048dd673ee5164f6c61482e949675759d2b55339c20dd"},
+        {"op": "Atom", "ref": "3x5x5@c249478f6b947d04a11be3ed183b467b322330ddaceb2a86e21b032a708979af"}
+      ]
+    }
+  },
+  "n": [5, 9, 11],
+  "m": 352,
+  "hash": "e1a0cce3edd0896103bf6a7669167d651e202fe9e3049e2079b12cab1d036c51",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Below every rank we know for this format and field on 2026-12-30 (this catalog incl. its FMM, Perminov and Aviv Orly pins; FMM/Perminov comparison tables; Orly's releases r01-r10 and issues #32-#47). A kin-row reduction of an uneven block recombination (leaf changes of basis + recorded MergeShared). A bound, not an optimum."
+}

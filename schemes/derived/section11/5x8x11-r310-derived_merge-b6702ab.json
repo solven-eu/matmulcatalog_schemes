@@ -1,0 +1,87 @@
+{
+  "lineage_str": "MergeShared(saves=1, MergeShared(saves=1, Recombination(base=OrientAs(2x2x2, ⟨2,2,2⟩), allocA=[2, 3], allocB=[4, 4], allocC=[5, 6], leaves=[Isotropy(3x4x6, P=[[0, 0, 2], [1, 0, 0], [0, 1, 0]], Q=[[1, 0, 0, 1], [0, -1, -1, -1], [0, 1, 0, 0], [0, 0, 1, -1]], R=[[1, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0], [0, 0, 0, 0, 0, 1], [0, 0, 1, 0, 0, 0], [0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 1, 0]]), 2x4x5, 3x4x5, 2x4x6])))",
+  "lineage_compact": "R[2x2x2→⟨2,2,2⟩; 2,3 | 4,4 | 5,6]^merge^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [],
+    "groups": [
+      {
+        "axis": "U",
+        "products": [32, 250],
+        "scale": [1, -1],
+        "basisV": [32],
+        "basisW": [32, 250],
+        "coefV": [
+          [1]
+        ],
+        "coefW": [
+          [1, -1]
+        ]
+      }
+    ],
+    "child": {
+      "op": "MergeShared",
+      "drop": [233],
+      "groups": [],
+      "child": {
+        "op": "Recombination",
+        "base": {
+          "op": "OrientAs",
+          "n": 2,
+          "m": 2,
+          "p": 2,
+          "axisMap": "pnm",
+          "child": {"op": "Atom", "ref": "2x2x2@e498eb765d2b42757781b5e256bb19d73cf41c6395314a6b5186b7091cca1884"}
+        },
+        "allocA": [2, 3],
+        "allocB": [4, 4],
+        "allocC": [5, 6],
+        "leaves": [
+          {
+            "op": "Isotropy",
+            "P": [
+              [0, 0, 2],
+              [1, 0, 0],
+              [0, 1, 0]
+            ],
+            "Q": [
+              [1, 0, 0, 1],
+              [0, -1, -1, -1],
+              [0, 1, 0, 0],
+              [0, 0, 1, -1]
+            ],
+            "R": [
+              [1, 0, 0, 0, 0, 0],
+              [0, 1, 0, 0, 0, 0],
+              [0, 0, 0, 0, 0, 1],
+              [0, 0, 1, 0, 0, 0],
+              [0, 0, 0, 1, 0, 0],
+              [0, 0, 0, 0, 1, 0]
+            ],
+            "child": {"op": "Atom", "ref": "3x4x6@c1978684ff0f1dfec470f9b9e468e0874af004bc698ade1ebde8ecd21a160447"}
+          },
+          {"op": "Atom", "ref": "2x4x5@6216e1524c45656324cbdfd4107eab950cdff4a85a8c97d03d92c1adf609a69f"},
+          {"op": "Atom", "ref": "3x4x5@81f2a2f4fce1e66b1e6b993511f2e0d678f6f6c8948eef4f102cc4c04989bfba"},
+          {"op": "Atom", "ref": "2x4x6@573a23f06416ea9029fc79711540c0f9d3718ee43b8ac78d3c33fb6cb7dc5d86"}
+        ]
+      }
+    }
+  },
+  "n": [5, 8, 11],
+  "m": 310,
+  "hash": "b6702ab269e7b37ca030e1ba9ded81a49716bf0eefcf2c6e29a165091024e283",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Below every rank we know for this format and field on 2026-12-30 (this catalog incl. its FMM, Perminov and Aviv Orly pins; FMM/Perminov comparison tables; Orly's releases r01-r10 and issues #32-#47). A kin-row reduction of an uneven block recombination (leaf changes of basis + recorded MergeShared). A bound, not an optimum."
+}
