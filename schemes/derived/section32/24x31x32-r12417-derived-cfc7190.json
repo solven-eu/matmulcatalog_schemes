@@ -1,0 +1,31 @@
+{
+  "lineage_str": "SumInner(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/7x24x32-r3246.json,sha256=cc201c3638c4a330e8a40197cb951cc7cf23149096975ee7118b56da6f18c4d7), ⟨24,7,32⟩), 24x24x32)",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/7x24x32-r3246.json,sha256=cc201c3638c4a330e8a40197cb951cc7cf23149096975ee7118b56da6f18c4d7)→⟨24,7,32⟩ +m 24x24x32",
+  "lineage": {
+    "op": "SumInner",
+    "left": {
+      "op": "OrientAs",
+      "n": 24,
+      "m": 7,
+      "p": 32,
+      "axisMap": "mnp",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/7x24x32-r3246.json,sha256=cc201c3638c4a330e8a40197cb951cc7cf23149096975ee7118b56da6f18c4d7)"}
+    },
+    "right": {"op": "Atom", "ref": "24x24x32@b786a99806fc337cb9133d59d6ee764efe89bbdd8847b09401ddeae7925e3c8c"}
+  },
+  "n": [24, 31, 32],
+  "m": 12417,
+  "hash": "cfc71905f759e4e71afaa4cf1e93ee9e0c97b08ab569d74e2125d14ac37c7b79",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

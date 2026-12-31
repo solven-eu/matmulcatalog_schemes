@@ -1,0 +1,55 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(ConcatRows(OrientAs(3x3x5, ⟨5,3,3⟩), OrientAs(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ⟨6,3,3⟩)), ⟨3,11,3⟩), 3x11x16)",
+  "lineage_compact": "3x3x5→⟨5,3,3⟩ +n 3x3x7 ∖[||0]→⟨6,3,3⟩→⟨3,11,3⟩ +p 3x11x16",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 11,
+      "p": 3,
+      "axisMap": "pnm",
+      "child": {
+        "op": "ConcatRows",
+        "top": {
+          "op": "OrientAs",
+          "n": 5,
+          "m": 3,
+          "p": 3,
+          "axisMap": "pnm",
+          "child": {"op": "Atom", "ref": "3x3x5@3895b40"}
+        },
+        "bottom": {
+          "op": "OrientAs",
+          "n": 6,
+          "m": 3,
+          "p": 3,
+          "axisMap": "pnm",
+          "child": {
+            "op": "Project",
+            "keepN": [0, 1, 2],
+            "keepM": [0, 1, 2],
+            "keepP": [1, 2, 3, 4, 5, 6],
+            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+          }
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "3x11x16@d08108b"}
+  },
+  "n": [3, 11, 19],
+  "m": 459,
+  "hash": "c8d683e27877e59638fd4a4ac97efbef7829bc07cd9075565f529af797316573",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

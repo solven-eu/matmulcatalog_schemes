@@ -1,0 +1,41 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/13x15x16_m1885_ZT.json,sha256=94566905b66ecd591cad4e0ca041c411eb66c7bbe2912359869ca8934a0660b4), ⟨15,16,13⟩), Recombination(base=4x4x4, allocA=[4, 4, 4, 3], allocB=[4, 4, 4, 4], allocC=[4, 4, 4, 4], leaves=[4x4x4, 3x4x4]))",
+  "lineage_compact": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/13x15x16_m1885_ZT.json,sha256=94566905b66ecd591cad4e0ca041c411eb66c7bbe2912359869ca8934a0660b4)→⟨15,16,13⟩ +p R[4x4x4; 4,4,4,3 | 4,4,4,4 | 4,4,4,4]",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 15,
+      "m": 16,
+      "p": 13,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/13x15x16_m1885_ZT.json,sha256=94566905b66ecd591cad4e0ca041c411eb66c7bbe2912359869ca8934a0660b4)"}
+    },
+    "right": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "4x4x4@743622ef376f55635025464ce1d1a611136b0a7112c176e83323eebc5a6b4977"},
+      "allocA": [4, 4, 4, 3],
+      "allocB": [4, 4, 4, 4],
+      "allocC": [4, 4, 4, 4],
+      "leaves": [
+        {"op": "Atom", "ref": "4x4x4@258e5b7"},
+        {"op": "Atom", "ref": "3x4x4@4b631ff"}
+      ]
+    }
+  },
+  "n": [15, 16, 29],
+  "m": 4022,
+  "hash": "ddaff2ecddc10615ace5e90d6bdce1e48f874f6e622f3f0f9051753ee1925533",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

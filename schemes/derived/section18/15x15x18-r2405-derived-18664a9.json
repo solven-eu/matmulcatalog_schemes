@@ -1,0 +1,58 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(ConcatCols(naive-2x15x1, OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x14x15-r301.json,sha256=1191d0b0ab86c17b2a9555e5748f7f9924511adf8eb41fb5e295f3333b5c4f5a), ⟨2,15,14⟩)), ⟨15,15,2⟩), Recombination(base=4x4x4, allocA=[3, 4, 4, 4], allocB=[4, 4, 4, 3], allocC=[4, 4, 4, 4], leaves=[3x4x4, 4x4x4, Transpose(3x4x4, perm=\"ABC->CAB\"), 3x3x4]))",
+  "lineage_compact": "naive-2x15x1 +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x14x15-r301.json,sha256=1191d0b0ab86c17b2a9555e5748f7f9924511adf8eb41fb5e295f3333b5c4f5a)→⟨2,15,14⟩→⟨15,15,2⟩ +p R[4x4x4; 3,4,4,4 | 4,4,4,3 | 4,4,4,4]",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 15,
+      "m": 15,
+      "p": 2,
+      "axisMap": "mpn",
+      "child": {
+        "op": "ConcatCols",
+        "left": {"op": "Atom", "ref": "naive-2x15x1"},
+        "right": {
+          "op": "OrientAs",
+          "n": 2,
+          "m": 15,
+          "p": 14,
+          "axisMap": "npm",
+          "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x14x15-r301.json,sha256=1191d0b0ab86c17b2a9555e5748f7f9924511adf8eb41fb5e295f3333b5c4f5a)"}
+        }
+      }
+    },
+    "right": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "4x4x4@258e5b742a965bc136b44e611764442f715fc56d62753327fe64069757bdb62d"},
+      "allocA": [3, 4, 4, 4],
+      "allocB": [4, 4, 4, 3],
+      "allocC": [4, 4, 4, 4],
+      "leaves": [
+        {"op": "Atom", "ref": "3x4x4@4b631ff"},
+        {"op": "Atom", "ref": "4x4x4@258e5b7"},
+        {
+          "op": "Transpose",
+          "perm": "ABC->CAB",
+          "child": {"op": "Atom", "ref": "3x4x4@4b631ff"}
+        },
+        {"op": "Atom", "ref": "3x3x4@718d01f"}
+      ]
+    }
+  },
+  "n": [15, 15, 18],
+  "m": 2405,
+  "hash": "18664a976797940ef3855dbd9fd0c7044b4ec94b8b847b659af6671ddb3b1dd0",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

@@ -1,0 +1,38 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=riorio3/fmm-records-2026,class=Q,commit=798933ed67ed471147c9f7d53e5b4c2ce632c42f,path=schemes/4x26x32_m2064_Q.json.gz,sha256=ea915dc603e290d4de495438e5f7ab780c965bae8e52ae18aa0ebc2ebc9ed70a), ⟨26,32,4⟩), OrientAs(26x28x32, ⟨26,32,28⟩))",
+  "lineage_compact": "Upstream(repo=riorio3/fmm-records-2026,class=Q,commit=798933ed67ed471147c9f7d53e5b4c2ce632c42f,path=schemes/4x26x32_m2064_Q.json.gz,sha256=ea915dc603e290d4de495438e5f7ab780c965bae8e52ae18aa0ebc2ebc9ed70a)→⟨26,32,4⟩ +p 26x28x32→⟨26,32,28⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 26,
+      "m": 32,
+      "p": 4,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=riorio3/fmm-records-2026,class=Q,commit=798933ed67ed471147c9f7d53e5b4c2ce632c42f,path=schemes/4x26x32_m2064_Q.json.gz,sha256=ea915dc603e290d4de495438e5f7ab780c965bae8e52ae18aa0ebc2ebc9ed70a)"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 26,
+      "m": 32,
+      "p": 28,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "26x28x32@dc12b4df5fec43ac119a56bf6c5edb765217e05374c712d70e5194e5aaf6b546"}
+    }
+  },
+  "n": [26, 32, 32],
+  "m": 13507,
+  "hash": "3d110415eb1553f4f14bc98ed21822c5132a14e9e3d8ec8f4bdb017e8eff8382",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

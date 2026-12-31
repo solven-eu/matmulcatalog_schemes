@@ -1,0 +1,46 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Serendipitous(2x3x7 ⊗ ⟨4,4,2⟩), ⟨8,14,12⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/8x14x15-r1056.json,sha256=355d91b2d9ce159bea61758554cbf230185ce58d9b919f20f13196b99c03815d))",
+  "lineage_compact": "2x3x7 ⊗ˢ⟨4,4,2⟩→⟨8,14,12⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/8x14x15-r1056.json,sha256=355d91b2d9ce159bea61758554cbf230185ce58d9b919f20f13196b99c03815d)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 8,
+      "m": 14,
+      "p": 12,
+      "axisMap": "npm",
+      "child": {
+        "op": "SerendipitousProduct",
+        "n2": 4,
+        "m2": 4,
+        "p2": 2,
+        "base": {"op": "Atom", "ref": "2x3x7@129ebee"},
+        "innerPins": {
+          "4x4x2": {
+            "op": "Transpose",
+            "perm": "ABC->BCA",
+            "child": {"op": "Atom", "ref": "2x4x4@8e5986a"}
+          },
+          "4x4x4": {"op": "Atom", "ref": "4x4x4@929db4e"},
+          "4x4x6": {"op": "Atom", "ref": "4x4x6@5bb1a46"}
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r18/8x14x15-r1056.json,sha256=355d91b2d9ce159bea61758554cbf230185ce58d9b919f20f13196b99c03815d)"}
+  },
+  "n": [8, 14, 27],
+  "m": 1899,
+  "hash": "afd52dc91c68f5a33a6b8049e1cc4177b2c54145dc92e764da7699ec2c34d6f6",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

@@ -1,0 +1,42 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(ConcatCols(OrientAs(3x3x5, ⟨3,5,3⟩), 3x5x8), ⟨3,11,5⟩), 3x11x16)",
+  "lineage_compact": "3x3x5→⟨3,5,3⟩ +p 3x5x8→⟨3,11,5⟩ +p 3x11x16",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 11,
+      "p": 5,
+      "axisMap": "npm",
+      "child": {
+        "op": "ConcatCols",
+        "left": {
+          "op": "OrientAs",
+          "n": 3,
+          "m": 5,
+          "p": 3,
+          "axisMap": "mpn",
+          "child": {"op": "Atom", "ref": "3x3x5@3895b40"}
+        },
+        "right": {"op": "Atom", "ref": "3x5x8@8be898b"}
+      }
+    },
+    "right": {"op": "Atom", "ref": "3x11x16@d08108b"}
+  },
+  "n": [3, 11, 21],
+  "m": 509,
+  "hash": "4574a016ff0c840c250d9813427700646bcc4bf554ab327c42eefd877291011d",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

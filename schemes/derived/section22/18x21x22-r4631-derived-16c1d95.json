@@ -1,0 +1,38 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(2x18x21, ⟨18,21,2⟩), OrientAs(Upstream(repo=gsidebottom/mat_mul,class=Q,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=large/18x20x21_4073_rational/18x20x21_m4073_Q.json.gz,sha256=d6c60f5bcb745aa4f39636b1cccb1d9428cc66b364932df15afd0a7cba0bde5a), ⟨18,21,20⟩))",
+  "lineage_compact": "2x18x21→⟨18,21,2⟩ +p Upstream(repo=gsidebottom/mat_mul,class=Q,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=large/18x20x21_4073_rational/18x20x21_m4073_Q.json.gz,sha256=d6c60f5bcb745aa4f39636b1cccb1d9428cc66b364932df15afd0a7cba0bde5a)→⟨18,21,20⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 18,
+      "m": 21,
+      "p": 2,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "2x18x21@78f15fb34f7ee6b076f17bd34b6b16ae7badf48988a19d4302c85b1c4aa088f3"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 18,
+      "m": 21,
+      "p": 20,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=gsidebottom/mat_mul,class=Q,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=large/18x20x21_4073_rational/18x20x21_m4073_Q.json.gz,sha256=d6c60f5bcb745aa4f39636b1cccb1d9428cc66b364932df15afd0a7cba0bde5a)"}
+    }
+  },
+  "n": [18, 21, 22],
+  "m": 4631,
+  "hash": "16c1d958ef63178acbf59397e078604d06c86667163832ae8a3b2593f75517ed",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

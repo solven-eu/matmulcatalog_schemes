@@ -1,0 +1,42 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(KronProduct(naive-1x1x3, OrientAs(3x3x6, ⟨3,6,3⟩)), ⟨3,9,6⟩), 3x9x15)",
+  "lineage_compact": "naive-1x1x3 ⊗ 3x3x6→⟨3,6,3⟩→⟨3,9,6⟩ +p 3x9x15",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 9,
+      "p": 6,
+      "axisMap": "npm",
+      "child": {
+        "op": "KronProduct",
+        "outer": {"op": "Atom", "ref": "naive-1x1x3"},
+        "inner": {
+          "op": "OrientAs",
+          "n": 3,
+          "m": 6,
+          "p": 3,
+          "axisMap": "mpn",
+          "child": {"op": "Atom", "ref": "3x3x6@d246191"}
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "3x9x15@fd99b88"}
+  },
+  "n": [3, 9, 21],
+  "m": 419,
+  "hash": "b49f2be0a61990377c799a01d3bf961c60fd32e3e044d1c21dc42fc9108e6f5e",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

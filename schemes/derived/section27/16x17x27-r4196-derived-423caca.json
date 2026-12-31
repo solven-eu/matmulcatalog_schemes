@@ -1,0 +1,38 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r19/11x16x17-r1811.json,sha256=c3238fc4302559c5addf6274c9e75f9dd84189886f9ece330ebb89b5f8346337), ⟨16,17,11⟩), OrientAs(Upstream(repo=heht24-cyber/fmm-oblique-records,class=Q,commit=8822c8e8dcb56e1a53a3cdc243ba14bba4d840bd,path=schemes_large/16x16x17_m2385_Q.json.gz,sha256=bebfec4569b8b34412b93a0a75e5e5279762ef1c6395f8e8b63efbbec7d0e110), ⟨16,17,16⟩))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r19/11x16x17-r1811.json,sha256=c3238fc4302559c5addf6274c9e75f9dd84189886f9ece330ebb89b5f8346337)→⟨16,17,11⟩ +p Upstream(repo=heht24-cyber/fmm-oblique-records,class=Q,commit=8822c8e8dcb56e1a53a3cdc243ba14bba4d840bd,path=schemes_large/16x16x17_m2385_Q.json.gz,sha256=bebfec4569b8b34412b93a0a75e5e5279762ef1c6395f8e8b63efbbec7d0e110)→⟨16,17,16⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 16,
+      "m": 17,
+      "p": 11,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r19/11x16x17-r1811.json,sha256=c3238fc4302559c5addf6274c9e75f9dd84189886f9ece330ebb89b5f8346337)"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 16,
+      "m": 17,
+      "p": 16,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=heht24-cyber/fmm-oblique-records,class=Q,commit=8822c8e8dcb56e1a53a3cdc243ba14bba4d840bd,path=schemes_large/16x16x17_m2385_Q.json.gz,sha256=bebfec4569b8b34412b93a0a75e5e5279762ef1c6395f8e8b63efbbec7d0e110)"}
+    }
+  },
+  "n": [16, 17, 27],
+  "m": 4196,
+  "hash": "423cacaba68a385904725858622fa4552686592842cb8fd854eb79865471f5cb",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

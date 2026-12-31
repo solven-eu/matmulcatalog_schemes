@@ -1,0 +1,28 @@
+{
+  "lineage_str": "ConcatCols(SumInner(3x5x8, 3x5x8), 3x10x16)",
+  "lineage_compact": "3x5x8 +m 3x5x8 +p 3x10x16",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "SumInner",
+      "left": {"op": "Atom", "ref": "3x5x8@8be898b"},
+      "right": {"op": "Atom", "ref": "3x5x8@8be898b"}
+    },
+    "right": {"op": "Atom", "ref": "3x10x16@3aca7b2"}
+  },
+  "n": [3, 10, 24],
+  "m": 529,
+  "hash": "d7e7702cbc8abe19807444c6d0d5c0b80ca28bca75226e86e574fbb23dd5d3b1",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

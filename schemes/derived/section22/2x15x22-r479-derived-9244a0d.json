@@ -1,0 +1,101 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(ConcatCols(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), ConcatCols(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), ConcatCols(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), ConcatCols(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), ConcatCols(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), ConcatCols(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), ConcatCols(naive-2x2x1, Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2])))))))), ⟨2,15,2⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/2x15x20-r426.json,sha256=4d7eedf9e5557d58739002c07050bbea231a4e8ed172e1bca4e370064cb42386))",
+  "lineage_compact": "2x2x3 ∖[||0] +p 2x2x3 ∖[||0] +p 2x2x3 ∖[||0] +p 2x2x3 ∖[||0] +p 2x2x3 ∖[||0] +p 2x2x3 ∖[||0] +p naive-2x2x1 +p 2x2x3 ∖[||0]→⟨2,15,2⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/2x15x20-r426.json,sha256=4d7eedf9e5557d58739002c07050bbea231a4e8ed172e1bca4e370064cb42386)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 2,
+      "m": 15,
+      "p": 2,
+      "axisMap": "mpn",
+      "child": {
+        "op": "ConcatCols",
+        "left": {
+          "op": "Project",
+          "keepN": [0, 1],
+          "keepM": [0, 1],
+          "keepP": [1, 2],
+          "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+        },
+        "right": {
+          "op": "ConcatCols",
+          "left": {
+            "op": "Project",
+            "keepN": [0, 1],
+            "keepM": [0, 1],
+            "keepP": [1, 2],
+            "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+          },
+          "right": {
+            "op": "ConcatCols",
+            "left": {
+              "op": "Project",
+              "keepN": [0, 1],
+              "keepM": [0, 1],
+              "keepP": [1, 2],
+              "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+            },
+            "right": {
+              "op": "ConcatCols",
+              "left": {
+                "op": "Project",
+                "keepN": [0, 1],
+                "keepM": [0, 1],
+                "keepP": [1, 2],
+                "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+              },
+              "right": {
+                "op": "ConcatCols",
+                "left": {
+                  "op": "Project",
+                  "keepN": [0, 1],
+                  "keepM": [0, 1],
+                  "keepP": [1, 2],
+                  "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+                },
+                "right": {
+                  "op": "ConcatCols",
+                  "left": {
+                    "op": "Project",
+                    "keepN": [0, 1],
+                    "keepM": [0, 1],
+                    "keepP": [1, 2],
+                    "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+                  },
+                  "right": {
+                    "op": "ConcatCols",
+                    "left": {"op": "Atom", "ref": "naive-2x2x1"},
+                    "right": {
+                      "op": "Project",
+                      "keepN": [0, 1],
+                      "keepM": [0, 1],
+                      "keepP": [1, 2],
+                      "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/2x15x20-r426.json,sha256=4d7eedf9e5557d58739002c07050bbea231a4e8ed172e1bca4e370064cb42386)"}
+  },
+  "n": [2, 15, 22],
+  "m": 479,
+  "hash": "9244a0d04952dadd739505407095b38727032de102937426f4b0c12be9520ee8",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

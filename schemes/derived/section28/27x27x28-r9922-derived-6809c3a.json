@@ -1,0 +1,38 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Q,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-2x27x27_m1094.json,sha256=31fdb2ff21c6135ed191b488e951c00ec8994de8cfc4562da05a2c66c26f3d4a), ⟨27,27,2⟩), OrientAs(Upstream(repo=gsidebottom/mat_mul,class=Q,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=large/26x27x27_8828_rational/26x27x27_m8828_Q.json.gz,sha256=baf905d8106f858e54d2410281d503645550fab0269351fcf328d9a28a1ada44), ⟨27,27,26⟩))",
+  "lineage_compact": "Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Q,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-2x27x27_m1094.json,sha256=31fdb2ff21c6135ed191b488e951c00ec8994de8cfc4562da05a2c66c26f3d4a)→⟨27,27,2⟩ +p Upstream(repo=gsidebottom/mat_mul,class=Q,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=large/26x27x27_8828_rational/26x27x27_m8828_Q.json.gz,sha256=baf905d8106f858e54d2410281d503645550fab0269351fcf328d9a28a1ada44)→⟨27,27,26⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 27,
+      "m": 27,
+      "p": 2,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Q,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-2x27x27_m1094.json,sha256=31fdb2ff21c6135ed191b488e951c00ec8994de8cfc4562da05a2c66c26f3d4a)"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 27,
+      "m": 27,
+      "p": 26,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=gsidebottom/mat_mul,class=Q,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=large/26x27x27_8828_rational/26x27x27_m8828_Q.json.gz,sha256=baf905d8106f858e54d2410281d503645550fab0269351fcf328d9a28a1ada44)"}
+    }
+  },
+  "n": [27, 27, 28],
+  "m": 9922,
+  "hash": "6809c3a25b316a9cea5e94108247caf60003930707f220fbaf09b04c9251d574",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

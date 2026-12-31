@@ -1,0 +1,38 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/9x21x23-r2472.json,sha256=cba365d5d5f3802f47227ff824cac9fd0bda058e6e1cc79189c721beeb20ec3c), ⟨21,23,9⟩), OrientAs(Upstream(repo=heht24-cyber/fmm-oblique-records,class=Q,commit=8822c8e8dcb56e1a53a3cdc243ba14bba4d840bd,path=schemes_large/21x22x23_m5333_Q.json.gz,sha256=07d77b5ca38aa2d357e3f8179c9c5f6c3735583ba5b387cada2a0ab39c976722), ⟨21,23,22⟩))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/9x21x23-r2472.json,sha256=cba365d5d5f3802f47227ff824cac9fd0bda058e6e1cc79189c721beeb20ec3c)→⟨21,23,9⟩ +p Upstream(repo=heht24-cyber/fmm-oblique-records,class=Q,commit=8822c8e8dcb56e1a53a3cdc243ba14bba4d840bd,path=schemes_large/21x22x23_m5333_Q.json.gz,sha256=07d77b5ca38aa2d357e3f8179c9c5f6c3735583ba5b387cada2a0ab39c976722)→⟨21,23,22⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 21,
+      "m": 23,
+      "p": 9,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/9x21x23-r2472.json,sha256=cba365d5d5f3802f47227ff824cac9fd0bda058e6e1cc79189c721beeb20ec3c)"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 21,
+      "m": 23,
+      "p": 22,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=heht24-cyber/fmm-oblique-records,class=Q,commit=8822c8e8dcb56e1a53a3cdc243ba14bba4d840bd,path=schemes_large/21x22x23_m5333_Q.json.gz,sha256=07d77b5ca38aa2d357e3f8179c9c5f6c3735583ba5b387cada2a0ab39c976722)"}
+    }
+  },
+  "n": [21, 23, 31],
+  "m": 7805,
+  "hash": "6d790a8432dc24f219c906e2d89a6aac2d7a9b3b8be5332ab25e06a0f0e1c028",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

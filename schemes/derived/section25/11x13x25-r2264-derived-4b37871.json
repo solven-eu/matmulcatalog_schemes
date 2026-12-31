@@ -1,0 +1,51 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=MerlijnW70/fmm-schemes,class=ZT,commit=e4c499ff6bd5ac7d7d58d35eccce9947c56888ec,path=schemes/9x11x13_m833_ZT.json,sha256=58003946546bf46b8af67fdab6a77140049e6aaea9d0901b92e1e775fac241a6), ⟨11,13,9⟩), Recombination(base=3x3x4, allocA=[4, 4, 3], allocB=[4, 5, 4], allocC=[4, 4, 4, 4], leaves=[4x4x4, 3x4x4, Transpose(4x4x5, perm=\"ABC->BCA\"), Transpose(3x4x5, perm=\"ABC->ACB\")]))",
+  "lineage_compact": "Upstream(repo=MerlijnW70/fmm-schemes,class=ZT,commit=e4c499ff6bd5ac7d7d58d35eccce9947c56888ec,path=schemes/9x11x13_m833_ZT.json,sha256=58003946546bf46b8af67fdab6a77140049e6aaea9d0901b92e1e775fac241a6)→⟨11,13,9⟩ +p R[3x3x4; 4,4,3 | 4,5,4 | 4,4,4,4]",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 11,
+      "m": 13,
+      "p": 9,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=MerlijnW70/fmm-schemes,class=ZT,commit=e4c499ff6bd5ac7d7d58d35eccce9947c56888ec,path=schemes/9x11x13_m833_ZT.json,sha256=58003946546bf46b8af67fdab6a77140049e6aaea9d0901b92e1e775fac241a6)"}
+    },
+    "right": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "3x3x4@718d01fdc3be70cc5c9ab492c8db771ac9df293d05d2b8e95db5e1f764f2c466"},
+      "allocA": [4, 4, 3],
+      "allocB": [4, 5, 4],
+      "allocC": [4, 4, 4, 4],
+      "leaves": [
+        {"op": "Atom", "ref": "4x4x4@258e5b7"},
+        {"op": "Atom", "ref": "3x4x4@4b631ff"},
+        {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "4x4x5@e7a8ee8"}
+        },
+        {
+          "op": "Transpose",
+          "perm": "ABC->ACB",
+          "child": {"op": "Atom", "ref": "3x4x5@6ff64e1"}
+        }
+      ]
+    }
+  },
+  "n": [11, 13, 25],
+  "m": 2264,
+  "hash": "4b37871b94743886bab63ff71261589138ad04a0d90e1df0c8c3b29562ab01b2",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

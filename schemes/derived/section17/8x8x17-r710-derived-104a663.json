@@ -1,0 +1,38 @@
+{
+  "lineage_str": "ConcatCols(KronProduct(2x2x2, 4x4x4), Recombination(base=2x2x2, allocA=[4, 4], allocB=[4, 4], allocC=[5, 4], leaves=[4x4x4, 4x4x5]))",
+  "lineage_compact": "2x2x2 ⊗ 4x4x4 +p R[2x2x2; 4,4 | 4,4 | 5,4]",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "KronProduct",
+      "outer": {"op": "Atom", "ref": "2x2x2@89207d8"},
+      "inner": {"op": "Atom", "ref": "4x4x4@258e5b7"}
+    },
+    "right": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "2x2x2@89207d8e0b060a4b390efca352393f981015466eaf0abb3a1a87df055b1a5a71"},
+      "allocA": [4, 4],
+      "allocB": [4, 4],
+      "allocC": [5, 4],
+      "leaves": [
+        {"op": "Atom", "ref": "4x4x4@258e5b7"},
+        {"op": "Atom", "ref": "4x4x5@e7a8ee8"}
+      ]
+    }
+  },
+  "n": [8, 8, 17],
+  "m": 710,
+  "hash": "104a663097494e4e01bf2785a6458a8f2d9cce59c78b045a2e186de1256b7f78",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

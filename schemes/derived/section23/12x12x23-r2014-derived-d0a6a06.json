@@ -1,0 +1,45 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Recombination(base=2x3x3, allocA=[3, 4], allocB=[4, 4, 4], allocC=[4, 4, 4], leaves=[4x4x4, 3x4x4]), ⟨12,12,7⟩), KronProduct(3x3x4, 4x4x4))",
+  "lineage_compact": "R[2x3x3; 3,4 | 4,4,4 | 4,4,4]→⟨12,12,7⟩ +p 3x3x4 ⊗ 4x4x4",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 12,
+      "m": 12,
+      "p": 7,
+      "axisMap": "mpn",
+      "child": {
+        "op": "Recombination",
+        "base": {"op": "Atom", "ref": "2x3x3@0ef6ae7a8696d907a2dd318fbe817d83fa3bae9049b2061b31c3522cb28c1d4c"},
+        "allocA": [3, 4],
+        "allocB": [4, 4, 4],
+        "allocC": [4, 4, 4],
+        "leaves": [
+          {"op": "Atom", "ref": "4x4x4@258e5b7"},
+          {"op": "Atom", "ref": "3x4x4@4b631ff"}
+        ]
+      }
+    },
+    "right": {
+      "op": "KronProduct",
+      "outer": {"op": "Atom", "ref": "3x3x4@718d01f"},
+      "inner": {"op": "Atom", "ref": "4x4x4@258e5b7"}
+    }
+  },
+  "n": [12, 12, 23],
+  "m": 2014,
+  "hash": "d0a6a06eef4a52a4b656c835e5eab83467820651c3f804211ff9cbacf080de3f",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

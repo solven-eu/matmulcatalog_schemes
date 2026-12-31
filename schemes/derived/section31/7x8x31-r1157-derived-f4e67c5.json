@@ -1,0 +1,47 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Recombination(base=2x2x2, allocA=[4, 3], allocB=[4, 3], allocC=[4, 4], leaves=[3x3x4, 3x4x4, Transpose(3x4x4, perm=\"ABC->CAB\"), 4x4x4]), ⟨7,8,7⟩), 7x8x24)",
+  "lineage_compact": "R[2x2x2; 4,3 | 4,3 | 4,4]→⟨7,8,7⟩ +p 7x8x24",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 7,
+      "m": 8,
+      "p": 7,
+      "axisMap": "mpn",
+      "child": {
+        "op": "Recombination",
+        "base": {"op": "Atom", "ref": "2x2x2@89207d8e0b060a4b390efca352393f981015466eaf0abb3a1a87df055b1a5a71"},
+        "allocA": [4, 3],
+        "allocB": [4, 3],
+        "allocC": [4, 4],
+        "leaves": [
+          {"op": "Atom", "ref": "3x3x4@718d01f"},
+          {"op": "Atom", "ref": "3x4x4@4b631ff"},
+          {
+            "op": "Transpose",
+            "perm": "ABC->CAB",
+            "child": {"op": "Atom", "ref": "3x4x4@4b631ff"}
+          },
+          {"op": "Atom", "ref": "4x4x4@258e5b7"}
+        ]
+      }
+    },
+    "right": {"op": "Atom", "ref": "7x8x24@213101d031d21986b1ba3a458928598756396db25267c210f9246722f958c8b6"}
+  },
+  "n": [7, 8, 31],
+  "m": 1157,
+  "hash": "f4e67c5362a532db6dfd8ecb57aa2a9d16e38a60c96144e75e35fa157701a863",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

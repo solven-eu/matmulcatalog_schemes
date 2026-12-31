@@ -1,0 +1,35 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(KronProduct(2x2x2, 2x3x5), ⟨6,10,4⟩), 6x10x18)",
+  "lineage_compact": "2x2x2 ⊗ 2x3x5→⟨6,10,4⟩ +p 6x10x18",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 6,
+      "m": 10,
+      "p": 4,
+      "axisMap": "mpn",
+      "child": {
+        "op": "KronProduct",
+        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+        "inner": {"op": "Atom", "ref": "2x3x5@31f79a7"}
+      }
+    },
+    "right": {"op": "Atom", "ref": "6x10x18@05dda13d3aa65e0d3a10afc1585659586d30d15a4ac1ce2bda311384037cc23f"}
+  },
+  "n": [6, 10, 22],
+  "m": 843,
+  "hash": "b52480303a2c39beeb40c5556cc07021d5cdd5b08c4f7a20149f87b55d64837a",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

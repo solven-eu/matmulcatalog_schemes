@@ -1,0 +1,60 @@
+{
+  "lineage_str": "Recombination(base=4x4x4, allocA=[7, 7, 7, 8], allocB=[8, 6, 8, 8], allocC=[7, 7, 8, 8], leaves=[Transpose(7x7x8, perm=\"ABC->BCA\"), 7x8x8, Transpose(6x7x8, perm=\"ABC->BAC\"), 8x8x8, Transpose(7x8x8, perm=\"ABC->BCA\"), Transpose(6x7x8, perm=\"ABC->CAB\"), Transpose(6x8x8, perm=\"ABC->CAB\"), Transpose(6x7x7, perm=\"ABC->CAB\")])",
+  "lineage_compact": "R[4x4x4; 7,7,7,8 | 8,6,8,8 | 7,7,8,8]",
+  "lineage": {
+    "op": "Recombination",
+    "base": {"op": "Atom", "ref": "4x4x4@258e5b742a965bc136b44e611764442f715fc56d62753327fe64069757bdb62d"},
+    "allocA": [7, 7, 7, 8],
+    "allocB": [8, 6, 8, 8],
+    "allocC": [7, 7, 8, 8],
+    "leaves": [
+      {
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "7x7x8@3817733a6823556b01e3db49971e43c04d7d1f14ba14fb7289b8d08dd63882bb"}
+      },
+      {"op": "Atom", "ref": "7x8x8@47e75beda24207fe478e3e870bd04735c9ea082b1ac3d620f17d9d2ea308e8d7"},
+      {
+        "op": "Transpose",
+        "perm": "ABC->BAC",
+        "child": {"op": "Atom", "ref": "6x7x8@186f4c6e03f3643568bd7dd8ad0676fa2f834d5153ae081b3b343797b806e77d"}
+      },
+      {"op": "Atom", "ref": "8x8x8@6ef78c19018633a3fa7554cafb0bb612d506af9b4a6b91e0b89bfc33f6b2b484"},
+      {
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "7x8x8@47e75beda24207fe478e3e870bd04735c9ea082b1ac3d620f17d9d2ea308e8d7"}
+      },
+      {
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "6x7x8@186f4c6e03f3643568bd7dd8ad0676fa2f834d5153ae081b3b343797b806e77d"}
+      },
+      {
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "6x8x8@4dc3accc4ab65cfc39b44b5a38f31b09b302e8b2a5a236d14de93ba701656d91"}
+      },
+      {
+        "op": "Transpose",
+        "perm": "ABC->CAB",
+        "child": {"op": "Atom", "ref": "6x7x7@6cc9b5719ddecaaa5f5fc2f93fcda857260676539f88bf9d8af03e41669b9c12"}
+      }
+    ]
+  },
+  "n": [29, 30, 30],
+  "m": 13631,
+  "hash": "8676ab68ee41638a5baab53d5b7fc08febe50fc16a913469e985ca0bddf7f44c",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

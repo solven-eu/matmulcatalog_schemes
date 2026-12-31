@@ -1,0 +1,38 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/9x19x26-r2571.json,sha256=588eb7fc6dbf340ec14f5e442d867676cb6c01f75eba12c3fd52f2ec1a09bb0c), ⟨19,26,9⟩), OrientAs(18x19x26, ⟨19,26,18⟩))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/9x19x26-r2571.json,sha256=588eb7fc6dbf340ec14f5e442d867676cb6c01f75eba12c3fd52f2ec1a09bb0c)→⟨19,26,9⟩ +p 18x19x26→⟨19,26,18⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 19,
+      "m": 26,
+      "p": 9,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/9x19x26-r2571.json,sha256=588eb7fc6dbf340ec14f5e442d867676cb6c01f75eba12c3fd52f2ec1a09bb0c)"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 19,
+      "m": 26,
+      "p": 18,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "18x19x26@7aa79aeb333651ab33f3d4241e963ee9d3e65e219a9543c558ce4e894de59815"}
+    }
+  },
+  "n": [19, 26, 27],
+  "m": 7409,
+  "hash": "cec67986ef93368f6db543e754ab44c8b63e2c817cee34f3033caac9db9ae7ec",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

@@ -1,0 +1,58 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(ConcatRows(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ConcatRows(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), OrientAs(3x4x6, ⟨4,3,6⟩))), ⟨6,10,3⟩), 6x10x18)",
+  "lineage_compact": "3x3x7 ∖[||0] +n 3x3x7 ∖[||0] +n 3x4x6→⟨4,3,6⟩→⟨6,10,3⟩ +p 6x10x18",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 6,
+      "m": 10,
+      "p": 3,
+      "axisMap": "pnm",
+      "child": {
+        "op": "ConcatRows",
+        "top": {
+          "op": "Project",
+          "keepN": [0, 1, 2],
+          "keepM": [0, 1, 2],
+          "keepP": [1, 2, 3, 4, 5, 6],
+          "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+        },
+        "bottom": {
+          "op": "ConcatRows",
+          "top": {
+            "op": "Project",
+            "keepN": [0, 1, 2],
+            "keepM": [0, 1, 2],
+            "keepP": [1, 2, 3, 4, 5, 6],
+            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+          },
+          "bottom": {
+            "op": "OrientAs",
+            "n": 4,
+            "m": 3,
+            "p": 6,
+            "axisMap": "mnp",
+            "child": {"op": "Atom", "ref": "3x4x6@c197868"}
+          }
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "6x10x18@05dda13d3aa65e0d3a10afc1585659586d30d15a4ac1ce2bda311384037cc23f"}
+  },
+  "n": [6, 10, 21],
+  "m": 802,
+  "hash": "51a15995ead5bd3fc50ff9032f50aef2c87bee8aa635af995f83ede561f3a9ab",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

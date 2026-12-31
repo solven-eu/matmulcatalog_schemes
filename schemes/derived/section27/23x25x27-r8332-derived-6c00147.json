@@ -1,0 +1,31 @@
+{
+  "lineage_str": "ConcatCols(naive-23x25x1, OrientAs(Upstream(repo=gsidebottom/mat_mul,class=Q,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=large/23x25x26_7757_rational/23x25x26_m7757_Q.json.gz,sha256=01bfeab6f62573fc1679baab3f417682f0bfa9aaacba1ea2a6c902903d5c2ee8), ⟨23,25,26⟩))",
+  "lineage_compact": "naive-23x25x1 +p Upstream(repo=gsidebottom/mat_mul,class=Q,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=large/23x25x26_7757_rational/23x25x26_m7757_Q.json.gz,sha256=01bfeab6f62573fc1679baab3f417682f0bfa9aaacba1ea2a6c902903d5c2ee8)→⟨23,25,26⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {"op": "Atom", "ref": "naive-23x25x1"},
+    "right": {
+      "op": "OrientAs",
+      "n": 23,
+      "m": 25,
+      "p": 26,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=gsidebottom/mat_mul,class=Q,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=large/23x25x26_7757_rational/23x25x26_m7757_Q.json.gz,sha256=01bfeab6f62573fc1679baab3f417682f0bfa9aaacba1ea2a6c902903d5c2ee8)"}
+    }
+  },
+  "n": [23, 25, 27],
+  "m": 8332,
+  "hash": "6c00147b1e93c422a6f1c094ef40067b0e0f3d569698e0075df7c526602fb2b9",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

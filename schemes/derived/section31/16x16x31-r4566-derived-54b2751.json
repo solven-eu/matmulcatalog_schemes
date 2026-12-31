@@ -1,0 +1,65 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Recombination(base=2x2x2, allocA=[8, 7], allocB=[8, 8], allocC=[8, 8], leaves=[KronProduct(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), 4x4x4), Recombination(base=2x2x2, allocA=[4, 3], allocB=[4, 4], allocC=[4, 4], leaves=[4x4x4, 3x4x4])]), ⟨16,16,15⟩), KronProduct(4x4x4, 4x4x4))",
+  "lineage_compact": "R[2x2x2; 8,7 | 8,8 | 8,8]→⟨16,16,15⟩ +p 4x4x4 ⊗ 4x4x4",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 16,
+      "m": 16,
+      "p": 15,
+      "axisMap": "mpn",
+      "child": {
+        "op": "Recombination",
+        "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897", "id": "L0"},
+        "allocA": [8, 7],
+        "allocB": [8, 8],
+        "allocC": [8, 8],
+        "leaves": [
+          {
+            "op": "KronProduct",
+            "outer": {
+              "op": "Project",
+              "keepN": [0, 1],
+              "keepM": [0, 1],
+              "keepP": [1, 2],
+              "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+            },
+            "inner": {"op": "Atom", "ref": "4x4x4@929db4e"}
+          },
+          {
+            "op": "Recombination",
+            "base": {"op": "@ref", "id": "L0"},
+            "allocA": [4, 3],
+            "allocB": [4, 4],
+            "allocC": [4, 4],
+            "leaves": [
+              {"op": "Atom", "ref": "4x4x4@929db4e"},
+              {"op": "Atom", "ref": "3x4x4@644bd5e"}
+            ]
+          }
+        ]
+      }
+    },
+    "right": {
+      "op": "KronProduct",
+      "outer": {"op": "Atom", "ref": "4x4x4@929db4e"},
+      "inner": {"op": "Atom", "ref": "4x4x4@929db4e"}
+    }
+  },
+  "n": [16, 16, 31],
+  "m": 4566,
+  "hash": "54b2751891d99de5f249b61e4aedd986660931d215a24f633145625deaf21a66",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}

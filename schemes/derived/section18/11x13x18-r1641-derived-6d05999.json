@@ -1,0 +1,51 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x11x13-r210.json,sha256=3496545689186ce539af20d6d8096f82612a610444e86f529249eb20e3d370a9), ⟨11,13,2⟩), Recombination(base=3x3x4, allocA=[4, 4, 3], allocB=[4, 5, 4], allocC=[4, 4, 4, 4], leaves=[4x4x4, 3x4x4, Transpose(4x4x5, perm=\"ABC->BCA\"), Transpose(3x4x5, perm=\"ABC->ACB\")]))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x11x13-r210.json,sha256=3496545689186ce539af20d6d8096f82612a610444e86f529249eb20e3d370a9)→⟨11,13,2⟩ +p R[3x3x4; 4,4,3 | 4,5,4 | 4,4,4,4]",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 11,
+      "m": 13,
+      "p": 2,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x11x13-r210.json,sha256=3496545689186ce539af20d6d8096f82612a610444e86f529249eb20e3d370a9)"}
+    },
+    "right": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "3x3x4@718d01fdc3be70cc5c9ab492c8db771ac9df293d05d2b8e95db5e1f764f2c466"},
+      "allocA": [4, 4, 3],
+      "allocB": [4, 5, 4],
+      "allocC": [4, 4, 4, 4],
+      "leaves": [
+        {"op": "Atom", "ref": "4x4x4@258e5b7"},
+        {"op": "Atom", "ref": "3x4x4@4b631ff"},
+        {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "4x4x5@e7a8ee8"}
+        },
+        {
+          "op": "Transpose",
+          "perm": "ABC->ACB",
+          "child": {"op": "Atom", "ref": "3x4x5@6ff64e1"}
+        }
+      ]
+    }
+  },
+  "n": [11, 13, 18],
+  "m": 1641,
+  "hash": "6d05999b941353ce73b885f22b0273642bba82ee558ff4bea3edc71cee5f9f30",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "contribution": {"found": "2026-12-30"},
+  "scheme_type": "stub"
+}
