@@ -1,0 +1,44 @@
+{
+  "lineage_str": "KronProduct(OrientAs(2x3x3, ⟨3,3,2⟩), Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/5x5x12_m204_ZT.json,sha256=1ab3cd0f0bc13784bc53dd465f326f0022fa4f8aee00c3e10e9ba9b2ccee3a7d))",
+  "lineage_compact": "2x3x3→⟨3,3,2⟩ ⊗ Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/5x5x12_m204_ZT.json,sha256=1ab3cd0f0bc13784bc53dd465f326f0022fa4f8aee00c3e10e9ba9b2ccee3a7d)",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 3,
+      "p": 2,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "2x3x3@497eea7"}
+    },
+    "inner": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/5x5x12_m204_ZT.json,sha256=1ab3cd0f0bc13784bc53dd465f326f0022fa4f8aee00c3e10e9ba9b2ccee3a7d)"}
+  },
+  "n": [15, 15, 24],
+  "m": 3060,
+  "hash": "81f12e0c780110282d80601ec5322c2d3c7bd96a407878b60a35a7136f670776",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 81536,
+  "zt": true,
+  "has_buds": true,
+  "buds": "270×U⟨1,1,2⟩ + 2520×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 270},
+    "V": {},
+    "W": {}
+  },
+  "projection_margin": 48,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Perminov (Z), rank 3026 (Perminov FastMatrixMultiplication)",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 3060; external ranks known: FMM-Lille 3040, Perminov (Z) 3026 -> matched or beaten by a published rank. Ranks are bounds."
+}

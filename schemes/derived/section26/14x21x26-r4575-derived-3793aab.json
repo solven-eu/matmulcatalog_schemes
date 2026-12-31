@@ -1,0 +1,36 @@
+{
+  "lineage_str": "ConcatCols(naive-14x21x1, 14x21x25)",
+  "lineage_compact": "naive-14x21x1 +p 14x21x25",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {"op": "Atom", "ref": "naive-14x21x1"},
+    "right": {"op": "Atom", "ref": "14x21x25@4913a6f1ec2bd0b8590015a0f5f5a88a9a603b6615f26690ecc51fdde6771873"}
+  },
+  "n": [14, 21, 26],
+  "m": 4575,
+  "hash": "3793aab6939f966412f2ed2fef53a5b2ba072bc01dd18dc17b88db077649bac6",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 700075,
+  "zt": false,
+  "has_buds": true,
+  "buds": "26×U⟨1,1,2⟩ + 16×U⟨1,1,3⟩ + 2×V⟨10,1,1⟩ + 2×V⟨13,1,1⟩ + 17×V⟨14,1,1⟩ + 48×V⟨2,1,1⟩ + 45×V⟨3,1,1⟩ + 94×W⟨1,2,1⟩ + 3772×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 16, "2": 26},
+    "V": {"14": 21, "3": 55, "2": 64},
+    "W": {"21": 14, "2": 196}
+  },
+  "projection_margin": 294,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 4575; external ranks known: FMM-Lille 4476, Orly 2026 4360 -> below every one valid over Z (FMM-Lille 4476, Orly 2026 4360: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

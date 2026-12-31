@@ -1,0 +1,44 @@
+{
+  "lineage_str": "KronProduct(2x3x3, OrientAs(Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/7x9x10_m433_Z.json,sha256=5f4647e1d24a6e34aac3cfd85b71911220c9f77c7be42b6ab8c674ab37a3c278), ⟨10,7,9⟩))",
+  "lineage_compact": "2x3x3 ⊗ Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/7x9x10_m433_Z.json,sha256=5f4647e1d24a6e34aac3cfd85b71911220c9f77c7be42b6ab8c674ab37a3c278)→⟨10,7,9⟩",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x3x3@497eea7"},
+    "inner": {
+      "op": "OrientAs",
+      "n": 10,
+      "m": 7,
+      "p": 9,
+      "axisMap": "pnm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/7x9x10_m433_Z.json,sha256=5f4647e1d24a6e34aac3cfd85b71911220c9f77c7be42b6ab8c674ab37a3c278)"}
+    }
+  },
+  "n": [20, 21, 27],
+  "m": 6495,
+  "hash": "6086368e713c65f9b32bf9bd773ccb54ea23c440504563b9bbc8f97e884f8609",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 250128,
+  "zt": false,
+  "has_buds": true,
+  "buds": "60×U⟨1,1,2⟩ + 735×V⟨2,1,1⟩ + 4905×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 60},
+    "V": {"2": 735},
+    "W": {"2": 30}
+  },
+  "projection_margin": 76,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "FMM-Lille, rank 6266 (https://fmm.univ-lille.fr/20x21x27.html)",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 6495; external ranks known: FMM-Lille 6266, Perminov (Z) 6373 -> matched or beaten by a published rank. Ranks are bounds."
+}

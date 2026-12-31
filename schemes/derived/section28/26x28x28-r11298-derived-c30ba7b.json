@@ -1,0 +1,36 @@
+{
+  "lineage_str": "KronProduct(2x2x2, Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/13x14x14_m1614_ZT.json,sha256=f8cc9e43660c10cb0bc52defdc287fad77756729244ec5b6ae4d47d8eb1da036))",
+  "lineage_compact": "2x2x2 ⊗ Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/13x14x14_m1614_ZT.json,sha256=f8cc9e43660c10cb0bc52defdc287fad77756729244ec5b6ae4d47d8eb1da036)",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+    "inner": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/13x14x14_m1614_ZT.json,sha256=f8cc9e43660c10cb0bc52defdc287fad77756729244ec5b6ae4d47d8eb1da036)"}
+  },
+  "n": [26, 28, 28],
+  "m": 11298,
+  "hash": "c30ba7b30f248d29f5ceb2fa31820b7d030ad1b83378aa23f1c3a7effd283ca7",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 515092,
+  "zt": true,
+  "has_buds": true,
+  "buds": "455×U⟨1,1,2⟩ + 189×V⟨2,1,1⟩ + 651×W⟨1,2,1⟩ + 14×W⟨1,4,1⟩ + 8652×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 455},
+    "V": {"2": 434},
+    "W": {"4": 28, "3": 63, "2": 924}
+  },
+  "projection_margin": 136,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 11298; external ranks known: FMM-Lille 9832, kjhq 2026 9623 -> a lower external rank whose field is unknown (kjhq 2026 9623: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

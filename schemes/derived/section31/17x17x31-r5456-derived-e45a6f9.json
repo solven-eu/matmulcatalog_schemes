@@ -1,0 +1,36 @@
+{
+  "lineage_str": "ConcatRows(Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Z,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-8x17x31_m2555.json,sha256=89fcf3aa5e95c8b84b5db4978157fd1df4f5edac558a848e4c397c999921e6d4), 9x17x31)",
+  "lineage_compact": "Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Z,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-8x17x31_m2555.json,sha256=89fcf3aa5e95c8b84b5db4978157fd1df4f5edac558a848e4c397c999921e6d4) +n 9x17x31",
+  "lineage": {
+    "op": "ConcatRows",
+    "top": {"op": "Atom", "ref": "Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Z,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-8x17x31_m2555.json,sha256=89fcf3aa5e95c8b84b5db4978157fd1df4f5edac558a848e4c397c999921e6d4)"},
+    "bottom": {"op": "Atom", "ref": "9x17x31@d8d797268ebad74b3557ac56f21d354f37107c0d1d4e287713126f189a51f0ab"}
+  },
+  "n": [17, 17, 31],
+  "m": 5456,
+  "hash": "e45a6f980915c493807ebccc7cca4d2d517ba8f5520c593834089cbdc93d5215",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 244004,
+  "zt": false,
+  "has_buds": true,
+  "buds": "73×U⟨1,1,2⟩ + 9×U⟨1,1,31⟩ + 10×V⟨2,1,1⟩ + 2×V⟨3,1,1⟩ + 2×V⟨4,1,1⟩ + 224×W⟨1,2,1⟩ + 2×W⟨1,3,1⟩ + 4543×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"31": 9, "2": 73},
+    "V": {"10": 12, "9": 19, "4": 2, "3": 3, "2": 92},
+    "W": {"3": 6, "2": 241}
+  },
+  "projection_margin": 315,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 5456; external ranks known: FMM-Lille 5043 -> a lower external rank whose field is unknown. Ranks are bounds."
+}

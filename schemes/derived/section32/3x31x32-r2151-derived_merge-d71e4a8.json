@@ -1,0 +1,74 @@
+{
+  "lineage_str": "MergeShared(saves=1, MergeShared(saves=1, ConcatCols(OrientAs(2x3x31, ⟨3,31,2⟩), OrientAs(3x30x31, ⟨3,31,30⟩))))",
+  "lineage_compact": "2x3x31→⟨3,31,2⟩ +p 3x30x31→⟨3,31,30⟩^merge^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [],
+    "groups": [
+      {
+        "axis": "V",
+        "products": [1957, 2107],
+        "scale": [1, -1],
+        "basisW": [1957],
+        "basisU": [1957, 2107],
+        "coefW": [
+          [1]
+        ],
+        "coefU": [
+          [1, -1]
+        ]
+      }
+    ],
+    "child": {
+      "op": "MergeShared",
+      "drop": [1955],
+      "groups": [],
+      "child": {
+        "op": "ConcatCols",
+        "left": {
+          "op": "OrientAs",
+          "n": 3,
+          "m": 31,
+          "p": 2,
+          "axisMap": "mpn",
+          "child": {"op": "Atom", "ref": "2x3x31@42f4685"}
+        },
+        "right": {
+          "op": "OrientAs",
+          "n": 3,
+          "m": 31,
+          "p": 30,
+          "axisMap": "npm",
+          "child": {"op": "Atom", "ref": "3x30x31@02106d323073c205a2d6901762d3189f83fef9a9c2c85e4e524841f7949abc6c"}
+        }
+      }
+    }
+  },
+  "n": [3, 31, 32],
+  "m": 2151,
+  "hash": "d71e4a868c91b7c4714b1f465db8d168ea08e92a1cb09296f6af72fa87059f8e",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 44667,
+  "zt": false,
+  "has_buds": true,
+  "buds": "1×U⟨1,1,20⟩ + 53×U⟨1,1,2⟩ + 18×U⟨1,1,3⟩ + 31×U⟨1,1,4⟩ + 9×U⟨1,1,5⟩ + 76×U⟨1,1,6⟩ + 10×U⟨1,1,7⟩ + 1×V⟨2,1,1⟩ + 5×W⟨1,10,1⟩ + 19×W⟨1,2,1⟩ + 17×W⟨1,3,1⟩ + 2×W⟨1,4,1⟩ + 2×W⟨1,5,1⟩ + 1×W⟨1,6,1⟩ + 4×W⟨1,9,1⟩ + 1075×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"20": 1, "7": 10, "6": 76, "5": 9, "4": 31, "3": 18, "2": 53},
+    "V": {"2": 3},
+    "W": {"10": 8, "9": 7, "6": 27, "5": 75, "4": 5, "3": 45, "2": 29}
+  },
+  "projection_margin": 575,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Kin-row reduction pass over the dims 17-32 stubs (2026-12-31): MergeShared of a catalog stub (shared-factor merges and/or re-planned leaf changes of basis). Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 2153 in this catalog, now 2151; external ranks known: FMM-Lille 2157, Orly 2026 2091 -> below every one valid over Z (Orly 2026 2091: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

@@ -1,0 +1,36 @@
+{
+  "lineage_str": "KronProduct(2x2x2, Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/7x7x12_m404_ZT.json,sha256=c23bd56d849b0159184f4ac787360ed3c7ffd4e61f1c93bbf0019c7aff5025a4))",
+  "lineage_compact": "2x2x2 ⊗ Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/7x7x12_m404_ZT.json,sha256=c23bd56d849b0159184f4ac787360ed3c7ffd4e61f1c93bbf0019c7aff5025a4)",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+    "inner": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/7x7x12_m404_ZT.json,sha256=c23bd56d849b0159184f4ac787360ed3c7ffd4e61f1c93bbf0019c7aff5025a4)"}
+  },
+  "n": [14, 14, 24],
+  "m": 2828,
+  "hash": "ff0f347002a5eb912160bca2e356582a518106d7b7aa8f48cd56cad78c7db66e",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 105474,
+  "zt": true,
+  "has_buds": true,
+  "buds": "133×U⟨1,1,2⟩ + 14×U⟨1,1,4⟩ + 14×V⟨2,1,1⟩ + 14×W⟨1,2,1⟩ + 2450×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 14, "2": 133},
+    "V": {"2": 28},
+    "W": {"2": 35}
+  },
+  "projection_margin": 76,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 2828; external ranks known: FMM-Lille 2800, Orly 2026 2770 -> below every one valid over Z (FMM-Lille 2800, Orly 2026 2770: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

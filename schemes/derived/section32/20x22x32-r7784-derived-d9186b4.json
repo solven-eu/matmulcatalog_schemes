@@ -1,0 +1,47 @@
+{
+  "lineage_str": "KronProduct(2x2x2, Recombination(base=2x2x2, allocA=[5, 5], allocB=[6, 5], allocC=[8, 8], leaves=[5x6x8, 5x5x8]))",
+  "lineage_compact": "2x2x2 ⊗ R[2x2x2; 5,5 | 6,5 | 8,8]",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+    "inner": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
+      "allocA": [5, 5],
+      "allocB": [6, 5],
+      "allocC": [8, 8],
+      "leaves": [
+        {"op": "Atom", "ref": "5x6x8@b476d2a"},
+        {"op": "Atom", "ref": "5x5x8@2554eb2"}
+      ]
+    }
+  },
+  "n": [20, 22, 32],
+  "m": 7784,
+  "hash": "d9186b4228cb23f00ba66827f5774558b0c94f2583f710d98af8ba2072ed2e54",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 385544,
+  "zt": true,
+  "has_buds": true,
+  "buds": "546×U⟨1,1,2⟩ + 28×U⟨1,1,3⟩ + 7×U⟨1,1,4⟩ + 42×V⟨2,1,1⟩ + 147×W⟨1,2,1⟩ + 6202×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 7, "3": 28, "2": 546},
+    "V": {"2": 217},
+    "W": {"2": 266}
+  },
+  "projection_margin": 92,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "FMM-Lille, rank 7664 (https://fmm.univ-lille.fr/20x22x32.html)",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 7784; external ranks known: FMM-Lille 7664, Perminov (Z) 7728 -> matched or beaten by a published rank. Ranks are bounds."
+}

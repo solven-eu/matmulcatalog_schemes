@@ -1,0 +1,43 @@
+{
+  "lineage_str": "SumInner(OrientAs(2x6x19, ⟨6,2,19⟩), Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=ZT,commit=effa11d8580917ab1af73fd04ca1fea48da1ffe0,path=schemes_all_438/RECORD_6x16x19_m1152_ZT.json.gz,sha256=f44930eecd4c21737eeb84e0e2eb450282a0c04c65d3088821fbd1b55cfc9742))",
+  "lineage_compact": "2x6x19→⟨6,2,19⟩ +m Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=ZT,commit=effa11d8580917ab1af73fd04ca1fea48da1ffe0,path=schemes_all_438/RECORD_6x16x19_m1152_ZT.json.gz,sha256=f44930eecd4c21737eeb84e0e2eb450282a0c04c65d3088821fbd1b55cfc9742)",
+  "lineage": {
+    "op": "SumInner",
+    "left": {
+      "op": "OrientAs",
+      "n": 6,
+      "m": 2,
+      "p": 19,
+      "axisMap": "mnp",
+      "child": {"op": "Atom", "ref": "2x6x19@b91004aa05f795b6df3336bb6a2d0bb52fe3c516a03e6405315e3351faa90fa0"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=ZT,commit=effa11d8580917ab1af73fd04ca1fea48da1ffe0,path=schemes_all_438/RECORD_6x16x19_m1152_ZT.json.gz,sha256=f44930eecd4c21737eeb84e0e2eb450282a0c04c65d3088821fbd1b55cfc9742)"}
+  },
+  "n": [6, 18, 19],
+  "m": 1328,
+  "hash": "97cbc66b8048a35f40a3ebfaa99bbd96e62206559b846995bd2d3f23795e5746",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 39134,
+  "zt": false,
+  "has_buds": true,
+  "buds": "7×U⟨1,1,2⟩ + 7×V⟨2,1,1⟩ + 2×V⟨3,1,1⟩ + 174×W⟨1,2,1⟩ + 2×W⟨1,4,1⟩ + 938×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 7},
+    "V": {"3": 2, "2": 7},
+    "W": {"4": 2, "2": 174}
+  },
+  "projection_margin": 62,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 1328; external ranks known: FMM-Lille 1284 -> below every one valid over Z (FMM-Lille 1284: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

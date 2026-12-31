@@ -1,0 +1,37 @@
+{
+  "lineage_str": "KronProduct(2x2x2, Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/6x11x15_m653_ZT.json,sha256=5c21e85743bab4b430475a6a711328fcea151ed10ec7c2139ddb8173e12eb1ce))",
+  "lineage_compact": "2x2x2 ⊗ Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/6x11x15_m653_ZT.json,sha256=5c21e85743bab4b430475a6a711328fcea151ed10ec7c2139ddb8173e12eb1ce)",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+    "inner": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/6x11x15_m653_ZT.json,sha256=5c21e85743bab4b430475a6a711328fcea151ed10ec7c2139ddb8173e12eb1ce)"}
+  },
+  "n": [12, 22, 30],
+  "m": 4571,
+  "hash": "2317512bdc888712e6b4023327971e7fc5991517d867f7243af7d53c8133997f",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 194636,
+  "zt": true,
+  "has_buds": true,
+  "buds": "287×U⟨1,1,2⟩ + 7×U⟨1,1,3⟩ + 140×V⟨2,1,1⟩ + 56×W⟨1,2,1⟩ + 3584×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 7, "2": 287},
+    "V": {"2": 168},
+    "W": {"2": 126}
+  },
+  "projection_margin": 102,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Orly 2026, rank 4391 (github.com/avivorly/matmul-explicit-schemes r12/12x22x30-r4391.json)",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 4571; external ranks known: FMM-Lille 4520, Perminov (Z) 4509, Orly 2026 4391 -> matched or beaten by a published rank. Ranks are bounds."
+}

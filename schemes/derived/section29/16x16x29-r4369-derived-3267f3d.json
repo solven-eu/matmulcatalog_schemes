@@ -1,0 +1,43 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/9x16x16_m1380_Z.json,sha256=6db9cacd5a5dab067a831dabe94187bf68a5dac704fa1fa43f846951983695c8), ⟨16,16,9⟩), 16x16x20)",
+  "lineage_compact": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/9x16x16_m1380_Z.json,sha256=6db9cacd5a5dab067a831dabe94187bf68a5dac704fa1fa43f846951983695c8)→⟨16,16,9⟩ +p 16x16x20",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 16,
+      "m": 16,
+      "p": 9,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/9x16x16_m1380_Z.json,sha256=6db9cacd5a5dab067a831dabe94187bf68a5dac704fa1fa43f846951983695c8)"}
+    },
+    "right": {"op": "Atom", "ref": "16x16x20@1b72ff5726fe0120fe5dc974a7c1187b16cac7b12958043ae43cbdff69e6cc70"}
+  },
+  "n": [16, 16, 29],
+  "m": 4369,
+  "hash": "3267f3dcda3d2deda3c0ddbb0b2b2082c5ae318da4842d25c4ac4a6e452d43ea",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 165089,
+  "zt": false,
+  "has_buds": true,
+  "buds": "2×U⟨1,1,2⟩ + 94×V⟨2,1,1⟩ + 64×W⟨1,2,1⟩ + 4049×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 2},
+    "V": {"2": 94},
+    "W": {"2": 94}
+  },
+  "projection_margin": 47,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 4369; external ranks known: FMM-Lille 4207 -> a lower external rank whose field is unknown. Ranks are bounds."
+}

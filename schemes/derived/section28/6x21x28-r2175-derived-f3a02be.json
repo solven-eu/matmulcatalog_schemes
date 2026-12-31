@@ -1,0 +1,36 @@
+{
+  "lineage_str": "KronProduct(Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x7x7-r75.json,sha256=a5625fac3b9828cd04c3b4ceac62c725c9d21056f1dfd65b0011e60c7a0709c9), 3x3x4)",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x7x7-r75.json,sha256=a5625fac3b9828cd04c3b4ceac62c725c9d21056f1dfd65b0011e60c7a0709c9) ⊗ 3x3x4",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x7x7-r75.json,sha256=a5625fac3b9828cd04c3b4ceac62c725c9d21056f1dfd65b0011e60c7a0709c9)"},
+    "inner": {"op": "Atom", "ref": "3x3x4@a5da05f"}
+  },
+  "n": [6, 21, 28],
+  "m": 2175,
+  "hash": "f3a02bef4a59953cb9a0130649834998ac353715c0e2388db00070c6b4133aee",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 121688,
+  "zt": false,
+  "has_buds": true,
+  "buds": "125×U⟨1,1,2⟩ + 2×U⟨1,1,4⟩ + 1917×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 2, "2": 125},
+    "V": {},
+    "W": {"2": 75}
+  },
+  "projection_margin": 158,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 2175; external ranks known: FMM-Lille 2158, Perminov (Q) 2149, Orly 2026 2101 -> a lower external rank whose field is unknown (Perminov (Q) 2149, Orly 2026 2101: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

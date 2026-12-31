@@ -1,0 +1,46 @@
+{
+  "lineage_str": "KronProduct(2x2x2, KronProduct(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), 2x5x7))",
+  "lineage_compact": "2x2x2 ⊗ 2x2x3 ∖[||0] ⊗ 2x5x7",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+    "inner": {
+      "op": "KronProduct",
+      "outer": {
+        "op": "Project",
+        "keepN": [0, 1],
+        "keepM": [0, 1],
+        "keepP": [1, 2],
+        "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+      },
+      "inner": {"op": "Atom", "ref": "2x5x7@258f126"}
+    }
+  },
+  "n": [8, 20, 28],
+  "m": 2695,
+  "hash": "7d369f95a0d3d0e6ada5e415c9b62d0ef2a5592ca203a784c3319f3768250466",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 183866,
+  "zt": false,
+  "has_buds": true,
+  "buds": "294×U⟨1,1,2⟩ + 2107×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 294},
+    "V": {},
+    "W": {"2": 49}
+  },
+  "projection_margin": 101,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 2695; external ranks known: FMM-Lille 2640 -> below every one valid over Z (FMM-Lille 2640: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

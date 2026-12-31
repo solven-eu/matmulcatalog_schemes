@@ -1,0 +1,36 @@
+{
+  "lineage_str": "KronProduct(2x2x2, Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/6x7x13_m376_ZT.json,sha256=ca6f132e72ae3f7909aa6b2ed579965432bda574b474791a432222a78e8faa46))",
+  "lineage_compact": "2x2x2 ⊗ Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/6x7x13_m376_ZT.json,sha256=ca6f132e72ae3f7909aa6b2ed579965432bda574b474791a432222a78e8faa46)",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+    "inner": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/6x7x13_m376_ZT.json,sha256=ca6f132e72ae3f7909aa6b2ed579965432bda574b474791a432222a78e8faa46)"}
+  },
+  "n": [12, 14, 26],
+  "m": 2632,
+  "hash": "a467c4e5e98f45ca7c74d2e4ae49b29383d05756e0f67f635d2aec0e99509c85",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 89256,
+  "zt": true,
+  "has_buds": true,
+  "buds": "266×U⟨1,1,2⟩ + 14×V⟨2,1,1⟩ + 2072×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 266},
+    "V": {"2": 14},
+    "W": {}
+  },
+  "projection_margin": 50,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 2632; external ranks known: FMM-Lille 2583, Perminov (Q) 2590, Orly 2026 2568 -> a lower external rank whose field is unknown (Perminov (Q) 2590, Orly 2026 2568: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

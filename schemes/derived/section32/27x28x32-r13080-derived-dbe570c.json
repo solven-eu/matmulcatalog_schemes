@@ -1,0 +1,50 @@
+{
+  "lineage_str": "KronProduct(OrientAs(2x3x4, ⟨3,2,4⟩), OrientAs(Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/8x9x14_m654_Z.json,sha256=0e37bc96e6d3738c3658e21139c08f1336e47aecf6ddfc488e8a4801c98c3e0a), ⟨9,14,8⟩))",
+  "lineage_compact": "2x3x4→⟨3,2,4⟩ ⊗ Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/8x9x14_m654_Z.json,sha256=0e37bc96e6d3738c3658e21139c08f1336e47aecf6ddfc488e8a4801c98c3e0a)→⟨9,14,8⟩",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 2,
+      "p": 4,
+      "axisMap": "mnp",
+      "child": {"op": "Atom", "ref": "2x3x4@91c6b69"}
+    },
+    "inner": {
+      "op": "OrientAs",
+      "n": 9,
+      "m": 14,
+      "p": 8,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/8x9x14_m654_Z.json,sha256=0e37bc96e6d3738c3658e21139c08f1336e47aecf6ddfc488e8a4801c98c3e0a)"}
+    }
+  },
+  "n": [27, 28, 32],
+  "m": 13080,
+  "hash": "dbe570cf18c1dc164d3bc87cddd8d9c0baa5c5949f9eb1e517acff73481b5992",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 612126,
+  "zt": false,
+  "has_buds": true,
+  "buds": "2764×U⟨1,1,2⟩ + 148×U⟨1,1,4⟩ + 132×W⟨1,2,1⟩ + 6696×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 148, "2": 2764},
+    "V": {},
+    "W": {"2": 660}
+  },
+  "projection_margin": 78,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 13080; external ranks known: FMM-Lille 11732 -> a lower external rank whose field is unknown. Ranks are bounds."
+}

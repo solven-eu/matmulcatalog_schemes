@@ -1,0 +1,77 @@
+{
+  "lineage_str": "MergeShared(saves=3, Recombination(base=2x2x2, allocA=[8, 9], allocB=[12, 11], allocC=[16, 16], leaves=[Isotropy(9x12x16, P=[[1, 0, 0, 0, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0, 0, 0], [0, 0, 0, 0, 1, 0, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0, 1], [0, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 0, 0, 0, 1, 0]], Q=[[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1], [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, -1], [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1], [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]], R=null), 8x12x16, 9x11x16, 8x11x16]))",
+  "lineage_compact": "R[2x2x2; 8,9 | 12,11 | 16,16]^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [302, 303, 304],
+    "groups": [],
+    "child": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
+      "allocA": [8, 9],
+      "allocB": [12, 11],
+      "allocC": [16, 16],
+      "leaves": [
+        {
+          "op": "Isotropy",
+          "P": [
+            [1, 0, 0, 0, 0, 0, 0, 0, 0],
+            [0, 1, 0, 0, 0, 0, 0, 0, 0],
+            [0, 0, 1, 0, 0, 0, 0, 0, 0],
+            [0, 0, 0, 1, 0, 0, 0, 0, 0],
+            [0, 0, 0, 0, 1, 0, 0, 0, 0],
+            [0, 0, 1, 0, 0, 0, 0, 0, 1],
+            [0, 0, 0, 0, 0, 1, 0, 0, 0],
+            [0, 0, 0, 0, 0, 0, 1, 0, 0],
+            [0, 0, 0, 0, 0, 0, 0, 1, 0]
+          ],
+          "Q": [
+            [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1],
+            [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0],
+            [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0],
+            [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, -1],
+            [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0],
+            [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0],
+            [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1],
+            [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0],
+            [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0],
+            [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+          ],
+          "child": {"op": "Atom", "ref": "9x12x16@e8cfd25"}
+        },
+        {"op": "Atom", "ref": "8x12x16@68ba3d7eb1a95b5dfd75e55773f0495b60a01f079836aa36a35e1318ec33787f"},
+        {"op": "Atom", "ref": "9x11x16@e3f219796ea85e058f3a39553acf6a5f1a79708a55ff5c2b23776a099c3dccd3"},
+        {"op": "Atom", "ref": "8x11x16@2855b85f4412e4a7ebe40ce7cd867acebed5465859140cebae9b568c202462f0"}
+      ]
+    }
+  },
+  "n": [17, 23, 32],
+  "m": 6845,
+  "hash": "d438849e5e2b833a7bcebbafb4b837bd9a890cac377fce35e64e8a56f0be7968",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 632015,
+  "has_buds": true,
+  "buds": "113×U⟨1,1,2⟩ + 49×U⟨1,1,3⟩ + 1×U⟨1,1,6⟩ + 122×V⟨2,1,1⟩ + 1×V⟨3,1,1⟩ + 6×W⟨1,2,1⟩ + 6207×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"6": 1, "3": 49, "2": 113},
+    "V": {"6": 1, "4": 3, "3": 7, "2": 258},
+    "W": {"4": 2, "3": 2, "2": 99}
+  },
+  "projection_margin": 69,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Kin-row reduction pass over the dims 17-32 stubs (2026-12-31): MergeShared of a catalog stub (shared-factor merges and/or re-planned leaf changes of basis). Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Q: was 6848 in this catalog, now 6845; external ranks known: FMM-Lille 6856 -> below every one valid over Q. Ranks are bounds."
+}

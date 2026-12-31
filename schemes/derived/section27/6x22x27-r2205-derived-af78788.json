@@ -1,0 +1,50 @@
+{
+  "lineage_str": "KronProduct(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x9x11-r147.json,sha256=84121ca39f7eb74f50a50f4b0fdc66366d1f743d30e07865c6362e3c33b0f98d), ⟨2,11,9⟩), OrientAs(2x3x3, ⟨3,2,3⟩))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x9x11-r147.json,sha256=84121ca39f7eb74f50a50f4b0fdc66366d1f743d30e07865c6362e3c33b0f98d)→⟨2,11,9⟩ ⊗ 2x3x3→⟨3,2,3⟩",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {
+      "op": "OrientAs",
+      "n": 2,
+      "m": 11,
+      "p": 9,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x9x11-r147.json,sha256=84121ca39f7eb74f50a50f4b0fdc66366d1f743d30e07865c6362e3c33b0f98d)"}
+    },
+    "inner": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 2,
+      "p": 3,
+      "axisMap": "pnm",
+      "child": {"op": "Atom", "ref": "2x3x3@497eea7"}
+    }
+  },
+  "n": [6, 22, 27],
+  "m": 2205,
+  "hash": "af7878872aa7384eec05a7f2a799cca36dce2f4717e6107d2b57bce7dfe2a8b7",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 204018,
+  "zt": false,
+  "has_buds": false,
+  "buds": "2205×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {},
+    "V": {},
+    "W": {}
+  },
+  "projection_margin": 128,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 2205; external ranks known: FMM-Lille 2205, Perminov (Z) 2211, Orly 2026 2158 -> below every one valid over Z (FMM-Lille 2205, Orly 2026 2158: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

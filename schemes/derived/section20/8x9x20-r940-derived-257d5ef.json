@@ -1,0 +1,44 @@
+{
+  "lineage_str": "KronProduct(2x3x4, OrientAs(3x4x5, ⟨4,3,5⟩))",
+  "lineage_compact": "2x3x4 ⊗ 3x4x5→⟨4,3,5⟩",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x3x4@91c6b69"},
+    "inner": {
+      "op": "OrientAs",
+      "n": 4,
+      "m": 3,
+      "p": 5,
+      "axisMap": "mnp",
+      "child": {"op": "Atom", "ref": "3x4x5@6bc7fbe"}
+    }
+  },
+  "n": [8, 9, 20],
+  "m": 940,
+  "hash": "257d5ef5791a648de73526e0d0cec6f18a3088c7636bce9ae7baa028064feb54",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 16120,
+  "zt": false,
+  "has_buds": true,
+  "buds": "188×U⟨1,1,2⟩ + 24×V⟨2,1,1⟩ + 24×W⟨1,2,1⟩ + 468×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 188},
+    "V": {"2": 40},
+    "W": {"2": 40}
+  },
+  "projection_margin": 50,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Orly 2026, rank 900 (github.com/avivorly/matmul-explicit-schemes r18/8x9x20-r900.json)",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 940; external ranks known: FMM-Lille 909, Perminov (Z) 902, Orly 2026 900 -> matched or beaten by a published rank. Ranks are bounds."
+}

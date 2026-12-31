@@ -1,0 +1,69 @@
+{
+  "lineage_str": "KronProduct(2x2x2, OrientAs(KronProduct(Recombination(base=2x3x3, allocA=[1, 1], allocB=[1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Recombination(base=Transpose(2x3x4, perm=\"ABC->ACB\"), allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1])), ⟨4,9,12⟩))",
+  "lineage_compact": "2x2x2 ⊗ R[2x3x3; 1,1 | 1,1,1 | 1,1,1] ⊗ R[2x3x4^ABC->ACB; 1,1 | 1,1,1,1 | 1,1,1]→⟨4,9,12⟩",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+    "inner": {
+      "op": "OrientAs",
+      "n": 4,
+      "m": 9,
+      "p": 12,
+      "axisMap": "npm",
+      "child": {
+        "op": "KronProduct",
+        "outer": {
+          "op": "Recombination",
+          "base": {"op": "Atom", "ref": "2x3x3@497eea7516980c20e35ba6344c58711a9e9a68af3f51f6e7558b469c5cd104a9"},
+          "allocA": [1, 1],
+          "allocB": [1, 1, 1],
+          "allocC": [1, 1, 1],
+          "leaves": [
+            {"op": "Atom", "ref": "naive-1x1x1"}
+          ]
+        },
+        "inner": {
+          "op": "Recombination",
+          "base": {
+            "op": "Transpose",
+            "perm": "ABC->ACB",
+            "child": {"op": "Atom", "ref": "2x3x4@89186e6423a2858785511dc533b2d2d5a6468e9d5265e45bca02948ed46ef171"}
+          },
+          "allocA": [1, 1],
+          "allocB": [1, 1, 1, 1],
+          "allocC": [1, 1, 1],
+          "leaves": [
+            {"op": "Atom", "ref": "naive-1x1x1"}
+          ]
+        }
+      }
+    }
+  },
+  "n": [8, 18, 24],
+  "m": 2100,
+  "hash": "7d11d42167f6304a9bc176f304d82ecd924dc5bd1deb4486e56e16abb2cff761",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 54512,
+  "zt": false,
+  "has_buds": false,
+  "buds": "2100×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {},
+    "V": {},
+    "W": {}
+  },
+  "projection_margin": 88,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 2100; external ranks known: FMM-Lille 2100, Perminov (Q) 2040, Orly 2026 2025 -> below every one valid over Z (FMM-Lille 2100, Perminov (Q) 2040, Orly 2026 2025: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

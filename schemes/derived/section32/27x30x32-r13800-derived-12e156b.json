@@ -1,0 +1,44 @@
+{
+  "lineage_str": "KronProduct(OrientAs(2x3x3, ⟨3,3,2⟩), Upstream(repo=mizopl/we-star,class=ZT,commit=7b3e22ccc0490424878bb65ec6dd647570443c8b,path=solutions/fast-matrix-multiplication/zt_rank_schemes/9x10x16_m920_ZT.json,sha256=42ad6efd9f8b6aab2320058835d85c565300f616d007b57535bf1968c0cb0076))",
+  "lineage_compact": "2x3x3→⟨3,3,2⟩ ⊗ Upstream(repo=mizopl/we-star,class=ZT,commit=7b3e22ccc0490424878bb65ec6dd647570443c8b,path=solutions/fast-matrix-multiplication/zt_rank_schemes/9x10x16_m920_ZT.json,sha256=42ad6efd9f8b6aab2320058835d85c565300f616d007b57535bf1968c0cb0076)",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 3,
+      "p": 2,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "2x3x3@497eea7"}
+    },
+    "inner": {"op": "Atom", "ref": "Upstream(repo=mizopl/we-star,class=ZT,commit=7b3e22ccc0490424878bb65ec6dd647570443c8b,path=solutions/fast-matrix-multiplication/zt_rank_schemes/9x10x16_m920_ZT.json,sha256=42ad6efd9f8b6aab2320058835d85c565300f616d007b57535bf1968c0cb0076)"}
+  },
+  "n": [27, 30, 32],
+  "m": 13800,
+  "hash": "12e156b5c655b620a864ecb32f50962bfb77bde16019465dcb73308a17b93e66",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 580016,
+  "zt": true,
+  "has_buds": true,
+  "buds": "1200×U⟨1,1,2⟩ + 240×V⟨2,1,1⟩ + 10920×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 1200},
+    "V": {"2": 240},
+    "W": {"2": 120}
+  },
+  "projection_margin": 86,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "FMM-Lille, rank 12938 (https://fmm.univ-lille.fr/27x30x32.html)",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 13800; external ranks known: FMM-Lille 12938, Perminov (Z) 13464 -> matched or beaten by a published rank. Ranks are bounds."
+}

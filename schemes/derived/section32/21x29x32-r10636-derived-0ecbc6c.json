@@ -1,0 +1,43 @@
+{
+  "lineage_str": "SumInner(OrientAs(8x21x32, ⟨21,8,32⟩), Upstream(repo=waydelyle/fmm-49-tensor-records-and-obstructions,class=Z,commit=13dc82f37386299fbb5157e73528dca8877eb3e3,path=certificates/global_49/21x21x32_m7416_Z.json.gz,sha256=a82cc11dac59f1e7273d012a83770e7c5eddb781698d65a352215c621ce026c3))",
+  "lineage_compact": "8x21x32→⟨21,8,32⟩ +m Upstream(repo=waydelyle/fmm-49-tensor-records-and-obstructions,class=Z,commit=13dc82f37386299fbb5157e73528dca8877eb3e3,path=certificates/global_49/21x21x32_m7416_Z.json.gz,sha256=a82cc11dac59f1e7273d012a83770e7c5eddb781698d65a352215c621ce026c3)",
+  "lineage": {
+    "op": "SumInner",
+    "left": {
+      "op": "OrientAs",
+      "n": 21,
+      "m": 8,
+      "p": 32,
+      "axisMap": "mnp",
+      "child": {"op": "Atom", "ref": "8x21x32@2fd2816dbab65be27e25744906dd15227552447fa28c8bea2799693ae7cd3018"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=waydelyle/fmm-49-tensor-records-and-obstructions,class=Z,commit=13dc82f37386299fbb5157e73528dca8877eb3e3,path=certificates/global_49/21x21x32_m7416_Z.json.gz,sha256=a82cc11dac59f1e7273d012a83770e7c5eddb781698d65a352215c621ce026c3)"}
+  },
+  "n": [21, 29, 32],
+  "m": 10636,
+  "hash": "0ecbc6cbcb7af6cc6328716a9508c83cb6e6dc4a26a0995843f16283b74665bf",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 534314,
+  "zt": false,
+  "has_buds": true,
+  "buds": "684×U⟨1,1,2⟩ + 16×U⟨1,1,4⟩ + 9204×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 16, "2": 684},
+    "V": {},
+    "W": {"2": 26}
+  },
+  "projection_margin": 132,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 10800 in this catalog, now 10636; external ranks known: FMM-Lille 10575 -> below every one valid over Z (FMM-Lille 10575: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

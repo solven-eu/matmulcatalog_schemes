@@ -1,0 +1,36 @@
+{
+  "lineage_str": "ConcatRows(4x19x32, Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=Z,commit=effa11d8580917ab1af73fd04ca1fea48da1ffe0,path=schemes_all_438/RECORD_15x19x32_m5196_Z.json.gz,sha256=879172c532ac62c3b63fbe8ebcbdcac4848752a0ee919dd3f783d7fff8f1b8bc))",
+  "lineage_compact": "4x19x32 +n Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=Z,commit=effa11d8580917ab1af73fd04ca1fea48da1ffe0,path=schemes_all_438/RECORD_15x19x32_m5196_Z.json.gz,sha256=879172c532ac62c3b63fbe8ebcbdcac4848752a0ee919dd3f783d7fff8f1b8bc)",
+  "lineage": {
+    "op": "ConcatRows",
+    "top": {"op": "Atom", "ref": "4x19x32@a243c1501224185b64fe820624a4da2eed5531b6f86b17c68ae510d850922f18"},
+    "bottom": {"op": "Atom", "ref": "Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=Z,commit=effa11d8580917ab1af73fd04ca1fea48da1ffe0,path=schemes_all_438/RECORD_15x19x32_m5196_Z.json.gz,sha256=879172c532ac62c3b63fbe8ebcbdcac4848752a0ee919dd3f783d7fff8f1b8bc)"}
+  },
+  "n": [19, 19, 32],
+  "m": 6762,
+  "hash": "0c538243e788960877126ef138c977ed9088387921b36b9c7948635a96776054",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 604362,
+  "zt": false,
+  "has_buds": true,
+  "buds": "515×U⟨1,1,2⟩ + 66×U⟨1,1,3⟩ + 17×U⟨1,1,4⟩ + 2×U⟨1,1,6⟩ + 16×V⟨2,1,1⟩ + 1×V⟨3,1,1⟩ + 5419×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"6": 2, "4": 17, "3": 66, "2": 515},
+    "V": {"3": 2, "2": 166},
+    "W": {"2": 86}
+  },
+  "projection_margin": 175,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 6984 in this catalog, now 6762; external ranks known: FMM-Lille 6500 -> below every one valid over Z (FMM-Lille 6500: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

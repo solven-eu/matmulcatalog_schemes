@@ -1,0 +1,44 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x15x16-r617.json,sha256=7d012e89748f0af4585a6aeeadd9cedcfb6935219af1d505bd2f0c33153858dc), ⟨15,16,4⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r17/15x16x23-r3203.json,sha256=3dcc3de202d0f191210adbbcd0b95c2511bbade051ac72c3b96a5ede84c3ef43))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x15x16-r617.json,sha256=7d012e89748f0af4585a6aeeadd9cedcfb6935219af1d505bd2f0c33153858dc)→⟨15,16,4⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r17/15x16x23-r3203.json,sha256=3dcc3de202d0f191210adbbcd0b95c2511bbade051ac72c3b96a5ede84c3ef43)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 15,
+      "m": 16,
+      "p": 4,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x15x16-r617.json,sha256=7d012e89748f0af4585a6aeeadd9cedcfb6935219af1d505bd2f0c33153858dc)"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r17/15x16x23-r3203.json,sha256=3dcc3de202d0f191210adbbcd0b95c2511bbade051ac72c3b96a5ede84c3ef43)"}
+  },
+  "n": [15, 16, 27],
+  "m": 3820,
+  "hash": "8072c9e197a89556d11d2fa3ed260373cd65ed5887d9bcc51d8d447d79f4e164",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 218866,
+  "zt": false,
+  "has_buds": true,
+  "buds": "51×U⟨1,1,2⟩ + 14×V⟨2,1,1⟩ + 58×W⟨1,2,1⟩ + 2×W⟨1,4,1⟩ + 3566×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 51},
+    "V": {"2": 14},
+    "W": {"4": 5, "2": 92}
+  },
+  "projection_margin": 68,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Orly 2026, rank 3726 (github.com/avivorly/matmul-explicit-schemes r17/15x16x27-r3726.json)",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 3820; external ranks known: FMM-Lille 3778, Perminov (Z) 3744, Orly 2026 3726 -> matched or beaten by a published rank. Ranks are bounds."
+}

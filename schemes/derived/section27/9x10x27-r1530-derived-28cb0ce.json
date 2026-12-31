@@ -1,0 +1,44 @@
+{
+  "lineage_str": "KronProduct(OrientAs(2x3x3, ⟨3,2,3⟩), Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/3x5x9_m102_ZT.json,sha256=24c2fb308a34809073f57ca41bcff02f049a03d338e6ee12940d6ffe4a89eaa8))",
+  "lineage_compact": "2x3x3→⟨3,2,3⟩ ⊗ Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/3x5x9_m102_ZT.json,sha256=24c2fb308a34809073f57ca41bcff02f049a03d338e6ee12940d6ffe4a89eaa8)",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 2,
+      "p": 3,
+      "axisMap": "pnm",
+      "child": {"op": "Atom", "ref": "2x3x3@497eea7"}
+    },
+    "inner": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/3x5x9_m102_ZT.json,sha256=24c2fb308a34809073f57ca41bcff02f049a03d338e6ee12940d6ffe4a89eaa8)"}
+  },
+  "n": [9, 10, 27],
+  "m": 1530,
+  "hash": "28cb0ce340065247e412867ac6749c9a6f62158d0571831fe56c5a1f32d6841d",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 29579,
+  "zt": true,
+  "has_buds": true,
+  "buds": "150×U⟨1,1,2⟩ + 30×U⟨1,1,3⟩ + 1140×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 30, "2": 150},
+    "V": {"2": 30},
+    "W": {"3": 15, "2": 30}
+  },
+  "projection_margin": 62,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Orly 2026, rank 1507 (github.com/avivorly/matmul-explicit-schemes r15/9x10x27-r1507.json)",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1623 in this catalog, now 1530; external ranks known: FMM-Lille 1523, Perminov (Z) 1517, Orly 2026 1507 -> matched or beaten by a published rank. Ranks are bounds."
+}

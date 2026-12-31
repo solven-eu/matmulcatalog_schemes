@@ -1,0 +1,36 @@
+{
+  "lineage_str": "KronProduct(2x2x2, Upstream(repo=mizopl/we-star,class=ZT,commit=7b3e22ccc0490424878bb65ec6dd647570443c8b,path=solutions/fast-matrix-multiplication/zt_rank_schemes/9x10x13_m763_ZT.json,sha256=a351d9eef1a62ff9ab7a300e67928a880200e9fcb4ba7f3accffc900e99c1923))",
+  "lineage_compact": "2x2x2 ⊗ Upstream(repo=mizopl/we-star,class=ZT,commit=7b3e22ccc0490424878bb65ec6dd647570443c8b,path=solutions/fast-matrix-multiplication/zt_rank_schemes/9x10x13_m763_ZT.json,sha256=a351d9eef1a62ff9ab7a300e67928a880200e9fcb4ba7f3accffc900e99c1923)",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+    "inner": {"op": "Atom", "ref": "Upstream(repo=mizopl/we-star,class=ZT,commit=7b3e22ccc0490424878bb65ec6dd647570443c8b,path=solutions/fast-matrix-multiplication/zt_rank_schemes/9x10x13_m763_ZT.json,sha256=a351d9eef1a62ff9ab7a300e67928a880200e9fcb4ba7f3accffc900e99c1923)"}
+  },
+  "n": [18, 20, 26],
+  "m": 5341,
+  "hash": "90845a781f38aa3988bdb011b328409aae0d780a1131714132ca34ebfc6bde9d",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 197800,
+  "zt": true,
+  "has_buds": true,
+  "buds": "231×U⟨1,1,2⟩ + 210×V⟨2,1,1⟩ + 28×W⟨1,2,1⟩ + 4403×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 231},
+    "V": {"2": 210},
+    "W": {"2": 161}
+  },
+  "projection_margin": 56,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 5341; external ranks known: FMM-Lille 5212 -> a lower external rank whose field is unknown. Ranks are bounds."
+}

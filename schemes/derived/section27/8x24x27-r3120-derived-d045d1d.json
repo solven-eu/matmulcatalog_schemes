@@ -1,0 +1,37 @@
+{
+  "lineage_str": "KronProduct(2x3x3, Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/4x8x9_m208_ZT.json,sha256=21ca7fd5b3eaa26da26390176565b6c52b79048b13f828a9c8228d6541b8697d))",
+  "lineage_compact": "2x3x3 ⊗ Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/4x8x9_m208_ZT.json,sha256=21ca7fd5b3eaa26da26390176565b6c52b79048b13f828a9c8228d6541b8697d)",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x3x3@497eea7"},
+    "inner": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/4x8x9_m208_ZT.json,sha256=21ca7fd5b3eaa26da26390176565b6c52b79048b13f828a9c8228d6541b8697d)"}
+  },
+  "n": [8, 24, 27],
+  "m": 3120,
+  "hash": "d045d1d6a20aeded0181bd4970f8f6164d3a0af7dcfbb8af03cd80599f9f8519",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 114266,
+  "zt": true,
+  "has_buds": true,
+  "buds": "360×U⟨1,1,2⟩ + 2400×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 360},
+    "V": {"2": 240},
+    "W": {}
+  },
+  "projection_margin": 120,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Orly 2026, rank 3057 (github.com/avivorly/matmul-explicit-schemes r18/8x24x27-r3057.json)",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 3120; external ranks known: FMM-Lille 3074, Perminov (Z) 3060, Orly 2026 3057 -> matched or beaten by a published rank. Ranks are bounds."
+}

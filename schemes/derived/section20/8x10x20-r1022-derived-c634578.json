@@ -1,0 +1,37 @@
+{
+  "lineage_str": "KronProduct(2x2x2, Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/4x5x10_m146_ZT.json,sha256=4505c8dbb70c3f83aefa7b697d40cca49c6160214b4f702a2acbe0f369d9c432))",
+  "lineage_compact": "2x2x2 ⊗ Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/4x5x10_m146_ZT.json,sha256=4505c8dbb70c3f83aefa7b697d40cca49c6160214b4f702a2acbe0f369d9c432)",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+    "inner": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/4x5x10_m146_ZT.json,sha256=4505c8dbb70c3f83aefa7b697d40cca49c6160214b4f702a2acbe0f369d9c432)"}
+  },
+  "n": [8, 10, 20],
+  "m": 1022,
+  "hash": "c634578262fd1880f828fec3cf0a606b9f9b6b6abe6f696db147b9652c36b1fa",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 29012,
+  "zt": true,
+  "has_buds": true,
+  "buds": "105×U⟨1,1,2⟩ + 7×U⟨1,1,3⟩ + 7×U⟨1,1,4⟩ + 7×V⟨2,1,1⟩ + 21×W⟨1,2,1⟩ + 707×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 7, "3": 7, "2": 105},
+    "V": {"2": 21},
+    "W": {"2": 21}
+  },
+  "projection_margin": 48,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Orly 2026, rank 1014 (github.com/avivorly/matmul-explicit-schemes r18/8x10x20-r1014.json)",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 1022; external ranks known: FMM-Lille 1022, Perminov (Z) 1016, Orly 2026 1014 -> matched or beaten by a published rank. Ranks are bounds."
+}

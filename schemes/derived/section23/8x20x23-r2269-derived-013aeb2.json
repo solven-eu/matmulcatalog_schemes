@@ -1,0 +1,50 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(8x8x20, ⟨8,20,8⟩), OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/8x15x20-r1464.json,sha256=fb7009a181954dd80dab9e17b76f60a3ac5b96b72ff1e905df8bab3b2b5f9afc), ⟨8,20,15⟩))",
+  "lineage_compact": "8x8x20→⟨8,20,8⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/8x15x20-r1464.json,sha256=fb7009a181954dd80dab9e17b76f60a3ac5b96b72ff1e905df8bab3b2b5f9afc)→⟨8,20,15⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 8,
+      "m": 20,
+      "p": 8,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "8x8x20@f3a59d70f2ed8194091ae2cc92ddf04755c321d4c3a24a60908a11f607d0488d"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 8,
+      "m": 20,
+      "p": 15,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/8x15x20-r1464.json,sha256=fb7009a181954dd80dab9e17b76f60a3ac5b96b72ff1e905df8bab3b2b5f9afc)"}
+    }
+  },
+  "n": [8, 20, 23],
+  "m": 2269,
+  "hash": "013aeb2e063456f5866c150eca6660dd6463e73669f2424778d40432cf8cc6b6",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 64242,
+  "zt": false,
+  "has_buds": true,
+  "buds": "40×U⟨1,1,2⟩ + 24×V⟨2,1,1⟩ + 97×W⟨1,2,1⟩ + 1947×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 40},
+    "V": {"2": 24},
+    "W": {"2": 105}
+  },
+  "projection_margin": 89,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 2269; external ranks known: FMM-Lille 2228, Orly 2026 2186 -> below every one valid over Z (FMM-Lille 2228, Orly 2026 2186: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

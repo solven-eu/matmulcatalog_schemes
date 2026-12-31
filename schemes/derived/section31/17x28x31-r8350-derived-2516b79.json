@@ -1,0 +1,43 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(2x17x28, ⟨17,28,2⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r17/17x28x29-r7664.json,sha256=e86d3416e77f7d9c8b459566317051138d913ed8ee2b34fcc5f7140111a99f61))",
+  "lineage_compact": "2x17x28→⟨17,28,2⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r17/17x28x29-r7664.json,sha256=e86d3416e77f7d9c8b459566317051138d913ed8ee2b34fcc5f7140111a99f61)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 17,
+      "m": 28,
+      "p": 2,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "2x17x28@c789d6029de95962a9187455d6e8813b2a2f0e48694c9d7b5f77a3fd99fcff47"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r17/17x28x29-r7664.json,sha256=e86d3416e77f7d9c8b459566317051138d913ed8ee2b34fcc5f7140111a99f61)"}
+  },
+  "n": [17, 28, 31],
+  "m": 8350,
+  "hash": "2516b79c51c1d092d112afabf81f81acba1017addf301258555f88ab08faf38a",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 539766,
+  "zt": false,
+  "has_buds": true,
+  "buds": "240×U⟨1,1,2⟩ + 22×U⟨1,1,3⟩ + 170×V⟨2,1,1⟩ + 670×W⟨1,2,1⟩ + 30×W⟨1,3,1⟩ + 2×W⟨1,4,1⟩ + 1×W⟨1,6,1⟩ + 6020×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 22, "2": 240},
+    "V": {"3": 2, "2": 296},
+    "W": {"6": 5, "4": 3, "3": 33, "2": 871}
+  },
+  "projection_margin": 210,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 8447 in this catalog, now 8350; external ranks known: FMM-Lille 8123 -> a lower external rank whose field is unknown. Ranks are bounds."
+}

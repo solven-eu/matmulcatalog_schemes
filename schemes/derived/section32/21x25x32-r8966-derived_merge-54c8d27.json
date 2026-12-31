@@ -1,0 +1,191 @@
+{
+  "lineage_str": "MergeShared(saves=9, ConcatCols(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/9x21x25-r2664.json,sha256=d7bea930a7398a22b7faba0ebaabb51c6c5adfd778a7cf08028b3703f588f9cd), ⟨21,25,9⟩), OrientAs(21x23x25, ⟨21,25,23⟩)))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/9x21x25-r2664.json,sha256=d7bea930a7398a22b7faba0ebaabb51c6c5adfd778a7cf08028b3703f588f9cd)→⟨21,25,9⟩ +p 21x23x25→⟨21,25,23⟩^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [],
+    "groups": [
+      {
+        "axis": "U",
+        "products": [2668, 2708, 3063],
+        "scale": [1, -1, 1],
+        "basisV": [2668, 2708],
+        "basisW": [2668, 2708, 3063],
+        "coefV": [
+          [1, 0],
+          [0, -1]
+        ],
+        "coefW": [
+          [1, 0, 1],
+          [0, 1, -1]
+        ]
+      },
+      {
+        "axis": "U",
+        "products": [2682, 2717, 3067],
+        "scale": [1, -1, 1],
+        "basisV": [2682, 2717],
+        "basisW": [2682, 2717, 3067],
+        "coefV": [
+          [1, 0],
+          [0, -1]
+        ],
+        "coefW": [
+          [1, 0, -1],
+          [0, 1, 1]
+        ]
+      },
+      {
+        "axis": "U",
+        "products": [2704, 2784, 3113],
+        "scale": [1, -1, 1],
+        "basisV": [2704, 2784],
+        "basisW": [2704, 2784, 3113],
+        "coefV": [
+          [1, 0],
+          [0, -1]
+        ],
+        "coefW": [
+          [1, 0, 1],
+          [0, 1, -1]
+        ]
+      },
+      {
+        "axis": "U",
+        "products": [2710, 2762, 3095],
+        "scale": [1, -1, -1],
+        "basisV": [2710, 2762],
+        "basisW": [2710, 2762, 3095],
+        "coefV": [
+          [1, 0],
+          [0, -1]
+        ],
+        "coefW": [
+          [1, 0, "-1/19"],
+          [0, 1, 1]
+        ]
+      },
+      {
+        "axis": "U",
+        "products": [2721, 2752, 3088],
+        "scale": [1, -1, -1],
+        "basisV": [2721, 2752],
+        "basisW": [2721, 2752, 3088],
+        "coefV": [
+          [1, 0],
+          [0, -1]
+        ],
+        "coefW": [
+          [1, 0, 1],
+          [0, 1, -1]
+        ]
+      },
+      {
+        "axis": "U",
+        "products": [2727, 2774, 3102],
+        "scale": [1, 1, 1],
+        "basisV": [2727, 2774],
+        "basisW": [2727, 2774, 3102],
+        "coefV": [
+          [1, 0],
+          [0, 1]
+        ],
+        "coefW": [
+          [1, 0, "-1/19"],
+          [0, 1, -1]
+        ]
+      },
+      {
+        "axis": "U",
+        "products": [2736, 2838, 3152],
+        "scale": [1, -1, -1],
+        "basisV": [2736, 2838],
+        "basisW": [2736, 2838, 3152],
+        "coefV": [
+          [1, 0],
+          [0, -1]
+        ],
+        "coefW": [
+          [1, 0, -1],
+          [0, 1, 1]
+        ]
+      },
+      {
+        "axis": "U",
+        "products": [2780, 2874, 3197],
+        "scale": [1, -1, -1],
+        "basisV": [2780, 2874],
+        "basisW": [2780, 2874, 3197],
+        "coefV": [
+          [1, 0],
+          [0, -1]
+        ],
+        "coefW": [
+          [1, 0, -1],
+          [0, 1, 1]
+        ]
+      },
+      {
+        "axis": "U",
+        "products": [2851, 2922, 3221],
+        "scale": [1, -1, -1],
+        "basisV": [2851, 2922],
+        "basisW": [2851, 2922, 3221],
+        "coefV": [
+          [1, 0],
+          [0, -1]
+        ],
+        "coefW": [
+          [1, 0, 1],
+          [0, 1, -1]
+        ]
+      }
+    ],
+    "child": {
+      "op": "ConcatCols",
+      "left": {
+        "op": "OrientAs",
+        "n": 21,
+        "m": 25,
+        "p": 9,
+        "axisMap": "mpn",
+        "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/9x21x25-r2664.json,sha256=d7bea930a7398a22b7faba0ebaabb51c6c5adfd778a7cf08028b3703f588f9cd)"}
+      },
+      "right": {
+        "op": "OrientAs",
+        "n": 21,
+        "m": 25,
+        "p": 23,
+        "axisMap": "npm",
+        "child": {"op": "Atom", "ref": "21x23x25@fe2cec5db12cfe98fbcb05ad6f2c0efbfd093e07cbb8a452b8820a39f4f88af5"}
+      }
+    }
+  },
+  "n": [21, 25, 32],
+  "m": 8966,
+  "hash": "54c8d27ff50e6acb537af3efae0098c544e8ec0c0ea07664ad3e1a54eb028d96",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 1597917,
+  "has_buds": true,
+  "buds": "1×U⟨1,1,10⟩ + 20×U⟨1,1,11⟩ + 1×U⟨1,1,12⟩ + 384×U⟨1,1,2⟩ + 25×U⟨1,1,3⟩ + 102×V⟨2,1,1⟩ + 17×V⟨3,1,1⟩ + 82×W⟨1,2,1⟩ + 1×W⟨1,3,1⟩ + 7459×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"12": 1, "11": 20, "10": 1, "3": 25, "2": 384},
+    "V": {"10": 23, "3": 26, "2": 131},
+    "W": {"12": 1, "3": 1, "2": 376}
+  },
+  "projection_margin": 199,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Kin-row reduction pass over the dims 17-32 stubs (2026-12-31): MergeShared of a catalog stub (shared-factor merges and/or re-planned leaf changes of basis). Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Q: was 8975 in this catalog, now 8966; external ranks known: FMM-Lille 9256, Perminov (Z) 9240, Orly 2026 9139 -> below every one valid over Q. Ranks are bounds."
+}

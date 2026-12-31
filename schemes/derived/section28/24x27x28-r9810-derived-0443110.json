@@ -1,0 +1,43 @@
+{
+  "lineage_str": "KronProduct(OrientAs(2x3x3, ⟨3,3,2⟩), Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/8x9x14_m654_Z.json,sha256=0e37bc96e6d3738c3658e21139c08f1336e47aecf6ddfc488e8a4801c98c3e0a))",
+  "lineage_compact": "2x3x3→⟨3,3,2⟩ ⊗ Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/8x9x14_m654_Z.json,sha256=0e37bc96e6d3738c3658e21139c08f1336e47aecf6ddfc488e8a4801c98c3e0a)",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 3,
+      "p": 2,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "2x3x3@497eea7"}
+    },
+    "inner": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/8x9x14_m654_Z.json,sha256=0e37bc96e6d3738c3658e21139c08f1336e47aecf6ddfc488e8a4801c98c3e0a)"}
+  },
+  "n": [24, 27, 28],
+  "m": 9810,
+  "hash": "04431106e263848433ab73c3db092a69c8ae60265a9e3786d740496bc124ca75",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 430936,
+  "zt": false,
+  "has_buds": true,
+  "buds": "495×U⟨1,1,2⟩ + 225×V⟨2,1,1⟩ + 8370×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 495},
+    "V": {"2": 555},
+    "W": {}
+  },
+  "projection_margin": 52,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 9810; external ranks known: FMM-Lille 9352 -> a lower external rank whose field is unknown. Ranks are bounds."
+}

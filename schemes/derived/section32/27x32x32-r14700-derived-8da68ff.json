@@ -1,0 +1,51 @@
+{
+  "lineage_str": "KronProduct(OrientAs(2x3x4, ⟨3,2,4⟩), OrientAs(Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/8x9x16_m735_ZT.json,sha256=4bafdf97ffa77a3ba5ac800483f81431d1465630ca1d26827f4205c36e7842f7), ⟨9,16,8⟩))",
+  "lineage_compact": "2x3x4→⟨3,2,4⟩ ⊗ Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/8x9x16_m735_ZT.json,sha256=4bafdf97ffa77a3ba5ac800483f81431d1465630ca1d26827f4205c36e7842f7)→⟨9,16,8⟩",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 2,
+      "p": 4,
+      "axisMap": "mnp",
+      "child": {"op": "Atom", "ref": "2x3x4@91c6b69"}
+    },
+    "inner": {
+      "op": "OrientAs",
+      "n": 9,
+      "m": 16,
+      "p": 8,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/8x9x16_m735_ZT.json,sha256=4bafdf97ffa77a3ba5ac800483f81431d1465630ca1d26827f4205c36e7842f7)"}
+    }
+  },
+  "n": [27, 32, 32],
+  "m": 14700,
+  "hash": "8da68ff9ad362a6853bbeed643c42c3c75c8b4a7fe3e4d83ec4f17a720804a4d",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 1232348,
+  "zt": true,
+  "has_buds": true,
+  "buds": "2980×U⟨1,1,2⟩ + 40×U⟨1,1,4⟩ + 504×V⟨2,1,1⟩ + 60×W⟨1,2,1⟩ + 7452×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 40, "2": 2980},
+    "V": {"2": 840},
+    "W": {"3": 80, "2": 1120}
+  },
+  "projection_margin": 84,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "FMM-Lille, rank 13892 (https://fmm.univ-lille.fr/27x32x32.html)",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 14700; external ranks known: FMM-Lille 13892, Perminov (Z) 14160 -> matched or beaten by a published rank. Ranks are bounds."
+}

@@ -1,0 +1,37 @@
+{
+  "lineage_str": "SumInner(naive-8x1x20, 8x12x20)",
+  "lineage_compact": "naive-8x1x20 +m 8x12x20",
+  "lineage": {
+    "op": "SumInner",
+    "left": {"op": "Atom", "ref": "naive-8x1x20"},
+    "right": {"op": "Atom", "ref": "8x12x20@d676d4b62dfb31063797cd80cf46d311e4e5923af6ef2a7f2108f7e211c3d65e"}
+  },
+  "n": [8, 13, 20],
+  "m": 1352,
+  "hash": "dcb3087eb5879102f42dc1d83b12cd1df24b2bcc84cfda5593ecc1fba07db8e8",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 27700,
+  "zt": false,
+  "has_buds": true,
+  "buds": "8×U⟨1,1,20⟩ + 60×U⟨1,1,2⟩ + 12×V⟨2,1,1⟩ + 12×W⟨1,2,1⟩ + 1024×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"20": 8, "2": 60},
+    "V": {"8": 20, "2": 12},
+    "W": {"2": 60}
+  },
+  "projection_margin": 160,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Orly 2026, rank 1316 (github.com/avivorly/matmul-explicit-schemes r15/8x13x20-r1316.json)",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 1352; external ranks known: FMM-Lille 1330, Perminov (Z) 1318, Orly 2026 1316 -> matched or beaten by a published rank. Ranks are bounds."
+}

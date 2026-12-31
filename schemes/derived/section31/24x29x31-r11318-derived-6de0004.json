@@ -1,0 +1,50 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Q,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-4x24x29_m1747.json,sha256=f1c67f3ada7d01ec9b6ec5879225e87255e28950c46372392883843ac9d37669), ⟨24,29,4⟩), OrientAs(24x27x29, ⟨24,29,27⟩))",
+  "lineage_compact": "Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Q,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-4x24x29_m1747.json,sha256=f1c67f3ada7d01ec9b6ec5879225e87255e28950c46372392883843ac9d37669)→⟨24,29,4⟩ +p 24x27x29→⟨24,29,27⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 24,
+      "m": 29,
+      "p": 4,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Q,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-4x24x29_m1747.json,sha256=f1c67f3ada7d01ec9b6ec5879225e87255e28950c46372392883843ac9d37669)"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 24,
+      "m": 29,
+      "p": 27,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "24x27x29@106261c27d3b44d9457c8e8f3de2c6bc8d0d3654dae9fd7bd2015a2572874992"}
+    }
+  },
+  "n": [24, 29, 31],
+  "m": 11318,
+  "hash": "6de00049e904b0690cbba61d9ce5deac24bd23a2dc07757635644ff381f26b0d",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 1117480,
+  "has_buds": true,
+  "buds": "2×U⟨1,1,12⟩ + 23×U⟨1,1,13⟩ + 510×U⟨1,1,2⟩ + 39×U⟨1,1,3⟩ + 13×U⟨1,1,4⟩ + 159×V⟨2,1,1⟩ + 1×V⟨5,1,1⟩ + 2×V⟨7,1,1⟩ + 9×V⟨8,1,1⟩ + 187×W⟨1,2,1⟩ + 9023×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"13": 23, "12": 2, "4": 13, "3": 39, "2": 510},
+    "V": {"12": 27, "11": 1, "8": 15, "3": 1, "2": 182},
+    "W": {"3": 13, "2": 545}
+  },
+  "projection_margin": 290,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: F3: was 11324 in this catalog, now 11318; external ranks known: FMM-Lille 11340 -> below every one valid over F3. Ranks are bounds."
+}

@@ -1,0 +1,54 @@
+{
+  "lineage_str": "KronProduct(2x2x2, OrientAs(KronProduct(2x2x2, OrientAs(2x5x5, ⟨5,5,2⟩)), ⟨4,10,10⟩))",
+  "lineage_compact": "2x2x2 ⊗ 2x2x2 ⊗ 2x5x5→⟨5,5,2⟩→⟨4,10,10⟩",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+    "inner": {
+      "op": "OrientAs",
+      "n": 4,
+      "m": 10,
+      "p": 10,
+      "axisMap": "pnm",
+      "child": {
+        "op": "KronProduct",
+        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+        "inner": {
+          "op": "OrientAs",
+          "n": 5,
+          "m": 5,
+          "p": 2,
+          "axisMap": "mpn",
+          "child": {"op": "Atom", "ref": "2x5x5@67f5fb7"}
+        }
+      }
+    }
+  },
+  "n": [8, 20, 20],
+  "m": 1960,
+  "hash": "b01732b8dfc80436f941ef9d5fd2b8977361c04cc0c198c26559b5fae1846a3f",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 62168,
+  "zt": true,
+  "has_buds": false,
+  "buds": "1960×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {},
+    "V": {},
+    "W": {}
+  },
+  "projection_margin": 72,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 1960; external ranks known: FMM-Lille 1920 -> below every one valid over Z (FMM-Lille 1920: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

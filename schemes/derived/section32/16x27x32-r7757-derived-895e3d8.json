@@ -1,0 +1,43 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(2x16x27, ⟨16,27,2⟩), 16x27x30)",
+  "lineage_compact": "2x16x27→⟨16,27,2⟩ +p 16x27x30",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 16,
+      "m": 27,
+      "p": 2,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "2x16x27@4d17f6757ae36a86ce0635c42a7def040ee6b2a6044cfbdc482935a295e7942c"}
+    },
+    "right": {"op": "Atom", "ref": "16x27x30@e2925892ab58b47f852b7c1b3c6aa0ece63ea0355ae94e912715979206ac1e3e"}
+  },
+  "n": [16, 27, 32],
+  "m": 7757,
+  "hash": "895e3d8abfbacba704da1aa0f2d837a445954c412f03a681f4115db114772085",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 584528,
+  "zt": false,
+  "has_buds": true,
+  "buds": "216×U⟨1,1,2⟩ + 4×U⟨1,1,3⟩ + 24×V⟨2,1,1⟩ + 654×W⟨1,2,1⟩ + 6×W⟨1,3,1⟩ + 54×W⟨1,4,1⟩ + 3×W⟨1,6,1⟩ + 5705×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 4, "2": 216},
+    "V": {"2": 135},
+    "W": {"9": 1, "8": 1, "7": 2, "4": 58, "3": 62, "2": 717}
+  },
+  "projection_margin": 197,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 7757; external ranks known: FMM-Lille 7570, Perminov (Q) 7530 -> a lower external rank whose field is unknown (Perminov (Q) 7530: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}
