@@ -1,0 +1,44 @@
+{
+  "lineage_str": "KronProduct(2x2x2, KronProduct(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), 3x5x8))",
+  "lineage_compact": "2x2x2 ⊗ 2x2x3 ∖[||0] ⊗ 3x5x8",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+    "inner": {
+      "op": "KronProduct",
+      "outer": {
+        "op": "Project",
+        "keepN": [0, 1],
+        "keepM": [0, 1],
+        "keepP": [1, 2],
+        "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+      },
+      "inner": {"op": "Atom", "ref": "3x5x8@8be898b"}
+    }
+  },
+  "n": [12, 20, 32],
+  "m": 4410,
+  "hash": "4b4fb7cbf9db76ea869d5cced47b888a85ae95176d459c1350bce2fc632ab666",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 137484,
+  "zt": true,
+  "has_buds": true,
+  "buds": "294×U⟨1,1,2⟩ + 3822×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 294},
+    "V": {"2": 98},
+    "W": {"2": 196}
+  },
+  "projection_margin": 75,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub"
+}

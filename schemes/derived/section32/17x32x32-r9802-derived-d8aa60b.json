@@ -1,0 +1,34 @@
+{
+  "lineage_str": "ConcatRows(naive-1x32x32, 16x32x32)",
+  "lineage_compact": "naive-1x32x32 +n 16x32x32",
+  "lineage": {
+    "op": "ConcatRows",
+    "top": {"op": "Atom", "ref": "naive-1x32x32"},
+    "bottom": {"op": "Atom", "ref": "16x32x32@6ab22bb062ae6e1cc975c8c9715a54fb125db47eeae0743cd3f3176c955a04e7"}
+  },
+  "n": [17, 32, 32],
+  "m": 9802,
+  "hash": "d8aa60b949b31d876aae6690e3cea71815c7bd670ffe66947237c18cc8d67931",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 509552,
+  "zt": true,
+  "has_buds": true,
+  "buds": "21×U⟨1,1,2⟩ + 32×U⟨1,1,32⟩ + 8736×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"32": 32, "2": 21},
+    "V": {"2": 24},
+    "W": {"32": 32, "2": 42}
+  },
+  "projection_margin": 1024,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub"
+}

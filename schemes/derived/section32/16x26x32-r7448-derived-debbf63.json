@@ -1,0 +1,54 @@
+{
+  "lineage_str": "KronProduct(2x2x2, Recombination(base=2x2x2, allocA=[4, 4], allocB=[7, 6], allocC=[8, 8], leaves=[4x7x8, KronProduct(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), 2x3x4)]))",
+  "lineage_compact": "2x2x2 ⊗ R[2x2x2; 4,4 | 7,6 | 8,8]",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+    "inner": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
+      "allocA": [4, 4],
+      "allocB": [7, 6],
+      "allocC": [8, 8],
+      "leaves": [
+        {"op": "Atom", "ref": "4x7x8@281318dd6b9340461f41f03eacf16013af2898b464528e70f9819fadb650ddbd"},
+        {
+          "op": "KronProduct",
+          "outer": {
+            "op": "Project",
+            "keepN": [0, 1],
+            "keepM": [0, 1],
+            "keepP": [1, 2],
+            "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+          },
+          "inner": {"op": "Atom", "ref": "2x3x4@91c6b69"}
+        }
+      ]
+    }
+  },
+  "n": [16, 26, 32],
+  "m": 7448,
+  "hash": "debbf63f1ee20fac01923324fd64f58bc9b6b9eb18c1e76e44f223c9e485b08e",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 333124,
+  "zt": true,
+  "has_buds": true,
+  "buds": "700×U⟨1,1,2⟩ + 14×U⟨1,1,4⟩ + 28×V⟨2,1,1⟩ + 5936×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 14, "2": 700},
+    "V": {"2": 42},
+    "W": {}
+  },
+  "projection_margin": 104,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub"
+}

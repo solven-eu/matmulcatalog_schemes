@@ -1,0 +1,47 @@
+{
+  "lineage_str": "Recombination(base=2x2x2, allocA=[10, 12], allocB=[15, 16], allocC=[15, 16], leaves=[12x16x16, 12x15x15, Transpose(10x15x16, perm=\"ABC->ACB\"), 10x15x15, 10x15x16])",
+  "lineage_compact": "R[2x2x2; 10,12 | 15,16 | 15,16]",
+  "lineage": {
+    "op": "Recombination",
+    "base": {"op": "Atom", "ref": "2x2x2@89207d8e0b060a4b390efca352393f981015466eaf0abb3a1a87df055b1a5a71"},
+    "allocA": [10, 12],
+    "allocB": [15, 16],
+    "allocC": [15, 16],
+    "leaves": [
+      {"op": "Atom", "ref": "12x16x16@abccb0cf5f1a6f846467aba4a672fc6feab2c88e86696f31c20a09243f85ea37"},
+      {"op": "Atom", "ref": "12x15x15@42ae7d3ed07b51b61b36d4d13d0d12f17a73c23f87df55265d7e89951c512c7b"},
+      {
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "10x15x16@9d8f75eb7f4fc4144064221bb69025edeb5ba4705f84bb2cac0cbb124f320bc4"}
+      },
+      {"op": "Atom", "ref": "10x15x15@f73088d34ab33aebdd0276fe5b6907704c57373629aa93711cc674a5d60e67a4"},
+      {"op": "Atom", "ref": "10x15x16@9d8f75eb7f4fc4144064221bb69025edeb5ba4705f84bb2cac0cbb124f320bc4"}
+    ]
+  },
+  "n": [22, 31, 31],
+  "m": 11345,
+  "hash": "07fd77745c76b0ae267b4d2113558a49ac650b835b9a002b2c23acf402a3f9a2",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "additions": 557616,
+  "has_buds": true,
+  "buds": "329×U⟨1,1,2⟩ + 6×U⟨1,1,3⟩ + 105×V⟨2,1,1⟩ + 1167×W⟨1,2,1⟩ + 3×W⟨1,3,1⟩ + 7×W⟨1,4,1⟩ + 8088×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 6, "2": 329},
+    "V": {"3": 11, "2": 145},
+    "W": {"4": 8, "3": 6, "2": 1265}
+  },
+  "projection_margin": 155,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub"
+}

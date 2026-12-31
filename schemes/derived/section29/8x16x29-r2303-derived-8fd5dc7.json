@@ -1,0 +1,58 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(KronProduct(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), 4x7x8), ⟨8,16,14⟩), OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/8x15x16-r1176.json,sha256=fad19707e62102f24d32123bd6d4184867f1d90e661691bf8487d92f0a7a2768), ⟨8,16,15⟩))",
+  "lineage_compact": "2x2x3 ∖[||0] ⊗ 4x7x8→⟨8,16,14⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/8x15x16-r1176.json,sha256=fad19707e62102f24d32123bd6d4184867f1d90e661691bf8487d92f0a7a2768)→⟨8,16,15⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 8,
+      "m": 16,
+      "p": 14,
+      "axisMap": "npm",
+      "child": {
+        "op": "KronProduct",
+        "outer": {
+          "op": "Project",
+          "keepN": [0, 1],
+          "keepM": [0, 1],
+          "keepP": [1, 2],
+          "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+        },
+        "inner": {"op": "Atom", "ref": "4x7x8@281318dd6b9340461f41f03eacf16013af2898b464528e70f9819fadb650ddbd"}
+      }
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 8,
+      "m": 16,
+      "p": 15,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/8x15x16-r1176.json,sha256=fad19707e62102f24d32123bd6d4184867f1d90e661691bf8487d92f0a7a2768)"}
+    }
+  },
+  "n": [8, 16, 29],
+  "m": 2303,
+  "hash": "8fd5dc781833d043261f44a50ec4a24cf4a5c3c11a7db317fae591410366893c",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 61298,
+  "zt": false,
+  "has_buds": true,
+  "buds": "20×U⟨1,1,2⟩ + 26×W⟨1,2,1⟩ + 2211×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 20},
+    "V": {},
+    "W": {"2": 28}
+  },
+  "projection_margin": 90,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub"
+}

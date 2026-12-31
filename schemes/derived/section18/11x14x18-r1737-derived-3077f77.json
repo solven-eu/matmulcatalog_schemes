@@ -1,0 +1,55 @@
+{
+  "lineage_str": "Recombination(base=OrientAs(2x3x3, ⟨3,2,3⟩), allocA=[4, 3, 4], allocB=[7, 7], allocC=[6, 6, 6], leaves=[Transpose(3x6x7, perm=\"ABC->ACB\"), Transpose(4x6x7, perm=\"ABC->ACB\")])",
+  "lineage_compact": "R[2x3x3→⟨3,2,3⟩; 4,3,4 | 7,7 | 6,6,6]",
+  "lineage": {
+    "op": "Recombination",
+    "base": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 2,
+      "p": 3,
+      "axisMap": "pnm",
+      "child": {"op": "Atom", "ref": "2x3x3@0ef6ae7a8696d907a2dd318fbe817d83fa3bae9049b2061b31c3522cb28c1d4c"}
+    },
+    "allocA": [4, 3, 4],
+    "allocB": [7, 7],
+    "allocC": [6, 6, 6],
+    "leaves": [
+      {
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "3x6x7@ab197b32dccfb2912c242935cae801b8846a4a7d8230fa3344c9e6ce3d1d74fb"}
+      },
+      {
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "4x6x7@436f709"}
+      }
+    ]
+  },
+  "n": [11, 14, 18],
+  "m": 1737,
+  "hash": "3077f77ef3fb99ae909df937a33d9f96bf2a1481b0d3f1d7801091702d9c45e1",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "additions": 63510,
+  "has_buds": true,
+  "buds": "72×U⟨1,1,2⟩ + 2×U⟨1,1,4⟩ + 22×V⟨2,1,1⟩ + 47×W⟨1,2,1⟩ + 1447×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 2, "2": 72},
+    "V": {"2": 22},
+    "W": {"2": 92}
+  },
+  "projection_margin": 73,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub"
+}

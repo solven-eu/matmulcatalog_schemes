@@ -1,0 +1,62 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=MerlijnW70/fmm-schemes,class=ZT,commit=e4c499ff6bd5ac7d7d58d35eccce9947c56888ec,path=schemes/6x11x11_m492_ZT.json,sha256=02858dcfcf73a27f52a7abc1ac183af9f3a4fe8bb767e18a7957fd273bb025a9), ⟨11,11,6⟩), Recombination(base=2x2x2, allocA=[6, 5], allocB=[6, 5], allocC=[8, 8], leaves=[KronProduct(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), 3x3x4), 5x6x8, 5x5x8]))",
+  "lineage_compact": "Upstream(repo=MerlijnW70/fmm-schemes,class=ZT,commit=e4c499ff6bd5ac7d7d58d35eccce9947c56888ec,path=schemes/6x11x11_m492_ZT.json,sha256=02858dcfcf73a27f52a7abc1ac183af9f3a4fe8bb767e18a7957fd273bb025a9)→⟨11,11,6⟩ +p R[2x2x2; 6,5 | 6,5 | 8,8]",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 11,
+      "m": 11,
+      "p": 6,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=MerlijnW70/fmm-schemes,class=ZT,commit=e4c499ff6bd5ac7d7d58d35eccce9947c56888ec,path=schemes/6x11x11_m492_ZT.json,sha256=02858dcfcf73a27f52a7abc1ac183af9f3a4fe8bb767e18a7957fd273bb025a9)"}
+    },
+    "right": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
+      "allocA": [6, 5],
+      "allocB": [6, 5],
+      "allocC": [8, 8],
+      "leaves": [
+        {
+          "op": "KronProduct",
+          "outer": {
+            "op": "Project",
+            "keepN": [0, 1],
+            "keepM": [0, 1],
+            "keepP": [1, 2],
+            "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+          },
+          "inner": {"op": "Atom", "ref": "3x3x4@a5da05f"}
+        },
+        {"op": "Atom", "ref": "5x6x8@b476d2a"},
+        {"op": "Atom", "ref": "5x5x8@2554eb2"}
+      ]
+    }
+  },
+  "n": [11, 11, 22],
+  "m": 1722,
+  "hash": "354ccc339fe8bb85e8ee2eb9a22ec646ec9d72def3f298683b5f64ba5aa9ff7b",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 39330,
+  "zt": false,
+  "has_buds": true,
+  "buds": "87×U⟨1,1,2⟩ + 8×U⟨1,1,3⟩ + 1×U⟨1,1,5⟩ + 65×V⟨2,1,1⟩ + 12×W⟨1,2,1⟩ + 1365×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"5": 1, "3": 8, "2": 87},
+    "V": {"3": 1, "2": 79},
+    "W": {"2": 50}
+  },
+  "projection_margin": 59,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub"
+}
