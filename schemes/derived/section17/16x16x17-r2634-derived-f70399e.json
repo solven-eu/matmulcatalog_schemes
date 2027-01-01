@@ -1,0 +1,48 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/8x16x16_m1254_ZT.json,sha256=0a1c0a0768e3709d34149df50cdd9874c293f7a55de6494a286612cc3a2e3a62), ⟨16,16,8⟩), OrientAs(Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/9x16x16_m1380_Z.json,sha256=6db9cacd5a5dab067a831dabe94187bf68a5dac704fa1fa43f846951983695c8), ⟨16,16,9⟩))",
+  "lineage_compact": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/8x16x16_m1254_ZT.json,sha256=0a1c0a0768e3709d34149df50cdd9874c293f7a55de6494a286612cc3a2e3a62)→⟨16,16,8⟩ +p Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/9x16x16_m1380_Z.json,sha256=6db9cacd5a5dab067a831dabe94187bf68a5dac704fa1fa43f846951983695c8)→⟨16,16,9⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 16,
+      "m": 16,
+      "p": 8,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/8x16x16_m1254_ZT.json,sha256=0a1c0a0768e3709d34149df50cdd9874c293f7a55de6494a286612cc3a2e3a62)"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 16,
+      "m": 16,
+      "p": 9,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/9x16x16_m1380_Z.json,sha256=6db9cacd5a5dab067a831dabe94187bf68a5dac704fa1fa43f846951983695c8)"}
+    }
+  },
+  "n": [16, 16, 17],
+  "m": 2634,
+  "hash": "f70399e30510054cb961f9b81d75631a072555c560094aecccea4556d0ffbf3e",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 102371,
+  "zt": false,
+  "has_buds": true,
+  "buds": "1×U⟨1,1,2⟩ + 51×V⟨2,1,1⟩ + 15×W⟨1,2,1⟩ + 2500×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 1},
+    "V": {"2": 51},
+    "W": {"2": 48}
+  },
+  "projection_margin": 49,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub"
+}
