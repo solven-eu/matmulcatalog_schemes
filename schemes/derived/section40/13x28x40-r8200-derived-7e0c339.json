@@ -1,0 +1,41 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/rectangular_windows/10x13x28_m2128_Q.json.gz,sha256=75b1207654ca2ee6a5134cb588d750a302826e8b302e3cffb03ba6680543da9d), ⟨13,28,10⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r16/13x28x30-r6072.json,sha256=6d0587f811469a0f27834ebda009c10ba1be7d902b4f079ce0806071db39b87b))",
+  "lineage_compact": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/rectangular_windows/10x13x28_m2128_Q.json.gz,sha256=75b1207654ca2ee6a5134cb588d750a302826e8b302e3cffb03ba6680543da9d)→⟨13,28,10⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r16/13x28x30-r6072.json,sha256=6d0587f811469a0f27834ebda009c10ba1be7d902b4f079ce0806071db39b87b)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 13,
+      "m": 28,
+      "p": 10,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/rectangular_windows/10x13x28_m2128_Q.json.gz,sha256=75b1207654ca2ee6a5134cb588d750a302826e8b302e3cffb03ba6680543da9d)"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r16/13x28x30-r6072.json,sha256=6d0587f811469a0f27834ebda009c10ba1be7d902b4f079ce0806071db39b87b)"}
+  },
+  "n": [13, 28, 40],
+  "m": 8200,
+  "hash": "7e0c339b20337b126031d0f593f463fff51b177797411b2950f82879c2cf0bfb",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 1016826,
+  "has_buds": true,
+  "buds": "143×U⟨1,1,2⟩ + 19×U⟨1,1,3⟩ + 81×V⟨2,1,1⟩ + 505×W⟨1,2,1⟩ + 6×W⟨1,3,1⟩ + 28×W⟨1,4,1⟩ + 6555×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 19, "2": 143},
+    "V": {"2": 125},
+    "W": {"4": 30, "3": 28, "2": 576}
+  },
+  "projection_margin": 242,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

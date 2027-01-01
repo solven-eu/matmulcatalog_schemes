@@ -1,0 +1,41 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=b144891d1636c1e5cbe978a23f5173da71d81d8a,path=schemes/balanced/3x4x22_m197_Q.json.gz,sha256=51649c0531ff1c7dfa8ea1eb00df8d31b080cd8b599ad54772563d117498b0ef), ⟨4,22,3⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x22x32-r1733.json,sha256=2337426d5e9edaf301828521b84b78a2d01c1bd4900c90091031b0d5c5921d23))",
+  "lineage_compact": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=b144891d1636c1e5cbe978a23f5173da71d81d8a,path=schemes/balanced/3x4x22_m197_Q.json.gz,sha256=51649c0531ff1c7dfa8ea1eb00df8d31b080cd8b599ad54772563d117498b0ef)→⟨4,22,3⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x22x32-r1733.json,sha256=2337426d5e9edaf301828521b84b78a2d01c1bd4900c90091031b0d5c5921d23)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 4,
+      "m": 22,
+      "p": 3,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=b144891d1636c1e5cbe978a23f5173da71d81d8a,path=schemes/balanced/3x4x22_m197_Q.json.gz,sha256=51649c0531ff1c7dfa8ea1eb00df8d31b080cd8b599ad54772563d117498b0ef)"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x22x32-r1733.json,sha256=2337426d5e9edaf301828521b84b78a2d01c1bd4900c90091031b0d5c5921d23)"}
+  },
+  "n": [4, 22, 35],
+  "m": 1930,
+  "hash": "5683fb942605303607c1c1ed015cf6c76aef02bdbf64e1e65dd61f2a732236e4",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 979262,
+  "has_buds": true,
+  "buds": "2×U⟨1,1,2⟩ + 6×W⟨1,2,1⟩ + 1914×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 2},
+    "V": {},
+    "W": {"2": 9}
+  },
+  "projection_margin": 190,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

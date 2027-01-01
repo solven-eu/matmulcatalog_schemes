@@ -1,0 +1,41 @@
+{
+  "lineage_str": "ConcatCols(naive-32x33x1, OrientAs(32x32x33, ⟨32,33,32⟩))",
+  "lineage_compact": "naive-32x33x1 +p 32x32x33→⟨32,33,32⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {"op": "Atom", "ref": "naive-32x33x1"},
+    "right": {
+      "op": "OrientAs",
+      "n": 32,
+      "m": 33,
+      "p": 32,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "32x32x33@bfcc6ad68fb1317f9244a660394f393359fea55fcc9fdfba693b9b0c0454b9eb"}
+    }
+  },
+  "n": [32, 33, 33],
+  "m": 16260,
+  "hash": "97d00d45e14a38090250a02469ce311f1a0a002c5fa701751484bb32564318bf",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 1995276,
+  "has_buds": true,
+  "buds": "717×U⟨1,1,2⟩ + 32×U⟨1,1,33⟩ + 239×V⟨2,1,1⟩ + 32×V⟨32,1,1⟩ + 239×W⟨1,2,1⟩ + 11790×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"33": 32, "2": 717},
+    "V": {"32": 65, "2": 717},
+    "W": {"33": 32, "2": 717}
+  },
+  "projection_margin": 1056,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

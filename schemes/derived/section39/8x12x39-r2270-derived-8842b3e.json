@@ -1,0 +1,52 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(KronProduct(2x2x2, OrientAs(3x4x6, ⟨6,4,3⟩)), ⟨8,12,6⟩), Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/balanced/8x12x33_m1892_Q.json.gz,sha256=0d3acef9290c60819de377af491d3d7f0ea0fbc57bb7115487122b73c5ce6bc0))",
+  "lineage_compact": "2x2x2 ⊗ 3x4x6→⟨6,4,3⟩→⟨8,12,6⟩ +p Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/balanced/8x12x33_m1892_Q.json.gz,sha256=0d3acef9290c60819de377af491d3d7f0ea0fbc57bb7115487122b73c5ce6bc0)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 8,
+      "m": 12,
+      "p": 6,
+      "axisMap": "mnp",
+      "child": {
+        "op": "KronProduct",
+        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+        "inner": {
+          "op": "OrientAs",
+          "n": 6,
+          "m": 4,
+          "p": 3,
+          "axisMap": "pmn",
+          "child": {"op": "Atom", "ref": "3x4x6@c197868"}
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/balanced/8x12x33_m1892_Q.json.gz,sha256=0d3acef9290c60819de377af491d3d7f0ea0fbc57bb7115487122b73c5ce6bc0)"}
+  },
+  "n": [8, 12, 39],
+  "m": 2270,
+  "hash": "8842b3ef575e0d27113dba9ec5fdb3b015132bfb55680a501e5a114a9d2152e6",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 92465,
+  "has_buds": true,
+  "buds": "15×U⟨1,1,2⟩ + 8×V⟨3,1,1⟩ + 14×W⟨1,2,1⟩ + 2188×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 15},
+    "V": {"3": 8},
+    "W": {"2": 44}
+  },
+  "projection_margin": 54,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}
