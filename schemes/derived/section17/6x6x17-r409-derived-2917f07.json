@@ -1,0 +1,71 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(ConcatCols(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2])), ⟨6,6,3⟩), Upstream(repo=compxed/fmm-4x4x6,class=ZT,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/variants/6x6x14_m329_ZT.json.gz,sha256=81010ff38e2e9cf81b1fba41753d262d1b30afb82c7d0d10afcee7ae37fd1e2b))",
+  "lineage_compact": "3x3x7→⟨3,7,3⟩ ∖[|0|] +p 3x3x7→⟨3,7,3⟩ ∖[|0|]→⟨6,6,3⟩ +p Upstream(repo=compxed/fmm-4x4x6,class=ZT,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/variants/6x6x14_m329_ZT.json.gz,sha256=81010ff38e2e9cf81b1fba41753d262d1b30afb82c7d0d10afcee7ae37fd1e2b)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 6,
+      "m": 6,
+      "p": 3,
+      "axisMap": "mpn",
+      "child": {
+        "op": "ConcatCols",
+        "left": {
+          "op": "Project",
+          "keepN": [0, 1, 2],
+          "keepM": [1, 2, 3, 4, 5, 6],
+          "keepP": [0, 1, 2],
+          "child": {
+            "op": "OrientAs",
+            "n": 3,
+            "m": 7,
+            "p": 3,
+            "axisMap": "mpn",
+            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+          }
+        },
+        "right": {
+          "op": "Project",
+          "keepN": [0, 1, 2],
+          "keepM": [1, 2, 3, 4, 5, 6],
+          "keepP": [0, 1, 2],
+          "child": {
+            "op": "OrientAs",
+            "n": 3,
+            "m": 7,
+            "p": 3,
+            "axisMap": "mpn",
+            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+          }
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=ZT,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/variants/6x6x14_m329_ZT.json.gz,sha256=81010ff38e2e9cf81b1fba41753d262d1b30afb82c7d0d10afcee7ae37fd1e2b)"}
+  },
+  "n": [6, 6, 17],
+  "m": 409,
+  "hash": "2917f074752a3a1ee7ec8d455ca2c8f5f3bf1b7fb7961b7406ce8f2baac96580",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 6392,
+  "has_buds": true,
+  "buds": "21×U⟨1,1,2⟩ + 40×W⟨1,2,1⟩ + 287×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 21},
+    "V": {},
+    "W": {"2": 40}
+  },
+  "projection_margin": 21,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}
