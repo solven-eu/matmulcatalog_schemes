@@ -1,0 +1,36 @@
+{
+  "lineage_str": "ConcatRows(2x26x31, Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=Z,commit=effa11d8580917ab1af73fd04ca1fea48da1ffe0,path=schemes_all_438/RECORD_15x26x31_m6800_Z.json.gz,sha256=88b8ef01e072374013e5c04fdad134019eb40a9fef5ae3ebd6ac091db34525d5))",
+  "lineage_compact": "2x26x31 +n Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=Z,commit=effa11d8580917ab1af73fd04ca1fea48da1ffe0,path=schemes_all_438/RECORD_15x26x31_m6800_Z.json.gz,sha256=88b8ef01e072374013e5c04fdad134019eb40a9fef5ae3ebd6ac091db34525d5)",
+  "lineage": {
+    "op": "ConcatRows",
+    "top": {"op": "Atom", "ref": "2x26x31@92e961e84fb9251744f9335199314dda8297719f191bf9e582023d3e15442c33"},
+    "bottom": {"op": "Atom", "ref": "Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=Z,commit=effa11d8580917ab1af73fd04ca1fea48da1ffe0,path=schemes_all_438/RECORD_15x26x31_m6800_Z.json.gz,sha256=88b8ef01e072374013e5c04fdad134019eb40a9fef5ae3ebd6ac091db34525d5)"}
+  },
+  "n": [17, 26, 31],
+  "m": 7968,
+  "hash": "71767ab515d8c69343a5ebd682c62ce82abe433bb449223eb2aaa5a56241fd39",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 553500,
+  "zt": false,
+  "has_buds": true,
+  "buds": "764×U⟨1,1,2⟩ + 56×U⟨1,1,3⟩ + 12×U⟨1,1,4⟩ + 1×U⟨1,1,5⟩ + 183×V⟨2,1,1⟩ + 25×V⟨3,1,1⟩ + 1×W⟨1,10,1⟩ + 1×W⟨1,12,1⟩ + 259×W⟨1,2,1⟩ + 2×W⟨1,3,1⟩ + 4×W⟨1,4,1⟩ + 5216×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"5": 1, "4": 12, "3": 56, "2": 764},
+    "V": {"4": 1, "3": 31, "2": 260},
+    "W": {"26": 2, "8": 1, "4": 7, "3": 2, "2": 1035}
+  },
+  "projection_margin": 362,
+  "mergeable_products": 6,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 8274 in this catalog, now 7968; external ranks known: FMM-Lille 7646, Orly 2026 7511 -> a lower external rank whose field is unknown (Orly 2026 7511: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

@@ -1,0 +1,50 @@
+{
+  "lineage_str": "KronProduct(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x6x7-r65.json,sha256=035b441fb8ebcd10cb16bdb0e96269eac143476be6f368000189727553869806), ⟨2,7,6⟩), OrientAs(4x5x5, ⟨5,4,5⟩))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x6x7-r65.json,sha256=035b441fb8ebcd10cb16bdb0e96269eac143476be6f368000189727553869806)→⟨2,7,6⟩ ⊗ 4x5x5→⟨5,4,5⟩",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {
+      "op": "OrientAs",
+      "n": 2,
+      "m": 7,
+      "p": 6,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x6x7-r65.json,sha256=035b441fb8ebcd10cb16bdb0e96269eac143476be6f368000189727553869806)"}
+    },
+    "inner": {
+      "op": "OrientAs",
+      "n": 5,
+      "m": 4,
+      "p": 5,
+      "axisMap": "pnm",
+      "child": {"op": "Atom", "ref": "4x5x5@54f4614"}
+    }
+  },
+  "n": [10, 28, 30],
+  "m": 4940,
+  "hash": "06e0571a16aa36e16760d42ee27729b4826ca0ee09ad431db4c0d5276ccb95a1",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 224093,
+  "zt": false,
+  "has_buds": true,
+  "buds": "1170×U⟨1,1,2⟩ + 40×W⟨1,2,1⟩ + 2520×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 1170},
+    "V": {},
+    "W": {"2": 76}
+  },
+  "projection_margin": 134,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 4940; external ranks known: FMM-Lille 4785, Perminov (Q) 4776 -> a lower external rank whose field is unknown. Ranks are bounds."
+}

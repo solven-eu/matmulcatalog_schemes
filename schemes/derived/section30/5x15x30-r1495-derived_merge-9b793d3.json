@@ -1,0 +1,67 @@
+{
+  "lineage_str": "MergeShared(saves=2, Recombination(base=2x3x4, allocA=[3, 2], allocB=[5, 5, 5], allocC=[8, 8, 7, 7], leaves=[2x5x8, Isotropy(3x5x8, P=[[0, 0, 1], [1, 0, 0], [0, 1, 0]], Q=null, R=[[1, 0, 0, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0, 0], [0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, 0, 0, 1]]), 2x5x7, 3x5x7]))",
+  "lineage_compact": "R[2x3x4; 3,2 | 5,5,5 | 8,8,7,7]^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [963, 1026],
+    "groups": [],
+    "child": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "2x3x4@89186e6423a2858785511dc533b2d2d5a6468e9d5265e45bca02948ed46ef171"},
+      "allocA": [3, 2],
+      "allocB": [5, 5, 5],
+      "allocC": [8, 8, 7, 7],
+      "leaves": [
+        {"op": "Atom", "ref": "2x5x8@0cda074"},
+        {
+          "op": "Isotropy",
+          "P": [
+            [0, 0, 1],
+            [1, 0, 0],
+            [0, 1, 0]
+          ],
+          "R": [
+            [1, 0, 0, 0, 0, 0, 0, 0],
+            [0, 1, 0, 0, 0, 0, 0, 0],
+            [0, 0, 1, 0, 0, 0, 0, 0],
+            [0, 0, 0, 1, 0, 0, 0, 0],
+            [0, 0, 0, 0, 1, 0, 0, 0],
+            [0, 0, 0, 0, 0, 1, 0, 0],
+            [0, 0, 0, 0, 0, 0, 1, 0],
+            [0, 0, 0, 0, 0, 0, 0, 1]
+          ],
+          "child": {"op": "Atom", "ref": "3x5x8@8be898b"}
+        },
+        {"op": "Atom", "ref": "2x5x7@258f126"},
+        {"op": "Atom", "ref": "3x5x7@5908efd"}
+      ]
+    }
+  },
+  "n": [5, 15, 30],
+  "m": 1495,
+  "hash": "9b793d3f0c48c9608062a89008bb895f202a694c2ee7cb2f844d0046e2b75436",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 67729,
+  "zt": false,
+  "has_buds": true,
+  "buds": "100×U⟨1,1,2⟩ + 20×U⟨1,1,3⟩ + 1×U⟨1,1,5⟩ + 1×U⟨1,1,6⟩ + 10×V⟨2,1,1⟩ + 10×W⟨1,2,1⟩ + 6×W⟨1,3,1⟩ + 1166×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"6": 1, "5": 1, "3": 20, "2": 100},
+    "V": {"2": 34},
+    "W": {"6": 1, "4": 1, "3": 6, "2": 41}
+  },
+  "projection_margin": 197,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Kin-row reduction pass over the dims 17-32 stubs (2026-12-31): MergeShared of a catalog stub (shared-factor merges and/or re-planned leaf changes of basis). Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1497 in this catalog, now 1495; external ranks known: FMM-Lille 1450, Lyle 2026 1438 -> below every one valid over Z (FMM-Lille 1450, Lyle 2026 1438: the catalog holds that rank, proven not valid over Z); F2: was 1497 in this catalog, now 1495; external ranks known: FMM-Lille 1450, Lyle 2026 1438 -> below every one valid over F2 (FMM-Lille 1450, Lyle 2026 1438: the catalog holds that rank, proven not valid over F2). Ranks are bounds."
+}

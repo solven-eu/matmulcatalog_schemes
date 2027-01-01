@@ -1,0 +1,43 @@
+{
+  "lineage_str": "SumInner(OrientAs(2x11x27, ⟨11,2,27⟩), Upstream(repo=gsidebottom/mat_mul,class=Z,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=products/11x21x27_3720_integer/11x21x27_m3720.json.gz,sha256=356de1860ee486c236788df345638c0f7fed0d50c635a4e99576f73841077c3b))",
+  "lineage_compact": "2x11x27→⟨11,2,27⟩ +m Upstream(repo=gsidebottom/mat_mul,class=Z,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=products/11x21x27_3720_integer/11x21x27_m3720.json.gz,sha256=356de1860ee486c236788df345638c0f7fed0d50c635a4e99576f73841077c3b)",
+  "lineage": {
+    "op": "SumInner",
+    "left": {
+      "op": "OrientAs",
+      "n": 11,
+      "m": 2,
+      "p": 27,
+      "axisMap": "mnp",
+      "child": {"op": "Atom", "ref": "2x11x27@876204ab3aaad7fa476a4ead2d3fabaa597dbf521d16996841f66f94e7945f36"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=gsidebottom/mat_mul,class=Z,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=products/11x21x27_3720_integer/11x21x27_m3720.json.gz,sha256=356de1860ee486c236788df345638c0f7fed0d50c635a4e99576f73841077c3b)"}
+  },
+  "n": [11, 23, 27],
+  "m": 4162,
+  "hash": "d955049f16be7019df5ad6673051ec386f72d84f44f3ab19eff7d6d10cae87e6",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 188186,
+  "zt": false,
+  "has_buds": true,
+  "buds": "85×U⟨1,1,2⟩ + 16×U⟨1,1,3⟩ + 16×U⟨1,1,4⟩ + 5×U⟨1,1,5⟩ + 28×V⟨2,1,1⟩ + 2×V⟨3,1,1⟩ + 40×W⟨1,2,1⟩ + 1×W⟨1,3,1⟩ + 3710×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"5": 5, "4": 16, "3": 16, "2": 85},
+    "V": {"3": 4, "2": 58},
+    "W": {"3": 3, "2": 67}
+  },
+  "projection_margin": 145,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 4162; external ranks known: FMM-Lille 4067, Orly 2026 3908 -> below every one valid over Z (FMM-Lille 4067, Orly 2026 3908: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

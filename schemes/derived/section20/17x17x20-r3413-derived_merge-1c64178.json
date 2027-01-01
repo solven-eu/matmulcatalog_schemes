@@ -1,0 +1,99 @@
+{
+  "lineage_str": "MergeShared(saves=1, Recombination(base=2x2x2, allocA=[9, 8], allocB=[8, 9], allocC=[8, 12], leaves=[Isotropy(Transpose(12x9x9, perm=\"ABC->BCA\"), P=[[1, 0, 0, 0, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0, 0, 1], [0, 0, 0, 0, 1, 0, 0, 0, 0], [0, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 0, 0, 0, 1, 0]], Q=[[1, 0, 0, 0, 0, 0, 0, 0, 1], [0, 1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, -1], [0, 0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0, 0, 0], [0, 0, 0, 0, 1, 0, 0, 0, 0], [0, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 0, 0, 0, 1, 0]], R=null), Transpose(8x8x9, perm=\"ABC->CAB\"), Transpose(8x9x9, perm=\"ABC->BCA\"), Transpose(12x8x8, perm=\"ABC->BCA\"), OrientAs(Transpose(8x8x9, perm=\"ABC->CAB\"), ⟨8,9,8⟩)]))",
+  "lineage_compact": "R[2x2x2; 9,8 | 8,9 | 8,12]^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [396],
+    "groups": [],
+    "child": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "2x2x2@511df05a3ffd9cf84f7ee974aeef13b93dd09878bccf8186f5323563ced1804a"},
+      "allocA": [9, 8],
+      "allocB": [8, 9],
+      "allocC": [8, 12],
+      "leaves": [
+        {
+          "op": "Isotropy",
+          "P": [
+            [1, 0, 0, 0, 0, 0, 0, 0, 0],
+            [0, 1, 0, 0, 0, 0, 0, 0, 0],
+            [0, 0, 1, 0, 0, 0, 0, 0, 0],
+            [0, 0, 0, 1, 0, 0, 0, 0, 0],
+            [0, 0, 0, 1, 0, 0, 0, 0, 1],
+            [0, 0, 0, 0, 1, 0, 0, 0, 0],
+            [0, 0, 0, 0, 0, 1, 0, 0, 0],
+            [0, 0, 0, 0, 0, 0, 1, 0, 0],
+            [0, 0, 0, 0, 0, 0, 0, 1, 0]
+          ],
+          "Q": [
+            [1, 0, 0, 0, 0, 0, 0, 0, 1],
+            [0, 1, 0, 0, 0, 0, 0, 0, 0],
+            [0, 0, 0, 0, 0, 0, 0, 0, -1],
+            [0, 0, 1, 0, 0, 0, 0, 0, 0],
+            [0, 0, 0, 1, 0, 0, 0, 0, 0],
+            [0, 0, 0, 0, 1, 0, 0, 0, 0],
+            [0, 0, 0, 0, 0, 1, 0, 0, 0],
+            [0, 0, 0, 0, 0, 0, 1, 0, 0],
+            [0, 0, 0, 0, 0, 0, 0, 1, 0]
+          ],
+          "child": {
+            "op": "Transpose",
+            "perm": "ABC->BCA",
+            "child": {"op": "Atom", "ref": "12x9x9@d2732e5"}
+          }
+        },
+        {
+          "op": "Transpose",
+          "id": "L0",
+          "perm": "ABC->CAB",
+          "child": {"op": "Atom", "ref": "8x8x9@3251d5d"}
+        },
+        {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "8x9x9@975a495"}
+        },
+        {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "12x8x8@d29abd4"}
+        },
+        {
+          "op": "OrientAs",
+          "n": 8,
+          "m": 9,
+          "p": 8,
+          "axisMap": "pnm",
+          "child": {"op": "@ref", "id": "L0"}
+        }
+      ]
+    }
+  },
+  "n": [17, 17, 20],
+  "m": 3413,
+  "hash": "1c64178b09c6f98c6cda0868048d032eabcd7bfaa3f603eaea5d7799f6ce428b",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 206770,
+  "has_buds": true,
+  "buds": "19×U⟨1,1,2⟩ + 8×V⟨2,1,1⟩ + 4×W⟨1,2,1⟩ + 3351×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 19},
+    "V": {"2": 8},
+    "W": {"2": 4}
+  },
+  "projection_margin": 42,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Kin-row reduction pass over the dims 17-32 stubs (2026-12-31): MergeShared of a catalog stub (shared-factor merges and/or re-planned leaf changes of basis). Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: F3: was 3414 in this catalog, now 3413; external ranks known: FMM-Lille 3323 -> a lower external rank whose field is unknown. Ranks are bounds."
+}

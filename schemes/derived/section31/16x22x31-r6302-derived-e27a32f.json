@@ -1,0 +1,43 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(4x16x22, ⟨16,22,4⟩), 16x22x27)",
+  "lineage_compact": "4x16x22→⟨16,22,4⟩ +p 16x22x27",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 16,
+      "m": 22,
+      "p": 4,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "4x16x22@4690b8770ff8674a1396bdbb2da07c8f162f5b4e534ee89c843bb987e0b56a58"}
+    },
+    "right": {"op": "Atom", "ref": "16x22x27@61cd92e1599a0c0c1424a4337fc1ba7b913f9aff6806b4a6482cbc4db23bad76"}
+  },
+  "n": [16, 22, 31],
+  "m": 6302,
+  "hash": "e27a32f948c3520e8be4969d1b7c5b6e492bbb16ca1e37bfb66a1e99312c53c4",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 308943,
+  "zt": false,
+  "has_buds": true,
+  "buds": "122×U⟨1,1,2⟩ + 32×V⟨2,1,1⟩ + 325×W⟨1,2,1⟩ + 5344×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 122},
+    "V": {"2": 32},
+    "W": {"2": 426}
+  },
+  "projection_margin": 104,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 6302; external ranks known: FMM-Lille 6160, Orly 2026 6057 -> a lower external rank whose field is unknown (Orly 2026 6057: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

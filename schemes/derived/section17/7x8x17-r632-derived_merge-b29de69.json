@@ -1,0 +1,134 @@
+{
+  "lineage_str": "MergeShared(saves=3, MergeShared(saves=1, Recombination(base=OrientAs(2x2x2, ⟨2,2,2⟩), allocA=[3, 4], allocB=[4, 4], allocC=[9, 8], leaves=[4x4x8, 3x4x8, Isotropy(4x4x9, P=[[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]], Q=[[1, 0, 1, 0], [0, -1, -1, 1], [0, 1, 2, 0], [0, 0, 0, 1]], R=[[0, -4, 0, 0, 0, 1, -4, 4, 0], [1, 0, 0, 0, 0, 0, 0, 0, 0], [0, 3, 0, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0, 0, 0], [0, 0, 0, 0, 1, 0, 0, 0, 0], [0, 0, 0, 0, 0, 1, 0, 0, 1], [0, 0, 0, 0, 0, 0, 3, 0, 0], [0, 0, 0, 0, 0, 0, 0, 3, 0]]), OrientAs(4x3x9, ⟨3,4,9⟩)])))",
+  "lineage_compact": "R[2x2x2→⟨2,2,2⟩; 3,4 | 4,4 | 9,8]^merge^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [],
+    "groups": [
+      {
+        "axis": "U",
+        "products": [488, 592],
+        "scale": [1, -1],
+        "basisV": [488],
+        "basisW": [488, 592],
+        "coefV": [
+          [1]
+        ],
+        "coefW": [
+          [1, -1]
+        ]
+      },
+      {
+        "axis": "U",
+        "products": [499, 603],
+        "scale": [1, -1],
+        "basisV": [499],
+        "basisW": [499, 603],
+        "coefV": [
+          [1]
+        ],
+        "coefW": [
+          [1, -1]
+        ]
+      },
+      {
+        "axis": "U",
+        "products": [502, 606],
+        "scale": [1, -1],
+        "basisV": [502],
+        "basisW": [502, 606],
+        "coefV": [
+          [1]
+        ],
+        "coefW": [
+          [1, -1]
+        ]
+      }
+    ],
+    "child": {
+      "op": "MergeShared",
+      "drop": [479],
+      "groups": [],
+      "child": {
+        "op": "Recombination",
+        "base": {
+          "op": "OrientAs",
+          "n": 2,
+          "m": 2,
+          "p": 2,
+          "axisMap": "mpn",
+          "child": {"op": "Atom", "ref": "2x2x2@e498eb765d2b42757781b5e256bb19d73cf41c6395314a6b5186b7091cca1884"}
+        },
+        "allocA": [3, 4],
+        "allocB": [4, 4],
+        "allocC": [9, 8],
+        "leaves": [
+          {"op": "Atom", "ref": "4x4x8@6a277a8248cf6903a515ff63c9f93054a34ce9d56c92360a39998820456c3a02"},
+          {"op": "Atom", "ref": "3x4x8@06fb8f8221a9b3c995bac0bc8ea0a1b137010988472b841304742916551f0fe6"},
+          {
+            "op": "Isotropy",
+            "P": [
+              [1, 0, 0, 0],
+              [0, 1, 0, 0],
+              [0, 0, 1, 0],
+              [0, 0, 0, 1]
+            ],
+            "Q": [
+              [1, 0, 1, 0],
+              [0, -1, -1, 1],
+              [0, 1, 2, 0],
+              [0, 0, 0, 1]
+            ],
+            "R": [
+              [0, -4, 0, 0, 0, 1, -4, 4, 0],
+              [1, 0, 0, 0, 0, 0, 0, 0, 0],
+              [0, 3, 0, 0, 0, 0, 0, 0, 0],
+              [0, 0, 1, 0, 0, 0, 0, 0, 0],
+              [0, 0, 0, 1, 0, 0, 0, 0, 0],
+              [0, 0, 0, 0, 1, 0, 0, 0, 0],
+              [0, 0, 0, 0, 0, 1, 0, 0, 1],
+              [0, 0, 0, 0, 0, 0, 3, 0, 0],
+              [0, 0, 0, 0, 0, 0, 0, 3, 0]
+            ],
+            "child": {"op": "Atom", "ref": "4x4x9@97596749487fc274b70ee3407dc967f5129547b35cc591c272af67c1779c0c78"}
+          },
+          {
+            "op": "OrientAs",
+            "n": 3,
+            "m": 4,
+            "p": 9,
+            "axisMap": "mnp",
+            "child": {"op": "Atom", "ref": "4x3x9@6382b56c9c3165b148ddf93d40c1657c4a49073abd7f94f8b41cb9504f2d6ba5"}
+          }
+        ]
+      }
+    }
+  },
+  "n": [7, 8, 17],
+  "m": 632,
+  "hash": "b29de692ba01113dfa29bd92a3bd42456e57db797e4df62b8e17bffd493ee631",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 18291,
+  "has_buds": true,
+  "buds": "12×U⟨1,1,2⟩ + 2×U⟨1,1,3⟩ + 6×V⟨2,1,1⟩ + 5×W⟨1,2,1⟩ + 580×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 2, "2": 12},
+    "V": {"2": 8},
+    "W": {"2": 6}
+  },
+  "projection_margin": 34,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Kin-row reduction pass over the dims 17-32 stubs (2026-12-31): MergeShared of a catalog stub (shared-factor merges and/or re-planned leaf changes of basis). Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Q: was 636 in this catalog, now 632; external ranks known: FMM-Lille 635 -> below every one valid over Q. Ranks are bounds."
+}

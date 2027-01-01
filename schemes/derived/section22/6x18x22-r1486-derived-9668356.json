@@ -1,0 +1,44 @@
+{
+  "lineage_str": "SumInner(OrientAs(2x22x6, ⟨6,2,22⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/6x16x22-r1280.json,sha256=db13b2cfac1d15aece40cd1e2fdb0468938e5a0ed9c2737fe9e178211c0059bb))",
+  "lineage_compact": "2x22x6→⟨6,2,22⟩ +m Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/6x16x22-r1280.json,sha256=db13b2cfac1d15aece40cd1e2fdb0468938e5a0ed9c2737fe9e178211c0059bb)",
+  "lineage": {
+    "op": "SumInner",
+    "left": {
+      "op": "OrientAs",
+      "n": 6,
+      "m": 2,
+      "p": 22,
+      "axisMap": "pnm",
+      "child": {"op": "Atom", "ref": "2x22x6@86ac7e7d3b1f5b8b41716e71ab791ea7e048e0280bc1377e6b514cb6bc282305"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/6x16x22-r1280.json,sha256=db13b2cfac1d15aece40cd1e2fdb0468938e5a0ed9c2737fe9e178211c0059bb)"}
+  },
+  "n": [6, 18, 22],
+  "m": 1486,
+  "hash": "9668356c75b8725cb089106811ffaecbeed637f333da39b9c175a652a9d3878b",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 60951,
+  "zt": false,
+  "has_buds": true,
+  "buds": "96×U⟨1,1,2⟩ + 3×U⟨1,1,4⟩ + 1×U⟨1,1,6⟩ + 2×W⟨1,2,1⟩ + 1272×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"6": 1, "4": 3, "2": 96},
+    "V": {"2": 4},
+    "W": {"2": 5}
+  },
+  "projection_margin": 74,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Perminov (Z), rank 1470 (Perminov FastMatrixMultiplication)",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 1486; external ranks known: FMM-Lille 1484, Perminov (Z) 1470 -> matched or beaten by a published rank. Ranks are bounds."
+}

@@ -1,0 +1,50 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(2x17x19, ⟨17,19,2⟩), OrientAs(Upstream(repo=heht24-cyber/fmm-oblique-records,class=Q,commit=8822c8e8dcb56e1a53a3cdc243ba14bba4d840bd,path=schemes_large/17x18x19_m3133_Q.json.gz,sha256=61b4019151d64272f866cb13d1e0c2df198e7e82a863e1640cd8bd2b3114190c), ⟨17,19,18⟩))",
+  "lineage_compact": "2x17x19→⟨17,19,2⟩ +p Upstream(repo=heht24-cyber/fmm-oblique-records,class=Q,commit=8822c8e8dcb56e1a53a3cdc243ba14bba4d840bd,path=schemes_large/17x18x19_m3133_Q.json.gz,sha256=61b4019151d64272f866cb13d1e0c2df198e7e82a863e1640cd8bd2b3114190c)→⟨17,19,18⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 17,
+      "m": 19,
+      "p": 2,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "2x17x19@c187c9caf7ec546fefa69617ffd87589653baed466d6df1dcc9c9cb045d7d8d0"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 17,
+      "m": 19,
+      "p": 18,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=heht24-cyber/fmm-oblique-records,class=Q,commit=8822c8e8dcb56e1a53a3cdc243ba14bba4d840bd,path=schemes_large/17x18x19_m3133_Q.json.gz,sha256=61b4019151d64272f866cb13d1e0c2df198e7e82a863e1640cd8bd2b3114190c)"}
+    }
+  },
+  "n": [17, 19, 20],
+  "m": 3604,
+  "hash": "82d594beeff71e601000cf9f2bbab5b0c07b68bb9e42c1a64c40230b2e637fda",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 692161,
+  "has_buds": true,
+  "buds": "86×U⟨1,1,2⟩ + 17×U⟨1,1,9⟩ + 48×V⟨2,1,1⟩ + 74×W⟨1,2,1⟩ + 3035×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"9": 17, "2": 86},
+    "V": {"2": 70},
+    "W": {"2": 242}
+  },
+  "projection_margin": 140,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Q: was 3607 in this catalog, now 3604; external ranks known: FMM-Lille 3798, Sidebottom 2026 3703 -> below every one valid over Q. Ranks are bounds."
+}

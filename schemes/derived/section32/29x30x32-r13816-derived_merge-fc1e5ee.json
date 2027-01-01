@@ -1,0 +1,124 @@
+{
+  "lineage_str": "MergeShared(saves=5, ConcatCols(OrientAs(2x29x30, ⟨29,30,2⟩), 29x30x30))",
+  "lineage_compact": "2x29x30→⟨29,30,2⟩ +p 29x30x30^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [],
+    "groups": [
+      {
+        "axis": "V",
+        "products": [1, 60, 671],
+        "scale": [1, "-1/2", -1],
+        "basisW": [1, 60],
+        "basisU": [1, 60, 671],
+        "coefW": [
+          [1, 0],
+          [0, "-1/2"]
+        ],
+        "coefU": [
+          [1, 0, 1],
+          [0, 1, -2]
+        ]
+      },
+      {
+        "axis": "V",
+        "products": [57, 134, 715],
+        "scale": [1, -1, -23],
+        "basisW": [57, 134],
+        "basisU": [57, 134, 715],
+        "coefW": [
+          [1, 0],
+          [0, -1]
+        ],
+        "coefU": [
+          [1, 0, 23],
+          [0, 1, -23]
+        ]
+      },
+      {
+        "axis": "V",
+        "products": [92, 189, 755],
+        "scale": [1, -1, 1],
+        "basisW": [92, 189],
+        "basisU": [92, 189, 755],
+        "coefW": [
+          [1, 0],
+          [0, -1]
+        ],
+        "coefU": [
+          [1, 0, -1],
+          [0, 1, 1]
+        ]
+      },
+      {
+        "axis": "V",
+        "products": [172, 317, 858],
+        "scale": [1, -2, 2],
+        "basisW": [172, 317],
+        "basisU": [172, 317, 858],
+        "coefW": [
+          [1, 0],
+          [0, -2]
+        ],
+        "coefU": [
+          [1, 0, -2],
+          [0, 1, 1]
+        ]
+      },
+      {
+        "axis": "V",
+        "products": [194, 357, 905],
+        "scale": [1, -1, 1],
+        "basisW": [194, 357],
+        "basisU": [194, 357, 905],
+        "coefW": [
+          [1, 0],
+          [0, -1]
+        ],
+        "coefU": [
+          [1, 0, -1],
+          [0, 1, 1]
+        ]
+      }
+    ],
+    "child": {
+      "op": "ConcatCols",
+      "left": {
+        "op": "OrientAs",
+        "n": 29,
+        "m": 30,
+        "p": 2,
+        "axisMap": "mpn",
+        "child": {"op": "Atom", "ref": "2x29x30@a631fce67fac79ce725da1e8d1e429a26e6c09126509e4dd912493ef73f110f5"}
+      },
+      "right": {"op": "Atom", "ref": "29x30x30@d9a9800f5a1a573ee1360503464fe84a3b20e259bee8e7b1eda6b8e3f81b514e"}
+    }
+  },
+  "n": [29, 30, 32],
+  "m": 13816,
+  "hash": "fc1e5ee6109493d07ed0f13238e87f4bb4c863a1d1f63a74ed2862617a3ee497",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 1830874,
+  "has_buds": true,
+  "buds": "870×U⟨1,1,2⟩ + 29×U⟨1,1,3⟩ + 35×V⟨2,1,1⟩ + 874×W⟨1,2,1⟩ + 10171×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 29, "2": 870},
+    "V": {"2": 905},
+    "W": {"3": 29, "2": 845}
+  },
+  "projection_margin": 336,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Kin-row reduction pass over the dims 17-32 stubs (2026-12-31): MergeShared of a catalog stub (shared-factor merges and/or re-planned leaf changes of basis). Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: F3: was 13821 in this catalog, now 13816; external ranks known: FMM-Lille 13138 -> a lower external rank whose field is unknown. Ranks are bounds."
+}

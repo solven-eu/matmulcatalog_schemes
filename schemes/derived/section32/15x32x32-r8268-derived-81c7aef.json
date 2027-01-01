@@ -1,0 +1,48 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/2x15x32-r680.json,sha256=f9699c3f1a55050d12ebddec40560c819cd56337be0375c3bcd804f05d8e95d3), ⟨15,32,2⟩), OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r17/15x30x32-r7588.json,sha256=cd55f2699080853753947b26f3bb4107b4eaa27d7e5473d1835b4edb695da481), ⟨15,32,30⟩))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/2x15x32-r680.json,sha256=f9699c3f1a55050d12ebddec40560c819cd56337be0375c3bcd804f05d8e95d3)→⟨15,32,2⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r17/15x30x32-r7588.json,sha256=cd55f2699080853753947b26f3bb4107b4eaa27d7e5473d1835b4edb695da481)→⟨15,32,30⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 15,
+      "m": 32,
+      "p": 2,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/2x15x32-r680.json,sha256=f9699c3f1a55050d12ebddec40560c819cd56337be0375c3bcd804f05d8e95d3)"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 15,
+      "m": 32,
+      "p": 30,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r17/15x30x32-r7588.json,sha256=cd55f2699080853753947b26f3bb4107b4eaa27d7e5473d1835b4edb695da481)"}
+    }
+  },
+  "n": [15, 32, 32],
+  "m": 8268,
+  "hash": "81c7aefb888eb969a1f4936ae31f40ba83b670da8c40789ef8752500977b643e",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 1386196,
+  "has_buds": true,
+  "buds": "45×U⟨1,1,2⟩ + 60×U⟨1,1,3⟩ + 88×V⟨2,1,1⟩ + 516×W⟨1,2,1⟩ + 6790×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 60, "2": 45},
+    "V": {"2": 89},
+    "W": {"3": 22, "2": 589}
+  },
+  "projection_margin": 200,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub"
+}

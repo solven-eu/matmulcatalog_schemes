@@ -1,0 +1,124 @@
+{
+  "lineage_str": "MergeShared(saves=5, Project(Transpose(2x22x23, perm=\"ABC->ACB\"), keepN=[0, 1], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]))",
+  "lineage_compact": "2x22x23^ABC->ACB ∖[|22|]^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [],
+    "groups": [
+      {
+        "axis": "U",
+        "products": [25, 57, 405],
+        "scale": [1, -1, 1],
+        "basisV": [25, 57, 405],
+        "basisW": [25, 57],
+        "coefV": [
+          [1, 0, 1],
+          [0, -1, -1]
+        ],
+        "coefW": [
+          [1, 0],
+          [0, 1]
+        ]
+      },
+      {
+        "axis": "U",
+        "products": [27, 356, 672],
+        "scale": [1, -1, 1],
+        "basisV": [27, 356, 672],
+        "basisW": [27, 356],
+        "coefV": [
+          [1, 0, 1],
+          [0, -1, -1]
+        ],
+        "coefW": [
+          [1, 0],
+          [0, 1]
+        ]
+      },
+      {
+        "axis": "U",
+        "products": [43, 93, 427],
+        "scale": [1, -1, 1],
+        "basisV": [43, 93, 427],
+        "basisW": [43, 93],
+        "coefV": [
+          [1, 0, 1],
+          [0, -1, -1]
+        ],
+        "coefW": [
+          [1, 0],
+          [0, 1]
+        ]
+      },
+      {
+        "axis": "U",
+        "products": [49, 128, 453],
+        "scale": [1, -1, -1],
+        "basisV": [49, 128, 453],
+        "basisW": [49, 128],
+        "coefV": [
+          [1, 0, 1],
+          [0, -1, -1]
+        ],
+        "coefW": [
+          [1, 0],
+          [0, 1]
+        ]
+      },
+      {
+        "axis": "U",
+        "products": [63, 164, 483],
+        "scale": [1, -1, -1],
+        "basisV": [63, 164, 483],
+        "basisW": [63, 164],
+        "coefV": [
+          [1, 0, -1],
+          [0, -1, -1]
+        ],
+        "coefW": [
+          [1, 0],
+          [0, 1]
+        ]
+      }
+    ],
+    "child": {
+      "op": "Project",
+      "keepN": [0, 1],
+      "keepM": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21],
+      "keepP": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21],
+      "child": {
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "2x22x23@04d636af2742b1382172e8fa0ae28e630c30b0b5509db5e45e1248478d29f0a5"}
+      }
+    }
+  },
+  "n": [2, 22, 22],
+  "m": 699,
+  "hash": "95d023ab4ed1d03588c27325ed1353895e9580d4ae8933b870a70583843b1362",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 256787,
+  "has_buds": true,
+  "buds": "5×U⟨1,1,2⟩ + 1×V⟨2,1,1⟩ + 1×W⟨1,2,1⟩ + 685×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 5},
+    "V": {"2": 1},
+    "W": {"2": 1}
+  },
+  "projection_margin": 200,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Orly 2026, rank 681 (github.com/avivorly/matmul-explicit-schemes r13/2x22x22-r681.json)",
+  "discovery_note": "Kin-row reduction pass over the dims 17-32 stubs (2026-12-31): MergeShared of a catalog stub (shared-factor merges and/or re-planned leaf changes of basis). Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Q: was 704 in this catalog, now 699; external ranks known: FMM-Lille 710, Orly 2026 681 -> matched or beaten by a published rank; F3: was 704 in this catalog, now 699; external ranks known: FMM-Lille 710, Orly 2026 681 -> a lower external rank whose field is unknown. Ranks are bounds."
+}
