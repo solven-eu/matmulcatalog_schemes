@@ -1,0 +1,44 @@
+{
+  "lineage_str": "Recombination(base=2x2x2, allocA=[7, 7], allocB=[7, 7], allocC=[6, 16], leaves=[7x7x16, Transpose(6x7x7, perm=\"ABC->BCA\")])",
+  "lineage_compact": "R[2x2x2; 7,7 | 7,7 | 6,16]",
+  "lineage": {
+    "op": "Recombination",
+    "base": {"op": "Atom", "ref": "2x2x2@89207d8e0b060a4b390efca352393f981015466eaf0abb3a1a87df055b1a5a71"},
+    "allocA": [7, 7],
+    "allocB": [7, 7],
+    "allocC": [6, 16],
+    "leaves": [
+      {"op": "Atom", "ref": "7x7x16@454d65ed171a7cef6a7caf0bdd5ec47b51fb4ab3ca289a4a0e75f2cfcafa734c"},
+      {
+        "op": "Transpose",
+        "perm": "ABC->BCA",
+        "child": {"op": "Atom", "ref": "6x7x7@6cc9b5719ddecaaa5f5fc2f93fcda857260676539f88bf9d8af03e41669b9c12"}
+      }
+    ]
+  },
+  "n": [14, 14, 22],
+  "m": 2620,
+  "hash": "3c8723edf59e3c77e837992e9e7b2607ea9be693993b7eb295c37d5326e1dc11",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "additions": 79077,
+  "has_buds": true,
+  "buds": "138×U⟨1,1,2⟩ + 41×V⟨2,1,1⟩ + 12×W⟨1,2,1⟩ + 2238×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 138},
+    "V": {"2": 65},
+    "W": {"3": 3, "2": 37}
+  },
+  "projection_margin": 48,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

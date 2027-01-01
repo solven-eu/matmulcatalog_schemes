@@ -1,0 +1,34 @@
+{
+  "lineage_str": "ConcatCols(naive-2x13x1, Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/2x13x30-r557.json,sha256=c527858486cd47db33575aca3054d76026fb63b5530b39e23a6bace581287c47))",
+  "lineage_compact": "naive-2x13x1 +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/2x13x30-r557.json,sha256=c527858486cd47db33575aca3054d76026fb63b5530b39e23a6bace581287c47)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {"op": "Atom", "ref": "naive-2x13x1"},
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/2x13x30-r557.json,sha256=c527858486cd47db33575aca3054d76026fb63b5530b39e23a6bace581287c47)"}
+  },
+  "n": [2, 13, 31],
+  "m": 583,
+  "hash": "39d6c36455e2bb44c5ed23585ac0435d1b8390c5ecb38a554d3926d2ddac5f58",
+  "fields": [
+    "F2",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F3",
+    "Z"
+  ],
+  "additions": 197303,
+  "has_buds": true,
+  "buds": "13×U⟨1,1,2⟩ + 1×W⟨1,6,1⟩ + 1×W⟨1,7,1⟩ + 544×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 13},
+    "V": {"2": 13},
+    "W": {"13": 2}
+  },
+  "projection_margin": 180,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}
