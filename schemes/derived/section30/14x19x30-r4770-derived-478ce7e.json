@@ -1,0 +1,36 @@
+{
+  "lineage_str": "ConcatRows(2x19x30, Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=Z,commit=21308434b8d83f1363aeac56e52382e1c9ec8119,path=schemes_all_438/RECORD_12x19x30_m3936_Z.json.gz,sha256=ed4af82aaf7324e2fbed9ab8c6c47179cf31d07a1cc54a7755565aa2f82ff4b9))",
+  "lineage_compact": "2x19x30 +n Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=Z,commit=21308434b8d83f1363aeac56e52382e1c9ec8119,path=schemes_all_438/RECORD_12x19x30_m3936_Z.json.gz,sha256=ed4af82aaf7324e2fbed9ab8c6c47179cf31d07a1cc54a7755565aa2f82ff4b9)",
+  "lineage": {
+    "op": "ConcatRows",
+    "top": {"op": "Atom", "ref": "2x19x30@49d29ac23858cbe0371639337ad59ebe0a460339d58e769a8b39bc1ac4e526af"},
+    "bottom": {"op": "Atom", "ref": "Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=Z,commit=21308434b8d83f1363aeac56e52382e1c9ec8119,path=schemes_all_438/RECORD_12x19x30_m3936_Z.json.gz,sha256=ed4af82aaf7324e2fbed9ab8c6c47179cf31d07a1cc54a7755565aa2f82ff4b9)"}
+  },
+  "n": [14, 19, 30],
+  "m": 4770,
+  "hash": "478ce7ebc53af79b05dc0cc3e105c6a228ec66d7a2c7a8cf51a1e0b5ad6c22a3",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 401088,
+  "zt": false,
+  "has_buds": true,
+  "buds": "405×U⟨1,1,2⟩ + 6×U⟨1,1,4⟩ + 96×V⟨2,1,1⟩ + 240×W⟨1,2,1⟩ + 3264×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 6, "2": 405},
+    "V": {"2": 98},
+    "W": {"3": 24, "2": 296}
+  },
+  "projection_margin": 264,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 4806 in this catalog, now 4770; external ranks known: FMM-Lille 4678, Orly 2026 4508 -> a lower external rank whose field is unknown (Orly 2026 4508: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

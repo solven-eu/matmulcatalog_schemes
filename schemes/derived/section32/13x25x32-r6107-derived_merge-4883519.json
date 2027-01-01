@@ -1,0 +1,95 @@
+{
+  "lineage_str": "MergeShared(saves=2, ConcatCols(OrientAs(2x13x25, ⟨13,25,2⟩), Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=ZT,commit=3ba04fe9eee905f4aeddc4182319b7b9ae0d38b6,path=schemes_all_438/RECORD_13x25x30_m5634_ZT.json.gz,sha256=8a0196a7a1dcb6f0f7409609b8ed8bfc7de43783142744702562cc9ecaadd892)))",
+  "lineage_compact": "2x13x25→⟨13,25,2⟩ +p Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=ZT,commit=3ba04fe9eee905f4aeddc4182319b7b9ae0d38b6,path=schemes_all_438/RECORD_13x25x30_m5634_ZT.json.gz,sha256=8a0196a7a1dcb6f0f7409609b8ed8bfc7de43783142744702562cc9ecaadd892)^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [],
+    "groups": [
+      {
+        "axis": "U",
+        "products": [1126, 1163, 1830, 1867, 3396, 3433, 4292, 4329, 4519],
+        "scale": [1, 1, 1, 1, 1, 1, 1, 1, 1],
+        "basisV": [1126, 1163, 1830, 1867, 3396, 3433, 4292, 4329, 4519],
+        "basisW": [1126, 1163, 1830, 1867, 3396, 3433, 4292, 4519],
+        "coefV": [
+          [1, 0, 0, 0, 0, 0, 0, 0, 0],
+          [0, 1, 0, 0, 0, 0, 0, -1, 0],
+          [0, 0, 1, 0, 0, 0, 0, 0, 0],
+          [0, 0, 0, 1, 0, 0, 0, 1, 0],
+          [0, 0, 0, 0, 1, 0, 0, 0, 0],
+          [0, 0, 0, 0, 0, 1, 0, -1, 0],
+          [0, 0, 0, 0, 0, 0, 1, 0, 0],
+          [0, 0, 0, 0, 0, 0, 0, 0, 1]
+        ],
+        "coefW": [
+          [1, 0, 0, 0, 0, 0, 0, 0],
+          [0, 1, 0, 0, 0, 0, 0, 0],
+          [0, 0, 1, 0, 0, 0, 0, 0],
+          [0, 0, 0, 1, 0, 0, 0, 0],
+          [0, 0, 0, 0, 1, 0, 0, 0],
+          [0, 0, 0, 0, 0, 1, 0, 0],
+          [0, 0, 0, 0, 0, 0, 1, 0],
+          [0, 0, 0, 0, 0, 0, 0, 1]
+        ]
+      },
+      {
+        "axis": "U",
+        "products": [1136, 1840, 3406, 4302, 4494],
+        "scale": [1, 1, 1, 1, 1],
+        "basisV": [1136, 1840, 3406, 4302, 4494],
+        "basisW": [1136, 1840, 3406, 4494],
+        "coefV": [
+          [1, 0, 0, -1, 0],
+          [0, 1, 0, 1, 0],
+          [0, 0, 1, -1, 0],
+          [0, 0, 0, 0, 1]
+        ],
+        "coefW": [
+          [1, 0, 0, 0],
+          [0, 1, 0, 0],
+          [0, 0, 1, 0],
+          [0, 0, 0, 1]
+        ]
+      }
+    ],
+    "child": {
+      "op": "ConcatCols",
+      "left": {
+        "op": "OrientAs",
+        "n": 13,
+        "m": 25,
+        "p": 2,
+        "axisMap": "mpn",
+        "child": {"op": "Atom", "ref": "2x13x25@b71b1c49826f1e7e5d98ad6b331f6e8ff7dec7b8c0d5487755bdb5f03c930b64"}
+      },
+      "right": {"op": "Atom", "ref": "Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=ZT,commit=3ba04fe9eee905f4aeddc4182319b7b9ae0d38b6,path=schemes_all_438/RECORD_13x25x30_m5634_ZT.json.gz,sha256=8a0196a7a1dcb6f0f7409609b8ed8bfc7de43783142744702562cc9ecaadd892)"}
+    }
+  },
+  "n": [13, 25, 32],
+  "m": 6107,
+  "hash": "488351988288deafff6f48491006a494c7d6af8349cd4b5a08cfa07859f60cc3",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 375806,
+  "zt": false,
+  "has_buds": true,
+  "buds": "1×U⟨1,1,12⟩ + 215×U⟨1,1,2⟩ + 24×U⟨1,1,3⟩ + 9×U⟨1,1,4⟩ + 7×U⟨1,1,6⟩ + 1×U⟨1,1,8⟩ + 135×V⟨2,1,1⟩ + 21×V⟨3,1,1⟩ + 2×V⟨4,1,1⟩ + 207×W⟨1,2,1⟩ + 18×W⟨1,3,1⟩ + 5×W⟨1,5,1⟩ + 1×W⟨1,6,1⟩ + 4667×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"12": 1, "8": 1, "6": 7, "4": 9, "3": 24, "2": 215},
+    "V": {"7": 1, "6": 1, "5": 1, "4": 2, "3": 24, "2": 186},
+    "W": {"11": 1, "10": 1, "6": 12, "3": 33, "2": 370}
+  },
+  "projection_margin": 234,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Kin-row reduction pass over the dims 17-32 stubs (2026-12-31): MergeShared of a catalog stub (shared-factor merges and/or re-planned leaf changes of basis). Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 6109 in this catalog, now 6107; external ranks known: FMM-Lille 6008, Orly 2026 5843 -> a lower external rank whose field is unknown (Orly 2026 5843: the catalog holds that rank, proven not valid over Z); F2: was 6109 in this catalog, now 6107; external ranks known: FMM-Lille 6008, Orly 2026 5843 -> a lower external rank whose field is unknown (Orly 2026 5843: the catalog holds that rank, proven not valid over F2). Ranks are bounds."
+}

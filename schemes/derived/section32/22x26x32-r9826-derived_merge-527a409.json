@@ -1,0 +1,72 @@
+{
+  "lineage_str": "MergeShared(saves=1, ConcatCols(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/6x22x26-r2090.json,sha256=011c07ac021db4803751fbb8bcdc25f178812375293210b0a2484c0a11251449), ⟨22,26,6⟩), 22x26x26))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/6x22x26-r2090.json,sha256=011c07ac021db4803751fbb8bcdc25f178812375293210b0a2484c0a11251449)→⟨22,26,6⟩ +p 22x26x26^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [],
+    "groups": [
+      {
+        "axis": "U",
+        "products": [2243, 2244, 2249, 2250, 9507, 9508, 9511],
+        "scale": [1, 1, 1, 1, 1, 1, 1],
+        "basisV": [2243, 2244, 2249, 2250, 9507, 9508],
+        "basisW": [2243, 2244, 2249, 2250, 9507, 9508, 9511],
+        "coefV": [
+          [1, 0, 0, 0, 0, 0],
+          [0, 1, 0, 0, 0, 0],
+          [0, 0, 1, 0, 0, 0],
+          [0, 0, 0, 1, 0, 0],
+          [0, 0, 0, 0, 1, 0],
+          [0, 0, 0, 0, 0, 1]
+        ],
+        "coefW": [
+          [1, 0, 0, 0, 0, 0, "-1/44"],
+          [0, 1, 0, 0, 0, 0, "1/44"],
+          [0, 0, 1, 0, 0, 0, "1/44"],
+          [0, 0, 0, 1, 0, 0, "-1/44"],
+          [0, 0, 0, 0, 1, 0, 0],
+          [0, 0, 0, 0, 0, 1, 1]
+        ]
+      }
+    ],
+    "child": {
+      "op": "ConcatCols",
+      "left": {
+        "op": "OrientAs",
+        "n": 22,
+        "m": 26,
+        "p": 6,
+        "axisMap": "mpn",
+        "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/6x22x26-r2090.json,sha256=011c07ac021db4803751fbb8bcdc25f178812375293210b0a2484c0a11251449)"}
+      },
+      "right": {"op": "Atom", "ref": "22x26x26@b6e71527629732e2d9e8bcd4be59aefbcdf6455d320dec26e674ea86918509f2"}
+    }
+  },
+  "n": [22, 26, 32],
+  "m": 9826,
+  "hash": "527a4094b54b8d52252fca99c59cd89d64bb292cbf9e12d976c103c66d90258f",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 3673629,
+  "has_buds": true,
+  "buds": "215×U⟨1,1,2⟩ + 7×U⟨1,1,3⟩ + 1×U⟨1,1,6⟩ + 272×V⟨2,1,1⟩ + 103×V⟨3,1,1⟩ + 3×V⟨4,1,1⟩ + 1×V⟨6,1,1⟩ + 181×W⟨1,2,1⟩ + 41×W⟨1,3,1⟩ + 1×W⟨1,5,1⟩ + 8008×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"6": 1, "3": 7, "2": 215},
+    "V": {"6": 1, "4": 3, "3": 103, "2": 291},
+    "W": {"5": 1, "4": 5, "3": 55, "2": 204}
+  },
+  "projection_margin": 79,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Kin-row reduction pass over the dims 17-32 stubs (2026-12-31): MergeShared of a catalog stub (shared-factor merges and/or re-planned leaf changes of basis). Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: F3: was 9827 in this catalog, now 9826; external ranks known: FMM-Lille 9815, Perminov (Z) 9914 -> a lower external rank whose field is unknown. Ranks are bounds."
+}

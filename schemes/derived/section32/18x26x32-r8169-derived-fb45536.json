@@ -1,0 +1,37 @@
+{
+  "lineage_str": "KronProduct(2x2x2, Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/9x13x16_m1167_ZT.json,sha256=c8c684f6aea363f1060774ee66376a52e14361f6dc10cdc3294fef84e177d4dc))",
+  "lineage_compact": "2x2x2 ⊗ Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/9x13x16_m1167_ZT.json,sha256=c8c684f6aea363f1060774ee66376a52e14361f6dc10cdc3294fef84e177d4dc)",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+    "inner": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/9x13x16_m1167_ZT.json,sha256=c8c684f6aea363f1060774ee66376a52e14361f6dc10cdc3294fef84e177d4dc)"}
+  },
+  "n": [18, 26, 32],
+  "m": 8169,
+  "hash": "fb45536374cd366f4124ab10917c0a6abfce365b02d8c46ec5809ba0803f7d64",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 414294,
+  "zt": true,
+  "has_buds": true,
+  "buds": "378×U⟨1,1,2⟩ + 70×U⟨1,1,3⟩ + 28×V⟨2,1,1⟩ + 91×W⟨1,2,1⟩ + 6965×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 70, "2": 378},
+    "V": {"2": 245},
+    "W": {"2": 210}
+  },
+  "projection_margin": 86,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Orly 2026, rank 8053 (github.com/avivorly/matmul-explicit-schemes r17/18x26x32-r8053.json)",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 8169; external ranks known: FMM-Lille 8089, Perminov (Z) 8121, Orly 2026 8053 -> matched or beaten by a published rank. Ranks are bounds."
+}

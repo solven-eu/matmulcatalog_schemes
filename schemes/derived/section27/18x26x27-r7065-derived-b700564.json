@@ -1,0 +1,51 @@
+{
+  "lineage_str": "KronProduct(OrientAs(2x3x3, ⟨3,2,3⟩), OrientAs(Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/6x9x13_m471_ZT.json,sha256=56dd4bb4f1ec8ed8a26bdae1b26982b5e43a9e36e88b53c2455b6906305d66f2), ⟨6,13,9⟩))",
+  "lineage_compact": "2x3x3→⟨3,2,3⟩ ⊗ Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/6x9x13_m471_ZT.json,sha256=56dd4bb4f1ec8ed8a26bdae1b26982b5e43a9e36e88b53c2455b6906305d66f2)→⟨6,13,9⟩",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 2,
+      "p": 3,
+      "axisMap": "pnm",
+      "child": {"op": "Atom", "ref": "2x3x3@497eea7"}
+    },
+    "inner": {
+      "op": "OrientAs",
+      "n": 6,
+      "m": 13,
+      "p": 9,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/6x9x13_m471_ZT.json,sha256=56dd4bb4f1ec8ed8a26bdae1b26982b5e43a9e36e88b53c2455b6906305d66f2)"}
+    }
+  },
+  "n": [18, 26, 27],
+  "m": 7065,
+  "hash": "b7005649032bcb590fbf93cc7c732e123aff96a1e80dea7a0736743314790be0",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 380624,
+  "zt": true,
+  "has_buds": true,
+  "buds": "150×U⟨1,1,2⟩ + 180×V⟨2,1,1⟩ + 60×W⟨1,2,1⟩ + 15×W⟨1,3,1⟩ + 6240×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 150},
+    "V": {"2": 195},
+    "W": {"3": 15, "2": 195}
+  },
+  "projection_margin": 68,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Orly 2026, rank 6938 (github.com/avivorly/matmul-explicit-schemes r17/18x26x27-r6938.json)",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 7065; external ranks known: FMM-Lille 6997, Perminov (Z) 6954, Orly 2026 6938 -> matched or beaten by a published rank. Ranks are bounds."
+}

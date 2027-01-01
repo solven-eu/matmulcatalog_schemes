@@ -1,0 +1,43 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/8x13x13_m885_ZT.json,sha256=02f8b0a7aa550d8fca48f899c75986864bcefa6c9ab7c7623fd9e8ad362bdf08), ⟨13,13,8⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/13x13x18-r1889.json,sha256=c31a9c6c2cbea0496c0d499cea6c69f45f673efeaa7514a0b13d7f21aeccbd62))",
+  "lineage_compact": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/8x13x13_m885_ZT.json,sha256=02f8b0a7aa550d8fca48f899c75986864bcefa6c9ab7c7623fd9e8ad362bdf08)→⟨13,13,8⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/13x13x18-r1889.json,sha256=c31a9c6c2cbea0496c0d499cea6c69f45f673efeaa7514a0b13d7f21aeccbd62)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 13,
+      "m": 13,
+      "p": 8,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/8x13x13_m885_ZT.json,sha256=02f8b0a7aa550d8fca48f899c75986864bcefa6c9ab7c7623fd9e8ad362bdf08)"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/13x13x18-r1889.json,sha256=c31a9c6c2cbea0496c0d499cea6c69f45f673efeaa7514a0b13d7f21aeccbd62)"}
+  },
+  "n": [13, 13, 26],
+  "m": 2774,
+  "hash": "09c300d3df54f23d5d0358fa1f9f5e712cb152ef23c98878f3a546acf8727768",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 69645,
+  "zt": false,
+  "has_buds": true,
+  "buds": "93×U⟨1,1,2⟩ + 8×U⟨1,1,3⟩ + 3×U⟨1,1,4⟩ + 1×U⟨1,1,5⟩ + 1×U⟨1,1,6⟩ + 100×V⟨2,1,1⟩ + 2×V⟨3,1,1⟩ + 30×W⟨1,2,1⟩ + 2×W⟨1,4,1⟩ + 2267×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"6": 1, "5": 1, "4": 3, "3": 8, "2": 93},
+    "V": {"4": 2, "3": 4, "2": 141},
+    "W": {"5": 2, "4": 1, "3": 3, "2": 73}
+  },
+  "projection_margin": 102,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 2774; external ranks known: FMM-Lille 2669, Orly 2026 2645 -> below every one valid over Z (FMM-Lille 2669, Orly 2026 2645: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

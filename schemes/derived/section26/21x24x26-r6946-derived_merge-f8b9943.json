@@ -1,0 +1,139 @@
+{
+  "lineage_str": "MergeShared(saves=6, ConcatCols(OrientAs(2x21x24, ⟨21,24,2⟩), Upstream(repo=kjhq/fmm-flip-records,class=Q,commit=610bd511a8fc3a25fd211d89ee2ceb70c70fc617,path=schemes/21x24x24_m6218_Q.json.gz,sha256=49fc6087c0c8e737f21957715a10756466bd20e070419f6fa36faf20246348d9)))",
+  "lineage_compact": "2x21x24→⟨21,24,2⟩ +p Upstream(repo=kjhq/fmm-flip-records,class=Q,commit=610bd511a8fc3a25fd211d89ee2ceb70c70fc617,path=schemes/21x24x24_m6218_Q.json.gz,sha256=49fc6087c0c8e737f21957715a10756466bd20e070419f6fa36faf20246348d9)^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [],
+    "groups": [
+      {
+        "axis": "W",
+        "products": [12, 53, 417],
+        "scale": [1, -1, 1],
+        "basisU": [12, 53, 417],
+        "basisV": [12, 53],
+        "coefU": [
+          [1, 0, -1],
+          [0, -1, -1]
+        ],
+        "coefV": [
+          [1, 0],
+          [0, 1]
+        ]
+      },
+      {
+        "axis": "W",
+        "products": [32, 153, 485],
+        "scale": [1, -1, 1],
+        "basisU": [32, 153, 485],
+        "basisV": [32, 153],
+        "coefU": [
+          [1, 0, -1],
+          [0, -1, -2]
+        ],
+        "coefV": [
+          [1, 0],
+          [0, 1]
+        ]
+      },
+      {
+        "axis": "W",
+        "products": [47, 302, 620],
+        "scale": [1, -1, -1],
+        "basisU": [47, 302, 620],
+        "basisV": [47, 302],
+        "coefU": [
+          [1, 0, "1/2"],
+          [0, -1, 1]
+        ],
+        "coefV": [
+          [1, 0],
+          [0, 1]
+        ]
+      },
+      {
+        "axis": "W",
+        "products": [57, 384, 694],
+        "scale": [1, -1, -1],
+        "basisU": [57, 384, 694],
+        "basisV": [57, 384],
+        "coefU": [
+          [1, 0, 2],
+          [0, -1, 2]
+        ],
+        "coefV": [
+          [1, 0],
+          [0, 1]
+        ]
+      },
+      {
+        "axis": "W",
+        "products": [59, 86, 436],
+        "scale": [1, -1, -1],
+        "basisU": [59, 86, 436],
+        "basisV": [59, 86],
+        "coefU": [
+          [1, 0, 2],
+          [0, -1, 1]
+        ],
+        "coefV": [
+          [1, 0],
+          [0, 1]
+        ]
+      },
+      {
+        "axis": "W",
+        "products": [107, 196, 513],
+        "scale": [1, -1, -1],
+        "basisU": [107, 196, 513],
+        "basisV": [107, 196],
+        "coefU": [
+          [1, 0, "1/2"],
+          [0, -1, "1/2"]
+        ],
+        "coefV": [
+          [1, 0],
+          [0, 1]
+        ]
+      }
+    ],
+    "child": {
+      "op": "ConcatCols",
+      "left": {
+        "op": "OrientAs",
+        "n": 21,
+        "m": 24,
+        "p": 2,
+        "axisMap": "mpn",
+        "child": {"op": "Atom", "ref": "2x21x24@2d00fd97e4ac4d80e9d02f08e88868860332317228f79e6212671b6b6bd7e7ae"}
+      },
+      "right": {"op": "Atom", "ref": "Upstream(repo=kjhq/fmm-flip-records,class=Q,commit=610bd511a8fc3a25fd211d89ee2ceb70c70fc617,path=schemes/21x24x24_m6218_Q.json.gz,sha256=49fc6087c0c8e737f21957715a10756466bd20e070419f6fa36faf20246348d9)"}
+    }
+  },
+  "n": [21, 24, 26],
+  "m": 6946,
+  "hash": "f8b9943f3e984134af269a212a0725bf509df800ee51bf897c4b4c00bb7b1e00",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 3797639,
+  "has_buds": true,
+  "buds": "160×U⟨1,1,2⟩ + 3×U⟨1,1,3⟩ + 87×V⟨2,1,1⟩ + 1×V⟨9,1,1⟩ + 134×W⟨1,2,1⟩ + 25×W⟨1,3,1⟩ + 6091×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 3, "2": 160},
+    "V": {"9": 1, "2": 104},
+    "W": {"3": 39, "2": 149}
+  },
+  "projection_margin": 207,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Kin-row reduction pass over the dims 17-32 stubs (2026-12-31): MergeShared of a catalog stub (shared-factor merges and/or re-planned leaf changes of basis). Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Q: was 6952 in this catalog, now 6946; external ranks known: FMM-Lille 7062 -> below every one valid over Q. Ranks are bounds."
+}

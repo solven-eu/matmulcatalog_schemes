@@ -1,0 +1,50 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/9x21x28-r3017.json,sha256=e42bee29306d9eb341b7d44297fc78aae0a9f63f90d37db88db12dd887b7daaa), ⟨21,28,9⟩), OrientAs(20x21x28, ⟨21,28,20⟩))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/9x21x28-r3017.json,sha256=e42bee29306d9eb341b7d44297fc78aae0a9f63f90d37db88db12dd887b7daaa)→⟨21,28,9⟩ +p 20x21x28→⟨21,28,20⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 21,
+      "m": 28,
+      "p": 9,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/9x21x28-r3017.json,sha256=e42bee29306d9eb341b7d44297fc78aae0a9f63f90d37db88db12dd887b7daaa)"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 21,
+      "m": 28,
+      "p": 20,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "20x21x28@b85509a9709b19e057004bbe7ccdf30f76e87579585cae8fab86f80a1b9fbc0c"}
+    }
+  },
+  "n": [21, 28, 29],
+  "m": 9282,
+  "hash": "2956d9d5a4f329319f35ef7c3b26428bebffdc92835ea060ed97db370d274491",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 1213063,
+  "has_buds": true,
+  "buds": "20×U⟨1,1,10⟩ + 226×U⟨1,1,2⟩ + 2×U⟨1,1,3⟩ + 1×U⟨1,1,4⟩ + 179×V⟨2,1,1⟩ + 27×V⟨3,1,1⟩ + 89×W⟨1,2,1⟩ + 8003×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"10": 20, "4": 1, "3": 2, "2": 226},
+    "V": {"3": 58, "2": 403},
+    "W": {"2": 155}
+  },
+  "projection_margin": 114,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: F3: was 9315 in this catalog, now 9282; external ranks known: FMM-Lille 9345 -> below every one valid over F3. Ranks are bounds."
+}

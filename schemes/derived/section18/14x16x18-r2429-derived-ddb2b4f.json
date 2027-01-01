@@ -1,0 +1,37 @@
+{
+  "lineage_str": "KronProduct(2x2x2, Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/7x8x9_m347_Z.json,sha256=76d3d36d3f3fd7bf3709e2691576f212a687b87306a71fe5ad179efedd0dcbca))",
+  "lineage_compact": "2x2x2 ⊗ Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/7x8x9_m347_Z.json,sha256=76d3d36d3f3fd7bf3709e2691576f212a687b87306a71fe5ad179efedd0dcbca)",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+    "inner": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/7x8x9_m347_Z.json,sha256=76d3d36d3f3fd7bf3709e2691576f212a687b87306a71fe5ad179efedd0dcbca)"}
+  },
+  "n": [14, 16, 18],
+  "m": 2429,
+  "hash": "ddb2b4fcaf2c124cc266b2138bb450b95ee5102ddda51ff33af6e48199cc2e69",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 87060,
+  "zt": false,
+  "has_buds": true,
+  "buds": "42×U⟨1,1,2⟩ + 364×W⟨1,2,1⟩ + 1617×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 42},
+    "V": {"2": 42},
+    "W": {"3": 21, "2": 364}
+  },
+  "projection_margin": 42,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Orly 2026, rank 2383 (github.com/avivorly/matmul-explicit-schemes r17/14x16x18-r2383.json)",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 2429; external ranks known: FMM-Lille 2428, Perminov (Z) 2392, Orly 2026 2383 -> matched or beaten by a published rank. Ranks are bounds."
+}

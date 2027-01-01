@@ -1,0 +1,43 @@
+{
+  "lineage_str": "KronProduct(3x3x6, OrientAs(Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/5x5x10_m178_ZT.json,sha256=36e14e9f0db7ebca1652de362ea952c1c654fbfc076c20de8630946eec833139), ⟨5,10,5⟩))",
+  "lineage_compact": "3x3x6 ⊗ Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/5x5x10_m178_ZT.json,sha256=36e14e9f0db7ebca1652de362ea952c1c654fbfc076c20de8630946eec833139)→⟨5,10,5⟩",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "3x3x6@5510ab2"},
+    "inner": {
+      "op": "OrientAs",
+      "n": 5,
+      "m": 10,
+      "p": 5,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/5x5x10_m178_ZT.json,sha256=36e14e9f0db7ebca1652de362ea952c1c654fbfc076c20de8630946eec833139)"}
+    }
+  },
+  "n": [15, 30, 30],
+  "m": 7476,
+  "hash": "c21b0d26b8f5771553b1e08828403f5467a773d37bba45b1607fd5a38fcf60af",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 456463,
+  "zt": true,
+  "has_buds": true,
+  "buds": "764×U⟨1,1,2⟩ + 8×U⟨1,1,4⟩ + 136×V⟨2,1,1⟩ + 408×W⟨1,2,1⟩ + 4828×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 8, "2": 764},
+    "V": {"2": 168},
+    "W": {"3": 42, "2": 504}
+  },
+  "projection_margin": 90,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 7476; external ranks known: FMM-Lille 7120 -> below every one valid over Z (FMM-Lille 7120: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

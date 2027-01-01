@@ -1,0 +1,74 @@
+{
+  "lineage_str": "MergeShared(saves=2, Project(2x14x25, keepN=[0, 1], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]))",
+  "lineage_compact": "2x14x25 ∖[||8]^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [],
+    "groups": [
+      {
+        "axis": "W",
+        "products": [31, 275, 479],
+        "scale": [1, -1, -1],
+        "basisU": [31, 275],
+        "basisV": [31, 275, 479],
+        "coefU": [
+          [1, 0],
+          [0, -1]
+        ],
+        "coefV": [
+          [1, 0, 1],
+          [0, 1, -1]
+        ]
+      },
+      {
+        "axis": "W",
+        "products": [49, 76, 301],
+        "scale": [1, -1, -1],
+        "basisU": [49, 76],
+        "basisV": [49, 76, 301],
+        "coefU": [
+          [1, 0],
+          [0, -1]
+        ],
+        "coefV": [
+          [1, 0, 1],
+          [0, 1, -1]
+        ]
+      }
+    ],
+    "child": {
+      "op": "Project",
+      "keepN": [0, 1],
+      "keepM": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+      "keepP": [0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
+      "child": {"op": "Atom", "ref": "2x14x25@b3e580f33190e08ff3ee5f4bf4522e782ee6491ffa0b788683556106bd0b60f5"}
+    }
+  },
+  "n": [2, 14, 24],
+  "m": 487,
+  "hash": "8c4fb674d5188c7856d64fabdb54f8a3e34bf9554d33a7984abe94d5e8a5a610",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 143612,
+  "zt": false,
+  "has_buds": true,
+  "buds": "1×V⟨2,1,1⟩ + 1×V⟨465,1,1⟩ + 20×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {},
+    "V": {"465": 1, "2": 1},
+    "W": {"2": 2}
+  },
+  "projection_margin": 146,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Kin-row reduction pass over the dims 17-32 stubs (2026-12-31): MergeShared of a catalog stub (shared-factor merges and/or re-planned leaf changes of basis). Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 489 in this catalog, now 487; external ranks known: FMM-Lille 491, Orly 2026 476 -> a lower external rank whose field is unknown. Ranks are bounds."
+}

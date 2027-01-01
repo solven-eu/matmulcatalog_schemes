@@ -1,0 +1,50 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=waydelyle/fmm-49-tensor-records-and-obstructions,class=Z,commit=13dc82f37386299fbb5157e73528dca8877eb3e3,path=certificates/global_49/10x11x20_m1380_Z.json.gz,sha256=787560a51fcb82c80107896ec3661a346514154758c3217e1c8cbde0e2f848a5), ⟨11,20,10⟩), OrientAs(Upstream(repo=waydelyle/fmm-49-tensor-records-and-obstructions,class=Z,commit=13dc82f37386299fbb5157e73528dca8877eb3e3,path=certificates/global_49/10x11x20_m1380_Z.json.gz,sha256=787560a51fcb82c80107896ec3661a346514154758c3217e1c8cbde0e2f848a5), ⟨11,20,10⟩))",
+  "lineage_compact": "Upstream(repo=waydelyle/fmm-49-tensor-records-and-obstructions,class=Z,commit=13dc82f37386299fbb5157e73528dca8877eb3e3,path=certificates/global_49/10x11x20_m1380_Z.json.gz,sha256=787560a51fcb82c80107896ec3661a346514154758c3217e1c8cbde0e2f848a5)→⟨11,20,10⟩ +p Upstream(repo=waydelyle/fmm-49-tensor-records-and-obstructions,class=Z,commit=13dc82f37386299fbb5157e73528dca8877eb3e3,path=certificates/global_49/10x11x20_m1380_Z.json.gz,sha256=787560a51fcb82c80107896ec3661a346514154758c3217e1c8cbde0e2f848a5)→⟨11,20,10⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 11,
+      "m": 20,
+      "p": 10,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=waydelyle/fmm-49-tensor-records-and-obstructions,class=Z,commit=13dc82f37386299fbb5157e73528dca8877eb3e3,path=certificates/global_49/10x11x20_m1380_Z.json.gz,sha256=787560a51fcb82c80107896ec3661a346514154758c3217e1c8cbde0e2f848a5)"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 11,
+      "m": 20,
+      "p": 10,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=waydelyle/fmm-49-tensor-records-and-obstructions,class=Z,commit=13dc82f37386299fbb5157e73528dca8877eb3e3,path=certificates/global_49/10x11x20_m1380_Z.json.gz,sha256=787560a51fcb82c80107896ec3661a346514154758c3217e1c8cbde0e2f848a5)"}
+    }
+  },
+  "n": [11, 20, 20],
+  "m": 2760,
+  "hash": "2f31e25a9060b72b211a7da0da271487b54f06e6d2dfe8c6b3b0f19e2bd8210c",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 65432,
+  "zt": false,
+  "has_buds": true,
+  "buds": "1292×U⟨1,1,2⟩ + 44×U⟨1,1,4⟩",
+  "bud_classes": {
+    "U": {"4": 44, "2": 1292},
+    "V": {"2": 84},
+    "W": {"4": 2, "3": 28, "2": 144}
+  },
+  "projection_margin": 70,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 2760; external ranks known: FMM-Lille 2634, Orly 2026 2620 -> below every one valid over Z (FMM-Lille 2634, Orly 2026 2620: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

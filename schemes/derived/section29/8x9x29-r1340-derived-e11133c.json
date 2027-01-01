@@ -1,0 +1,61 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(ConcatCols(OrientAs(3x5x8, ⟨5,8,3⟩), OrientAs(5x6x8, ⟨5,8,6⟩)), ⟨8,9,5⟩), 8x9x24)",
+  "lineage_compact": "3x5x8→⟨5,8,3⟩ +p 5x6x8→⟨5,8,6⟩→⟨8,9,5⟩ +p 8x9x24",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 8,
+      "m": 9,
+      "p": 5,
+      "axisMap": "mpn",
+      "child": {
+        "op": "ConcatCols",
+        "left": {
+          "op": "OrientAs",
+          "n": 5,
+          "m": 8,
+          "p": 3,
+          "axisMap": "mpn",
+          "child": {"op": "Atom", "ref": "3x5x8@8be898b"}
+        },
+        "right": {
+          "op": "OrientAs",
+          "n": 5,
+          "m": 8,
+          "p": 6,
+          "axisMap": "npm",
+          "child": {"op": "Atom", "ref": "5x6x8@b476d2a"}
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "8x9x24@70b27b39f6ffc0a96b5142edb085e4485e1dd8223147a83a20f8dbb460077e4b"}
+  },
+  "n": [8, 9, 29],
+  "m": 1340,
+  "hash": "e11133c67f1e5aa6f8caa9408561c17248f6ef3034ea9edba9947524611e5b87",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 38018,
+  "zt": true,
+  "has_buds": true,
+  "buds": "222×U⟨1,1,2⟩ + 4×U⟨1,1,3⟩ + 1×U⟨1,1,4⟩ + 9×V⟨2,1,1⟩ + 1×V⟨3,1,1⟩ + 4×W⟨1,2,1⟩ + 851×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 1, "3": 4, "2": 222},
+    "V": {"3": 1, "2": 18},
+    "W": {"2": 9}
+  },
+  "projection_margin": 50,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 1340; external ranks known: FMM-Lille 1320, Orly 2026 1307 -> below every one valid over Z (FMM-Lille 1320, Orly 2026 1307: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

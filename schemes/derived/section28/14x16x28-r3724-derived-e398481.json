@@ -1,0 +1,36 @@
+{
+  "lineage_str": "KronProduct(2x2x2, Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/7x8x14_m532_ZT.json,sha256=fa6913d4eec5e4d9ee0b051cdd63d46ebb8e74fa6c4829cc038a67ba465e4443))",
+  "lineage_compact": "2x2x2 ⊗ Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/7x8x14_m532_ZT.json,sha256=fa6913d4eec5e4d9ee0b051cdd63d46ebb8e74fa6c4829cc038a67ba465e4443)",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+    "inner": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/7x8x14_m532_ZT.json,sha256=fa6913d4eec5e4d9ee0b051cdd63d46ebb8e74fa6c4829cc038a67ba465e4443)"}
+  },
+  "n": [14, 16, 28],
+  "m": 3724,
+  "hash": "e3984819cab9029727a34dbc6283b1f31eb1640218b6a65900bd3c6eb7ab8356",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 106386,
+  "zt": true,
+  "has_buds": true,
+  "buds": "329×U⟨1,1,2⟩ + 14×U⟨1,1,4⟩ + 56×V⟨2,1,1⟩ + 70×W⟨1,2,1⟩ + 2758×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 14, "2": 329},
+    "V": {"2": 84},
+    "W": {"4": 7, "2": 147}
+  },
+  "projection_margin": 128,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 3724; external ranks known: FMM-Lille 3674, Orly 2026 3635 -> below every one valid over Z (FMM-Lille 3674, Orly 2026 3635: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

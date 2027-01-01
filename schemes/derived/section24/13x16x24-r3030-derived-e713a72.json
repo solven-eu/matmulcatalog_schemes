@@ -1,0 +1,37 @@
+{
+  "lineage_str": "ConcatRows(naive-1x16x24, 12x16x24)",
+  "lineage_compact": "naive-1x16x24 +n 12x16x24",
+  "lineage": {
+    "op": "ConcatRows",
+    "top": {"op": "Atom", "ref": "naive-1x16x24"},
+    "bottom": {"op": "Atom", "ref": "12x16x24@2323213e1ac4e7263d3eb71bf77662002851fbd8619cf2668d28b4b2c43c4c5a"}
+  },
+  "n": [13, 16, 24],
+  "m": 3030,
+  "hash": "e713a72869879ba5810a49a34e405a7b5a2a0604722dcb66dc67d434ccf54cd7",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 127116,
+  "zt": true,
+  "has_buds": true,
+  "buds": "16×U⟨1,1,24⟩ + 2646×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"24": 16},
+    "V": {"2": 24},
+    "W": {"16": 24}
+  },
+  "projection_margin": 384,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Perminov (Z), rank 2930 (Perminov FastMatrixMultiplication)",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 3032 in this catalog, now 3030; external ranks known: FMM-Lille 2942, Perminov (Z) 2930 -> matched or beaten by a published rank. Ranks are bounds."
+}

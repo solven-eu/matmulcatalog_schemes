@@ -1,0 +1,50 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(2x9x25, ⟨9,25,2⟩), OrientAs(Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=Z,commit=effa11d8580917ab1af73fd04ca1fea48da1ffe0,path=schemes_all_438/RECORD_9x24x25_m3084_Z.json.gz,sha256=d966fabe33390aa9ec86a05ae6415f95952326b9fe44d2d8af81d0e3002a9399), ⟨9,25,24⟩))",
+  "lineage_compact": "2x9x25→⟨9,25,2⟩ +p Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=Z,commit=effa11d8580917ab1af73fd04ca1fea48da1ffe0,path=schemes_all_438/RECORD_9x24x25_m3084_Z.json.gz,sha256=d966fabe33390aa9ec86a05ae6415f95952326b9fe44d2d8af81d0e3002a9399)→⟨9,25,24⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 9,
+      "m": 25,
+      "p": 2,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "2x9x25@11c586d"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 9,
+      "m": 25,
+      "p": 24,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=Z,commit=effa11d8580917ab1af73fd04ca1fea48da1ffe0,path=schemes_all_438/RECORD_9x24x25_m3084_Z.json.gz,sha256=d966fabe33390aa9ec86a05ae6415f95952326b9fe44d2d8af81d0e3002a9399)"}
+    }
+  },
+  "n": [9, 25, 26],
+  "m": 3434,
+  "hash": "26a95af9c4deb1463c617008b89032d79f37b163a0cd022c3a0b51e7e1057abc",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 210832,
+  "zt": false,
+  "has_buds": true,
+  "buds": "81×U⟨1,1,2⟩ + 1×U⟨1,1,3⟩ + 5×U⟨1,1,4⟩ + 1×U⟨1,1,5⟩ + 2×U⟨1,1,8⟩ + 6×V⟨2,1,1⟩ + 2×V⟨3,1,1⟩ + 85×W⟨1,2,1⟩ + 2×W⟨1,3,1⟩ + 3034×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"8": 2, "5": 1, "4": 5, "3": 1, "2": 81},
+    "V": {"3": 3, "2": 9},
+    "W": {"3": 3, "2": 86}
+  },
+  "projection_margin": 125,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 3434; external ranks known: FMM-Lille 3449, Orly 2026 3387 -> below every one valid over Z (Orly 2026 3387: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

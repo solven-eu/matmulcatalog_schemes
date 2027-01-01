@@ -1,0 +1,37 @@
+{
+  "lineage_str": "KronProduct(2x2x2, Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/6x7x11_m322_ZT.json,sha256=ed7757b1e0607aea9cc07b9603a2ba24f87fbfbea12844d4f2352169444214d6))",
+  "lineage_compact": "2x2x2 ⊗ Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/6x7x11_m322_ZT.json,sha256=ed7757b1e0607aea9cc07b9603a2ba24f87fbfbea12844d4f2352169444214d6)",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+    "inner": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/6x7x11_m322_ZT.json,sha256=ed7757b1e0607aea9cc07b9603a2ba24f87fbfbea12844d4f2352169444214d6)"}
+  },
+  "n": [12, 14, 22],
+  "m": 2254,
+  "hash": "024a59cf9954cb88b656b935cb688449e72d8f7a68d878205f48b5f6f04b7016",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 74004,
+  "zt": true,
+  "has_buds": true,
+  "buds": "105×U⟨1,1,2⟩ + 21×V⟨2,1,1⟩ + 42×W⟨1,2,1⟩ + 1918×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 105},
+    "V": {"2": 56},
+    "W": {"2": 42}
+  },
+  "projection_margin": 58,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Orly 2026, rank 2209 (github.com/avivorly/matmul-explicit-schemes r16/12x14x22-r2209.json)",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 2526 in this catalog, now 2254; external ranks known: FMM-Lille 2226, Perminov (Z) 2223, Orly 2026 2209 -> matched or beaten by a published rank. Ranks are bounds."
+}

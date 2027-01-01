@@ -1,0 +1,43 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(6x12x17, ⟨12,17,6⟩), Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Z,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-12x17x25_m2990.json,sha256=40efe3a5bcff1f7d34f5c4d6efd4f0114572629b604124cd068763c3df5c53cd))",
+  "lineage_compact": "6x12x17→⟨12,17,6⟩ +p Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Z,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-12x17x25_m2990.json,sha256=40efe3a5bcff1f7d34f5c4d6efd4f0114572629b604124cd068763c3df5c53cd)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 12,
+      "m": 17,
+      "p": 6,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "6x12x17@2f2f531fbf5dc72bc7e254ddac0290529c7fdb496a73ff6f21dfeafde4b9d022"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Z,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-12x17x25_m2990.json,sha256=40efe3a5bcff1f7d34f5c4d6efd4f0114572629b604124cd068763c3df5c53cd)"}
+  },
+  "n": [12, 17, 31],
+  "m": 3798,
+  "hash": "fbf2a741e3691276c26b90ef089d5a870529486a8c9d483bf944717336f91b22",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 127680,
+  "zt": false,
+  "has_buds": true,
+  "buds": "32×U⟨1,1,2⟩ + 6×U⟨1,1,6⟩ + 3×U⟨1,1,7⟩ + 3×U⟨1,1,8⟩ + 51×V⟨2,1,1⟩ + 18×V⟨3,1,1⟩ + 3×V⟨4,1,1⟩ + 81×W⟨1,2,1⟩ + 2×W⟨1,3,1⟩ + 3317×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"8": 3, "7": 3, "6": 6, "2": 32},
+    "V": {"12": 6, "4": 3, "3": 18, "2": 57},
+    "W": {"3": 6, "2": 129}
+  },
+  "projection_margin": 109,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 3798; external ranks known: FMM-Lille 3655, Orly 2026 3606 -> below every one valid over Z (FMM-Lille 3655, Orly 2026 3606: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

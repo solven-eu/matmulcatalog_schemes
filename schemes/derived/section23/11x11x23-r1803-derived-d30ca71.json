@@ -1,0 +1,43 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=MerlijnW70/fmm-schemes,class=ZT,commit=e4c499ff6bd5ac7d7d58d35eccce9947c56888ec,path=schemes/6x11x11_m492_ZT.json,sha256=02858dcfcf73a27f52a7abc1ac183af9f3a4fe8bb767e18a7957fd273bb025a9), ⟨11,11,6⟩), 11x11x17)",
+  "lineage_compact": "Upstream(repo=MerlijnW70/fmm-schemes,class=ZT,commit=e4c499ff6bd5ac7d7d58d35eccce9947c56888ec,path=schemes/6x11x11_m492_ZT.json,sha256=02858dcfcf73a27f52a7abc1ac183af9f3a4fe8bb767e18a7957fd273bb025a9)→⟨11,11,6⟩ +p 11x11x17",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 11,
+      "m": 11,
+      "p": 6,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=MerlijnW70/fmm-schemes,class=ZT,commit=e4c499ff6bd5ac7d7d58d35eccce9947c56888ec,path=schemes/6x11x11_m492_ZT.json,sha256=02858dcfcf73a27f52a7abc1ac183af9f3a4fe8bb767e18a7957fd273bb025a9)"}
+    },
+    "right": {"op": "Atom", "ref": "11x11x17@27161514abba14e62c519ae6047667d82b45bb5ddc328b6acf06de166cc59d91"}
+  },
+  "n": [11, 11, 23],
+  "m": 1803,
+  "hash": "d30ca718f09c5e642ca5f760a5ff060850e1c4a6e4478c2ec1dfacb4075db9e3",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 48478,
+  "zt": true,
+  "has_buds": true,
+  "buds": "71×U⟨1,1,2⟩ + 8×U⟨1,1,3⟩ + 1×U⟨1,1,4⟩ + 66×V⟨2,1,1⟩ + 1×V⟨3,1,1⟩ + 11×W⟨1,2,1⟩ + 1×W⟨1,3,1⟩ + 1473×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 1, "3": 8, "2": 71},
+    "V": {"4": 1, "3": 1, "2": 79},
+    "W": {"4": 1, "2": 34}
+  },
+  "projection_margin": 47,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1848 in this catalog, now 1803; external ranks known: FMM-Lille 1708 -> below every one valid over Z (FMM-Lille 1708: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

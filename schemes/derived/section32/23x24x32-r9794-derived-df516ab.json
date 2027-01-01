@@ -1,0 +1,36 @@
+{
+  "lineage_str": "ConcatRows(2x24x32, 21x24x32)",
+  "lineage_compact": "2x24x32 +n 21x24x32",
+  "lineage": {
+    "op": "ConcatRows",
+    "top": {"op": "Atom", "ref": "2x24x32@01d90ed4de5025a78ba02196def112095b93d5de60215db0ba5f3ab709a84ac7"},
+    "bottom": {"op": "Atom", "ref": "21x24x32@b1b7157f54d5221162b37888736c3d3c915df2ab79bf9c97ad60967e55ce74c2"}
+  },
+  "n": [23, 24, 32],
+  "m": 9794,
+  "hash": "df516abbde80f0517d22d1cf691eaac5865043bc766ccc9217bd50e13ef32437",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 776220,
+  "zt": false,
+  "has_buds": true,
+  "buds": "758×U⟨1,1,2⟩ + 4×U⟨1,1,4⟩ + 8262×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 4, "2": 758},
+    "V": {"2": 4},
+    "W": {"4": 2, "2": 546}
+  },
+  "projection_margin": 332,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 9794; external ranks known: FMM-Lille 9096 -> a lower external rank whose field is unknown. Ranks are bounds."
+}

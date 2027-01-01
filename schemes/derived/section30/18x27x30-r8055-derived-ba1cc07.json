@@ -1,0 +1,55 @@
+{
+  "lineage_str": "KronProduct(2x3x3, Serendipitous(3x3x5 ⊗ ⟨3,3,2⟩))",
+  "lineage_compact": "2x3x3 ⊗ 3x3x5 ⊗ˢ⟨3,3,2⟩",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x3x3@497eea7"},
+    "inner": {
+      "op": "SerendipitousProduct",
+      "n2": 3,
+      "m2": 3,
+      "p2": 2,
+      "base": {"op": "Atom", "ref": "3x3x5@3895b40cff82ad2a5971d5a69c73bfc0bfca96d6026ffebce7fe6926014ff3c2"},
+      "innerPins": {
+        "3x3x2": {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "2x3x3@497eea7"}
+        },
+        "3x3x4": {"op": "Atom", "ref": "3x3x4@a5da05f"},
+        "6x3x2": {
+          "op": "Transpose",
+          "perm": "ABC->CBA",
+          "child": {"op": "Atom", "ref": "2x3x6@f1f8d6e"}
+        }
+      }
+    }
+  },
+  "n": [18, 27, 30],
+  "m": 8055,
+  "hash": "ba1cc07614bec7bbe51a245a943e97ec55824db2e95b1ada509a9401c902fa41",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 255586,
+  "zt": false,
+  "has_buds": true,
+  "buds": "45×U⟨1,1,2⟩ + 450×V⟨2,1,1⟩ + 7065×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 45},
+    "V": {"2": 450},
+    "W": {"2": 45}
+  },
+  "projection_margin": 96,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 8055; external ranks known: FMM-Lille 7720 -> below every one valid over Z (FMM-Lille 7720: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

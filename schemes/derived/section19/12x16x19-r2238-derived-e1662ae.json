@@ -1,0 +1,64 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Serendipitous(2x4x8 ⊗ ⟨2,3,2⟩), ⟨12,16,4⟩), OrientAs(Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/12x15x16_m1725_Z.json,sha256=f3cec8b080dcc882c1f1ede5046f24490d8125a9664196c10377e78b1fcd68d8), ⟨12,16,15⟩))",
+  "lineage_compact": "2x4x8 ⊗ˢ⟨2,3,2⟩→⟨12,16,4⟩ +p Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/12x15x16_m1725_Z.json,sha256=f3cec8b080dcc882c1f1ede5046f24490d8125a9664196c10377e78b1fcd68d8)→⟨12,16,15⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 12,
+      "m": 16,
+      "p": 4,
+      "axisMap": "mpn",
+      "child": {
+        "op": "SerendipitousProduct",
+        "n2": 2,
+        "m2": 3,
+        "p2": 2,
+        "base": {"op": "Atom", "ref": "2x4x8@4f864e0"},
+        "innerPins": {
+          "2x3x2": {
+            "op": "Transpose",
+            "perm": "ABC->BCA",
+            "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+          },
+          "2x3x4": {"op": "Atom", "ref": "2x3x4@91c6b69"}
+        }
+      }
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 12,
+      "m": 16,
+      "p": 15,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/12x15x16_m1725_Z.json,sha256=f3cec8b080dcc882c1f1ede5046f24490d8125a9664196c10377e78b1fcd68d8)"}
+    }
+  },
+  "n": [12, 16, 19],
+  "m": 2238,
+  "hash": "e1662ae9253e49cd1eea48c1269764443f53b9e42d9355c4435345179862e2dd",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 78815,
+  "zt": false,
+  "has_buds": true,
+  "buds": "23×U⟨1,1,2⟩ + 245×W⟨1,2,1⟩ + 1702×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 23},
+    "V": {"2": 33},
+    "W": {"2": 246}
+  },
+  "projection_margin": 65,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 2238; external ranks known: FMM-Lille 2196, Orly 2026 2147 -> a lower external rank whose field is unknown (Orly 2026 2147: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

@@ -1,0 +1,54 @@
+{
+  "lineage_str": "KronProduct(2x2x2, OrientAs(KronProduct(2x2x2, OrientAs(4x4x5, ⟨5,4,4⟩)), ⟨8,8,10⟩))",
+  "lineage_compact": "2x2x2 ⊗ 2x2x2 ⊗ 4x4x5→⟨5,4,4⟩→⟨8,8,10⟩",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+    "inner": {
+      "op": "OrientAs",
+      "n": 8,
+      "m": 8,
+      "p": 10,
+      "axisMap": "mpn",
+      "child": {
+        "op": "KronProduct",
+        "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+        "inner": {
+          "op": "OrientAs",
+          "n": 5,
+          "m": 4,
+          "p": 4,
+          "axisMap": "pnm",
+          "child": {"op": "Atom", "ref": "4x4x5@c3a71f1"}
+        }
+      }
+    }
+  },
+  "n": [16, 16, 20],
+  "m": 2989,
+  "hash": "1b72ff5726fe0120fe5dc974a7c1187b16cac7b12958043ae43cbdff69e6cc70",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 99402,
+  "zt": true,
+  "has_buds": true,
+  "buds": "49×V⟨2,1,1⟩ + 49×W⟨1,2,1⟩ + 2793×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {},
+    "V": {"2": 49},
+    "W": {"2": 49}
+  },
+  "projection_margin": 42,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 2989; external ranks known: FMM-Lille 2894 -> a lower external rank whose field is unknown. Ranks are bounds."
+}

@@ -1,0 +1,50 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=waydelyle/fmm-49-tensor-records-and-obstructions,class=Z,commit=13dc82f37386299fbb5157e73528dca8877eb3e3,path=certificates/global_49/10x14x23_m1976_Z.json.gz,sha256=8f29bd56a998dfc5902fe94ab0c9e0c94192f7a4334af998486f85109bc30023), ⟨14,23,10⟩), OrientAs(14x16x23, ⟨14,23,16⟩))",
+  "lineage_compact": "Upstream(repo=waydelyle/fmm-49-tensor-records-and-obstructions,class=Z,commit=13dc82f37386299fbb5157e73528dca8877eb3e3,path=certificates/global_49/10x14x23_m1976_Z.json.gz,sha256=8f29bd56a998dfc5902fe94ab0c9e0c94192f7a4334af998486f85109bc30023)→⟨14,23,10⟩ +p 14x16x23→⟨14,23,16⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 14,
+      "m": 23,
+      "p": 10,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=waydelyle/fmm-49-tensor-records-and-obstructions,class=Z,commit=13dc82f37386299fbb5157e73528dca8877eb3e3,path=certificates/global_49/10x14x23_m1976_Z.json.gz,sha256=8f29bd56a998dfc5902fe94ab0c9e0c94192f7a4334af998486f85109bc30023)"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 14,
+      "m": 23,
+      "p": 16,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "14x16x23@4a83fe1ee6812830a335fc66c24c2c06ca30a0bf3b745ee6e40f1d853a93be9c"}
+    }
+  },
+  "n": [14, 23, 26],
+  "m": 5009,
+  "hash": "f9daa346b0ab1d9bd050702636984addc9ee6b33cf60281e533cdf9159dce181",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "additions": 174103,
+  "has_buds": true,
+  "buds": "139×U⟨1,1,2⟩ + 4×U⟨1,1,3⟩ + 474×V⟨2,1,1⟩ + 112×W⟨1,2,1⟩ + 9×W⟨1,3,1⟩ + 3520×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 4, "2": 139},
+    "V": {"2": 547},
+    "W": {"3": 27, "2": 159}
+  },
+  "projection_margin": 115,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: F2: was 5010 in this catalog, now 5009; external ranks known: FMM-Lille 4861, Orly 2026 4802 -> a lower external rank whose field is unknown (Orly 2026 4802: the catalog holds that rank, proven not valid over F2). Ranks are bounds."
+}

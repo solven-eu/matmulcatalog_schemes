@@ -1,0 +1,50 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(6x21x22, ⟨21,22,6⟩), OrientAs(21x21x22, ⟨21,22,21⟩))",
+  "lineage_compact": "6x21x22→⟨21,22,6⟩ +p 21x21x22→⟨21,22,21⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 21,
+      "m": 22,
+      "p": 6,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "6x21x22@93d0f20ca4a4a82abee3289d7c52bd6b4f5ccc523dd57420b3aacdbfc5a50317"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 21,
+      "m": 22,
+      "p": 21,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "21x21x22@247e990bdbb624e465590fef56081d43eeb68c1e3be09bcfff32ed9bb7433a2f"}
+    }
+  },
+  "n": [21, 22, 27],
+  "m": 6814,
+  "hash": "80475e436655834220d81dc1f341aaf7d98d09eecb2249f65c3058c908f2414f",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 1020908,
+  "has_buds": true,
+  "buds": "21×U⟨1,1,10⟩ + 343×U⟨1,1,2⟩ + 87×V⟨2,1,1⟩ + 99×W⟨1,2,1⟩ + 5546×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"10": 21, "2": 343},
+    "V": {"2": 318},
+    "W": {"10": 21, "3": 1, "2": 128}
+  },
+  "projection_margin": 225,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: F3: was 6870 in this catalog, now 6814; external ranks known: FMM-Lille 6632, Perminov (Z) 6970 -> a lower external rank whose field is unknown. Ranks are bounds."
+}

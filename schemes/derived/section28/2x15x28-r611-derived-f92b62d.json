@@ -1,0 +1,113 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(ConcatCols(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), ConcatCols(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), ConcatCols(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), ConcatCols(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), ConcatCols(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), ConcatCols(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), ConcatCols(naive-2x2x1, Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2])))))))), ⟨2,15,2⟩), 2x15x26)",
+  "lineage_compact": "2x2x3 ∖[||0] +p 2x2x3 ∖[||0] +p 2x2x3 ∖[||0] +p 2x2x3 ∖[||0] +p 2x2x3 ∖[||0] +p 2x2x3 ∖[||0] +p naive-2x2x1 +p 2x2x3 ∖[||0]→⟨2,15,2⟩ +p 2x15x26",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 2,
+      "m": 15,
+      "p": 2,
+      "axisMap": "mpn",
+      "child": {
+        "op": "ConcatCols",
+        "left": {
+          "op": "Project",
+          "keepN": [0, 1],
+          "keepM": [0, 1],
+          "keepP": [1, 2],
+          "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+        },
+        "right": {
+          "op": "ConcatCols",
+          "left": {
+            "op": "Project",
+            "keepN": [0, 1],
+            "keepM": [0, 1],
+            "keepP": [1, 2],
+            "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+          },
+          "right": {
+            "op": "ConcatCols",
+            "left": {
+              "op": "Project",
+              "keepN": [0, 1],
+              "keepM": [0, 1],
+              "keepP": [1, 2],
+              "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+            },
+            "right": {
+              "op": "ConcatCols",
+              "left": {
+                "op": "Project",
+                "keepN": [0, 1],
+                "keepM": [0, 1],
+                "keepP": [1, 2],
+                "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+              },
+              "right": {
+                "op": "ConcatCols",
+                "left": {
+                  "op": "Project",
+                  "keepN": [0, 1],
+                  "keepM": [0, 1],
+                  "keepP": [1, 2],
+                  "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+                },
+                "right": {
+                  "op": "ConcatCols",
+                  "left": {
+                    "op": "Project",
+                    "keepN": [0, 1],
+                    "keepM": [0, 1],
+                    "keepP": [1, 2],
+                    "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+                  },
+                  "right": {
+                    "op": "ConcatCols",
+                    "left": {"op": "Atom", "ref": "naive-2x2x1"},
+                    "right": {
+                      "op": "Project",
+                      "keepN": [0, 1],
+                      "keepM": [0, 1],
+                      "keepP": [1, 2],
+                      "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "2x15x26@1f03e4a9eccae7aec68a2dcdc0160219a7e21494fba630ac0a14dabacfc075fd"}
+  },
+  "n": [2, 15, 28],
+  "m": 611,
+  "hash": "f92b62d43f7a1ff6459902c5935d04db0daf4025d631dabd3a46ba568da19635",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 40898,
+  "zt": false,
+  "has_buds": true,
+  "buds": "269×U⟨1,1,2⟩ + 10×U⟨1,1,3⟩ + 1×U⟨1,1,4⟩ + 2×W⟨1,2,1⟩ + 5×W⟨1,7,1⟩",
+  "bud_classes": {
+    "U": {"4": 1, "3": 10, "2": 269},
+    "V": {"2": 2},
+    "W": {"8": 2, "7": 5, "2": 4}
+  },
+  "projection_margin": 191,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 644 in this catalog, now 611; external ranks known: FMM-Lille 616, Orly 2026 595 -> a lower external rank whose field is unknown. Ranks are bounds."
+}

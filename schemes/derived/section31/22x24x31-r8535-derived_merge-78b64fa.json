@@ -1,0 +1,131 @@
+{
+  "lineage_str": "MergeShared(saves=5, ConcatCols(OrientAs(Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Q,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-9x22x24_m2706.json,sha256=fb1bec0b3f566bb67f707e61ca58234824148dc7403e4eff14185923e73e9662), ⟨22,24,9⟩), OrientAs(22x22x24, ⟨22,24,22⟩)))",
+  "lineage_compact": "Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Q,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-9x22x24_m2706.json,sha256=fb1bec0b3f566bb67f707e61ca58234824148dc7403e4eff14185923e73e9662)→⟨22,24,9⟩ +p 22x22x24→⟨22,24,22⟩^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [],
+    "groups": [
+      {
+        "axis": "V",
+        "products": [2731, 2763, 3111],
+        "scale": [1, -1, 1],
+        "basisW": [2731, 2763, 3111],
+        "basisU": [2731, 2763],
+        "coefW": [
+          [1, 0, 1],
+          [0, -1, -1]
+        ],
+        "coefU": [
+          [1, 0],
+          [0, 1]
+        ]
+      },
+      {
+        "axis": "V",
+        "products": [2733, 3062, 3378],
+        "scale": [1, -1, 1],
+        "basisW": [2733, 3062, 3378],
+        "basisU": [2733, 3062],
+        "coefW": [
+          [1, 0, 1],
+          [0, -1, -1]
+        ],
+        "coefU": [
+          [1, 0],
+          [0, 1]
+        ]
+      },
+      {
+        "axis": "V",
+        "products": [2749, 2799, 3133],
+        "scale": [1, -1, 1],
+        "basisW": [2749, 2799, 3133],
+        "basisU": [2749, 2799],
+        "coefW": [
+          [1, 0, 1],
+          [0, -1, -1]
+        ],
+        "coefU": [
+          [1, 0],
+          [0, 1]
+        ]
+      },
+      {
+        "axis": "V",
+        "products": [2755, 2834, 3159],
+        "scale": [1, -1, -1],
+        "basisW": [2755, 2834, 3159],
+        "basisU": [2755, 2834],
+        "coefW": [
+          [1, 0, 1],
+          [0, -1, -1]
+        ],
+        "coefU": [
+          [1, 0],
+          [0, 1]
+        ]
+      },
+      {
+        "axis": "V",
+        "products": [2769, 2870, 3189],
+        "scale": [1, -1, -1],
+        "basisW": [2769, 2870, 3189],
+        "basisU": [2769, 2870],
+        "coefW": [
+          [1, 0, -1],
+          [0, -1, -1]
+        ],
+        "coefU": [
+          [1, 0],
+          [0, 1]
+        ]
+      }
+    ],
+    "child": {
+      "op": "ConcatCols",
+      "left": {
+        "op": "OrientAs",
+        "n": 22,
+        "m": 24,
+        "p": 9,
+        "axisMap": "mpn",
+        "child": {"op": "Atom", "ref": "Upstream(repo=aviv-stack/matmul-explicit-schemes,class=Q,commit=8fdaf94097014a4a09d933d3b27cc5d7c6c72627,path=r10/orly_2026-9x22x24_m2706.json,sha256=fb1bec0b3f566bb67f707e61ca58234824148dc7403e4eff14185923e73e9662)"}
+      },
+      "right": {
+        "op": "OrientAs",
+        "n": 22,
+        "m": 24,
+        "p": 22,
+        "axisMap": "mpn",
+        "child": {"op": "Atom", "ref": "22x22x24@a194b54681eb72abef66d544717a73f4678c2f92fc3e7761a39b25d9cd3a5cb9"}
+      }
+    }
+  },
+  "n": [22, 24, 31],
+  "m": 8535,
+  "hash": "78b64fa89b192bcb3b6f69fbeaa6270febf71acec1b9a5d04de14570984d47f9",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 2439739,
+  "has_buds": true,
+  "buds": "340×U⟨1,1,2⟩ + 114×V⟨2,1,1⟩ + 134×W⟨1,2,1⟩ + 7359×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 340},
+    "V": {"2": 332},
+    "W": {"2": 352}
+  },
+  "projection_margin": 204,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Kin-row reduction pass over the dims 17-32 stubs (2026-12-31): MergeShared of a catalog stub (shared-factor merges and/or re-planned leaf changes of basis). Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Q: was 8540 in this catalog, now 8535; external ranks known: FMM-Lille 8576 -> below every one valid over Q. Ranks are bounds."
+}

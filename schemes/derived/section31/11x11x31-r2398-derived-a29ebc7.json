@@ -1,0 +1,94 @@
+{
+  "lineage_str": "ConcatCols(DCE(Recombination(base=2x2x2, allocA=[6, 5], allocB=[5, 6], allocC=[7, 8], leaves=[AxisPermute[approximate](OrientAs(6x6x8, ⟨6,6,8⟩), permA=[0, 1, 2, 3, 4, 5], permB=[5, 0, 1, 2, 3, 4], permC=[0, 1, 2, 3, 7, 4, 5, 6]), OrientAs(5x6x7, ⟨6,5,7⟩), 5x6x7, 5x5x8, 5x6x8])), Recombination(base=2x2x2, allocA=[6, 5], allocB=[6, 5], allocC=[8, 8], leaves=[KronProduct(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), 3x3x4), 5x6x8, 5x5x8]))",
+  "lineage_compact": "R[2x2x2; 6,5 | 5,6 | 7,8] +p R[2x2x2; 6,5 | 6,5 | 8,8]",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "DCE",
+      "child": {
+        "op": "Recombination",
+        "base": {"op": "Atom", "ref": "2x2x2@37b6062dbbcf6ae212bc8b2d76b4096e623c179822acb3ba634b0db07b282df0"},
+        "allocA": [6, 5],
+        "allocB": [5, 6],
+        "allocC": [7, 8],
+        "leaves": [
+          {
+            "op": "AxisPermute",
+            "permA": [0, 1, 2, 3, 4, 5],
+            "permB": [5, 0, 1, 2, 3, 4],
+            "permC": [0, 1, 2, 3, 7, 4, 5, 6],
+            "approximate": true,
+            "child": {
+              "op": "OrientAs",
+              "n": 6,
+              "m": 6,
+              "p": 8,
+              "axisMap": "mnp",
+              "child": {"op": "Atom", "ref": "6x6x8@f9733874576fb1ea4498e91dec20e36c4fe05a9993972faf9e477f5fa358a63c"}
+            }
+          },
+          {
+            "op": "OrientAs",
+            "n": 6,
+            "m": 5,
+            "p": 7,
+            "axisMap": "mnp",
+            "child": {"op": "Atom", "ref": "5x6x7@b7666c1f81d405b8e59240d77c3aae7d68f8da0f7d9691e8c235d7a8265abbbd"}
+          },
+          {"op": "Atom", "ref": "5x6x7@b7666c1f81d405b8e59240d77c3aae7d68f8da0f7d9691e8c235d7a8265abbbd"},
+          {"op": "Atom", "ref": "5x5x8@2554eb2f4fcc478aee5fc2087091a01a15d9b9d753c42b4d8324ac4cf0bbcb5c"},
+          {"op": "Atom", "ref": "5x6x8@b476d2afd20e9b4effbb0759af6a1a44601b0c8ce828fd372f1f12c97be160a8"}
+        ]
+      }
+    },
+    "right": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
+      "allocA": [6, 5],
+      "allocB": [6, 5],
+      "allocC": [8, 8],
+      "leaves": [
+        {
+          "op": "KronProduct",
+          "outer": {
+            "op": "Project",
+            "keepN": [0, 1],
+            "keepM": [0, 1],
+            "keepP": [1, 2],
+            "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+          },
+          "inner": {"op": "Atom", "ref": "3x3x4@a5da05f"}
+        },
+        {"op": "Atom", "ref": "5x6x8@b476d2a"},
+        {"op": "Atom", "ref": "5x5x8@2554eb2"}
+      ]
+    }
+  },
+  "n": [11, 11, 31],
+  "m": 2398,
+  "hash": "a29ebc7740ec76e4b06cfb5fa1ebba1bcc17cb1f865cbadae65983f6b5217a6a",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 59410,
+  "zt": false,
+  "has_buds": true,
+  "buds": "144×U⟨1,1,2⟩ + 14×U⟨1,1,3⟩ + 3×U⟨1,1,4⟩ + 19×V⟨2,1,1⟩ + 22×W⟨1,2,1⟩ + 1974×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 3, "3": 14, "2": 144},
+    "V": {"4": 1, "3": 2, "2": 53},
+    "W": {"3": 4, "2": 61}
+  },
+  "projection_margin": 95,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 2475 in this catalog, now 2398; external ranks known: FMM-Lille 2322, Orly 2026 2271 -> a lower external rank whose field is unknown (Orly 2026 2271: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

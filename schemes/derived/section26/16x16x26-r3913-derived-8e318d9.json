@@ -1,0 +1,67 @@
+{
+  "lineage_str": "KronProduct(2x2x2, OrientAs(Recombination(base=2x2x2, allocA=[7, 6], allocB=[4, 4], allocC=[4, 4], leaves=[OrientAs(4x4x7, ⟨7,4,4⟩), OrientAs(4x4x6, ⟨6,4,4⟩)]), ⟨8,8,13⟩))",
+  "lineage_compact": "2x2x2 ⊗ R[2x2x2; 7,6 | 4,4 | 4,4]→⟨8,8,13⟩",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+    "inner": {
+      "op": "OrientAs",
+      "n": 8,
+      "m": 8,
+      "p": 13,
+      "axisMap": "mpn",
+      "child": {
+        "op": "Recombination",
+        "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
+        "allocA": [7, 6],
+        "allocB": [4, 4],
+        "allocC": [4, 4],
+        "leaves": [
+          {
+            "op": "OrientAs",
+            "n": 7,
+            "m": 4,
+            "p": 4,
+            "axisMap": "pnm",
+            "child": {"op": "Atom", "ref": "4x4x7@d4e8670"}
+          },
+          {
+            "op": "OrientAs",
+            "n": 6,
+            "m": 4,
+            "p": 4,
+            "axisMap": "pnm",
+            "child": {"op": "Atom", "ref": "4x4x6@5bb1a46"}
+          }
+        ]
+      }
+    }
+  },
+  "n": [16, 16, 26],
+  "m": 3913,
+  "hash": "8e318d9c2e58260f7d38829c990a563e4bfbbfa17ba864f013af05e5957b6716",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 115822,
+  "zt": true,
+  "has_buds": true,
+  "buds": "322×U⟨1,1,2⟩ + 126×V⟨2,1,1⟩ + 7×V⟨4,1,1⟩ + 70×W⟨1,2,1⟩ + 2849×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 322},
+    "V": {"4": 7, "2": 161},
+    "W": {"2": 161}
+  },
+  "projection_margin": 68,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 3913; external ranks known: FMM-Lille 3772 -> a lower external rank whose field is unknown. Ranks are bounds."
+}

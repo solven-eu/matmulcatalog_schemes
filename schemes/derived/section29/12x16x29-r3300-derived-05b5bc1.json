@@ -1,0 +1,43 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/5x12x16_m654_Z.json,sha256=3eb70e2ec32fcdacb265a0dc3255ddda5ec2a731784db3a7bb180c53166869d2), ⟨12,16,5⟩), 12x16x24)",
+  "lineage_compact": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/5x12x16_m654_Z.json,sha256=3eb70e2ec32fcdacb265a0dc3255ddda5ec2a731784db3a7bb180c53166869d2)→⟨12,16,5⟩ +p 12x16x24",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 12,
+      "m": 16,
+      "p": 5,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/5x12x16_m654_Z.json,sha256=3eb70e2ec32fcdacb265a0dc3255ddda5ec2a731784db3a7bb180c53166869d2)"}
+    },
+    "right": {"op": "Atom", "ref": "12x16x24@2323213e1ac4e7263d3eb71bf77662002851fbd8619cf2668d28b4b2c43c4c5a"}
+  },
+  "n": [12, 16, 29],
+  "m": 3300,
+  "hash": "05b5bc176af8d530725e15f669175ad027b38007fabf4231dacf9dba31206158",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 137444,
+  "zt": false,
+  "has_buds": true,
+  "buds": "12×U⟨1,1,2⟩ + 12×V⟨2,1,1⟩ + 184×W⟨1,2,1⟩ + 6×W⟨1,4,1⟩ + 2860×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 12},
+    "V": {"2": 12},
+    "W": {"4": 6, "2": 204}
+  },
+  "projection_margin": 96,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 3440 in this catalog, now 3300; external ranks known: FMM-Lille 3216, Orly 2026 3180 -> below every one valid over Z (FMM-Lille 3216, Orly 2026 3180: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

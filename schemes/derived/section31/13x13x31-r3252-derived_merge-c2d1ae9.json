@@ -1,0 +1,59 @@
+{
+  "lineage_str": "MergeShared(saves=1, ConcatCols(naive-13x13x1, Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=ZT,commit=21308434b8d83f1363aeac56e52382e1c9ec8119,path=schemes_all_438/RECORD_13x13x30_m3084_ZT.json.gz,sha256=08b8bcc068b52d233e08ec53be2d05e8b508533ca039e25609c6c4e77f735ef7)))",
+  "lineage_compact": "naive-13x13x1 +p Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=ZT,commit=21308434b8d83f1363aeac56e52382e1c9ec8119,path=schemes_all_438/RECORD_13x13x30_m3084_ZT.json.gz,sha256=08b8bcc068b52d233e08ec53be2d05e8b508533ca039e25609c6c4e77f735ef7)^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [],
+    "groups": [
+      {
+        "axis": "U",
+        "products": [326, 330, 1716, 1720],
+        "scale": [1, 1, -1, -1],
+        "basisV": [326, 330, 1716],
+        "basisW": [326, 330, 1716, 1720],
+        "coefV": [
+          [1, 0, 0],
+          [0, 1, 0],
+          [0, 0, -1]
+        ],
+        "coefW": [
+          [1, 0, 0, -1],
+          [0, 1, 0, 1],
+          [0, 0, 1, 1]
+        ]
+      }
+    ],
+    "child": {
+      "op": "ConcatCols",
+      "left": {"op": "Atom", "ref": "naive-13x13x1"},
+      "right": {"op": "Atom", "ref": "Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=ZT,commit=21308434b8d83f1363aeac56e52382e1c9ec8119,path=schemes_all_438/RECORD_13x13x30_m3084_ZT.json.gz,sha256=08b8bcc068b52d233e08ec53be2d05e8b508533ca039e25609c6c4e77f735ef7)"}
+    }
+  },
+  "n": [13, 13, 31],
+  "m": 3252,
+  "hash": "c2d1ae9c4daf4c0132e466c25d3a5f77de2548693fbf3c7b342095e94e354b33",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 116395,
+  "zt": true,
+  "has_buds": true,
+  "buds": "155×U⟨1,1,2⟩ + 13×U⟨1,1,3⟩ + 15×U⟨1,1,4⟩ + 5×U⟨1,1,5⟩ + 1×U⟨1,1,6⟩ + 1×U⟨1,1,7⟩ + 1×U⟨1,1,8⟩ + 1×U⟨1,1,9⟩ + 2×V⟨10,1,1⟩ + 6×V⟨11,1,1⟩ + 1×V⟨12,1,1⟩ + 21×V⟨2,1,1⟩ + 5×V⟨3,1,1⟩ + 1×V⟨4,1,1⟩ + 1×V⟨6,1,1⟩ + 3×V⟨9,1,1⟩ + 13×W⟨1,2,1⟩ + 2570×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"9": 1, "8": 1, "7": 1, "6": 1, "5": 5, "4": 15, "3": 13, "2": 155},
+    "V": {"13": 13, "4": 1, "3": 5, "2": 21},
+    "W": {"13": 13, "2": 25}
+  },
+  "projection_margin": 169,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Kin-row reduction pass over the dims 17-32 stubs (2026-12-31): MergeShared of a catalog stub (shared-factor merges and/or re-planned leaf changes of basis). Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 3253 in this catalog, now 3252; external ranks known: FMM-Lille 3203, Orly 2026 3113 -> a lower external rank whose field is unknown (Orly 2026 3113: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

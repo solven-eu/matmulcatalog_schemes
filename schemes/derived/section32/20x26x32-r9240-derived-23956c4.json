@@ -1,0 +1,37 @@
+{
+  "lineage_str": "KronProduct(2x2x2, Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/10x13x16_m1320_Z.json,sha256=816052715f26b14b41d87d62a7ff59b6ea644d167e160677abe3adbf85a6f798))",
+  "lineage_compact": "2x2x2 ⊗ Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/10x13x16_m1320_Z.json,sha256=816052715f26b14b41d87d62a7ff59b6ea644d167e160677abe3adbf85a6f798)",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+    "inner": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Z/10x13x16_m1320_Z.json,sha256=816052715f26b14b41d87d62a7ff59b6ea644d167e160677abe3adbf85a6f798)"}
+  },
+  "n": [20, 26, 32],
+  "m": 9240,
+  "hash": "23956c41b1f1a3fba053b357eabcd9204c7d5696e1cbe41771a45364dd0abb2d",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 645396,
+  "zt": false,
+  "has_buds": true,
+  "buds": "322×U⟨1,1,2⟩ + 140×U⟨1,1,4⟩ + 98×V⟨2,1,1⟩ + 210×W⟨1,2,1⟩ + 7420×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 140, "2": 322},
+    "V": {"5": 112, "2": 147},
+    "W": {"2": 224}
+  },
+  "projection_margin": 94,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Orly 2026, rank 9066 (github.com/aviv-stack/matmul-explicit-schemes r03/orly_2026-26x32x20_m9066.json)",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 9240; external ranks known: FMM-Lille 9081, Perminov (Z) 9120, Orly 2026 9066 -> matched or beaten by a published rank. Ranks are bounds."
+}

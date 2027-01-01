@@ -1,0 +1,37 @@
+{
+  "lineage_str": "KronProduct(2x2x2, Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/13x16x16_m2038_ZT.json,sha256=72ae97e066445dbff7e2398e991bb7a2cda4b52474d1b55a01798e095b6b2386))",
+  "lineage_compact": "2x2x2 ⊗ Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/13x16x16_m2038_ZT.json,sha256=72ae97e066445dbff7e2398e991bb7a2cda4b52474d1b55a01798e095b6b2386)",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+    "inner": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/13x16x16_m2038_ZT.json,sha256=72ae97e066445dbff7e2398e991bb7a2cda4b52474d1b55a01798e095b6b2386)"}
+  },
+  "n": [26, 32, 32],
+  "m": 14266,
+  "hash": "166174d47e5521fc9bebdfc58fc79ddd81d4ab819508f2e9426509e61a92ac0d",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 584134,
+  "zt": true,
+  "has_buds": true,
+  "buds": "861×U⟨1,1,2⟩ + 336×W⟨1,2,1⟩ + 14×W⟨1,4,1⟩ + 11816×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 861},
+    "V": {},
+    "W": {"4": 14, "2": 833}
+  },
+  "projection_margin": 156,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "FMM-Lille, rank 13576 (https://fmm.univ-lille.fr/26x32x32.html)",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 14266; external ranks known: FMM-Lille 13576, Perminov (Z) 13896 -> matched or beaten by a published rank. Ranks are bounds."
+}

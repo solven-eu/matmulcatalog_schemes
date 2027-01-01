@@ -1,0 +1,36 @@
+{
+  "lineage_str": "ConcatRows(2x28x31, Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=Z,commit=effa11d8580917ab1af73fd04ca1fea48da1ffe0,path=schemes_all_438/RECORD_9x28x31_m4470_Z.json.gz,sha256=9f7b24f83d4b841f91a9684beb20c8e75f707e4b7115d48aa25d0b13fa3bd62b))",
+  "lineage_compact": "2x28x31 +n Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=Z,commit=effa11d8580917ab1af73fd04ca1fea48da1ffe0,path=schemes_all_438/RECORD_9x28x31_m4470_Z.json.gz,sha256=9f7b24f83d4b841f91a9684beb20c8e75f707e4b7115d48aa25d0b13fa3bd62b)",
+  "lineage": {
+    "op": "ConcatRows",
+    "top": {"op": "Atom", "ref": "2x28x31@52db5f4f5f6fa792cb6974a75ad2efdd1bb9382a4e3118d0bbea5b71c9af1e12"},
+    "bottom": {"op": "Atom", "ref": "Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=Z,commit=effa11d8580917ab1af73fd04ca1fea48da1ffe0,path=schemes_all_438/RECORD_9x28x31_m4470_Z.json.gz,sha256=9f7b24f83d4b841f91a9684beb20c8e75f707e4b7115d48aa25d0b13fa3bd62b)"}
+  },
+  "n": [11, 28, 31],
+  "m": 5722,
+  "hash": "34cc11f6249916fb25adcefafb6ea50b28e19d9bceacabe0412ed5821fbc00bb",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 749835,
+  "zt": false,
+  "has_buds": true,
+  "buds": "70×U⟨1,1,2⟩ + 2×U⟨1,1,3⟩ + 218×V⟨2,1,1⟩ + 8×V⟨3,1,1⟩ + 569×W⟨1,2,1⟩ + 3978×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 2, "2": 70},
+    "V": {"3": 8, "2": 222},
+    "W": {"4": 5, "3": 42, "2": 643}
+  },
+  "projection_margin": 384,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": "TBD",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 5722; external ranks known: FMM-Lille 5595, Orly 2026 5478 -> a lower external rank whose field is unknown (Orly 2026 5478: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

@@ -1,0 +1,43 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x11x16-r474.json,sha256=8e1d0670c075f23eaa02fc85538aedd09c999d929d83fbb7937deab74c2d4802), ⟨11,16,4⟩), 11x16x24)",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x11x16-r474.json,sha256=8e1d0670c075f23eaa02fc85538aedd09c999d929d83fbb7937deab74c2d4802)→⟨11,16,4⟩ +p 11x16x24",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 11,
+      "m": 16,
+      "p": 4,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x11x16-r474.json,sha256=8e1d0670c075f23eaa02fc85538aedd09c999d929d83fbb7937deab74c2d4802)"}
+    },
+    "right": {"op": "Atom", "ref": "11x16x24@533ed788682d4aefc20fc5efaddef8858ac01005670f4a1b5209ebdbe9cece0a"}
+  },
+  "n": [11, 16, 28],
+  "m": 3036,
+  "hash": "d8b66bafe453c198fdc4b7f46887da2023f7b4cbbb656f8a43feb621acbc378d",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 120267,
+  "zt": false,
+  "has_buds": true,
+  "buds": "14×U⟨1,1,2⟩ + 1274×W⟨1,2,1⟩ + 460×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 14},
+    "V": {},
+    "W": {"2": 1288}
+  },
+  "projection_margin": 60,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 3036; external ranks known: FMM-Lille 2894, Orly 2026 2864 -> below every one valid over Z (FMM-Lille 2894, Orly 2026 2864: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

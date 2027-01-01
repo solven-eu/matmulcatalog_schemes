@@ -1,0 +1,36 @@
+{
+  "lineage_str": "ConcatRows(Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=Z,commit=effa11d8580917ab1af73fd04ca1fea48da1ffe0,path=schemes_all_438/RECORD_9x29x30_m4484_Z.json.gz,sha256=10630d84b85f4c0c1a38f24016cf0a871670970262d53d4d388ab92a3bb96224), 20x29x30)",
+  "lineage_compact": "Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=Z,commit=effa11d8580917ab1af73fd04ca1fea48da1ffe0,path=schemes_all_438/RECORD_9x29x30_m4484_Z.json.gz,sha256=10630d84b85f4c0c1a38f24016cf0a871670970262d53d4d388ab92a3bb96224) +n 20x29x30",
+  "lineage": {
+    "op": "ConcatRows",
+    "top": {"op": "Atom", "ref": "Upstream(repo=ZortexHQ/fast-matrix-multiplication-certificates,class=Z,commit=effa11d8580917ab1af73fd04ca1fea48da1ffe0,path=schemes_all_438/RECORD_9x29x30_m4484_Z.json.gz,sha256=10630d84b85f4c0c1a38f24016cf0a871670970262d53d4d388ab92a3bb96224)"},
+    "bottom": {"op": "Atom", "ref": "20x29x30@5b832c4c1c1802484a7c6e4086ea8a3628af735a6b2d7c80e678081ef7148506"}
+  },
+  "n": [29, 29, 30],
+  "m": 14044,
+  "hash": "b5d76b851821ba28c2db86eef854a19e87bdd3838b83a47d2ccbb141766d71da",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 1379857,
+  "zt": false,
+  "has_buds": true,
+  "buds": "1×U⟨1,1,12⟩ + 264×U⟨1,1,2⟩ + 2×U⟨1,1,3⟩ + 3×U⟨1,1,4⟩ + 2×U⟨1,1,5⟩ + 3×U⟨1,1,6⟩ + 1×U⟨1,1,8⟩ + 288×V⟨2,1,1⟩ + 3×V⟨3,1,1⟩ + 6×V⟨4,1,1⟩ + 506×W⟨1,2,1⟩ + 2×W⟨1,3,1⟩ + 11823×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"12": 1, "8": 1, "6": 3, "5": 2, "4": 3, "3": 2, "2": 264},
+    "V": {"4": 9, "3": 7, "2": 357},
+    "W": {"3": 36, "2": 749}
+  },
+  "projection_margin": 269,
+  "mergeable_products": 5,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 14192 in this catalog, now 14044; external ranks known: FMM-Lille 11874 -> below every one valid over Z (FMM-Lille 11874: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

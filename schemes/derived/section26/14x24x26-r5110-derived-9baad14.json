@@ -1,0 +1,37 @@
+{
+  "lineage_str": "KronProduct(2x2x2, Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/7x12x13_m730_ZT.json,sha256=00cabda409b3172638862697d56825c5d9d79cab172e7cc77f8d51b7e437a2c5))",
+  "lineage_compact": "2x2x2 ⊗ Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/7x12x13_m730_ZT.json,sha256=00cabda409b3172638862697d56825c5d9d79cab172e7cc77f8d51b7e437a2c5)",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+    "inner": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/7x12x13_m730_ZT.json,sha256=00cabda409b3172638862697d56825c5d9d79cab172e7cc77f8d51b7e437a2c5)"}
+  },
+  "n": [14, 24, 26],
+  "m": 5110,
+  "hash": "9baad14822cdfdffe17301300f5e070a867157ef2be841673efaa21c8c2cf469",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 206518,
+  "zt": true,
+  "has_buds": true,
+  "buds": "154×U⟨1,1,2⟩ + 28×V⟨2,1,1⟩ + 105×W⟨1,2,1⟩ + 4536×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 154},
+    "V": {"2": 63},
+    "W": {"3": 7, "2": 168}
+  },
+  "projection_margin": 140,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Orly 2026, rank 4902 (github.com/avivorly/matmul-explicit-schemes r17/14x24x26-r4902.json)",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 5110; external ranks known: FMM-Lille 5019, Perminov (Z) 4969, Orly 2026 4902 -> matched or beaten by a published rank. Ranks are bounds."
+}

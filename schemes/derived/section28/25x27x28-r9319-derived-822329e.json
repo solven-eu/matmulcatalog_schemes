@@ -1,0 +1,50 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(2x25x27, ⟨25,27,2⟩), OrientAs(Upstream(repo=gsidebottom/mat_mul,class=Q,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=large/25x26x27_8345_rational/25x26x27_m8345_Q.json.gz,sha256=ac61df562a336a394ced57e3a7817c4592a9cf37af0d7602d1d4d897bccb2541), ⟨25,27,26⟩))",
+  "lineage_compact": "2x25x27→⟨25,27,2⟩ +p Upstream(repo=gsidebottom/mat_mul,class=Q,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=large/25x26x27_8345_rational/25x26x27_m8345_Q.json.gz,sha256=ac61df562a336a394ced57e3a7817c4592a9cf37af0d7602d1d4d897bccb2541)→⟨25,27,26⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 25,
+      "m": 27,
+      "p": 2,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "2x25x27@f2f606ccba152363b320408dd4f234361789cb74d3b17446b007b0f88826992a"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 25,
+      "m": 27,
+      "p": 26,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=gsidebottom/mat_mul,class=Q,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=large/25x26x27_8345_rational/25x26x27_m8345_Q.json.gz,sha256=ac61df562a336a394ced57e3a7817c4592a9cf37af0d7602d1d4d897bccb2541)"}
+    }
+  },
+  "n": [25, 27, 28],
+  "m": 9319,
+  "hash": "822329ee1e09eba91cc845c6811feae9893cf803e7ca8dff7f23d08f6420b4a8",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 1442997,
+  "has_buds": true,
+  "buds": "2×U⟨1,1,12⟩ + 24×U⟨1,1,13⟩ + 186×U⟨1,1,2⟩ + 13×U⟨1,1,3⟩ + 1×U⟨1,1,469⟩ + 141×V⟨2,1,1⟩ + 136×W⟨1,2,1⟩ + 7549×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"469": 1, "13": 24, "12": 2, "3": 13, "2": 186},
+    "V": {"2": 171},
+    "W": {"8": 1, "6": 1, "3": 12, "2": 525}
+  },
+  "projection_margin": 299,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: F3: was 9371 in this catalog, now 9319; external ranks known: FMM-Lille 9673 -> below every one valid over F3. Ranks are bounds."
+}

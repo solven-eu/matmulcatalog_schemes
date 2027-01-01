@@ -1,0 +1,110 @@
+{
+  "lineage_str": "MergeShared(saves=2, MergeShared(saves=2, Project(14x16x32, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31])))",
+  "lineage_compact": "14x16x32 ∖[||21]^merge^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [],
+    "groups": [
+      {
+        "axis": "W",
+        "products": [1300, 1301, 1302],
+        "scale": [1, -1, 1],
+        "basisU": [1300, 1301],
+        "basisV": [1300, 1301, 1302],
+        "coefU": [
+          [1, 0],
+          [0, -1]
+        ],
+        "coefV": [
+          [1, 0, -1],
+          [0, 1, -1]
+        ]
+      },
+      {
+        "axis": "W",
+        "products": [2262, 2263, 2264],
+        "scale": [1, -1, 1],
+        "basisU": [2262, 2263],
+        "basisV": [2262, 2263, 2264],
+        "coefU": [
+          [1, 0],
+          [0, -1]
+        ],
+        "coefV": [
+          [1, 0, -1],
+          [0, 1, -1]
+        ]
+      }
+    ],
+    "child": {
+      "op": "MergeShared",
+      "drop": [],
+      "groups": [
+        {
+          "axis": "V",
+          "products": [2705, 2707, 2708],
+          "scale": [1, 1, -1],
+          "basisW": [2705, 2707, 2708],
+          "basisU": [2705, 2707],
+          "coefW": [
+            [1, 0, 1],
+            [0, 1, -1]
+          ],
+          "coefU": [
+            [1, 0],
+            [0, 1]
+          ]
+        },
+        {
+          "axis": "V",
+          "products": [2794, 2796, 2797],
+          "scale": [1, 1, -1],
+          "basisW": [2794, 2796, 2797],
+          "basisU": [2794, 2796],
+          "coefW": [
+            [1, 0, 1],
+            [0, 1, -1]
+          ],
+          "coefU": [
+            [1, 0],
+            [0, 1]
+          ]
+        }
+      ],
+      "child": {
+        "op": "Project",
+        "keepN": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+        "keepM": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+        "keepP": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31],
+        "child": {"op": "Atom", "ref": "14x16x32@f08b8abab0455b83c3033a1e3db6345461568fc4c8205547a7e192668cfd07ba"}
+      }
+    }
+  },
+  "n": [14, 16, 31],
+  "m": 4103,
+  "hash": "3d4c9c31a4fb05a061c8c961fadf6bc5331e021876f350e799a5ec5e6020fbf1",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 195003,
+  "zt": false,
+  "has_buds": true,
+  "buds": "103×U⟨1,1,2⟩ + 30×V⟨2,1,1⟩ + 2×V⟨3,1,1⟩ + 17×W⟨1,2,1⟩ + 3797×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 103},
+    "V": {"3": 2, "2": 35},
+    "W": {"2": 29}
+  },
+  "projection_margin": 86,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": true,
+  "discovery_note": "Kin-row reduction pass over the dims 17-32 stubs (2026-12-31): MergeShared of a catalog stub (shared-factor merges and/or re-planned leaf changes of basis). Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 4107 in this catalog, now 4103; external ranks known: FMM-Lille 4063, Orly 2026 4006 -> below every one valid over Z (FMM-Lille 4063, Orly 2026 4006: the catalog holds that rank, proven not valid over Z). Ranks are bounds."
+}

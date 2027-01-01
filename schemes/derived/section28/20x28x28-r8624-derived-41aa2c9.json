@@ -1,0 +1,41 @@
+{
+  "lineage_str": "KronProduct(2x2x2, KronProduct(2x2x2, 5x7x7))",
+  "lineage_compact": "2x2x2 ⊗ 2x2x2 ⊗ 5x7x7",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+    "inner": {
+      "op": "KronProduct",
+      "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+      "inner": {"op": "Atom", "ref": "5x7x7@fb1a527"}
+    }
+  },
+  "n": [20, 28, 28],
+  "m": 8624,
+  "hash": "41aa2c917af8d2ecd8c1408d4b642ff75b88a269d4b3550fd40a7decacc26626",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 546664,
+  "zt": true,
+  "has_buds": true,
+  "buds": "343×U⟨1,1,2⟩ + 49×U⟨1,1,4⟩ + 49×V⟨4,1,1⟩ + 196×W⟨1,2,1⟩ + 7154×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 49, "2": 343},
+    "V": {"4": 49, "2": 49},
+    "W": {"2": 245}
+  },
+  "projection_margin": 85,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub",
+  "discovery": false,
+  "attribution_for_rank": "Perminov (Z), rank 8434 (Perminov FastMatrixMultiplication)",
+  "discovery_note": "Concat/Kron cascade (2026-12-31) on the parents of the kin-row reduction pass new bests. Per field, against this catalog on master and the FMM-Lille, Perminov (status.json + serendipitous 17-32) and upstream-repository rank snapshots committed in references/catalogs: Z: was 1000000000 in this catalog, now 8624; external ranks known: FMM-Lille 8438, Perminov (Z) 8434 -> matched or beaten by a published rank. Ranks are bounds."
+}
