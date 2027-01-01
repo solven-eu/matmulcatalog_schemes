@@ -1,0 +1,61 @@
+{
+  "lineage_str": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/5x7x15_m374_Q.json.gz,sha256=549fe576e44780f0122469d7d33abe2bc6f801c5a67a4a80cda8a37ee3465b2c)",
+  "lineage_compact": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/5x7x15_m374_Q.json.gz,sha256=549fe576e44780f0122469d7d33abe2bc6f801c5a67a4a80cda8a37ee3465b2c)",
+  "lineage": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/5x7x15_m374_Q.json.gz,sha256=549fe576e44780f0122469d7d33abe2bc6f801c5a67a4a80cda8a37ee3465b2c)"},
+  "n": [5, 7, 15],
+  "m": 374,
+  "hash": "35a760e294d9c49a6054d6e3a9b2263185e1136de3165c26c3abc8b96a8bbfeb",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 11965,
+  "has_buds": true,
+  "buds": "22×U⟨1,1,2⟩ + 12×U⟨1,1,3⟩ + 4×U⟨1,1,4⟩ + 278×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 4, "3": 12, "2": 22},
+    "V": {},
+    "W": {"2": 1}
+  },
+  "projection_margin": 43,
+  "mergeable_products": 0,
+  "scheme_type": "stub",
+  "commutative": false,
+  "source": "Paprzycki 2026",
+  "year": 2026,
+  "source_paper_url": "https://github.com/compxed/fmm-4x4x6",
+  "source_scheme_url": "https://github.com/compxed/fmm-4x4x6/blob/3116db866f4ee5b93554f8c2a8e1d7f978ef5467/schemes/5x7x15_m374_Q.json.gz",
+  "original_source_path": "schemes/5x7x15_m374_Q.json.gz",
+  "upstream_mirror": "https://github.com/solven-eu/fmm-4x4x6",
+  "verified": true,
+  "verification": "exact identity (Verifier.isExactNonCubic) + random matmul spot-check mod a 31-bit prime on the exact coefficients, run by ImportUpstreamSchemeRepos --pin-large on the pinned bytes (sha256 549fe576e44780f0122469d7d33abe2bc6f801c5a67a4a80cda8a37ee3465b2c)",
+  "notes": "Held upstream, not here: pin-only repository (no licence we read as covering its coefficients, so none is copied). The lineage atom pins commit 3116db866f4ee5b93554f8c2a8e1d7f978ef5467 and the sha256 of the raw file; replay fetches it from the origin or the solven-eu mirror fork and refuses any other bytes. Bartosz Paprzycki, A 72-product algorithm for 4 x 4 by 4 x 6 matrix multiplication, 2026, github.com/compxed/fmm-4x4x6 — no licence (pinned only).",
+  "upstream_index": "https://raw.githubusercontent.com/compxed/fmm-4x4x6/3116db866f4ee5b93554f8c2a8e1d7f978ef5467/matmulcatalog-index.json",
+  "upstream_licence": "CC-BY-4.0",
+  "upstream_citation": "Bartosz Paprzycki, Exact matrix multiplication schemes, 2026, https://github.com/compxed/fmm-4x4x6",
+  "upstream_sha256": "549fe576e44780f0122469d7d33abe2bc6f801c5a67a4a80cda8a37ee3465b2c",
+  "upstream_construction": "Two aligned copies of the 3x8x4 block. 4 pair relations reduce 378 products to 374.",
+  "upstream_built_from": [
+    "https://github.com/compxed/fmm-4x4x6/blob/325e874634317c0fd06d7e56367c97c9b9edff64/construction/interpolation_pairs/rebuild.py",
+    "https://github.com/compxed/fmm-4x4x6/blob/325e874634317c0fd06d7e56367c97c9b9edff64/construction/interpolation_pairs/recipes/5x7x15.json",
+    "https://github.com/compxed/fmm-4x4x6/blob/325e874634317c0fd06d7e56367c97c9b9edff64/construction/interpolation_pairs/inputs.csv",
+    "https://github.com/compxed/fmm-4x4x6/blob/325e874634317c0fd06d7e56367c97c9b9edff64/construction/interpolation_pairs/scale.py",
+    "https://github.com/compxed/fmm-4x4x6/blob/325e874634317c0fd06d7e56367c97c9b9edff64/construction/interpolation_pairs/inputs/2x3x8.json.gz",
+    "https://github.com/compxed/fmm-4x4x6/blob/325e874634317c0fd06d7e56367c97c9b9edff64/construction/pair_reductions/outer/2x4x7_45.json.gz",
+    "https://github.com/compxed/fmm-4x4x6/blob/325e874634317c0fd06d7e56367c97c9b9edff64/construction/pair_reductions/inner/3x3x7_m49_ZT.json.gz",
+    "https://github.com/compxed/fmm-4x4x6/blob/325e874634317c0fd06d7e56367c97c9b9edff64/construction/interpolation_pairs/inputs/3x3x8.json.gz",
+    "https://github.com/compxed/fmm-4x4x6/blob/325e874634317c0fd06d7e56367c97c9b9edff64/construction/interpolation_pairs/blocks/3x8x4_833d4cf5ce.json.gz",
+    "https://github.com/compxed/fmm-4x4x6/blob/325e874634317c0fd06d7e56367c97c9b9edff64/construction/pair_reductions/rebuild.py"
+  ],
+  "upstream_claim": "unknown",
+  "upstream_note": "Input order preserved. Least common denominator 12.",
+  "upstream_contribution": {"published": "2026-12-30", "evidence": "https://github.com/compxed/fmm-4x4x6/blob/325e874634317c0fd06d7e56367c97c9b9edff64/schemes/5x7x15_m374_Q.json.gz"},
+  "discovery": "TBD",
+  "discovery_note": "Audit 2027-01-01 (compxed/fmm-4x4x6, class Q): dated 2026-12-30 (declared contribution); Perminov's status.json at dcb01b29ebd4 (last before it): ZT/Z/Q = 377/377/375. A 365 exists today (ours or FMM-Lille) whose date cannot be ordered against this file."
+}

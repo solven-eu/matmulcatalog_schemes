@@ -1,0 +1,51 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=compxed/fmm-4x4x6,class=ZT,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/3x15x16_m525_ZT.json.gz,sha256=8bf96d8358686a58aac77194c4faa81286804af54cc201cc511f6701a29419d0), ⟨15,16,3⟩), Recombination(base=4x4x4, allocA=[4, 4, 4, 3], allocB=[4, 4, 4, 4], allocC=[4, 4, 4, 4], leaves=[4x4x4, 3x4x4]))",
+  "lineage_compact": "Upstream(repo=compxed/fmm-4x4x6,class=ZT,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/3x15x16_m525_ZT.json.gz,sha256=8bf96d8358686a58aac77194c4faa81286804af54cc201cc511f6701a29419d0)→⟨15,16,3⟩ +p R[4x4x4; 4,4,4,3 | 4,4,4,4 | 4,4,4,4]",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 15,
+      "m": 16,
+      "p": 3,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=ZT,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/3x15x16_m525_ZT.json.gz,sha256=8bf96d8358686a58aac77194c4faa81286804af54cc201cc511f6701a29419d0)"}
+    },
+    "right": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "4x4x4@743622ef376f55635025464ce1d1a611136b0a7112c176e83323eebc5a6b4977"},
+      "allocA": [4, 4, 4, 3],
+      "allocB": [4, 4, 4, 4],
+      "allocC": [4, 4, 4, 4],
+      "leaves": [
+        {"op": "Atom", "ref": "4x4x4@258e5b7"},
+        {"op": "Atom", "ref": "3x4x4@4b631ff"}
+      ]
+    }
+  },
+  "n": [15, 16, 19],
+  "m": 2662,
+  "hash": "ff6bcb6433eb323a236f73df94cd57b71b014114398a4442b16156164d0f7086",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "additions": 93937,
+  "has_buds": true,
+  "buds": "15×U⟨1,1,2⟩ + 5×U⟨1,1,3⟩ + 24×V⟨2,1,1⟩ + 111×W⟨1,2,1⟩ + 1×W⟨1,4,1⟩ + 1×W⟨1,5,1⟩ + 1×W⟨1,7,1⟩ + 2331×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 5, "2": 15},
+    "V": {"3": 2, "2": 27},
+    "W": {"8": 2, "5": 1, "2": 144}
+  },
+  "projection_margin": 107,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}
