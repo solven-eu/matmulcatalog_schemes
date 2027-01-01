@@ -1,0 +1,62 @@
+{
+  "lineage_str": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=b144891d1636c1e5cbe978a23f5173da71d81d8a,path=schemes/window_derivatives/12x13x31_m2810_Q.json.gz,sha256=66d3c3ce09f14067a487ca637f59ace82a195ac7566c8b74b8ea6a7ef8391486)",
+  "lineage_compact": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=b144891d1636c1e5cbe978a23f5173da71d81d8a,path=schemes/window_derivatives/12x13x31_m2810_Q.json.gz,sha256=66d3c3ce09f14067a487ca637f59ace82a195ac7566c8b74b8ea6a7ef8391486)",
+  "lineage": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=b144891d1636c1e5cbe978a23f5173da71d81d8a,path=schemes/window_derivatives/12x13x31_m2810_Q.json.gz,sha256=66d3c3ce09f14067a487ca637f59ace82a195ac7566c8b74b8ea6a7ef8391486)"},
+  "n": [12, 13, 31],
+  "m": 2810,
+  "hash": "b2c64ec0ff18db6e61732f296b86fa992a0d80b6b3894bb11adcfee99d077f6a",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 127717,
+  "has_buds": true,
+  "buds": "120×U⟨1,1,2⟩ + 4×U⟨1,1,7⟩ + 2×U⟨1,1,8⟩ + 82×V⟨2,1,1⟩ + 2×W⟨1,2,1⟩ + 2358×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"8": 2, "7": 4, "2": 120},
+    "V": {"2": 84},
+    "W": {"2": 7}
+  },
+  "projection_margin": 104,
+  "mergeable_products": 0,
+  "scheme_type": "stub",
+  "commutative": false,
+  "source": "Paprzycki 2026",
+  "year": 2026,
+  "source_paper_url": "https://github.com/compxed/fmm-4x4x6",
+  "source_scheme_url": "https://github.com/compxed/fmm-4x4x6/blob/b144891d1636c1e5cbe978a23f5173da71d81d8a/schemes/window_derivatives/12x13x31_m2810_Q.json.gz",
+  "original_source_path": "schemes/window_derivatives/12x13x31_m2810_Q.json.gz",
+  "upstream_mirror": "https://github.com/solven-eu/fmm-4x4x6",
+  "discovery": "TBD",
+  "discovery_note": "Bartosz Paprzycki, A 72-product algorithm for 4 x 4 by 4 x 6 matrix multiplication, 2026, github.com/compxed/fmm-4x4x6 — no licence (pinned only). Auto-imported 2027-01-01 by ImportUpstreamSchemeRepos (exact BigInteger symbolic proof, random spot-check, mod-2 / mod-3 reductions, canonical-disk round-trip). Against this catalog over Q at import time: BEATS 2824 (−14). Record status (any ring / Z / ZT class) not yet audited against the dataset's own table — `discovery` stays TBD until it is (RestampContributedProvenance).",
+  "verified": true,
+  "verification": "exact identity (Verifier.isExactNonCubic) + random matmul spot-check, run by ImportUpstreamSchemeRepos --pin-large on the pinned bytes (sha256 66d3c3ce09f14067a487ca637f59ace82a195ac7566c8b74b8ea6a7ef8391486)",
+  "notes": "Held upstream, not here: pin-only repository (no licence we read as covering its coefficients, so none is copied). The lineage atom pins commit b144891d1636c1e5cbe978a23f5173da71d81d8a and the sha256 of the raw file; replay fetches it from the origin or the solven-eu mirror fork and refuses any other bytes. Bartosz Paprzycki, A 72-product algorithm for 4 x 4 by 4 x 6 matrix multiplication, 2026, github.com/compxed/fmm-4x4x6 — no licence (pinned only).",
+  "upstream_index": "https://raw.githubusercontent.com/compxed/fmm-4x4x6/b144891d1636c1e5cbe978a23f5173da71d81d8a/matmulcatalog-index.json",
+  "upstream_licence": "CC-BY-4.0",
+  "upstream_citation": "Bartosz Paprzycki, Exact matrix multiplication schemes, 2026, https://github.com/compxed/fmm-4x4x6",
+  "upstream_sha256": "66d3c3ce09f14067a487ca637f59ace82a195ac7566c8b74b8ea6a7ef8391486",
+  "upstream_construction": "Use Strassen layout 3 with splits 6+6, 7+6, 16+15. Align the large blocks and eliminate WU dependencies.",
+  "upstream_built_from": [
+    "https://github.com/compxed/fmm-4x4x6/blob/367c496dc32eaa4b52a0fdf3b2c0c51970f49c36/construction/window_derivatives/README.md",
+    "https://github.com/compxed/fmm-4x4x6/blob/367c496dc32eaa4b52a0fdf3b2c0c51970f49c36/construction/window_derivatives/recipes.csv",
+    "https://github.com/compxed/fmm-4x4x6/blob/367c496dc32eaa4b52a0fdf3b2c0c51970f49c36/construction/window_derivatives/plans.json.gz",
+    "https://github.com/compxed/fmm-4x4x6/blob/367c496dc32eaa4b52a0fdf3b2c0c51970f49c36/construction/window_derivatives/inputs.csv",
+    "https://github.com/compxed/fmm-4x4x6/blob/367c496dc32eaa4b52a0fdf3b2c0c51970f49c36/construction/window_derivatives/rebuild.py",
+    "https://github.com/compxed/fmm-4x4x6/blob/367c496dc32eaa4b52a0fdf3b2c0c51970f49c36/construction/window_derivatives/SOURCES.md",
+    "https://github.com/compxed/fmm-4x4x6/blob/367c496dc32eaa4b52a0fdf3b2c0c51970f49c36/construction/window_derivatives/inputs/3x6x6_m80.json.gz",
+    "https://github.com/compxed/fmm-4x4x6/blob/367c496dc32eaa4b52a0fdf3b2c0c51970f49c36/construction/window_derivatives/inputs/6x6x12_m280.json.gz",
+    "https://github.com/compxed/fmm-4x4x6/blob/367c496dc32eaa4b52a0fdf3b2c0c51970f49c36/schemes/rectangular_windows/6x6x16_m376_Q.json.gz",
+    "https://github.com/compxed/fmm-4x4x6/blob/367c496dc32eaa4b52a0fdf3b2c0c51970f49c36/schemes/balanced/6x7x15_m420_ZT.json.gz",
+    "https://github.com/compxed/fmm-4x4x6/blob/367c496dc32eaa4b52a0fdf3b2c0c51970f49c36/schemes/rectangular_windows/6x7x16_m432_Q.json.gz"
+  ],
+  "upstream_claim": "unknown",
+  "upstream_note": "Ordered products. Least common denominator 120. 133709 nonzero coefficients.",
+  "upstream_contribution": {"published": "2027-01-01", "evidence": "https://github.com/compxed/fmm-4x4x6/blob/367c496dc32eaa4b52a0fdf3b2c0c51970f49c36/schemes/window_derivatives/12x13x31_m2810_Q.json.gz"}
+}
