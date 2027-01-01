@@ -1,0 +1,46 @@
+{
+  "lineage_str": "Recombination(base=4x4x4, allocA=[2, 2, 2, 2], allocB=[6, 6, 6, 5], allocC=[5, 6, 6, 6], leaves=[Transpose(2x5x6, perm=\"ABC->ACB\"), 2x6x6, 2x5x6, 2x5x5])",
+  "lineage_compact": "R[4x4x4; 2,2,2,2 | 6,6,6,5 | 5,6,6,6]",
+  "lineage": {
+    "op": "Recombination",
+    "base": {"op": "Atom", "ref": "4x4x4@258e5b742a965bc136b44e611764442f715fc56d62753327fe64069757bdb62d"},
+    "allocA": [2, 2, 2, 2],
+    "allocB": [6, 6, 6, 5],
+    "allocC": [5, 6, 6, 6],
+    "leaves": [
+      {
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "2x5x6@7387644"}
+      },
+      {"op": "Atom", "ref": "2x6x6@9616f06"},
+      {"op": "Atom", "ref": "2x5x6@7387644"},
+      {"op": "Atom", "ref": "2x5x5@b029645"}
+    ]
+  },
+  "n": [8, 23, 23],
+  "m": 2499,
+  "hash": "38d7b9188768797605cc58d4e37c8ec2edf172a1fbd220d7f4047bf9954034fb",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "additions": 117240,
+  "has_buds": true,
+  "buds": "85×U⟨1,1,2⟩ + 72×W⟨1,2,1⟩ + 6×W⟨1,3,1⟩ + 2167×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 85},
+    "V": {},
+    "W": {"3": 6, "2": 72}
+  },
+  "projection_margin": 92,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

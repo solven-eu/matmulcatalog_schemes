@@ -1,0 +1,68 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Recombination(base=2x2x2, allocA=[4, 4], allocB=[7, 6], allocC=[8, 8], leaves=[4x7x8, KronProduct(Project(2x2x3, keepN=[0, 1], keepM=[0, 1], keepP=[1, 2]), 2x3x4)]), ⟨13,16,8⟩), OrientAs(Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/13x15x16_m1885_ZT.json,sha256=94566905b66ecd591cad4e0ca041c411eb66c7bbe2912359869ca8934a0660b4), ⟨13,16,15⟩))",
+  "lineage_compact": "R[2x2x2; 4,4 | 7,6 | 8,8]→⟨13,16,8⟩ +p Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/13x15x16_m1885_ZT.json,sha256=94566905b66ecd591cad4e0ca041c411eb66c7bbe2912359869ca8934a0660b4)→⟨13,16,15⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 13,
+      "m": 16,
+      "p": 8,
+      "axisMap": "mpn",
+      "child": {
+        "op": "Recombination",
+        "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
+        "allocA": [4, 4],
+        "allocB": [7, 6],
+        "allocC": [8, 8],
+        "leaves": [
+          {"op": "Atom", "ref": "4x7x8@281318dd6b9340461f41f03eacf16013af2898b464528e70f9819fadb650ddbd"},
+          {
+            "op": "KronProduct",
+            "outer": {
+              "op": "Project",
+              "keepN": [0, 1],
+              "keepM": [0, 1],
+              "keepP": [1, 2],
+              "child": {"op": "Atom", "ref": "2x2x3@682e003"}
+            },
+            "inner": {"op": "Atom", "ref": "2x3x4@91c6b69"}
+          }
+        ]
+      }
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 13,
+      "m": 16,
+      "p": 15,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/13x15x16_m1885_ZT.json,sha256=94566905b66ecd591cad4e0ca041c411eb66c7bbe2912359869ca8934a0660b4)"}
+    }
+  },
+  "n": [13, 16, 23],
+  "m": 2949,
+  "hash": "53282e9c0eb82c6d46a038da2be158095e33ac08e0605a5692d62bf1bd688085",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 80310,
+  "zt": true,
+  "has_buds": true,
+  "buds": "93×U⟨1,1,2⟩ + 3×U⟨1,1,3⟩ + 62×V⟨2,1,1⟩ + 124×W⟨1,2,1⟩ + 1×W⟨1,3,1⟩ + 1×W⟨1,4,1⟩ + 2375×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 3, "2": 93},
+    "V": {"3": 3, "2": 86},
+    "W": {"4": 2, "2": 159}
+  },
+  "projection_margin": 72,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub"
+}

@@ -1,0 +1,54 @@
+{
+  "lineage_str": "Recombination(base=4x4x4, allocA=[4, 4, 4, 5], allocB=[8, 7, 7, 7], allocC=[7, 7, 7, 8], leaves=[4x7x7, 4x7x8, Transpose(4x7x8, perm=\"ABC->ACB\"), Transpose(5x7x8, perm=\"ABC->ACB\"), 5x7x7, 4x8x8, 5x7x8, 5x8x8])",
+  "lineage_compact": "R[4x4x4; 4,4,4,5 | 8,7,7,7 | 7,7,7,8]",
+  "lineage": {
+    "op": "Recombination",
+    "base": {"op": "Atom", "ref": "4x4x4@258e5b742a965bc136b44e611764442f715fc56d62753327fe64069757bdb62d"},
+    "allocA": [4, 4, 4, 5],
+    "allocB": [8, 7, 7, 7],
+    "allocC": [7, 7, 7, 8],
+    "leaves": [
+      {"op": "Atom", "ref": "4x7x7@b57b3ce"},
+      {"op": "Atom", "ref": "4x7x8@281318dd6b9340461f41f03eacf16013af2898b464528e70f9819fadb650ddbd"},
+      {
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "4x7x8@281318dd6b9340461f41f03eacf16013af2898b464528e70f9819fadb650ddbd"}
+      },
+      {
+        "op": "Transpose",
+        "perm": "ABC->ACB",
+        "child": {"op": "Atom", "ref": "5x7x8@bff79562c38a8758bf58eea2639003ab91a42a0d8c7fc37c77720455b8960879"}
+      },
+      {"op": "Atom", "ref": "5x7x7@fb1a527"},
+      {"op": "Atom", "ref": "4x8x8@7ab537ad26a10478f32f6d26e70e5e1dd576124887e10dced05233369825fc5c"},
+      {"op": "Atom", "ref": "5x7x8@bff79562c38a8758bf58eea2639003ab91a42a0d8c7fc37c77720455b8960879"},
+      {"op": "Atom", "ref": "5x8x8@e66dbf6f2504adea98cca69ee48215a6deb2d783fd41d60834bae3733e010186"}
+    ]
+  },
+  "n": [17, 29, 29],
+  "m": 7916,
+  "hash": "bac4a6dd507610f48135ca878f1828cd0abb02ba1f967e10c4d795d3dad95d9e",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "additions": 373677,
+  "has_buds": true,
+  "buds": "226×U⟨1,1,2⟩ + 19×U⟨1,1,3⟩ + 18×U⟨1,1,4⟩ + 38×V⟨2,1,1⟩ + 4×V⟨3,1,1⟩ + 9×V⟨4,1,1⟩ + 170×W⟨1,2,1⟩ + 19×W⟨1,3,1⟩ + 25×W⟨1,4,1⟩ + 6714×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 18, "3": 19, "2": 226},
+    "V": {"4": 9, "3": 5, "2": 74},
+    "W": {"7": 1, "5": 10, "4": 17, "3": 18, "2": 242}
+  },
+  "projection_margin": 234,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}
