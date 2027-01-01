@@ -1,0 +1,53 @@
+{
+  "lineage_str": "Upstream(repo=compxed/fmm-4x4x6,class=ZT,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/4x7x29_m574_ZT.json.gz,sha256=95744da49137575a464101874caeb5a6295f33447c987fa0db84655abb5b66f7)",
+  "lineage_compact": "Upstream(repo=compxed/fmm-4x4x6,class=ZT,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/4x7x29_m574_ZT.json.gz,sha256=95744da49137575a464101874caeb5a6295f33447c987fa0db84655abb5b66f7)",
+  "lineage": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=ZT,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/4x7x29_m574_ZT.json.gz,sha256=95744da49137575a464101874caeb5a6295f33447c987fa0db84655abb5b66f7)"},
+  "n": [4, 7, 29],
+  "m": 574,
+  "hash": "dbac6e1f85bcfd722f524733f55f44d4a40a116a7439a1592f0889c3f8e41e53",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 11004,
+  "zt": true,
+  "has_buds": true,
+  "buds": "107×U⟨1,1,2⟩ + 5×U⟨1,1,3⟩ + 3×U⟨1,1,4⟩ + 1×U⟨1,1,7⟩ + 2×U⟨1,1,8⟩ + 2×V⟨2,1,1⟩ + 2×V⟨3,1,1⟩ + 2×W⟨1,3,1⟩ + 2×W⟨1,4,1⟩ + 286×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"8": 2, "7": 1, "4": 3, "3": 5, "2": 107},
+    "V": {"4": 2, "3": 2, "2": 3},
+    "W": {"5": 2, "4": 2, "3": 2, "2": 19}
+  },
+  "projection_margin": 77,
+  "mergeable_products": 0,
+  "scheme_type": "stub",
+  "commutative": false,
+  "source": "Paprzycki 2026",
+  "year": 2026,
+  "source_paper_url": "https://github.com/compxed/fmm-4x4x6",
+  "source_scheme_url": "https://github.com/compxed/fmm-4x4x6/blob/3116db866f4ee5b93554f8c2a8e1d7f978ef5467/schemes/4x7x29_m574_ZT.json.gz",
+  "original_source_path": "schemes/4x7x29_m574_ZT.json.gz",
+  "upstream_mirror": "https://github.com/solven-eu/fmm-4x4x6",
+  "verified": true,
+  "verification": "exact identity (Verifier.isExactNonCubic) + random matmul spot-check mod a 31-bit prime on the exact coefficients, run by ImportUpstreamSchemeRepos --pin-large on the pinned bytes (sha256 95744da49137575a464101874caeb5a6295f33447c987fa0db84655abb5b66f7)",
+  "notes": "Held upstream, not here: pin-only repository (no licence we read as covering its coefficients, so none is copied). The lineage atom pins commit 3116db866f4ee5b93554f8c2a8e1d7f978ef5467 and the sha256 of the raw file; replay fetches it from the origin or the solven-eu mirror fork and refuses any other bytes. Bartosz Paprzycki, A 72-product algorithm for 4 x 4 by 4 x 6 matrix multiplication, 2026, github.com/compxed/fmm-4x4x6 — no licence (pinned only).",
+  "upstream_index": "https://raw.githubusercontent.com/compxed/fmm-4x4x6/3116db866f4ee5b93554f8c2a8e1d7f978ef5467/matmulcatalog-index.json",
+  "upstream_licence": "CC-BY-4.0",
+  "upstream_citation": "Bartosz Paprzycki, Exact matrix multiplication schemes, 2026, https://github.com/compxed/fmm-4x4x6",
+  "upstream_sha256": "95744da49137575a464101874caeb5a6295f33447c987fa0db84655abb5b66f7",
+  "upstream_construction": "Cyclic cut with periods 15 and 16 in orientation 4x7.",
+  "upstream_built_from": [
+    "https://github.com/compxed/fmm-4x4x6/blob/95edbc9399e2f5f587203ebc173d9c9ef957b514/construction/two_periods/plans.json",
+    "https://github.com/compxed/fmm-4x4x6/blob/95edbc9399e2f5f587203ebc173d9c9ef957b514/construction/two_periods/cycles.py"
+  ],
+  "upstream_claim": "unknown",
+  "upstream_note": "Input order preserved. Ternary coefficients.",
+  "upstream_contribution": {"published": "2026-12-30", "evidence": "https://github.com/compxed/fmm-4x4x6/blob/95edbc9399e2f5f587203ebc173d9c9ef957b514/schemes/4x7x29_m574_ZT.json.gz"},
+  "discovery": true,
+  "discovery_note": "Audit 2027-01-01 (compxed/fmm-4x4x6, class ZT): dated 2026-12-30 (declared contribution); Perminov's status.json at dcb01b29ebd4 (last before it): ZT/Z/Q = -/-/-. Nothing at most as low is known in our catalog (other sources) or FMM-Lille today."
+}
