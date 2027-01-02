@@ -1,0 +1,58 @@
+{
+  "lineage_str": "MergeShared(saves=1, Project(5x10x23, keepN=[0, 1, 2, 3, 4], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21, 22]))",
+  "lineage_compact": "5x10x23 ∖[||15]^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [],
+    "mod": 2,
+    "groups": [
+      {
+        "axis": "W",
+        "products": [72, 123, 175],
+        "scale": [1, 1, 1],
+        "basisU": [72, 123],
+        "basisV": [72, 123, 175],
+        "coefU": [
+          [1, 0],
+          [0, 1]
+        ],
+        "coefV": [
+          [1, 0, 1],
+          [0, 1, 1]
+        ]
+      }
+    ],
+    "child": {
+      "op": "Project",
+      "keepN": [0, 1, 2, 3, 4],
+      "keepM": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+      "keepP": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21, 22],
+      "child": {"op": "Atom", "ref": "5x10x23@3b84dede519481ef774c72ca0e004a1f9d1df315815fb13f66cdab875eda4376"}
+    }
+  },
+  "n": [5, 10, 22],
+  "m": 741,
+  "hash": "8fe63654b709ad411c85c0b8340f9d265a1a7f8f3a454f549cd91c18af6adbe6",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "additions": 12298,
+  "has_buds": true,
+  "buds": "51×U⟨1,1,2⟩ + 8×U⟨1,1,4⟩ + 2×U⟨1,1,5⟩ + 32×V⟨2,1,1⟩ + 2×W⟨1,2,1⟩ + 529×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"5": 2, "4": 8, "2": 51},
+    "V": {"2": 39},
+    "W": {"5": 7, "4": 2, "3": 1, "2": 1}
+  },
+  "projection_margin": 95,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

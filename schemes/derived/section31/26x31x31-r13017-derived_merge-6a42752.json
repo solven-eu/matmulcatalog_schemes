@@ -1,0 +1,169 @@
+{
+  "lineage_str": "MergeShared(saves=7, MergeShared(saves=2, Recombination(base=2x2x2, allocA=[16, 10], allocB=[16, 15], allocC=[16, 15], leaves=[10x15x15, 10x16x16, Transpose(15x16x16, perm=\"ABC->CAB\"), 16x16x16, Transpose(15x16x16, perm=\"ABC->BCA\")])))",
+  "lineage_compact": "R[2x2x2; 16,10 | 16,15 | 16,15]^merge^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [],
+    "mod": 2,
+    "groups": [
+      {
+        "axis": "W",
+        "products": [6824, 6826, 6842],
+        "scale": [1, 1, 1],
+        "basisU": [6824, 6826],
+        "basisV": [6824, 6826, 6842],
+        "coefU": [
+          [1, 0],
+          [0, 1]
+        ],
+        "coefV": [
+          [1, 0, 1],
+          [0, 1, 1]
+        ]
+      },
+      {
+        "axis": "W",
+        "products": [6828, 6838, 6865],
+        "scale": [1, 1, 1],
+        "basisU": [6828, 6838],
+        "basisV": [6828, 6838, 6865],
+        "coefU": [
+          [1, 0],
+          [0, 1]
+        ],
+        "coefV": [
+          [1, 0, 1],
+          [0, 1, 1]
+        ]
+      },
+      {
+        "axis": "W",
+        "products": [6841, 6847, 6853],
+        "scale": [1, 1, 1],
+        "basisU": [6841, 6847],
+        "basisV": [6841, 6847, 6853],
+        "coefU": [
+          [1, 0],
+          [0, 1]
+        ],
+        "coefV": [
+          [1, 0, 1],
+          [0, 1, 1]
+        ]
+      },
+      {
+        "axis": "W",
+        "products": [6846, 6857, 6858],
+        "scale": [1, 1, 1],
+        "basisU": [6846, 6857],
+        "basisV": [6846, 6857, 6858],
+        "coefU": [
+          [1, 0],
+          [0, 1]
+        ],
+        "coefV": [
+          [1, 0, 1],
+          [0, 1, 1]
+        ]
+      },
+      {
+        "axis": "W",
+        "products": [6848, 6849, 6862],
+        "scale": [1, 1, 1],
+        "basisU": [6848, 6849],
+        "basisV": [6848, 6849, 6862],
+        "coefU": [
+          [1, 0],
+          [0, 1]
+        ],
+        "coefV": [
+          [1, 0, 1],
+          [0, 1, 1]
+        ]
+      },
+      {
+        "axis": "W",
+        "products": [6854, 6863, 6864],
+        "scale": [1, 1, 1],
+        "basisU": [6854, 6863],
+        "basisV": [6854, 6863, 6864],
+        "coefU": [
+          [1, 0],
+          [0, 1]
+        ],
+        "coefV": [
+          [1, 0, 1],
+          [0, 1, 1]
+        ]
+      },
+      {
+        "axis": "W",
+        "products": [6856, 6860, 6866],
+        "scale": [1, 1, 1],
+        "basisU": [6856, 6860],
+        "basisV": [6856, 6860, 6866],
+        "coefU": [
+          [1, 0],
+          [0, 1]
+        ],
+        "coefV": [
+          [1, 0, 1],
+          [0, 1, 1]
+        ]
+      }
+    ],
+    "child": {
+      "op": "MergeShared",
+      "drop": [6830, 6860],
+      "mod": 2,
+      "groups": [],
+      "child": {
+        "op": "Recombination",
+        "base": {"op": "Atom", "ref": "2x2x2@89207d8e0b060a4b390efca352393f981015466eaf0abb3a1a87df055b1a5a71"},
+        "allocA": [16, 10],
+        "allocB": [16, 15],
+        "allocC": [16, 15],
+        "leaves": [
+          {"op": "Atom", "ref": "10x15x15@f73088d34ab33aebdd0276fe5b6907704c57373629aa93711cc674a5d60e67a4"},
+          {"op": "Atom", "ref": "10x16x16@82f10304c38e9a01fb4e6fda3994e7c8c6081147b3bde07bd9e3471e23612b25"},
+          {
+            "op": "Transpose",
+            "perm": "ABC->CAB",
+            "child": {"op": "Atom", "ref": "15x16x16@2e4e6c89db35e85d76d29575b9b79c4aa2d2dcac7cc4f6b325c47988f781c0b6"}
+          },
+          {"op": "Atom", "ref": "16x16x16@d9d28d83ee4643cd064734e29deceeb4c101f7f699da317da63cabca0a36e202"},
+          {
+            "op": "Transpose",
+            "perm": "ABC->BCA",
+            "child": {"op": "Atom", "ref": "15x16x16@2e4e6c89db35e85d76d29575b9b79c4aa2d2dcac7cc4f6b325c47988f781c0b6"}
+          }
+        ]
+      }
+    }
+  },
+  "n": [26, 31, 31],
+  "m": 13017,
+  "hash": "6a427529d6252781d6dc5ff3de66755eae539dffc19347f605181562abb75f5f",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "additions": 831130,
+  "has_buds": true,
+  "buds": "185×U⟨1,1,2⟩ + 10×U⟨1,1,3⟩ + 169×V⟨2,1,1⟩ + 106×W⟨1,2,1⟩ + 57×W⟨1,3,1⟩ + 11896×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 10, "2": 185},
+    "V": {"3": 10, "2": 169},
+    "W": {"4": 2, "3": 61, "2": 145}
+  },
+  "projection_margin": 110,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

@@ -1,0 +1,89 @@
+{
+  "lineage_str": "MergeShared(saves=3, Project(3x5x22, keepN=[0, 1, 2], keepM=[0, 1, 2, 3, 4], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]))",
+  "lineage_compact": "3x5x22 ∖[||21]^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [],
+    "groups": [
+      {
+        "axis": "V",
+        "products": [126, 140, 156],
+        "scale": [1, 1, -1],
+        "basisW": [126, 140, 156],
+        "basisU": [126, 140],
+        "coefW": [
+          [1, 0, -1],
+          [0, 1, 1]
+        ],
+        "coefU": [
+          [1, 0],
+          [0, 1]
+        ]
+      },
+      {
+        "axis": "V",
+        "products": [131, 146, 161, 176],
+        "scale": [1, 1, -1, -1],
+        "basisW": [131, 146, 161, 176],
+        "basisU": [131, 146, 161],
+        "coefW": [
+          [1, 0, 0, 1],
+          [0, 1, 0, -1],
+          [0, 0, -1, -2]
+        ],
+        "coefU": [
+          [1, 0, 0],
+          [0, 1, 0],
+          [0, 0, 1]
+        ]
+      },
+      {
+        "axis": "V",
+        "products": [192, 207, 221],
+        "scale": [1, -1, -2],
+        "basisW": [192, 207, 221],
+        "basisU": [192, 207],
+        "coefW": [
+          [1, 0, 2],
+          [0, -1, -1]
+        ],
+        "coefU": [
+          [1, 0],
+          [0, 1]
+        ]
+      }
+    ],
+    "child": {
+      "op": "Project",
+      "keepN": [0, 1, 2],
+      "keepM": [0, 1, 2, 3, 4],
+      "keepP": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+      "child": {"op": "Atom", "ref": "3x5x22@e8253378a9e6d027f84c4b56724f0786814e6b11f7b825384ca1ad68b3aa45e7"}
+    }
+  },
+  "n": [3, 5, 21],
+  "m": 235,
+  "hash": "251b804d9585998c77507b8e2075015e9a88f6f347d3e16d5bd549eec42e380f",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 3014,
+  "has_buds": true,
+  "buds": "31×U⟨1,1,2⟩ + 4×V⟨2,1,1⟩ + 1×V⟨3,1,1⟩ + 162×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 31},
+    "V": {"3": 3, "2": 2},
+    "W": {"2": 4}
+  },
+  "projection_margin": 41,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

@@ -1,0 +1,57 @@
+{
+  "lineage_str": "MergeShared(saves=1, Recombination(base=2x2x2, allocA=[16, 13], allocB=[16, 14], allocC=[16, 15], leaves=[13x14x15, 13x16x16, Transpose(14x16x16, perm=\"ABC->CAB\"), 16x16x16, Transpose(15x16x16, perm=\"ABC->BCA\")]))",
+  "lineage_compact": "R[2x2x2; 16,13 | 16,14 | 16,15]^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [7428],
+    "mod": 2,
+    "groups": [],
+    "child": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "2x2x2@89207d8e0b060a4b390efca352393f981015466eaf0abb3a1a87df055b1a5a71"},
+      "allocA": [16, 13],
+      "allocB": [16, 14],
+      "allocC": [16, 15],
+      "leaves": [
+        {"op": "Atom", "ref": "13x14x15@5797bdb89520554cc4794a2c2f732f2d57c1ed45e4a8a5a10a74fb6c99e2378c"},
+        {"op": "Atom", "ref": "13x16x16@0541ccdb7deb1a623917588dec5709e11810e031da61d23acf0c0dfbae4ec3f7"},
+        {
+          "op": "Transpose",
+          "perm": "ABC->CAB",
+          "child": {"op": "Atom", "ref": "14x16x16@901a78321925cf1d44281740faa2abe1bc24e4a5447b111555de62a49b28b1e4"}
+        },
+        {"op": "Atom", "ref": "16x16x16@d9d28d83ee4643cd064734e29deceeb4c101f7f699da317da63cabca0a36e202"},
+        {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "15x16x16@2e4e6c89db35e85d76d29575b9b79c4aa2d2dcac7cc4f6b325c47988f781c0b6"}
+        }
+      ]
+    }
+  },
+  "n": [29, 30, 31],
+  "m": 13887,
+  "hash": "55e3f338c5364ef621ae06abe1b9f6d820366ff93ffe35565ec315c683369e21",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "additions": 966712,
+  "has_buds": true,
+  "buds": "223×U⟨1,1,2⟩ + 1×U⟨1,1,3⟩ + 106×V⟨2,1,1⟩ + 389×W⟨1,2,1⟩ + 4×W⟨1,3,1⟩ + 1×W⟨1,4,1⟩ + 1×W⟨1,5,1⟩ + 12427×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 1, "2": 223},
+    "V": {"2": 212},
+    "W": {"5": 1, "4": 1, "3": 34, "2": 475}
+  },
+  "projection_margin": 135,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

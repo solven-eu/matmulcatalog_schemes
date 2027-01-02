@@ -1,0 +1,59 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(ConcatRows(OrientAs(2x5x6, ⟨6,2,5⟩), OrientAs(2x5x6, ⟨6,2,5⟩)), ⟨5,12,2⟩), Upstream(repo=compxed/fmm-4x4x6,class=ZT,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/balanced/5x12x25_m972_ZT.json.gz,sha256=c303ef2964d673d8e33791382fc2f373d5f3120af39866dfcb8b68f00161ab19))",
+  "lineage_compact": "2x5x6→⟨6,2,5⟩ +n 2x5x6→⟨6,2,5⟩→⟨5,12,2⟩ +p Upstream(repo=compxed/fmm-4x4x6,class=ZT,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/balanced/5x12x25_m972_ZT.json.gz,sha256=c303ef2964d673d8e33791382fc2f373d5f3120af39866dfcb8b68f00161ab19)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 5,
+      "m": 12,
+      "p": 2,
+      "axisMap": "pnm",
+      "child": {
+        "op": "ConcatRows",
+        "top": {
+          "op": "OrientAs",
+          "n": 6,
+          "m": 2,
+          "p": 5,
+          "axisMap": "pnm",
+          "child": {"op": "Atom", "ref": "2x5x6@7387644"}
+        },
+        "bottom": {
+          "op": "OrientAs",
+          "n": 6,
+          "m": 2,
+          "p": 5,
+          "axisMap": "pnm",
+          "child": {"op": "Atom", "ref": "2x5x6@7387644"}
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=ZT,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/balanced/5x12x25_m972_ZT.json.gz,sha256=c303ef2964d673d8e33791382fc2f373d5f3120af39866dfcb8b68f00161ab19)"}
+  },
+  "n": [5, 12, 27],
+  "m": 1066,
+  "hash": "7eefbbbef9ad475ab3b7df2fac8f8953249f07aef2965495dfbc39bb30a0ca70",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 18250,
+  "zt": true,
+  "has_buds": true,
+  "buds": "3×U⟨1,1,12⟩ + 2×U⟨1,1,13⟩ + 62×U⟨1,1,2⟩ + 43×W⟨1,2,1⟩ + 1×W⟨1,4,1⟩ + 790×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"13": 2, "12": 3, "2": 62},
+    "V": {},
+    "W": {"4": 1, "2": 49}
+  },
+  "projection_margin": 100,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

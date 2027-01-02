@@ -1,0 +1,44 @@
+{
+  "lineage_str": "ConcatCols(Recombination(base=2x2x2, allocA=[2, 2], allocB=[4, 4], allocC=[5, 4], leaves=[2x4x5, 2x4x4]), 4x8x19)",
+  "lineage_compact": "R[2x2x2; 2,2 | 4,4 | 5,4] +p 4x8x19",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
+      "allocA": [2, 2],
+      "allocB": [4, 4],
+      "allocC": [5, 4],
+      "leaves": [
+        {"op": "Atom", "ref": "2x4x5@6216e15"},
+        {"op": "Atom", "ref": "2x4x4@8e5986a"}
+      ]
+    },
+    "right": {"op": "Atom", "ref": "4x8x19@4923d81ea693b31e8b5520cc464a7aaf4fd04545e1b02c48b92d83aaefa6de8b"}
+  },
+  "n": [4, 8, 28],
+  "m": 625,
+  "hash": "10f6d7a58f43c85126da9674679ff0cad15d6817329117478ffb9a48ff76673b",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 9800,
+  "has_buds": true,
+  "buds": "47×U⟨1,1,2⟩ + 3×U⟨1,1,3⟩ + 3×U⟨1,1,4⟩ + 4×U⟨1,1,5⟩ + 1×U⟨1,1,6⟩ + 484×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"6": 1, "5": 4, "4": 3, "3": 3, "2": 47},
+    "V": {"2": 6},
+    "W": {}
+  },
+  "projection_margin": 90,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}
