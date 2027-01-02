@@ -1,0 +1,47 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Project(9x13x16, keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8], keepM=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]), ⟨12,16,9⟩), 12x16x24)",
+  "lineage_compact": "9x13x16 ∖[|12|]→⟨12,16,9⟩ +p 12x16x24",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 12,
+      "m": 16,
+      "p": 9,
+      "axisMap": "mpn",
+      "child": {
+        "op": "Project",
+        "keepN": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+        "keepM": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+        "keepP": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+        "child": {"op": "Atom", "ref": "9x13x16@4b0ebf7"}
+      }
+    },
+    "right": {"op": "Atom", "ref": "12x16x24@c89719a1ecaa3f731c4d60fe84feaacd3c6b92a34090c44e46556511df6e6eb4"}
+  },
+  "n": [12, 16, 33],
+  "m": 3627,
+  "hash": "9f11eac774e96fe4d9ab8e75359bd07db9143881520695a877f60b783badb668",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 299145,
+  "has_buds": true,
+  "buds": "30×U⟨1,1,2⟩ + 3567×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 30},
+    "V": {"2": 30},
+    "W": {"3": 15}
+  },
+  "projection_margin": 23,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

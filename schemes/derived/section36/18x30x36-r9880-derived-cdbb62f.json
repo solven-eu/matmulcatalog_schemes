@@ -1,0 +1,58 @@
+{
+  "lineage_str": "KronProduct(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), Recombination(base=2x2x2, allocA=[3, 3], allocB=[4, 6], allocC=[3, 3], leaves=[Transpose(3x3x6, perm=\"ABC->BCA\"), Transpose(3x3x4, perm=\"ABC->BCA\")]))",
+  "lineage_compact": "3x3x7 ∖[||0] ⊗ R[2x2x2; 3,3 | 4,6 | 3,3]",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {
+      "op": "Project",
+      "keepN": [0, 1, 2],
+      "keepM": [0, 1, 2],
+      "keepP": [1, 2, 3, 4, 5, 6],
+      "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+    },
+    "inner": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
+      "allocA": [3, 3],
+      "allocB": [4, 6],
+      "allocC": [3, 3],
+      "leaves": [
+        {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "3x3x6@d246191"}
+        },
+        {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "3x3x4@a5da05f"}
+        }
+      ]
+    }
+  },
+  "n": [18, 30, 36],
+  "m": 9880,
+  "hash": "cdbb62f124805317d5ef9e4f93aa6c2a34b5e275a9205123e9336d0b4f9dc193",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 2243080,
+  "has_buds": true,
+  "buds": "120×V⟨2,1,1⟩ + 9640×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {},
+    "V": {"2": 120},
+    "W": {"2": 120}
+  },
+  "projection_margin": 0,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

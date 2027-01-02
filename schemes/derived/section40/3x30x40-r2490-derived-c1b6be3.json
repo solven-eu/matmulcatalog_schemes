@@ -1,0 +1,48 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/rectangular_windows/3x12x30_m750_Q.json.gz,sha256=a4bb01b9c297b2ca275150dd070dea689cde81de435ea0376d1b9ea50a1e3c37), ⟨3,30,12⟩), OrientAs(Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=b144891d1636c1e5cbe978a23f5173da71d81d8a,path=schemes/window_derivatives/3x28x30_m1740_Q.json.gz,sha256=30ab6bc11cbabc9af16d49379a86e8fba4519d9b52f243642715a9c7bee52d46), ⟨3,30,28⟩))",
+  "lineage_compact": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/rectangular_windows/3x12x30_m750_Q.json.gz,sha256=a4bb01b9c297b2ca275150dd070dea689cde81de435ea0376d1b9ea50a1e3c37)→⟨3,30,12⟩ +p Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=b144891d1636c1e5cbe978a23f5173da71d81d8a,path=schemes/window_derivatives/3x28x30_m1740_Q.json.gz,sha256=30ab6bc11cbabc9af16d49379a86e8fba4519d9b52f243642715a9c7bee52d46)→⟨3,30,28⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 30,
+      "p": 12,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/rectangular_windows/3x12x30_m750_Q.json.gz,sha256=a4bb01b9c297b2ca275150dd070dea689cde81de435ea0376d1b9ea50a1e3c37)"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 30,
+      "p": 28,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=b144891d1636c1e5cbe978a23f5173da71d81d8a,path=schemes/window_derivatives/3x28x30_m1740_Q.json.gz,sha256=30ab6bc11cbabc9af16d49379a86e8fba4519d9b52f243642715a9c7bee52d46)"}
+    }
+  },
+  "n": [3, 30, 40],
+  "m": 2490,
+  "hash": "c1b6be38725947652dd33b205b4b46630806a170d734d26f29ac81f9c4e9d6ab",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 62933,
+  "has_buds": true,
+  "buds": "854×U⟨1,1,2⟩ + 16×U⟨1,1,3⟩ + 39×W⟨1,2,1⟩ + 656×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 16, "2": 854},
+    "V": {},
+    "W": {"2": 175}
+  },
+  "projection_margin": 384,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

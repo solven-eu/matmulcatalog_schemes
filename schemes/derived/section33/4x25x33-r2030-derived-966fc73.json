@@ -1,0 +1,34 @@
+{
+  "lineage_str": "ConcatCols(naive-4x25x1, Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x25x32-r1930.json,sha256=a2723df6eff5ac468c96d1f904b6754978487855d78ee7a8fa1c3409bbbe6612))",
+  "lineage_compact": "naive-4x25x1 +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x25x32-r1930.json,sha256=a2723df6eff5ac468c96d1f904b6754978487855d78ee7a8fa1c3409bbbe6612)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {"op": "Atom", "ref": "naive-4x25x1"},
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x25x32-r1930.json,sha256=a2723df6eff5ac468c96d1f904b6754978487855d78ee7a8fa1c3409bbbe6612)"}
+  },
+  "n": [4, 25, 33],
+  "m": 2030,
+  "hash": "966fc7389ca1193d3f3ec9ebdb1617734e6913fe0d522fceac096a1c22364399",
+  "fields": [
+    "F2",
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "Z"
+  ],
+  "additions": 1047474,
+  "has_buds": true,
+  "buds": "38×U⟨1,1,2⟩ + 14×V⟨2,1,1⟩ + 12×V⟨3,1,1⟩ + 1×V⟨4,1,1⟩ + 1886×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 38},
+    "V": {"4": 25, "2": 3},
+    "W": {"25": 4}
+  },
+  "projection_margin": 214,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

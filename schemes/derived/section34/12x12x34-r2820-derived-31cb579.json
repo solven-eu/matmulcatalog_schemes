@@ -1,0 +1,41 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=dronperminov/FastMatrixMultiplication,class=Q,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Q/10x12x12_m900_Q.json,sha256=bfee29bda7778877901c84a37b38de0cd7629f2b0e0e8667bc88d20babc26400), ⟨12,12,10⟩), 12x12x24)",
+  "lineage_compact": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=Q,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Q/10x12x12_m900_Q.json,sha256=bfee29bda7778877901c84a37b38de0cd7629f2b0e0e8667bc88d20babc26400)→⟨12,12,10⟩ +p 12x12x24",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 12,
+      "m": 12,
+      "p": 10,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=Q,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/Q/10x12x12_m900_Q.json,sha256=bfee29bda7778877901c84a37b38de0cd7629f2b0e0e8667bc88d20babc26400)"}
+    },
+    "right": {"op": "Atom", "ref": "12x12x24@86fcb94df32af092e2beaf57cec286db143415846fb880b898f5453134508ee3"}
+  },
+  "n": [12, 12, 34],
+  "m": 2820,
+  "hash": "31cb57984e6ea3c77e795eb46d727c62b88b26cb3bbeee1a75219a39b868fb3b",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 376010,
+  "has_buds": true,
+  "buds": "45×V⟨2,1,1⟩ + 6×V⟨6,1,1⟩ + 2694×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {},
+    "V": {"6": 6, "2": 45},
+    "W": {"3": 12}
+  },
+  "projection_margin": 26,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

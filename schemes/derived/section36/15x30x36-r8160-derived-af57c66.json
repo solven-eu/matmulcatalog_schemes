@@ -1,0 +1,47 @@
+{
+  "lineage_str": "KronProduct(OrientAs(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ⟨3,6,3⟩), Upstream(repo=lclarko/smrt-fmm-schemes,class=ZT,commit=71209681273ca968e1b0903e82f3a3829d11242cbd3ef2d2ba0bde9ed706ec9c,path=schemes/1.2/5x5x12_m204_cr781_cn2496_ZT_reduced.json,sha256=0c8a3a00f3ed90e87ec9a27ed320c9bc8d1d60585601c9f4623880738bc2b167))",
+  "lineage_compact": "3x3x7 ∖[||0]→⟨3,6,3⟩ ⊗ Upstream(repo=lclarko/smrt-fmm-schemes,class=ZT,commit=71209681273ca968e1b0903e82f3a3829d11242cbd3ef2d2ba0bde9ed706ec9c,path=schemes/1.2/5x5x12_m204_cr781_cn2496_ZT_reduced.json,sha256=0c8a3a00f3ed90e87ec9a27ed320c9bc8d1d60585601c9f4623880738bc2b167)",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 6,
+      "p": 3,
+      "axisMap": "mpn",
+      "child": {
+        "op": "Project",
+        "keepN": [0, 1, 2],
+        "keepM": [0, 1, 2],
+        "keepP": [1, 2, 3, 4, 5, 6],
+        "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+      }
+    },
+    "inner": {"op": "Atom", "ref": "Upstream(repo=lclarko/smrt-fmm-schemes,class=ZT,commit=71209681273ca968e1b0903e82f3a3829d11242cbd3ef2d2ba0bde9ed706ec9c,path=schemes/1.2/5x5x12_m204_cr781_cn2496_ZT_reduced.json,sha256=0c8a3a00f3ed90e87ec9a27ed320c9bc8d1d60585601c9f4623880738bc2b167)"}
+  },
+  "n": [15, 30, 36],
+  "m": 8160,
+  "hash": "af57c660d26890f3fe8e9cdc3b0abd08e260833217afc3907ef3f12c8c3ce5ef",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 906276,
+  "has_buds": true,
+  "buds": "720×U⟨1,1,2⟩ + 6720×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 720},
+    "V": {},
+    "W": {}
+  },
+  "projection_margin": 0,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

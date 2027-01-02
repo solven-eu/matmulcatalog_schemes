@@ -1,0 +1,41 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x12x15-r259.json,sha256=62943e4967c8a4fe2bd806b659bb1f998b361c50960e4911ca9be965a09de46b), ⟨12,15,2⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r16/12x15x31-r3166.json,sha256=88c23c100e0a1e8ecbdd983035f60945138a892ec2f6a563588e26a9c6a566a1))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x12x15-r259.json,sha256=62943e4967c8a4fe2bd806b659bb1f998b361c50960e4911ca9be965a09de46b)→⟨12,15,2⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r16/12x15x31-r3166.json,sha256=88c23c100e0a1e8ecbdd983035f60945138a892ec2f6a563588e26a9c6a566a1)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 12,
+      "m": 15,
+      "p": 2,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x12x15-r259.json,sha256=62943e4967c8a4fe2bd806b659bb1f998b361c50960e4911ca9be965a09de46b)"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r16/12x15x31-r3166.json,sha256=88c23c100e0a1e8ecbdd983035f60945138a892ec2f6a563588e26a9c6a566a1)"}
+  },
+  "n": [12, 15, 33],
+  "m": 3425,
+  "hash": "e6ea7687f8704b541a2813b7f370d30a8878a140ada3f9d9b1256ab0d74eed12",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 330369,
+  "has_buds": true,
+  "buds": "54×U⟨1,1,2⟩ + 9×U⟨1,1,3⟩ + 13×V⟨2,1,1⟩ + 8×V⟨3,1,1⟩ + 576×W⟨1,2,1⟩ + 2088×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 9, "2": 54},
+    "V": {"6": 2, "4": 1, "3": 8, "2": 23},
+    "W": {"3": 6, "2": 597}
+  },
+  "projection_margin": 79,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}
