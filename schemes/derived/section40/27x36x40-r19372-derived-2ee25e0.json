@@ -1,0 +1,54 @@
+{
+  "lineage_str": "KronProduct(3x3x4, OrientAs(Project(OrientAs(9x10x13, ⟨10,13,9⟩), keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepM=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8]), ⟨9,12,10⟩))",
+  "lineage_compact": "3x3x4 ⊗ 9x10x13→⟨10,13,9⟩ ∖[|0|]→⟨9,12,10⟩",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "3x3x4@a5da05f"},
+    "inner": {
+      "op": "OrientAs",
+      "n": 9,
+      "m": 12,
+      "p": 10,
+      "axisMap": "pmn",
+      "child": {
+        "op": "Project",
+        "keepN": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+        "keepM": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+        "keepP": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+        "child": {
+          "op": "OrientAs",
+          "n": 10,
+          "m": 13,
+          "p": 9,
+          "axisMap": "mpn",
+          "child": {"op": "Atom", "ref": "9x10x13@16f3df1"}
+        }
+      }
+    }
+  },
+  "n": [27, 36, 40],
+  "m": 19372,
+  "hash": "2ee25e0eb32bdf3d5c93261fd682ee9ba5367e04fd43c33b8bdadbb479819fa0",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 3132238,
+  "has_buds": true,
+  "buds": "668×U⟨1,1,2⟩ + 18036×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 668},
+    "V": {},
+    "W": {"2": 668}
+  },
+  "projection_margin": 36,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}
