@@ -1,0 +1,51 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Recombination(base=2x2x2, allocA=[2, 2], allocB=[4, 4], allocC=[5, 4], leaves=[2x4x5, 2x4x4]), ⟨4,9,8⟩), Upstream(repo=compxed/fmm-4x4x6,class=ZT,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/variants/4x9x20_m480_ZT.json.gz,sha256=703c51fe9ac81ff64af04627209aec09ace136fb53ee540aad509f29e523ee5f))",
+  "lineage_compact": "R[2x2x2; 2,2 | 4,4 | 5,4]→⟨4,9,8⟩ +p Upstream(repo=compxed/fmm-4x4x6,class=ZT,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/variants/4x9x20_m480_ZT.json.gz,sha256=703c51fe9ac81ff64af04627209aec09ace136fb53ee540aad509f29e523ee5f)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 4,
+      "m": 9,
+      "p": 8,
+      "axisMap": "npm",
+      "child": {
+        "op": "Recombination",
+        "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
+        "allocA": [2, 2],
+        "allocB": [4, 4],
+        "allocC": [5, 4],
+        "leaves": [
+          {"op": "Atom", "ref": "2x4x5@6216e15"},
+          {"op": "Atom", "ref": "2x4x4@8e5986a"}
+        ]
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=ZT,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/variants/4x9x20_m480_ZT.json.gz,sha256=703c51fe9ac81ff64af04627209aec09ace136fb53ee540aad509f29e523ee5f)"}
+  },
+  "n": [4, 9, 28],
+  "m": 686,
+  "hash": "d137744358983a8efb3fc77c6af8563e1a8d7558ef8e116ced648f17c342cb70",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 11104,
+  "has_buds": true,
+  "buds": "51×U⟨1,1,2⟩ + 2×U⟨1,1,3⟩ + 578×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 2, "2": 51},
+    "V": {},
+    "W": {}
+  },
+  "projection_margin": 81,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}
