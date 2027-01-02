@@ -1,0 +1,41 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x12x16-r275.json,sha256=249fa0cd93d4ca6c66f31a938bb9d92b3535335dececf9a2e963126c68f93d41), ⟨2,16,12⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/2x16x17-r390.json,sha256=f89f6210f4184ca08c1873006920658ce7a85442ade019afaed1f274f621cb63))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x12x16-r275.json,sha256=249fa0cd93d4ca6c66f31a938bb9d92b3535335dececf9a2e963126c68f93d41)→⟨2,16,12⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/2x16x17-r390.json,sha256=f89f6210f4184ca08c1873006920658ce7a85442ade019afaed1f274f621cb63)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 2,
+      "m": 16,
+      "p": 12,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x12x16-r275.json,sha256=249fa0cd93d4ca6c66f31a938bb9d92b3535335dececf9a2e963126c68f93d41)"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/2x16x17-r390.json,sha256=f89f6210f4184ca08c1873006920658ce7a85442ade019afaed1f274f621cb63)"}
+  },
+  "n": [2, 16, 29],
+  "m": 665,
+  "hash": "1d70ddf79bc1e9304db0d2faab7bd14c29e786eae473bdd0e97380d43db4426f",
+  "fields": [
+    "F2",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F3",
+    "Z"
+  ],
+  "additions": 112806,
+  "has_buds": true,
+  "buds": "12×U⟨1,1,2⟩ + 1×U⟨1,1,3⟩ + 1×W⟨1,2,1⟩ + 636×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 1, "2": 12},
+    "V": {"2": 2},
+    "W": {"2": 3}
+  },
+  "projection_margin": 201,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

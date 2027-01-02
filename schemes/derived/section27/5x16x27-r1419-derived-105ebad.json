@@ -1,0 +1,77 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(SumInner(OrientAs(Recombination(base=3x5x8, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨3,8,5⟩), OrientAs(Recombination(base=3x5x8, allocA=[1, 1, 1], allocB=[1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨3,8,5⟩)), ⟨5,16,3⟩), Upstream(repo=compxed/fmm-4x4x6,class=Z,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/paired_blocks/5x16x24_m1239_Z.json.gz,sha256=8ce2ea465ae36323cac7aef02bcbd4290b8b876068c05e91f07fb3d9cab2a645))",
+  "lineage_compact": "R[3x5x8; 1,1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1,1]→⟨3,8,5⟩ +m R[3x5x8; 1,1,1 | 1,1,1,1,1 | 1,1,1,1,1,1,1,1]→⟨3,8,5⟩→⟨5,16,3⟩ +p Upstream(repo=compxed/fmm-4x4x6,class=Z,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/paired_blocks/5x16x24_m1239_Z.json.gz,sha256=8ce2ea465ae36323cac7aef02bcbd4290b8b876068c05e91f07fb3d9cab2a645)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 5,
+      "m": 16,
+      "p": 3,
+      "axisMap": "pmn",
+      "child": {
+        "op": "SumInner",
+        "left": {
+          "op": "OrientAs",
+          "n": 3,
+          "m": 8,
+          "p": 5,
+          "axisMap": "npm",
+          "child": {
+            "op": "Recombination",
+            "base": {"op": "Atom", "ref": "3x5x8@8be898b"},
+            "allocA": [1, 1, 1],
+            "allocB": [1, 1, 1, 1, 1],
+            "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
+            "leaves": [
+              {"op": "Atom", "ref": "naive-1x1x1"}
+            ]
+          }
+        },
+        "right": {
+          "op": "OrientAs",
+          "n": 3,
+          "m": 8,
+          "p": 5,
+          "axisMap": "npm",
+          "child": {
+            "op": "Recombination",
+            "base": {"op": "Atom", "ref": "3x5x8@8be898b"},
+            "allocA": [1, 1, 1],
+            "allocB": [1, 1, 1, 1, 1],
+            "allocC": [1, 1, 1, 1, 1, 1, 1, 1],
+            "leaves": [
+              {"op": "Atom", "ref": "naive-1x1x1"}
+            ]
+          }
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Z,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/paired_blocks/5x16x24_m1239_Z.json.gz,sha256=8ce2ea465ae36323cac7aef02bcbd4290b8b876068c05e91f07fb3d9cab2a645)"}
+  },
+  "n": [5, 16, 27],
+  "m": 1419,
+  "hash": "105ebada3b611efabac5c570c0ce8e29fb49ae6fa5cf67e2102a761c4d7b1b79",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 45963,
+  "zt": false,
+  "has_buds": true,
+  "buds": "60×U⟨1,1,2⟩ + 17×U⟨1,1,3⟩ + 2×U⟨1,1,4⟩ + 4×V⟨2,1,1⟩ + 74×W⟨1,2,1⟩ + 1084×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 2, "3": 17, "2": 60},
+    "V": {"2": 8},
+    "W": {"4": 6, "2": 88}
+  },
+  "projection_margin": 139,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

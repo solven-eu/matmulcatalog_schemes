@@ -1,0 +1,53 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(ConcatCols(KronProduct(2x2x2, 2x3x3), KronProduct(2x2x2, 2x3x3)), ⟨6,12,4⟩), 6x12x18)",
+  "lineage_compact": "2x2x2 ⊗ 2x3x3 +p 2x2x2 ⊗ 2x3x3→⟨6,12,4⟩ +p 6x12x18",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 6,
+      "m": 12,
+      "p": 4,
+      "axisMap": "mpn",
+      "child": {
+        "op": "ConcatCols",
+        "left": {
+          "op": "KronProduct",
+          "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+          "inner": {"op": "Atom", "ref": "2x3x3@497eea7"}
+        },
+        "right": {
+          "op": "KronProduct",
+          "outer": {"op": "Atom", "ref": "2x2x2@18678ba"},
+          "inner": {"op": "Atom", "ref": "2x3x3@497eea7"}
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "6x12x18@0629d1ee58654b5e7327a6e91e2b0af8bc6450902bf261240089cfae7631d8c9"}
+  },
+  "n": [6, 12, 22],
+  "m": 1020,
+  "hash": "f84e71462c352846611b1a9981ab8abf6a7aae81079e8af3a7a782d372408196",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 26080,
+  "zt": true,
+  "has_buds": true,
+  "buds": "9×U⟨1,1,2⟩ + 97×W⟨1,2,1⟩ + 808×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 9},
+    "V": {},
+    "W": {"2": 105}
+  },
+  "projection_margin": 40,
+  "mergeable_products": 0,
+  "contribution": {"found": "2026-12-31"},
+  "scheme_type": "stub"
+}

@@ -1,0 +1,57 @@
+{
+  "lineage_str": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=af0efdf34cc776d6dc2f842cbe64fda9327508de,path=schemes/diagonal/5x13x25_m1071_Q.json.gz,sha256=e021d536b23a22704e06fbff8f5041559b92ccb9b1846ed51e1babeaf84258b8)",
+  "lineage_compact": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=af0efdf34cc776d6dc2f842cbe64fda9327508de,path=schemes/diagonal/5x13x25_m1071_Q.json.gz,sha256=e021d536b23a22704e06fbff8f5041559b92ccb9b1846ed51e1babeaf84258b8)",
+  "lineage": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=af0efdf34cc776d6dc2f842cbe64fda9327508de,path=schemes/diagonal/5x13x25_m1071_Q.json.gz,sha256=e021d536b23a22704e06fbff8f5041559b92ccb9b1846ed51e1babeaf84258b8)"},
+  "n": [5, 13, 25],
+  "m": 1071,
+  "hash": "ba00f5684f262e5aa9a35f79aef4d90b57aeea47b4bf46300cc8533f236f7313",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 28636,
+  "has_buds": true,
+  "buds": "3×U⟨1,1,11⟩ + 2×U⟨1,1,12⟩ + 76×U⟨1,1,2⟩ + 1×U⟨1,1,3⟩ + 2×U⟨1,1,4⟩ + 851×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"12": 2, "11": 3, "4": 2, "3": 1, "2": 76},
+    "V": {},
+    "W": {"2": 7}
+  },
+  "projection_margin": 62,
+  "mergeable_products": 0,
+  "scheme_type": "stub",
+  "commutative": false,
+  "source": "Paprzycki 2026",
+  "year": 2026,
+  "source_paper_url": "https://github.com/compxed/fmm-4x4x6",
+  "source_scheme_url": "https://github.com/compxed/fmm-4x4x6/blob/af0efdf34cc776d6dc2f842cbe64fda9327508de/schemes/diagonal/5x13x25_m1071_Q.json.gz",
+  "original_source_path": "schemes/diagonal/5x13x25_m1071_Q.json.gz",
+  "upstream_mirror": "https://github.com/solven-eu/fmm-4x4x6",
+  "discovery": "TBD",
+  "discovery_note": "Bartosz Paprzycki, A 72-product algorithm for 4 x 4 by 4 x 6 matrix multiplication, 2026, github.com/compxed/fmm-4x4x6 — no licence (pinned only). Auto-imported 2027-01-01 by ImportUpstreamSchemeRepos (exact BigInteger symbolic proof, random spot-check, mod-2 / mod-3 reductions, canonical-disk round-trip). Against this catalog over Q at import time: BEATS 1080 (−9). Record status (any ring / Z / ZT class) not yet audited against the dataset's own table — `discovery` stays TBD until it is (RestampContributedProvenance).",
+  "verified": true,
+  "verification": "exact identity (Verifier.isExactNonCubic) + random matmul spot-check, run by ImportUpstreamSchemeRepos --pin-large on the pinned bytes (sha256 e021d536b23a22704e06fbff8f5041559b92ccb9b1846ed51e1babeaf84258b8)",
+  "notes": "Held upstream, not here: pin-only repository (no licence we read as covering its coefficients, so none is copied). The lineage atom pins commit af0efdf34cc776d6dc2f842cbe64fda9327508de and the sha256 of the raw file; replay fetches it from the origin or the solven-eu mirror fork and refuses any other bytes. Bartosz Paprzycki, A 72-product algorithm for 4 x 4 by 4 x 6 matrix multiplication, 2026, github.com/compxed/fmm-4x4x6 — no licence (pinned only).",
+  "upstream_index": "https://raw.githubusercontent.com/compxed/fmm-4x4x6/af0efdf34cc776d6dc2f842cbe64fda9327508de/matmulcatalog-index.json",
+  "upstream_licence": "CC-BY-4.0",
+  "upstream_citation": "Bartosz Paprzycki, Exact matrix multiplication schemes, 2026, https://github.com/compxed/fmm-4x4x6",
+  "upstream_sha256": "e021d536b23a22704e06fbff8f5041559b92ccb9b1846ed51e1babeaf84258b8",
+  "upstream_construction": "Route both off-diagonal entries to one output and include it in the two-row boundary product. Product count 902 + 75 + 47 + 47 = 1071.",
+  "upstream_built_from": [
+    "https://github.com/compxed/fmm-4x4x6/blob/820821ae7fef592009f2583d25956c13bb9df0cb/construction/diagonal/PROOF.md",
+    "https://github.com/compxed/fmm-4x4x6/blob/820821ae7fef592009f2583d25956c13bb9df0cb/construction/diagonal/plans/5x13x25.json",
+    "https://github.com/compxed/fmm-4x4x6/blob/820821ae7fef592009f2583d25956c13bb9df0cb/construction/diagonal/rebuild.py",
+    "https://github.com/compxed/fmm-4x4x6/blob/820821ae7fef592009f2583d25956c13bb9df0cb/construction/diagonal/sources.csv",
+    "https://github.com/compxed/fmm-4x4x6/blob/820821ae7fef592009f2583d25956c13bb9df0cb/construction/diagonal/assemble.py",
+    "https://github.com/compxed/fmm-4x4x6/blob/820821ae7fef592009f2583d25956c13bb9df0cb/construction/diagonal/plans/5x13x25.ops"
+  ],
+  "upstream_claim": "unknown",
+  "upstream_note": "Ordered products. Least common denominator 2. 30903 nonzero coefficients. 28636 direct additions.",
+  "upstream_contribution": {"published": "2027-01-01", "evidence": "https://github.com/compxed/fmm-4x4x6/blob/820821ae7fef592009f2583d25956c13bb9df0cb/schemes/diagonal/5x13x25_m1071_Q.json.gz"}
+}

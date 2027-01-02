@@ -1,39 +1,17 @@
 {
-  "lineage_str": "ConcatCols(ConcatCols(OrientAs(3x5x8, ⟨3,8,5⟩), ConcatCols(OrientAs(3x5x8, ⟨3,8,5⟩), OrientAs(3x5x8, ⟨3,8,5⟩))), Upstream(repo=compxed/fmm-4x4x6,class=ZT,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/variants/3x8x17_m296_ZT.json.gz,sha256=2fc01b41dff13d91a357c6c4d4884df975f87083b619a4f18a92ba001ace8513))",
-  "lineage_compact": "3x5x8→⟨3,8,5⟩ +p 3x5x8→⟨3,8,5⟩ +p 3x5x8→⟨3,8,5⟩ +p Upstream(repo=compxed/fmm-4x4x6,class=ZT,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/variants/3x8x17_m296_ZT.json.gz,sha256=2fc01b41dff13d91a357c6c4d4884df975f87083b619a4f18a92ba001ace8513)",
+  "lineage_str": "ConcatCols(OrientAs(3x5x8, ⟨3,8,5⟩), 3x8x27)",
+  "lineage_compact": "3x5x8→⟨3,8,5⟩ +p 3x8x27",
   "lineage": {
     "op": "ConcatCols",
     "left": {
-      "op": "ConcatCols",
-      "left": {
-        "op": "OrientAs",
-        "n": 3,
-        "m": 8,
-        "p": 5,
-        "axisMap": "npm",
-        "child": {"op": "Atom", "ref": "3x5x8@8be898b"}
-      },
-      "right": {
-        "op": "ConcatCols",
-        "left": {
-          "op": "OrientAs",
-          "n": 3,
-          "m": 8,
-          "p": 5,
-          "axisMap": "npm",
-          "child": {"op": "Atom", "ref": "3x5x8@8be898b"}
-        },
-        "right": {
-          "op": "OrientAs",
-          "n": 3,
-          "m": 8,
-          "p": 5,
-          "axisMap": "npm",
-          "child": {"op": "Atom", "ref": "3x5x8@8be898b"}
-        }
-      }
+      "op": "OrientAs",
+      "n": 3,
+      "m": 8,
+      "p": 5,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "3x5x8@8be898b"}
     },
-    "right": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=ZT,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/variants/3x8x17_m296_ZT.json.gz,sha256=2fc01b41dff13d91a357c6c4d4884df975f87083b619a4f18a92ba001ace8513)"}
+    "right": {"op": "Atom", "ref": "3x8x27@51da790f542ad201605c13f5583d9f0f12795de869d396daf371027b4fdaa034"}
   },
   "n": [3, 8, 32],
   "m": 566,

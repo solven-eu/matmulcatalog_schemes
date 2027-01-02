@@ -1,21 +1,17 @@
 {
-  "lineage_str": "ConcatCols(OrientAs(SumInner(3x5x8, 3x5x8), ⟨3,8,10⟩), Upstream(repo=compxed/fmm-4x4x6,class=ZT,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/variants/3x8x17_m296_ZT.json.gz,sha256=2fc01b41dff13d91a357c6c4d4884df975f87083b619a4f18a92ba001ace8513))",
-  "lineage_compact": "3x5x8 +m 3x5x8→⟨3,8,10⟩ +p Upstream(repo=compxed/fmm-4x4x6,class=ZT,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/variants/3x8x17_m296_ZT.json.gz,sha256=2fc01b41dff13d91a357c6c4d4884df975f87083b619a4f18a92ba001ace8513)",
+  "lineage_str": "ConcatCols(OrientAs(3x5x8, ⟨3,8,5⟩), 3x8x22)",
+  "lineage_compact": "3x5x8→⟨3,8,5⟩ +p 3x8x22",
   "lineage": {
     "op": "ConcatCols",
     "left": {
       "op": "OrientAs",
       "n": 3,
       "m": 8,
-      "p": 10,
+      "p": 5,
       "axisMap": "npm",
-      "child": {
-        "op": "SumInner",
-        "left": {"op": "Atom", "ref": "3x5x8@8be898b"},
-        "right": {"op": "Atom", "ref": "3x5x8@8be898b"}
-      }
+      "child": {"op": "Atom", "ref": "3x5x8@8be898b"}
     },
-    "right": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=ZT,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/variants/3x8x17_m296_ZT.json.gz,sha256=2fc01b41dff13d91a357c6c4d4884df975f87083b619a4f18a92ba001ace8513)"}
+    "right": {"op": "Atom", "ref": "3x8x22@f53572e5b999090575898a3e303b704cb14025424aaf1348a1427bfcb29f063a"}
   },
   "n": [3, 8, 27],
   "m": 476,

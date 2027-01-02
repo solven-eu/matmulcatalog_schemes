@@ -1,0 +1,52 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(ConcatCols(OrientAs(4x6x7, ⟨4,7,6⟩), 4x7x8), ⟨4,14,7⟩), Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=0c8ebc335fdf9a01a11aa85d78f226d7652d98f2,path=schemes/known/DzialoC/Z/4x14x16_m581_Z.json,sha256=9709adc056e38fb568c172de3aa0b7845f75a2d1653bfc62c2a1ac896cc6e1ce))",
+  "lineage_compact": "4x6x7→⟨4,7,6⟩ +p 4x7x8→⟨4,14,7⟩ +p Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=0c8ebc335fdf9a01a11aa85d78f226d7652d98f2,path=schemes/known/DzialoC/Z/4x14x16_m581_Z.json,sha256=9709adc056e38fb568c172de3aa0b7845f75a2d1653bfc62c2a1ac896cc6e1ce)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 4,
+      "m": 14,
+      "p": 7,
+      "axisMap": "npm",
+      "child": {
+        "op": "ConcatCols",
+        "left": {
+          "op": "OrientAs",
+          "n": 4,
+          "m": 7,
+          "p": 6,
+          "axisMap": "npm",
+          "child": {"op": "Atom", "ref": "4x6x7@436f709"}
+        },
+        "right": {"op": "Atom", "ref": "4x7x8@281318dd6b9340461f41f03eacf16013af2898b464528e70f9819fadb650ddbd"}
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=Z,commit=0c8ebc335fdf9a01a11aa85d78f226d7652d98f2,path=schemes/known/DzialoC/Z/4x14x16_m581_Z.json,sha256=9709adc056e38fb568c172de3aa0b7845f75a2d1653bfc62c2a1ac896cc6e1ce)"}
+  },
+  "n": [4, 14, 23],
+  "m": 865,
+  "hash": "76d743e779991e3c22cd0bc443e7c71816b91baff28e35f00ba8b2f2bfba35ed",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 27249,
+  "zt": false,
+  "has_buds": true,
+  "buds": "26×U⟨1,1,2⟩ + 3×U⟨1,1,3⟩ + 5×V⟨2,1,1⟩ + 9×W⟨1,2,1⟩ + 1×W⟨1,3,1⟩ + 773×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 3, "2": 26},
+    "V": {"4": 1, "2": 5},
+    "W": {"3": 2, "2": 13}
+  },
+  "projection_margin": 103,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}
