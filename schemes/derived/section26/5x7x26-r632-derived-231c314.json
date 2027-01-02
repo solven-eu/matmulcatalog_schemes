@@ -1,0 +1,51 @@
+{
+  "lineage_str": "ConcatCols(ConcatCols(OrientAs(3x5x7, ⟨5,7,3⟩), OrientAs(5x6x7, ⟨5,7,6⟩)), 5x7x17)",
+  "lineage_compact": "3x5x7→⟨5,7,3⟩ +p 5x6x7→⟨5,7,6⟩ +p 5x7x17",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "ConcatCols",
+      "left": {
+        "op": "OrientAs",
+        "n": 5,
+        "m": 7,
+        "p": 3,
+        "axisMap": "mpn",
+        "child": {"op": "Atom", "ref": "3x5x7@5908efd"}
+      },
+      "right": {
+        "op": "OrientAs",
+        "n": 5,
+        "m": 7,
+        "p": 6,
+        "axisMap": "npm",
+        "child": {"op": "Atom", "ref": "5x6x7@b7666c1"}
+      }
+    },
+    "right": {"op": "Atom", "ref": "5x7x17@757542df4e7cd54fe51aa86e861c2e1ac395cce5f00d5706ad9197136d46fe8c"}
+  },
+  "n": [5, 7, 26],
+  "m": 632,
+  "hash": "231c314aad8c4560e0490d6ec073f2d6642a26f0982ab75c8dbf30ca6b6bab73",
+  "fields": [
+    "F3"
+  ],
+  "fields_not": [
+    "F2",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "additions": 11424,
+  "has_buds": true,
+  "buds": "30×U⟨1,1,2⟩ + 3×U⟨1,1,3⟩ + 5×U⟨1,1,5⟩ + 2×U⟨1,1,6⟩ + 1×V⟨2,1,1⟩ + 2×V⟨3,1,1⟩ + 4×W⟨1,2,1⟩ + 510×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"6": 2, "5": 5, "3": 3, "2": 30},
+    "V": {"3": 2, "2": 10},
+    "W": {"3": 3, "2": 8}
+  },
+  "projection_margin": 45,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

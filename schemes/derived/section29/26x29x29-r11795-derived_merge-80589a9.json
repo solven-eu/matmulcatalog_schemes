@@ -1,0 +1,123 @@
+{
+  "lineage_str": "MergeShared(saves=1, RecombinationWithPair(base=2x2x2, pairs=[[1, 4]], solo=[0, 2, 3, 5, 6], leaves=[Recombination(base=4x4x4, allocA=[3, 3, 3, 4], allocB=[4, 4, 4, 4], allocC=[4, 4, 4, 4], leaves=[3x4x4, 4x4x4]), Recombination(base=4x4x4, allocA=[3, 3, 3, 4], allocB=[4, 3, 3, 3], allocC=[3, 3, 3, 4], leaves=[3x3x3, 3x3x4, Transpose(3x3x4, perm=\"ABC->BCA\"), Transpose(3x4x4, perm=\"ABC->BCA\"), Transpose(3x3x4, perm=\"ABC->CAB\"), 3x4x4, Transpose(3x4x4, perm=\"ABC->CAB\"), 4x4x4]), Recombination(base=4x4x4, allocA=[3, 3, 3, 4], allocB=[4, 3, 3, 3], allocC=[4, 4, 4, 4], leaves=[3x3x4, 3x4x4, 4x4x4, Transpose(3x4x4, perm=\"ABC->CAB\")])]))",
+  "lineage_compact": "R*[2x2x2; 13,13 | 13,16 | 13,16; pairs=[[1, 4]]]^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [],
+    "mod": 2,
+    "groups": [
+      {
+        "axis": "V",
+        "products": [4141, 7722],
+        "scale": [1, 1],
+        "basisW": [4141],
+        "basisU": [4141, 7722],
+        "coefW": [
+          [1]
+        ],
+        "coefU": [
+          [1, 1]
+        ]
+      }
+    ],
+    "child": {
+      "op": "RecombinationWithPair",
+      "base": {"op": "Atom", "ref": "2x2x2@89207d8e0b060a4b390efca352393f981015466eaf0abb3a1a87df055b1a5a71"},
+      "allocA": [13, 13],
+      "allocB": [13, 16],
+      "allocC": [13, 16],
+      "pairs": [
+        [1, 4]
+      ],
+      "solo": [0, 2, 3, 5, 6],
+      "leaves": [
+        {
+          "op": "Recombination",
+          "base": {"op": "Atom", "ref": "4x4x4@258e5b742a965bc136b44e611764442f715fc56d62753327fe64069757bdb62d"},
+          "allocA": [3, 3, 3, 4],
+          "allocB": [4, 4, 4, 4],
+          "allocC": [4, 4, 4, 4],
+          "leaves": [
+            {"op": "Atom", "ref": "3x4x4@4b631ff"},
+            {"op": "Atom", "ref": "4x4x4@258e5b7"}
+          ]
+        },
+        {
+          "op": "Recombination",
+          "base": {"op": "Atom", "ref": "4x4x4@258e5b742a965bc136b44e611764442f715fc56d62753327fe64069757bdb62d"},
+          "allocA": [3, 3, 3, 4],
+          "allocB": [4, 3, 3, 3],
+          "allocC": [3, 3, 3, 4],
+          "leaves": [
+            {"op": "Atom", "ref": "3x3x3@e134de1"},
+            {"op": "Atom", "ref": "3x3x4@718d01f"},
+            {
+              "op": "Transpose",
+              "perm": "ABC->BCA",
+              "child": {"op": "Atom", "ref": "3x3x4@718d01f"}
+            },
+            {
+              "op": "Transpose",
+              "perm": "ABC->BCA",
+              "child": {"op": "Atom", "ref": "3x4x4@4b631ff"}
+            },
+            {
+              "op": "Transpose",
+              "perm": "ABC->CAB",
+              "child": {"op": "Atom", "ref": "3x3x4@718d01f"}
+            },
+            {"op": "Atom", "ref": "3x4x4@4b631ff"},
+            {
+              "op": "Transpose",
+              "perm": "ABC->CAB",
+              "child": {"op": "Atom", "ref": "3x4x4@4b631ff"}
+            },
+            {"op": "Atom", "ref": "4x4x4@258e5b7"}
+          ]
+        },
+        {
+          "op": "Recombination",
+          "base": {"op": "Atom", "ref": "4x4x4@258e5b742a965bc136b44e611764442f715fc56d62753327fe64069757bdb62d"},
+          "allocA": [3, 3, 3, 4],
+          "allocB": [4, 3, 3, 3],
+          "allocC": [4, 4, 4, 4],
+          "leaves": [
+            {"op": "Atom", "ref": "3x3x4@718d01f"},
+            {"op": "Atom", "ref": "3x4x4@4b631ff"},
+            {"op": "Atom", "ref": "4x4x4@258e5b7"},
+            {
+              "op": "Transpose",
+              "perm": "ABC->CAB",
+              "child": {"op": "Atom", "ref": "3x4x4@4b631ff"}
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "n": [26, 29, 29],
+  "m": 11795,
+  "hash": "80589a9694bf9e393b73412b6dbe30ac3177048529a59e236def20e28d0b1e1a",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "additions": 496352,
+  "has_buds": true,
+  "buds": "298×U⟨1,1,2⟩ + 32×U⟨1,1,3⟩ + 12×U⟨1,1,4⟩ + 205×V⟨2,1,1⟩ + 12×V⟨3,1,1⟩ + 2×V⟨4,1,1⟩ + 760×W⟨1,2,1⟩ + 18×W⟨1,3,1⟩ + 17×W⟨1,4,1⟩ + 1×W⟨1,7,1⟩ + 8952×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 12, "3": 32, "2": 298},
+    "V": {"4": 4, "3": 15, "2": 324},
+    "W": {"7": 1, "4": 22, "3": 41, "2": 890}
+  },
+  "projection_margin": 149,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}
