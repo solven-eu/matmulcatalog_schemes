@@ -1,0 +1,48 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(8x32x40, ⟨32,40,8⟩), OrientAs(32x32x40, ⟨32,40,32⟩))",
+  "lineage_compact": "8x32x40→⟨32,40,8⟩ +p 32x32x40→⟨32,40,32⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 32,
+      "m": 40,
+      "p": 8,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "8x32x40@8fb762dd5033e468679afbcc0c68408ecf7854739ed8dd16dd44c33877880757"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 32,
+      "m": 40,
+      "p": 32,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "32x32x40@0dab0ca3a6f00a55e0f8aad645dc839ebf27859ec4bdf6cae84fdb1990bfeca7"}
+    }
+  },
+  "n": [32, 40, 40],
+  "m": 24539,
+  "hash": "692c7051e69ed63795d82955d453a4054b96b031353d1e50bc7e0660574580b7",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 2850390,
+  "has_buds": true,
+  "buds": "861×U⟨1,1,2⟩ + 272×V⟨2,1,1⟩ + 301×W⟨1,2,1⟩ + 22×W⟨1,3,1⟩ + 21605×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 861},
+    "V": {"2": 750},
+    "W": {"3": 22, "2": 965}
+  },
+  "projection_margin": 175,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

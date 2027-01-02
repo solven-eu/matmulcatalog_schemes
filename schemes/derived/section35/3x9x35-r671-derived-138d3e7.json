@@ -1,0 +1,51 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(ConcatCols(3x3x3, Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6])), ⟨3,9,3⟩), Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/rectangular_windows/3x9x32_m608_Q.json.gz,sha256=dcfc13c89c2565ce40879816b3e6255c86e3d30de9dc966f6720fffde3e7f9b9))",
+  "lineage_compact": "3x3x3 +p 3x3x7 ∖[||0]→⟨3,9,3⟩ +p Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/rectangular_windows/3x9x32_m608_Q.json.gz,sha256=dcfc13c89c2565ce40879816b3e6255c86e3d30de9dc966f6720fffde3e7f9b9)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 9,
+      "p": 3,
+      "axisMap": "mpn",
+      "child": {
+        "op": "ConcatCols",
+        "left": {"op": "Atom", "ref": "3x3x3@e134de1"},
+        "right": {
+          "op": "Project",
+          "keepN": [0, 1, 2],
+          "keepM": [0, 1, 2],
+          "keepP": [1, 2, 3, 4, 5, 6],
+          "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/rectangular_windows/3x9x32_m608_Q.json.gz,sha256=dcfc13c89c2565ce40879816b3e6255c86e3d30de9dc966f6720fffde3e7f9b9)"}
+  },
+  "n": [3, 9, 35],
+  "m": 671,
+  "hash": "138d3e7a3a89b759279ced2bc4d73de42f2c5f6a07221d69b47b07395200ea4b",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 17446,
+  "has_buds": true,
+  "buds": "49×U⟨1,1,2⟩ + 3×U⟨1,1,3⟩ + 1×U⟨1,1,4⟩ + 1×W⟨1,2,1⟩ + 558×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 1, "3": 3, "2": 49},
+    "V": {"2": 2},
+    "W": {"2": 4}
+  },
+  "projection_margin": 126,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

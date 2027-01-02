@@ -1,0 +1,45 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(KronProduct(2x3x3, 2x3x3), ⟨9,9,4⟩), 9x9x36)",
+  "lineage_compact": "2x3x3 ⊗ 2x3x3→⟨9,9,4⟩ +p 9x9x36",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 9,
+      "m": 9,
+      "p": 4,
+      "axisMap": "mpn",
+      "child": {
+        "op": "KronProduct",
+        "outer": {"op": "Atom", "ref": "2x3x3@497eea7"},
+        "inner": {"op": "Atom", "ref": "2x3x3@497eea7"}
+      }
+    },
+    "right": {"op": "Atom", "ref": "9x9x36@25727b422acc32bd278afd4537a7112d011a955e566e305ffc332cdaa8042335"}
+  },
+  "n": [9, 9, 40],
+  "m": 1825,
+  "hash": "b57a6ca8b35f266cb75d85635024ce9c7d3036165ebe159b5ffe8d336f9f0da8",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 330714,
+  "has_buds": false,
+  "buds": "1825×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {},
+    "V": {},
+    "W": {}
+  },
+  "projection_margin": 28,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

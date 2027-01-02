@@ -1,0 +1,41 @@
+{
+  "lineage_str": "KronProduct(Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x7x7-r75.json,sha256=a5625fac3b9828cd04c3b4ceac62c725c9d21056f1dfd65b0011e60c7a0709c9), OrientAs(Upstream(repo=lclarko/smrt-fmm-schemes,class=ZT,commit=71209681273ca968e1b0903e82f3a3829d11242cbd3ef2d2ba0bde9ed706ec9c,path=schemes/1.2/5x5x7_m127_cr441_cn1516_ZT_reduced.json,sha256=c4bd964c2a313b898f2a1defee4279b4280c1a773f1bc692792ed6440b8f9676), ⟨7,5,5⟩))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x7x7-r75.json,sha256=a5625fac3b9828cd04c3b4ceac62c725c9d21056f1dfd65b0011e60c7a0709c9) ⊗ Upstream(repo=lclarko/smrt-fmm-schemes,class=ZT,commit=71209681273ca968e1b0903e82f3a3829d11242cbd3ef2d2ba0bde9ed706ec9c,path=schemes/1.2/5x5x7_m127_cr441_cn1516_ZT_reduced.json,sha256=c4bd964c2a313b898f2a1defee4279b4280c1a773f1bc692792ed6440b8f9676)→⟨7,5,5⟩",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x7x7-r75.json,sha256=a5625fac3b9828cd04c3b4ceac62c725c9d21056f1dfd65b0011e60c7a0709c9)"},
+    "inner": {
+      "op": "OrientAs",
+      "n": 7,
+      "m": 5,
+      "p": 5,
+      "axisMap": "pnm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=lclarko/smrt-fmm-schemes,class=ZT,commit=71209681273ca968e1b0903e82f3a3829d11242cbd3ef2d2ba0bde9ed706ec9c,path=schemes/1.2/5x5x7_m127_cr441_cn1516_ZT_reduced.json,sha256=c4bd964c2a313b898f2a1defee4279b4280c1a773f1bc692792ed6440b8f9676)"}
+    }
+  },
+  "n": [14, 35, 35],
+  "m": 9525,
+  "hash": "4901fbb316bcdca35780e34f094850c1c47b4268828a21345c0e33238b5ac1dc",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 879454,
+  "zt": false,
+  "has_buds": true,
+  "buds": "522×U⟨1,1,2⟩ + 8×U⟨1,1,4⟩ + 497×V⟨2,1,1⟩ + 71×V⟨3,1,1⟩ + 71×W⟨1,2,1⟩ + 7100×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 8, "2": 522},
+    "V": {"3": 75, "2": 750},
+    "W": {"2": 375}
+  },
+  "projection_margin": 201,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

@@ -1,0 +1,47 @@
+{
+  "lineage_str": "KronProduct(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), OrientAs(5x6x7, ⟨5,7,6⟩))",
+  "lineage_compact": "3x3x7 ∖[||0] ⊗ 5x6x7→⟨5,7,6⟩",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {
+      "op": "Project",
+      "keepN": [0, 1, 2],
+      "keepM": [0, 1, 2],
+      "keepP": [1, 2, 3, 4, 5, 6],
+      "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+    },
+    "inner": {
+      "op": "OrientAs",
+      "n": 5,
+      "m": 7,
+      "p": 6,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "5x6x7@b7666c1"}
+    }
+  },
+  "n": [15, 21, 36],
+  "m": 6000,
+  "hash": "8e85fab724082164e05b8ea2bfa264c9b38f7814f424ec372712e5720b5a52fc",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 770052,
+  "has_buds": true,
+  "buds": "200×U⟨1,1,2⟩ + 40×V⟨2,1,1⟩ + 80×V⟨3,1,1⟩ + 200×W⟨1,2,1⟩ + 4880×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 200},
+    "V": {"3": 80, "2": 80},
+    "W": {"3": 80, "2": 320}
+  },
+  "projection_margin": 0,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

@@ -1,0 +1,47 @@
+{
+  "lineage_str": "KronProduct(OrientAs(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ⟨3,6,3⟩), Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/4x4x11_m129_ZT.json,sha256=59bf034caf45d90a81c52134d723dd3404ca9a0ee1d9780a62e240b7a930b723))",
+  "lineage_compact": "3x3x7 ∖[||0]→⟨3,6,3⟩ ⊗ Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/4x4x11_m129_ZT.json,sha256=59bf034caf45d90a81c52134d723dd3404ca9a0ee1d9780a62e240b7a930b723)",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 6,
+      "p": 3,
+      "axisMap": "mpn",
+      "child": {
+        "op": "Project",
+        "keepN": [0, 1, 2],
+        "keepM": [0, 1, 2],
+        "keepP": [1, 2, 3, 4, 5, 6],
+        "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+      }
+    },
+    "inner": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/4x4x11_m129_ZT.json,sha256=59bf034caf45d90a81c52134d723dd3404ca9a0ee1d9780a62e240b7a930b723)"}
+  },
+  "n": [12, 24, 33],
+  "m": 5160,
+  "hash": "239af00b2ab397d2d141ae2d811324b1171f3b197995814fa04c859bc5f49269",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 440100,
+  "has_buds": true,
+  "buds": "640×U⟨1,1,2⟩ + 40×U⟨1,1,3⟩ + 40×V⟨2,1,1⟩ + 3680×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 40, "2": 640},
+    "V": {"2": 120},
+    "W": {"2": 80}
+  },
+  "projection_margin": 0,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}
