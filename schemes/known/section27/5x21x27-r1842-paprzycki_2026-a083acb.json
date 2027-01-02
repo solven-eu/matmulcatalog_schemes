@@ -1,0 +1,57 @@
+{
+  "lineage_str": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/5x21x27_m1842_Q.json.gz,sha256=ac0f833806da4c63a1dcaa9ee372ff884606556be743160594946cf0afd72205)",
+  "lineage_compact": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/5x21x27_m1842_Q.json.gz,sha256=ac0f833806da4c63a1dcaa9ee372ff884606556be743160594946cf0afd72205)",
+  "lineage": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/5x21x27_m1842_Q.json.gz,sha256=ac0f833806da4c63a1dcaa9ee372ff884606556be743160594946cf0afd72205)"},
+  "n": [5, 21, 27],
+  "m": 1842,
+  "hash": "a083acb4f39c208da48cc89967b5b0a042cba38a6a307434e399d9341a996da7",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 96748,
+  "has_buds": true,
+  "buds": "115×U⟨1,1,2⟩ + 9×U⟨1,1,3⟩ + 7×W⟨1,2,1⟩ + 120×W⟨1,3,1⟩ + 1211×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 9, "2": 115},
+    "V": {},
+    "W": {"3": 120, "2": 8}
+  },
+  "projection_margin": 176,
+  "mergeable_products": 0,
+  "scheme_type": "stub",
+  "commutative": false,
+  "source": "Paprzycki 2026",
+  "year": 2026,
+  "source_paper_url": "https://github.com/compxed/fmm-4x4x6",
+  "source_scheme_url": "https://github.com/compxed/fmm-4x4x6/blob/3116db866f4ee5b93554f8c2a8e1d7f978ef5467/schemes/5x21x27_m1842_Q.json.gz",
+  "original_source_path": "schemes/5x21x27_m1842_Q.json.gz",
+  "upstream_mirror": "https://github.com/solven-eu/fmm-4x4x6",
+  "verified": true,
+  "verification": "exact identity (Verifier.isExactNonCubic) + random matmul spot-check mod a 31-bit prime on the exact coefficients, run by ImportUpstreamSchemeRepos --pin-large on the pinned bytes (sha256 ac0f833806da4c63a1dcaa9ee372ff884606556be743160594946cf0afd72205)",
+  "notes": "Held upstream, not here: pin-only repository (no licence we read as covering its coefficients, so none is copied). The lineage atom pins commit 3116db866f4ee5b93554f8c2a8e1d7f978ef5467 and the sha256 of the raw file; replay fetches it from the origin or the solven-eu mirror fork and refuses any other bytes. Bartosz Paprzycki, A 72-product algorithm for 4 x 4 by 4 x 6 matrix multiplication, 2026, github.com/compxed/fmm-4x4x6 — no licence (pinned only).",
+  "upstream_index": "https://raw.githubusercontent.com/compxed/fmm-4x4x6/3116db866f4ee5b93554f8c2a8e1d7f978ef5467/matmulcatalog-index.json",
+  "upstream_licence": "CC-BY-4.0",
+  "upstream_citation": "Bartosz Paprzycki, Exact matrix multiplication schemes, 2026, https://github.com/compxed/fmm-4x4x6",
+  "upstream_sha256": "ac0f833806da4c63a1dcaa9ee372ff884606556be743160594946cf0afd72205",
+  "upstream_construction": "Column sum of 5x21x3 and 5x21x24.",
+  "upstream_built_from": [
+    "https://github.com/compxed/fmm-4x4x6/blob/8a82da3a216a803c2d2a324e9346e0679e990512/construction/pair_reductions/rebuild.py",
+    "https://github.com/compxed/fmm-4x4x6/blob/8a82da3a216a803c2d2a324e9346e0679e990512/construction/pair_reductions/blocks.json",
+    "https://github.com/compxed/fmm-4x4x6/blob/8a82da3a216a803c2d2a324e9346e0679e990512/construction/pair_reductions/inputs.csv",
+    "https://github.com/compxed/fmm-4x4x6/blob/8a82da3a216a803c2d2a324e9346e0679e990512/construction/pair_reductions/balance.py",
+    "https://github.com/compxed/fmm-4x4x6/blob/8a82da3a216a803c2d2a324e9346e0679e990512/construction/pair_reductions/inner/3x5x21_m233_Q.json.gz",
+    "https://github.com/compxed/fmm-4x4x6/blob/8a82da3a216a803c2d2a324e9346e0679e990512/schemes/5x21x24_m1609_Q.json.gz"
+  ],
+  "upstream_claim": "unknown",
+  "upstream_note": "Input order preserved. Least common denominator 60.",
+  "upstream_contribution": {"published": "2026-12-30", "evidence": "https://github.com/compxed/fmm-4x4x6/blob/8a82da3a216a803c2d2a324e9346e0679e990512/schemes/5x21x27_m1842_Q.json.gz"},
+  "discovery": true,
+  "discovery_note": "Audit 2027-01-01 (compxed/fmm-4x4x6, class Q): dated 2026-12-30 (declared contribution); Perminov's status.json at dcb01b29ebd4 (last before it): ZT/Z/Q = -/-/-. Nothing at most as low is known in our catalog (other sources) or FMM-Lille today."
+}

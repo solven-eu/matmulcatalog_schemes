@@ -1,0 +1,41 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/6x11x12_m521_ZT.json,sha256=f520425ee6b16656777afce81b6d8feddccda7e7e0ca44dd91f1b4fdab45058e), ⟨11,12,6⟩), Upstream(repo=compxed/fmm-4x4x6,class=Z,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/cyclic_cuts/11x12x25_m1990_Z.json.gz,sha256=104cf53b314879b6f155ad4310134f7d13a3771237b034d452a59835bbdfc61c))",
+  "lineage_compact": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/6x11x12_m521_ZT.json,sha256=f520425ee6b16656777afce81b6d8feddccda7e7e0ca44dd91f1b4fdab45058e)→⟨11,12,6⟩ +p Upstream(repo=compxed/fmm-4x4x6,class=Z,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/cyclic_cuts/11x12x25_m1990_Z.json.gz,sha256=104cf53b314879b6f155ad4310134f7d13a3771237b034d452a59835bbdfc61c)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 11,
+      "m": 12,
+      "p": 6,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/6x11x12_m521_ZT.json,sha256=f520425ee6b16656777afce81b6d8feddccda7e7e0ca44dd91f1b4fdab45058e)"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Z,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/cyclic_cuts/11x12x25_m1990_Z.json.gz,sha256=104cf53b314879b6f155ad4310134f7d13a3771237b034d452a59835bbdfc61c)"}
+  },
+  "n": [11, 12, 31],
+  "m": 2511,
+  "hash": "5621fbe352999804134b1fe37bf5ccad12075f116b0add936920363ee6e9dd2b",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 56385,
+  "zt": false,
+  "has_buds": true,
+  "buds": "7×U⟨1,1,12⟩ + 2×U⟨1,1,14⟩ + 41×U⟨1,1,2⟩ + 1×U⟨1,1,3⟩ + 1×U⟨1,1,4⟩ + 1×U⟨1,1,8⟩ + 1×U⟨1,1,9⟩ + 51×V⟨2,1,1⟩ + 2191×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"14": 2, "12": 7, "9": 1, "8": 1, "4": 1, "3": 1, "2": 41},
+    "V": {"11": 8, "10": 1, "8": 3, "2": 54},
+    "W": {"2": 8}
+  },
+  "projection_margin": 165,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}
