@@ -1,0 +1,93 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Recombination(base=2x2x2, allocA=[3, 2], allocB=[6, 6], allocC=[4, 3], leaves=[OrientAs(3x4x6, ⟨3,6,4⟩), OrientAs(Recombination(base=2x4x6, allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨2,6,4⟩), Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), SumInner(2x3x3, 2x3x3)]), ⟨5,7,12⟩), Upstream(repo=compxed/fmm-4x4x6,class=Z,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/cyclic_cuts/5x7x14_m339_Z.json.gz,sha256=1f95f35253626f4895d4599774ec925344ff43aedae2f5903a8e31dff9bfc341))",
+  "lineage_compact": "R[2x2x2; 3,2 | 6,6 | 4,3]→⟨5,7,12⟩ +p Upstream(repo=compxed/fmm-4x4x6,class=Z,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/cyclic_cuts/5x7x14_m339_Z.json.gz,sha256=1f95f35253626f4895d4599774ec925344ff43aedae2f5903a8e31dff9bfc341)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 5,
+      "m": 7,
+      "p": 12,
+      "axisMap": "npm",
+      "child": {
+        "op": "Recombination",
+        "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
+        "allocA": [3, 2],
+        "allocB": [6, 6],
+        "allocC": [4, 3],
+        "leaves": [
+          {
+            "op": "OrientAs",
+            "n": 3,
+            "m": 6,
+            "p": 4,
+            "axisMap": "npm",
+            "child": {"op": "Atom", "ref": "3x4x6@c197868"}
+          },
+          {
+            "op": "OrientAs",
+            "n": 2,
+            "m": 6,
+            "p": 4,
+            "axisMap": "npm",
+            "child": {
+              "op": "Recombination",
+              "base": {"op": "Atom", "ref": "2x4x6@bddc04d"},
+              "allocA": [1, 1],
+              "allocB": [1, 1, 1, 1],
+              "allocC": [1, 1, 1, 1, 1, 1],
+              "leaves": [
+                {"op": "Atom", "ref": "naive-1x1x1"}
+              ]
+            }
+          },
+          {
+            "op": "Project",
+            "keepN": [0, 1, 2],
+            "keepM": [1, 2, 3, 4, 5, 6],
+            "keepP": [0, 1, 2],
+            "child": {
+              "op": "OrientAs",
+              "n": 3,
+              "m": 7,
+              "p": 3,
+              "axisMap": "mpn",
+              "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+            }
+          },
+          {
+            "op": "SumInner",
+            "left": {"op": "Atom", "ref": "2x3x3@497eea7"},
+            "right": {"op": "Atom", "ref": "2x3x3@497eea7"}
+          }
+        ]
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Z,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/cyclic_cuts/5x7x14_m339_Z.json.gz,sha256=1f95f35253626f4895d4599774ec925344ff43aedae2f5903a8e31dff9bfc341)"}
+  },
+  "n": [5, 7, 26],
+  "m": 635,
+  "hash": "44c9f070d215eb3200c940076dd0f77086544c9f5d66ff246a88a0182326b529",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 11016,
+  "has_buds": true,
+  "buds": "39×U⟨1,1,2⟩ + 5×U⟨1,1,3⟩ + 5×U⟨1,1,4⟩ + 4×W⟨1,2,1⟩ + 514×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 5, "3": 5, "2": 39},
+    "V": {},
+    "W": {"2": 4}
+  },
+  "projection_margin": 63,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}
