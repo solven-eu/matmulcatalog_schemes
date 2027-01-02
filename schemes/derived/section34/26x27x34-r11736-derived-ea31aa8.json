@@ -1,0 +1,48 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(8x26x27, ⟨26,27,8⟩), OrientAs(Upstream(repo=gsidebottom/mat_mul,class=Q,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=large/26x26x27_8437_rational/26x26x27_m8437_Q.json.gz,sha256=ff8b39441343bd55593e3bb26e8e56cd1c8b18493f4275833b196145d508e463), ⟨26,27,26⟩))",
+  "lineage_compact": "8x26x27→⟨26,27,8⟩ +p Upstream(repo=gsidebottom/mat_mul,class=Q,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=large/26x26x27_8437_rational/26x26x27_m8437_Q.json.gz,sha256=ff8b39441343bd55593e3bb26e8e56cd1c8b18493f4275833b196145d508e463)→⟨26,27,26⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 26,
+      "m": 27,
+      "p": 8,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "8x26x27@9b4648673c90865d1cf4e51af682a54b69eff113e003b8d9547c363d63dc7f10"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 26,
+      "m": 27,
+      "p": 26,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=gsidebottom/mat_mul,class=Q,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=large/26x26x27_8437_rational/26x26x27_m8437_Q.json.gz,sha256=ff8b39441343bd55593e3bb26e8e56cd1c8b18493f4275833b196145d508e463)"}
+    }
+  },
+  "n": [26, 27, 34],
+  "m": 11736,
+  "hash": "ea31aa86e5abd61185ccb7f1bf8147e707564d68d640646b5f5334d21e04b6b6",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 1137378,
+  "has_buds": true,
+  "buds": "184×U⟨1,1,2⟩ + 1×V⟨12,1,1⟩ + 26×V⟨13,1,1⟩ + 156×V⟨2,1,1⟩ + 153×W⟨1,2,1⟩ + 10400×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 184},
+    "V": {"13": 26, "12": 1, "2": 180},
+    "W": {"3": 11, "2": 528}
+  },
+  "projection_margin": 120,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

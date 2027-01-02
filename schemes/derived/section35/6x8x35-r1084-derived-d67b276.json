@@ -1,0 +1,59 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(ConcatCols(OrientAs(3x3x6, ⟨3,6,3⟩), OrientAs(3x5x6, ⟨3,6,5⟩)), ⟨6,8,3⟩), Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/rectangular_windows/6x8x32_m976_Q.json.gz,sha256=9f43725e15e49dc154d1937979fc3738a6f882fabfda221612a0e176e3af7220))",
+  "lineage_compact": "3x3x6→⟨3,6,3⟩ +p 3x5x6→⟨3,6,5⟩→⟨6,8,3⟩ +p Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/rectangular_windows/6x8x32_m976_Q.json.gz,sha256=9f43725e15e49dc154d1937979fc3738a6f882fabfda221612a0e176e3af7220)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 6,
+      "m": 8,
+      "p": 3,
+      "axisMap": "mpn",
+      "child": {
+        "op": "ConcatCols",
+        "left": {
+          "op": "OrientAs",
+          "n": 3,
+          "m": 6,
+          "p": 3,
+          "axisMap": "mpn",
+          "child": {"op": "Atom", "ref": "3x3x6@d246191"}
+        },
+        "right": {
+          "op": "OrientAs",
+          "n": 3,
+          "m": 6,
+          "p": 5,
+          "axisMap": "npm",
+          "child": {"op": "Atom", "ref": "3x5x6@14be9c3"}
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/rectangular_windows/6x8x32_m976_Q.json.gz,sha256=9f43725e15e49dc154d1937979fc3738a6f882fabfda221612a0e176e3af7220)"}
+  },
+  "n": [6, 8, 35],
+  "m": 1084,
+  "hash": "d67b2769a9a6210a3d8d99ff10d1bae8cb37cc695b48e3a2cfeebb8880d6f2d6",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 45461,
+  "has_buds": true,
+  "buds": "46×U⟨1,1,2⟩ + 2×U⟨1,1,3⟩ + 8×V⟨2,1,1⟩ + 970×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 2, "2": 46},
+    "V": {"2": 8},
+    "W": {}
+  },
+  "projection_margin": 59,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

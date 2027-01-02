@@ -1,0 +1,41 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=b144891d1636c1e5cbe978a23f5173da71d81d8a,path=schemes/window_derivatives/3x14x25_m750_Q.json.gz,sha256=736de4e2c6c98bd1c83b6ab9b81f88ea8726ac3ec184e6117e7ac2488aee6adf), ⟨14,25,3⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r19/14x25x32-r6221.json,sha256=889bb799caa8a68df2f5bae3ffd3f6964c529b6159e40f6948779307bf79798d))",
+  "lineage_compact": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=b144891d1636c1e5cbe978a23f5173da71d81d8a,path=schemes/window_derivatives/3x14x25_m750_Q.json.gz,sha256=736de4e2c6c98bd1c83b6ab9b81f88ea8726ac3ec184e6117e7ac2488aee6adf)→⟨14,25,3⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r19/14x25x32-r6221.json,sha256=889bb799caa8a68df2f5bae3ffd3f6964c529b6159e40f6948779307bf79798d)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 14,
+      "m": 25,
+      "p": 3,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=b144891d1636c1e5cbe978a23f5173da71d81d8a,path=schemes/window_derivatives/3x14x25_m750_Q.json.gz,sha256=736de4e2c6c98bd1c83b6ab9b81f88ea8726ac3ec184e6117e7ac2488aee6adf)"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r19/14x25x32-r6221.json,sha256=889bb799caa8a68df2f5bae3ffd3f6964c529b6159e40f6948779307bf79798d)"}
+  },
+  "n": [14, 25, 35],
+  "m": 6971,
+  "hash": "8bccaf2f70d388c8974d33a01a18078da656c3b8c461b864f789703ded7eddce",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 873501,
+  "has_buds": true,
+  "buds": "198×U⟨1,1,2⟩ + 1×U⟨1,1,3⟩ + 9×U⟨1,1,4⟩ + 1×U⟨1,1,8⟩ + 80×V⟨2,1,1⟩ + 5×V⟨4,1,1⟩ + 408×W⟨1,2,1⟩ + 11×W⟨1,3,1⟩ + 5×W⟨1,4,1⟩ + 5479×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"8": 1, "4": 9, "3": 1, "2": 198},
+    "V": {"4": 5, "2": 143},
+    "W": {"4": 6, "3": 27, "2": 542}
+  },
+  "projection_margin": 172,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

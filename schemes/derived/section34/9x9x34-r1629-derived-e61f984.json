@@ -1,0 +1,41 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x9x9-r121.json,sha256=ed24ade345330e136c225c9e26baad258b709701e76e7b7422525b9cb51e1015), ⟨9,9,2⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/9x9x32-r1508.json,sha256=c4743029d65a64f8142729fd8d5b91d576759c0dc6e5cfe7cfa7ea46c8377861))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x9x9-r121.json,sha256=ed24ade345330e136c225c9e26baad258b709701e76e7b7422525b9cb51e1015)→⟨9,9,2⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/9x9x32-r1508.json,sha256=c4743029d65a64f8142729fd8d5b91d576759c0dc6e5cfe7cfa7ea46c8377861)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 9,
+      "m": 9,
+      "p": 2,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x9x9-r121.json,sha256=ed24ade345330e136c225c9e26baad258b709701e76e7b7422525b9cb51e1015)"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/9x9x32-r1508.json,sha256=c4743029d65a64f8142729fd8d5b91d576759c0dc6e5cfe7cfa7ea46c8377861)"}
+  },
+  "n": [9, 9, 34],
+  "m": 1629,
+  "hash": "e61f984ad2aa8f7a6c66de7e1ee0dc4e9345c3f2bad85a5ffe3d53e4808ffadd",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 229406,
+  "has_buds": true,
+  "buds": "23×U⟨1,1,2⟩ + 23×V⟨2,1,1⟩ + 1537×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 23},
+    "V": {"3": 23},
+    "W": {}
+  },
+  "projection_margin": 40,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}
