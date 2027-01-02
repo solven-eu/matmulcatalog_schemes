@@ -1,0 +1,41 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/8x22x24-r2488.json,sha256=14c964cb5eecdf8a736dba724d512fa3379a34433e6cff056163ca34870d036f), ⟨22,24,8⟩), Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/frames/22x24x24_m6282_Q.json.gz,sha256=13e44d9d83fd0e03caa0490cadfad35b75db45dda4d27009aef084f5d9f05b24))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/8x22x24-r2488.json,sha256=14c964cb5eecdf8a736dba724d512fa3379a34433e6cff056163ca34870d036f)→⟨22,24,8⟩ +p Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/frames/22x24x24_m6282_Q.json.gz,sha256=13e44d9d83fd0e03caa0490cadfad35b75db45dda4d27009aef084f5d9f05b24)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 22,
+      "m": 24,
+      "p": 8,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r15/8x22x24-r2488.json,sha256=14c964cb5eecdf8a736dba724d512fa3379a34433e6cff056163ca34870d036f)"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/frames/22x24x24_m6282_Q.json.gz,sha256=13e44d9d83fd0e03caa0490cadfad35b75db45dda4d27009aef084f5d9f05b24)"}
+  },
+  "n": [22, 24, 32],
+  "m": 8770,
+  "hash": "cf31475f97bf637016b1e2697dfee2bc3abacd72b5b0f0c186e9178f445a3c6d",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 867839,
+  "has_buds": true,
+  "buds": "366×U⟨1,1,2⟩ + 131×V⟨2,1,1⟩ + 194×W⟨1,2,1⟩ + 7388×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 366},
+    "V": {"2": 349},
+    "W": {"2": 413}
+  },
+  "projection_margin": 96,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

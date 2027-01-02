@@ -1,0 +1,68 @@
+{
+  "lineage_str": "MergeShared(saves=1, Recombination(base=4x4x4, allocA=[3, 3, 3, 4], allocB=[4, 3, 3, 3], allocC=[3, 4, 3, 4], leaves=[3x3x3, 3x3x4, Transpose(3x3x4, perm=\"ABC->BCA\"), 3x4x4, Transpose(3x4x4, perm=\"ABC->BCA\"), Transpose(3x4x4, perm=\"ABC->CAB\"), Transpose(3x3x4, perm=\"ABC->CAB\"), 4x4x4]))",
+  "lineage_compact": "R[4x4x4; 3,3,3,4 | 4,3,3,3 | 3,4,3,4]^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [267],
+    "mod": 2,
+    "groups": [],
+    "child": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "4x4x4@258e5b742a965bc136b44e611764442f715fc56d62753327fe64069757bdb62d"},
+      "allocA": [3, 3, 3, 4],
+      "allocB": [4, 3, 3, 3],
+      "allocC": [3, 4, 3, 4],
+      "leaves": [
+        {"op": "Atom", "ref": "3x3x3@e134de1"},
+        {"op": "Atom", "ref": "3x3x4@718d01f"},
+        {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "3x3x4@718d01f"}
+        },
+        {"op": "Atom", "ref": "3x4x4@4b631ff"},
+        {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "3x4x4@4b631ff"}
+        },
+        {
+          "op": "Transpose",
+          "perm": "ABC->CAB",
+          "child": {"op": "Atom", "ref": "3x4x4@4b631ff"}
+        },
+        {
+          "op": "Transpose",
+          "perm": "ABC->CAB",
+          "child": {"op": "Atom", "ref": "3x3x4@718d01f"}
+        },
+        {"op": "Atom", "ref": "4x4x4@258e5b7"}
+      ]
+    }
+  },
+  "n": [13, 13, 14],
+  "m": 1506,
+  "hash": "d0f2ff59944989986967ed778e577ca4117b3feb9a01a1c7d9cb86de9dae2515",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "additions": 29555,
+  "has_buds": true,
+  "buds": "102×U⟨1,1,2⟩ + 15×U⟨1,1,3⟩ + 3×U⟨1,1,4⟩ + 1×U⟨1,1,6⟩ + 23×V⟨2,1,1⟩ + 7×V⟨3,1,1⟩ + 45×W⟨1,2,1⟩ + 3×W⟨1,3,1⟩ + 2×W⟨1,4,1⟩ + 1065×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"6": 1, "4": 3, "3": 15, "2": 102},
+    "V": {"5": 1, "4": 3, "3": 13, "2": 54},
+    "W": {"5": 1, "4": 6, "3": 11, "2": 87}
+  },
+  "projection_margin": 100,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}
