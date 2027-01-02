@@ -1,0 +1,41 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x15x28-r1080.json,sha256=ec487583c970878348e321ea7a678f91debca8e69d4e889e93d22c823a2bfdcd), ⟨4,28,15⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x28x29-r1950.json,sha256=d6177c54495d75384d21a1040229a0844eb97e1135f9f414e3b264c1a49b8213))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x15x28-r1080.json,sha256=ec487583c970878348e321ea7a678f91debca8e69d4e889e93d22c823a2bfdcd)→⟨4,28,15⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x28x29-r1950.json,sha256=d6177c54495d75384d21a1040229a0844eb97e1135f9f414e3b264c1a49b8213)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 4,
+      "m": 28,
+      "p": 15,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x15x28-r1080.json,sha256=ec487583c970878348e321ea7a678f91debca8e69d4e889e93d22c823a2bfdcd)"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x28x29-r1950.json,sha256=d6177c54495d75384d21a1040229a0844eb97e1135f9f414e3b264c1a49b8213)"}
+  },
+  "n": [4, 28, 44],
+  "m": 3030,
+  "hash": "da79effa42cc2ed1f1e4683526886662f54e3dc7a6142177eccb2cac131273c9",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 1024503,
+  "has_buds": true,
+  "buds": "46×U⟨1,1,2⟩ + 3×V⟨2,1,1⟩ + 73×W⟨1,2,1⟩ + 2786×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 46},
+    "V": {"2": 3},
+    "W": {"2": 96}
+  },
+  "projection_margin": 310,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-02"},
+  "scheme_type": "stub"
+}

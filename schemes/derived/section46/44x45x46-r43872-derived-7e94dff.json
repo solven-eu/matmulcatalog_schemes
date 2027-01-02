@@ -1,0 +1,48 @@
+{
+  "lineage_str": "KronProduct(OrientAs(2x4x5, ⟨4,5,2⟩), OrientAs(Upstream(repo=gsidebottom/mat_mul,class=Q,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=products/9x11x23_1371_dyadic/9x11x23_m1371.json.gz,sha256=3f01d24635f242bf4f55cb24b944e8afd748728e8bea605e4f215c0e86251757), ⟨11,9,23⟩))",
+  "lineage_compact": "2x4x5→⟨4,5,2⟩ ⊗ Upstream(repo=gsidebottom/mat_mul,class=Q,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=products/9x11x23_1371_dyadic/9x11x23_m1371.json.gz,sha256=3f01d24635f242bf4f55cb24b944e8afd748728e8bea605e4f215c0e86251757)→⟨11,9,23⟩",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {
+      "op": "OrientAs",
+      "n": 4,
+      "m": 5,
+      "p": 2,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "2x4x5@6216e15"}
+    },
+    "inner": {
+      "op": "OrientAs",
+      "n": 11,
+      "m": 9,
+      "p": 23,
+      "axisMap": "mnp",
+      "child": {"op": "Atom", "ref": "Upstream(repo=gsidebottom/mat_mul,class=Q,commit=a39a5b6cb900de9a6f461277a1b99b5418b37bcd,path=products/9x11x23_1371_dyadic/9x11x23_m1371.json.gz,sha256=3f01d24635f242bf4f55cb24b944e8afd748728e8bea605e4f215c0e86251757)"}
+    }
+  },
+  "n": [44, 45, 46],
+  "m": 43872,
+  "hash": "7e94dff780c7463dfe61a38e6ffb37fede392e79ace88948488ac4febedd4994",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 23026052,
+  "has_buds": true,
+  "buds": "480×U⟨1,1,2⟩ + 256×V⟨2,1,1⟩ + 64×V⟨3,1,1⟩ + 128×W⟨1,2,1⟩ + 41952×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 480},
+    "V": {"3": 64, "2": 256},
+    "W": {"2": 256}
+  },
+  "projection_margin": 64,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-02"},
+  "scheme_type": "stub"
+}

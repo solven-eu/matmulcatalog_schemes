@@ -1,0 +1,34 @@
+{
+  "lineage_str": "ConcatCols(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/5x16x23-r1193.json,sha256=8279d2cd4b59e75380358524679151135e9f5e778276d269d03ad3838fea8732), Upstream(repo=compxed/fmm-4x4x6,class=Z,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/paired_blocks/5x16x24_m1239_Z.json.gz,sha256=8ce2ea465ae36323cac7aef02bcbd4290b8b876068c05e91f07fb3d9cab2a645))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/5x16x23-r1193.json,sha256=8279d2cd4b59e75380358524679151135e9f5e778276d269d03ad3838fea8732) +p Upstream(repo=compxed/fmm-4x4x6,class=Z,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/paired_blocks/5x16x24_m1239_Z.json.gz,sha256=8ce2ea465ae36323cac7aef02bcbd4290b8b876068c05e91f07fb3d9cab2a645)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r14/5x16x23-r1193.json,sha256=8279d2cd4b59e75380358524679151135e9f5e778276d269d03ad3838fea8732)"},
+    "right": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Z,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/paired_blocks/5x16x24_m1239_Z.json.gz,sha256=8ce2ea465ae36323cac7aef02bcbd4290b8b876068c05e91f07fb3d9cab2a645)"}
+  },
+  "n": [5, 16, 47],
+  "m": 2432,
+  "hash": "c7bf0883f750eb03166b5430b117c71ec0287c29218d701e4716c12147ca60c7",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 90591,
+  "has_buds": true,
+  "buds": "152×U⟨1,1,2⟩ + 23×U⟨1,1,3⟩ + 15×U⟨1,1,4⟩ + 4×U⟨1,1,5⟩ + 4×W⟨1,2,1⟩ + 1971×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"5": 4, "4": 15, "3": 23, "2": 152},
+    "V": {},
+    "W": {"2": 10}
+  },
+  "projection_margin": 227,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-02"},
+  "scheme_type": "stub"
+}

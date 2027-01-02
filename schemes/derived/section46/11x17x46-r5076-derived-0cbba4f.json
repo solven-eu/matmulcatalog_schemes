@@ -1,0 +1,34 @@
+{
+  "lineage_str": "ConcatCols(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r16/11x17x18-r1971.json,sha256=f3388ecb443ed7eeee7de4cd0320ccaf03a96dce2b5121810da2fc8b500611f0), Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=b144891d1636c1e5cbe978a23f5173da71d81d8a,path=schemes/balanced/11x17x28_m3105_Q.json.gz,sha256=b2a75380789e5ccb4521162a79f6b4459f3f9c6bfdb5478009342ef11d8a2d45))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r16/11x17x18-r1971.json,sha256=f3388ecb443ed7eeee7de4cd0320ccaf03a96dce2b5121810da2fc8b500611f0) +p Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=b144891d1636c1e5cbe978a23f5173da71d81d8a,path=schemes/balanced/11x17x28_m3105_Q.json.gz,sha256=b2a75380789e5ccb4521162a79f6b4459f3f9c6bfdb5478009342ef11d8a2d45)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r16/11x17x18-r1971.json,sha256=f3388ecb443ed7eeee7de4cd0320ccaf03a96dce2b5121810da2fc8b500611f0)"},
+    "right": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=b144891d1636c1e5cbe978a23f5173da71d81d8a,path=schemes/balanced/11x17x28_m3105_Q.json.gz,sha256=b2a75380789e5ccb4521162a79f6b4459f3f9c6bfdb5478009342ef11d8a2d45)"}
+  },
+  "n": [11, 17, 46],
+  "m": 5076,
+  "hash": "0cbba4f8a0fbd07d6a38923781f5dc75628317d6d9589af1ca0ac9dbc22187c3",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 420338,
+  "has_buds": true,
+  "buds": "140×U⟨1,1,2⟩ + 8×U⟨1,1,3⟩ + 1×U⟨1,1,4⟩ + 2×U⟨1,1,5⟩ + 63×V⟨2,1,1⟩ + 34×W⟨1,2,1⟩ + 4564×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"5": 2, "4": 1, "3": 8, "2": 140},
+    "V": {"3": 2, "2": 93},
+    "W": {"2": 107}
+  },
+  "projection_margin": 57,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-02"},
+  "scheme_type": "stub"
+}

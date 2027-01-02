@@ -1,0 +1,59 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Recombination(base=2x3x3, allocA=[6, 5], allocB=[3, 3, 3], allocC=[3, 3, 3], leaves=[Transpose(3x3x5, perm=\"ABC->CAB\"), Transpose(3x3x6, perm=\"ABC->CAB\")]), ⟨9,9,11⟩), 9x9x36)",
+  "lineage_compact": "R[2x3x3; 6,5 | 3,3,3 | 3,3,3]→⟨9,9,11⟩ +p 9x9x36",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 9,
+      "m": 9,
+      "p": 11,
+      "axisMap": "mpn",
+      "child": {
+        "op": "Recombination",
+        "base": {"op": "Atom", "ref": "2x3x3@497eea7516980c20e35ba6344c58711a9e9a68af3f51f6e7558b469c5cd104a9"},
+        "allocA": [6, 5],
+        "allocB": [3, 3, 3],
+        "allocC": [3, 3, 3],
+        "leaves": [
+          {
+            "op": "Transpose",
+            "perm": "ABC->CAB",
+            "child": {"op": "Atom", "ref": "3x3x5@3895b40"}
+          },
+          {
+            "op": "Transpose",
+            "perm": "ABC->CAB",
+            "child": {"op": "Atom", "ref": "3x3x6@d246191"}
+          }
+        ]
+      }
+    },
+    "right": {"op": "Atom", "ref": "9x9x36@25727b422acc32bd278afd4537a7112d011a955e566e305ffc332cdaa8042335"}
+  },
+  "n": [9, 9, 47],
+  "m": 2176,
+  "hash": "11c9c38a562126941ceadea85ec9b9ce52be71b35fa1708147b69bd7ea90c508",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 348185,
+  "has_buds": true,
+  "buds": "18×U⟨1,1,2⟩ + 12×V⟨2,1,1⟩ + 2116×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 18},
+    "V": {"2": 12},
+    "W": {}
+  },
+  "projection_margin": 24,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-02"},
+  "scheme_type": "stub"
+}

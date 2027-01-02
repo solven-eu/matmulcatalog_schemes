@@ -1,0 +1,40 @@
+{
+  "lineage_str": "ConcatCols(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), 3x3x36)",
+  "lineage_compact": "3x3x7 ∖[||0] +p 3x3x36",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "Project",
+      "keepN": [0, 1, 2],
+      "keepM": [0, 1, 2],
+      "keepP": [1, 2, 3, 4, 5, 6],
+      "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+    },
+    "right": {"op": "Atom", "ref": "3x3x36@1b0e97d5f30c05bd4a14845b703df3198c6713d078b5b30e25976331891cc712"}
+  },
+  "n": [3, 3, 42],
+  "m": 280,
+  "hash": "dbea71447263be1a4f3bd7a0fc3612c12208fb51d1fd5210b08997e81be5c76d",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 6034,
+  "has_buds": true,
+  "buds": "40×U⟨1,1,7⟩",
+  "bud_classes": {
+    "U": {"7": 40},
+    "V": {},
+    "W": {}
+  },
+  "projection_margin": 0,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-02"},
+  "scheme_type": "stub"
+}

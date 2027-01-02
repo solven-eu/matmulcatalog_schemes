@@ -1,0 +1,48 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/2x21x31-r895.json,sha256=ccaf69b61f297eb252f680f3eb23f1ebc44c16bb18835617740ee278ce7abaed), ⟨2,31,21⟩), OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/2x22x31-r938.json,sha256=b2d5192ebe1037b10c317902d11bae96140ec31a01ddfeda3500fee706a37e89), ⟨2,31,22⟩))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/2x21x31-r895.json,sha256=ccaf69b61f297eb252f680f3eb23f1ebc44c16bb18835617740ee278ce7abaed)→⟨2,31,21⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/2x22x31-r938.json,sha256=b2d5192ebe1037b10c317902d11bae96140ec31a01ddfeda3500fee706a37e89)→⟨2,31,22⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 2,
+      "m": 31,
+      "p": 21,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/2x21x31-r895.json,sha256=ccaf69b61f297eb252f680f3eb23f1ebc44c16bb18835617740ee278ce7abaed)"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 2,
+      "m": 31,
+      "p": 22,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/2x22x31-r938.json,sha256=b2d5192ebe1037b10c317902d11bae96140ec31a01ddfeda3500fee706a37e89)"}
+    }
+  },
+  "n": [2, 31, 43],
+  "m": 1833,
+  "hash": "909edfb0155d88c376d7ac37f105d5f0bb67ae087068fd8b8b46cf15ad0f0fb6",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 1061136,
+  "has_buds": true,
+  "buds": "50×U⟨1,1,2⟩ + 1733×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 50},
+    "V": {},
+    "W": {"2": 1}
+  },
+  "projection_margin": 500,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-02"},
+  "scheme_type": "stub"
+}

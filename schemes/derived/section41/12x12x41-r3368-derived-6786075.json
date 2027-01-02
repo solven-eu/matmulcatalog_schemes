@@ -1,0 +1,90 @@
+{
+  "lineage_str": "ConcatCols(Recombination(base=2x2x2, allocA=[6, 6], allocB=[6, 6], allocC=[3, 2], leaves=[ConcatRows(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2])), OrientAs(Recombination(base=2x6x6, allocA=[1, 1], allocB=[1, 1, 1, 1, 1, 1], allocC=[1, 1, 1, 1, 1, 1], leaves=[naive-1x1x1]), ⟨6,6,2⟩)]), 12x12x36)",
+  "lineage_compact": "R[2x2x2; 6,6 | 6,6 | 3,2] +p 12x12x36",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "2x2x2@db11bcc4da826cf2e0d8e7e0a7ef11f01fc44307aafed61c661c610ad0bcd897"},
+      "allocA": [6, 6],
+      "allocB": [6, 6],
+      "allocC": [3, 2],
+      "leaves": [
+        {
+          "op": "ConcatRows",
+          "top": {
+            "op": "Project",
+            "keepN": [0, 1, 2],
+            "keepM": [1, 2, 3, 4, 5, 6],
+            "keepP": [0, 1, 2],
+            "child": {
+              "op": "OrientAs",
+              "n": 3,
+              "m": 7,
+              "p": 3,
+              "axisMap": "mpn",
+              "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+            }
+          },
+          "bottom": {
+            "op": "Project",
+            "keepN": [0, 1, 2],
+            "keepM": [1, 2, 3, 4, 5, 6],
+            "keepP": [0, 1, 2],
+            "child": {
+              "op": "OrientAs",
+              "n": 3,
+              "m": 7,
+              "p": 3,
+              "axisMap": "mpn",
+              "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+            }
+          }
+        },
+        {
+          "op": "OrientAs",
+          "n": 6,
+          "m": 6,
+          "p": 2,
+          "axisMap": "mpn",
+          "child": {
+            "op": "Recombination",
+            "base": {"op": "Atom", "ref": "2x6x6@5791b427f07f2e6988005a43cd1fe33f5cacdbad2a76b85a75c354a075455f3f"},
+            "allocA": [1, 1],
+            "allocB": [1, 1, 1, 1, 1, 1],
+            "allocC": [1, 1, 1, 1, 1, 1],
+            "leaves": [
+              {"op": "Atom", "ref": "naive-1x1x1"}
+            ]
+          }
+        }
+      ]
+    },
+    "right": {"op": "Atom", "ref": "12x12x36@ece084cf76b839857a6825db0b68a8edf46ec4fe0bbee607916643663068dafb"}
+  },
+  "n": [12, 12, 41],
+  "m": 3368,
+  "hash": "67860759a3d1ea899737265b205de2e15ac3cf1447bb6059d0f480975c1691ec",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 372003,
+  "has_buds": true,
+  "buds": "163×V⟨2,1,1⟩ + 6×W⟨1,2,1⟩ + 3030×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {},
+    "V": {"2": 163},
+    "W": {"2": 6}
+  },
+  "projection_margin": 47,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-02"},
+  "scheme_type": "stub"
+}

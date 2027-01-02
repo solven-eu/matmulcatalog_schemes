@@ -1,0 +1,41 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=heht24-cyber/fmm-oblique-records,class=Q,commit=8822c8e8dcb56e1a53a3cdc243ba14bba4d840bd,path=schemes_large/17x18x19_m3133_Q.json.gz,sha256=61b4019151d64272f866cb13d1e0c2df198e7e82a863e1640cd8bd2b3114190c), ⟨17,19,18⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r17/17x19x30-r5362.json,sha256=2f1762152cc52474d41d97c778b5371d6197d58ad3060812a68b163222aab8de))",
+  "lineage_compact": "Upstream(repo=heht24-cyber/fmm-oblique-records,class=Q,commit=8822c8e8dcb56e1a53a3cdc243ba14bba4d840bd,path=schemes_large/17x18x19_m3133_Q.json.gz,sha256=61b4019151d64272f866cb13d1e0c2df198e7e82a863e1640cd8bd2b3114190c)→⟨17,19,18⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r17/17x19x30-r5362.json,sha256=2f1762152cc52474d41d97c778b5371d6197d58ad3060812a68b163222aab8de)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 17,
+      "m": 19,
+      "p": 18,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=heht24-cyber/fmm-oblique-records,class=Q,commit=8822c8e8dcb56e1a53a3cdc243ba14bba4d840bd,path=schemes_large/17x18x19_m3133_Q.json.gz,sha256=61b4019151d64272f866cb13d1e0c2df198e7e82a863e1640cd8bd2b3114190c)"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r17/17x19x30-r5362.json,sha256=2f1762152cc52474d41d97c778b5371d6197d58ad3060812a68b163222aab8de)"}
+  },
+  "n": [17, 19, 48],
+  "m": 8495,
+  "hash": "e3ab71fe60bce10cda91e87c15482a3329d6a95b3521c4d04b96472bfffa9f60",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 1374673,
+  "has_buds": true,
+  "buds": "229×U⟨1,1,2⟩ + 58×U⟨1,1,3⟩ + 1×U⟨1,1,4⟩ + 1×U⟨1,1,5⟩ + 17×U⟨1,1,9⟩ + 212×V⟨2,1,1⟩ + 4×V⟨3,1,1⟩ + 1×V⟨4,1,1⟩ + 221×W⟨1,2,1⟩ + 6×W⟨1,3,1⟩ + 6801×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"9": 17, "5": 1, "4": 1, "3": 58, "2": 229},
+    "V": {"4": 2, "3": 22, "2": 291},
+    "W": {"3": 6, "2": 560}
+  },
+  "projection_margin": 180,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-02"},
+  "scheme_type": "stub"
+}
