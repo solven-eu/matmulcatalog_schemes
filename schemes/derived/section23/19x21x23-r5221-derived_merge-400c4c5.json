@@ -1,0 +1,131 @@
+{
+  "lineage_str": "MergeShared(saves=4, MergeShared(saves=4, Recombination(base=4x4x4, allocA=[4, 5, 5, 5], allocB=[5, 6, 5, 5], allocC=[5, 6, 6, 6], leaves=[4x5x5, 5x6x6, 5x5x6, 5x5x5, 4x6x6, Transpose(5x5x6, perm=\"ABC->BCA\"), 4x5x6, Transpose(4x5x6, perm=\"ABC->ACB\")])))",
+  "lineage_compact": "R[4x4x4; 4,5,5,5 | 5,6,5,5 | 5,6,6,6]^merge^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [],
+    "mod": 2,
+    "groups": [
+      {
+        "axis": "U",
+        "products": [195, 2268, 2398, 2748],
+        "scale": [1, 1, 1, 1],
+        "basisV": [195, 2268, 2748],
+        "basisW": [195, 2268, 2398, 2748],
+        "coefV": [
+          [1, 0, 0],
+          [0, 1, 0],
+          [0, 0, 1]
+        ],
+        "coefW": [
+          [1, 0, 1, 0],
+          [0, 1, 1, 0],
+          [0, 0, 0, 1]
+        ]
+      },
+      {
+        "axis": "U",
+        "products": [887, 1017, 1140],
+        "scale": [1, 1, 1],
+        "basisV": [887, 1017, 1140],
+        "basisW": [887, 1140],
+        "coefV": [
+          [1, 1, 0],
+          [0, 0, 1]
+        ],
+        "coefW": [
+          [1, 0],
+          [0, 1]
+        ]
+      },
+      {
+        "axis": "U",
+        "products": [908, 1038, 1094],
+        "scale": [1, 1, 1],
+        "basisV": [908, 1038, 1094],
+        "basisW": [908, 1094],
+        "coefV": [
+          [1, 1, 0],
+          [0, 0, 1]
+        ],
+        "coefW": [
+          [1, 0],
+          [0, 1]
+        ]
+      },
+      {
+        "axis": "U",
+        "products": [1788, 2028, 4864, 4994],
+        "scale": [1, 1, 1, 1],
+        "basisV": [1788, 2028, 4864],
+        "basisW": [1788, 2028, 4864, 4994],
+        "coefV": [
+          [1, 0, 0],
+          [0, 1, 0],
+          [0, 0, 1]
+        ],
+        "coefW": [
+          [1, 0, 0, 1],
+          [0, 1, 0, 1],
+          [0, 0, 1, 0]
+        ]
+      }
+    ],
+    "child": {
+      "op": "MergeShared",
+      "drop": [240, 277, 612, 649],
+      "mod": 2,
+      "groups": [],
+      "child": {
+        "op": "Recombination",
+        "base": {"op": "Atom", "ref": "4x4x4@258e5b742a965bc136b44e611764442f715fc56d62753327fe64069757bdb62d"},
+        "allocA": [4, 5, 5, 5],
+        "allocB": [5, 6, 5, 5],
+        "allocC": [5, 6, 6, 6],
+        "leaves": [
+          {"op": "Atom", "ref": "4x5x5@d3a75ba"},
+          {"op": "Atom", "ref": "5x6x6@653ce4e"},
+          {"op": "Atom", "ref": "5x5x6@3420f61"},
+          {"op": "Atom", "ref": "5x5x5@9728dd0"},
+          {"op": "Atom", "ref": "4x6x6@80c5f5aca4e82bc6e6503e8da7ad31155b067b68ced2ee19cd5e1b07a9657303"},
+          {
+            "op": "Transpose",
+            "perm": "ABC->BCA",
+            "child": {"op": "Atom", "ref": "5x5x6@3420f61"}
+          },
+          {"op": "Atom", "ref": "4x5x6@8aa8e60"},
+          {
+            "op": "Transpose",
+            "perm": "ABC->ACB",
+            "child": {"op": "Atom", "ref": "4x5x6@8aa8e60"}
+          }
+        ]
+      }
+    }
+  },
+  "n": [19, 21, 23],
+  "m": 5221,
+  "hash": "400c4c54b810f92ff93e9bf8b9303f11ec9b13aaac1e297123b8d268ff5241e0",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "additions": 200743,
+  "has_buds": true,
+  "buds": "250×U⟨1,1,2⟩ + 6×U⟨1,1,3⟩ + 8×U⟨1,1,4⟩ + 83×V⟨2,1,1⟩ + 2×V⟨3,1,1⟩ + 10×V⟨4,1,1⟩ + 185×W⟨1,2,1⟩ + 46×W⟨1,3,1⟩ + 3×W⟨1,4,1⟩ + 1×W⟨1,6,1⟩ + 3933×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 8, "3": 6, "2": 250},
+    "V": {"4": 12, "3": 39, "2": 130},
+    "W": {"7": 1, "6": 2, "4": 6, "3": 46, "2": 237}
+  },
+  "projection_margin": 163,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

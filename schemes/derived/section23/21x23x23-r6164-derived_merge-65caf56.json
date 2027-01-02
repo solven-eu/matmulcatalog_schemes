@@ -1,0 +1,90 @@
+{
+  "lineage_str": "MergeShared(saves=2, Recombination(base=4x4x4, allocA=[5, 5, 5, 6], allocB=[6, 6, 6, 5], allocC=[5, 6, 6, 6], leaves=[Transpose(5x5x6, perm=\"ABC->BCA\"), 5x6x6, 6x6x6, Transpose(5x6x6, perm=\"ABC->BCA\"), Transpose(5x6x6, perm=\"ABC->CAB\"), 5x5x6, 5x5x5]))",
+  "lineage_compact": "R[4x4x4; 5,5,5,6 | 6,6,6,5 | 5,6,6,6]^merge",
+  "lineage": {
+    "op": "MergeShared",
+    "drop": [],
+    "mod": 2,
+    "groups": [
+      {
+        "axis": "U",
+        "products": [994, 1091],
+        "scale": [1, 1],
+        "basisV": [994, 1091],
+        "basisW": [994],
+        "coefV": [
+          [1, 1]
+        ],
+        "coefW": [
+          [1]
+        ]
+      },
+      {
+        "axis": "U",
+        "products": [1147, 1244],
+        "scale": [1, 1],
+        "basisV": [1147, 1244],
+        "basisW": [1147],
+        "coefV": [
+          [1, 1]
+        ],
+        "coefW": [
+          [1]
+        ]
+      }
+    ],
+    "child": {
+      "op": "Recombination",
+      "base": {"op": "Atom", "ref": "4x4x4@258e5b742a965bc136b44e611764442f715fc56d62753327fe64069757bdb62d"},
+      "allocA": [5, 5, 5, 6],
+      "allocB": [6, 6, 6, 5],
+      "allocC": [5, 6, 6, 6],
+      "leaves": [
+        {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "5x5x6@3420f61"}
+        },
+        {"op": "Atom", "ref": "5x6x6@653ce4e"},
+        {"op": "Atom", "ref": "6x6x6@5bba1c9"},
+        {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "5x6x6@653ce4e"}
+        },
+        {
+          "op": "Transpose",
+          "perm": "ABC->CAB",
+          "child": {"op": "Atom", "ref": "5x6x6@653ce4e"}
+        },
+        {"op": "Atom", "ref": "5x5x6@3420f61"},
+        {"op": "Atom", "ref": "5x5x5@9728dd0"}
+      ]
+    }
+  },
+  "n": [21, 23, 23],
+  "m": 6164,
+  "hash": "65caf56e09949659622bfcec9dc31d30ffc3b2bca74623525d2604d1cfad1482",
+  "fields": [
+    "F2"
+  ],
+  "fields_not": [
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "additions": 270237,
+  "has_buds": true,
+  "buds": "332×U⟨1,1,2⟩ + 11×U⟨1,1,3⟩ + 3×U⟨1,1,4⟩ + 120×V⟨2,1,1⟩ + 5×V⟨3,1,1⟩ + 197×W⟨1,2,1⟩ + 30×W⟨1,3,1⟩ + 4×W⟨1,4,1⟩ + 1×W⟨1,6,1⟩ + 4694×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 3, "3": 11, "2": 332},
+    "V": {"3": 31, "2": 204},
+    "W": {"6": 2, "4": 5, "3": 41, "2": 288}
+  },
+  "projection_margin": 136,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}
