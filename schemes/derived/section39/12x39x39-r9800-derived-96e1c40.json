@@ -1,0 +1,47 @@
+{
+  "lineage_str": "KronProduct(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x13x13-r245.json,sha256=5a9f127e2c2685a71c7dddb0ad389fc9948af1fc77cb558f5bc32f9696e1eadd), OrientAs(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ⟨6,3,3⟩))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x13x13-r245.json,sha256=5a9f127e2c2685a71c7dddb0ad389fc9948af1fc77cb558f5bc32f9696e1eadd) ⊗ 3x3x7 ∖[||0]→⟨6,3,3⟩",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r12/2x13x13-r245.json,sha256=5a9f127e2c2685a71c7dddb0ad389fc9948af1fc77cb558f5bc32f9696e1eadd)"},
+    "inner": {
+      "op": "OrientAs",
+      "n": 6,
+      "m": 3,
+      "p": 3,
+      "axisMap": "pnm",
+      "child": {
+        "op": "Project",
+        "keepN": [0, 1, 2],
+        "keepM": [0, 1, 2],
+        "keepP": [1, 2, 3, 4, 5, 6],
+        "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+      }
+    }
+  },
+  "n": [12, 39, 39],
+  "m": 9800,
+  "hash": "96e1c4097fe12fb2df00a8f23bc64ba43925fc7442dd8c496ec8302861b0be7d",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 10696412,
+  "has_buds": false,
+  "buds": "9800×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {},
+    "V": {},
+    "W": {}
+  },
+  "projection_margin": 0,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

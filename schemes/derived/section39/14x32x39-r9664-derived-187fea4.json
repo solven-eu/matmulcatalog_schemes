@@ -1,0 +1,48 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/rectangular_windows/9x14x32_m2368_Q.json.gz,sha256=63f3bd766e092034768a9ee05c2016fe6e159fd10374f953bea7a6a517b5ce9b), ⟨14,32,9⟩), OrientAs(14x30x32, ⟨14,32,30⟩))",
+  "lineage_compact": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/rectangular_windows/9x14x32_m2368_Q.json.gz,sha256=63f3bd766e092034768a9ee05c2016fe6e159fd10374f953bea7a6a517b5ce9b)→⟨14,32,9⟩ +p 14x30x32→⟨14,32,30⟩",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 14,
+      "m": 32,
+      "p": 9,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/rectangular_windows/9x14x32_m2368_Q.json.gz,sha256=63f3bd766e092034768a9ee05c2016fe6e159fd10374f953bea7a6a517b5ce9b)"}
+    },
+    "right": {
+      "op": "OrientAs",
+      "n": 14,
+      "m": 32,
+      "p": 30,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "14x30x32@9c12124de036db23e93da57ba202d3786a843878617ecd289c4dfdff2318b351"}
+    }
+  },
+  "n": [14, 32, 39],
+  "m": 9664,
+  "hash": "187fea455bb047ab8c0395d43ef3619c4dce25be1f76c7832cfe3c18784da9fd",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 1180368,
+  "has_buds": true,
+  "buds": "80×U⟨1,1,2⟩ + 63×U⟨1,1,3⟩ + 1×U⟨1,1,4⟩ + 89×V⟨2,1,1⟩ + 1×V⟨3,1,1⟩ + 531×W⟨1,2,1⟩ + 12×W⟨1,3,1⟩ + 8×W⟨1,4,1⟩ + 8000×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 1, "3": 63, "2": 80},
+    "V": {"3": 1, "2": 123},
+    "W": {"4": 9, "3": 27, "2": 653}
+  },
+  "projection_margin": 77,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}
