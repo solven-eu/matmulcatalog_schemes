@@ -1,0 +1,64 @@
+{
+  "lineage_str": "ConcatCols(KronProduct(Recombination(base=Transpose(2x3x4, perm=\"ABC->ACB\"), allocA=[1, 1], allocB=[1, 1, 1, 1], allocC=[1, 1, 1], leaves=[naive-1x1x1]), Project(OrientAs(3x3x7, ⟨7,3,3⟩), keepN=[1, 2, 3, 4, 5, 6], keepM=[0, 1, 2], keepP=[0, 1, 2])), 12x12x36)",
+  "lineage_compact": "R[2x3x4^ABC->ACB; 1,1 | 1,1,1,1 | 1,1,1] ⊗ 3x3x7→⟨7,3,3⟩ ∖[0||] +p 12x12x36",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "KronProduct",
+      "outer": {
+        "op": "Recombination",
+        "base": {
+          "op": "Transpose",
+          "perm": "ABC->ACB",
+          "child": {"op": "Atom", "ref": "2x3x4@89186e6423a2858785511dc533b2d2d5a6468e9d5265e45bca02948ed46ef171"}
+        },
+        "allocA": [1, 1],
+        "allocB": [1, 1, 1, 1],
+        "allocC": [1, 1, 1],
+        "leaves": [
+          {"op": "Atom", "ref": "naive-1x1x1"}
+        ]
+      },
+      "inner": {
+        "op": "Project",
+        "keepN": [1, 2, 3, 4, 5, 6],
+        "keepM": [0, 1, 2],
+        "keepP": [0, 1, 2],
+        "child": {
+          "op": "OrientAs",
+          "n": 7,
+          "m": 3,
+          "p": 3,
+          "axisMap": "pnm",
+          "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "12x12x36@ece084cf76b839857a6825db0b68a8edf46ec4fe0bbee607916643663068dafb"}
+  },
+  "n": [12, 12, 45],
+  "m": 3680,
+  "hash": "abd8f8df192f90c2342cf0d1f5e8f2ae97e1c5a6067038808623c38eccd7158b",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 398756,
+  "has_buds": false,
+  "buds": "3680×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {},
+    "V": {},
+    "W": {}
+  },
+  "projection_margin": 0,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-02"},
+  "scheme_type": "stub"
+}

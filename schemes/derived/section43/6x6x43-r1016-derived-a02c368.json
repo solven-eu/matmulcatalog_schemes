@@ -1,0 +1,71 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(ConcatCols(Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2]), Project(OrientAs(3x3x7, ⟨3,7,3⟩), keepN=[0, 1, 2], keepM=[1, 2, 3, 4, 5, 6], keepP=[0, 1, 2])), ⟨6,6,3⟩), 6x6x40)",
+  "lineage_compact": "3x3x7→⟨3,7,3⟩ ∖[|0|] +p 3x3x7→⟨3,7,3⟩ ∖[|0|]→⟨6,6,3⟩ +p 6x6x40",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 6,
+      "m": 6,
+      "p": 3,
+      "axisMap": "mpn",
+      "child": {
+        "op": "ConcatCols",
+        "left": {
+          "op": "Project",
+          "keepN": [0, 1, 2],
+          "keepM": [1, 2, 3, 4, 5, 6],
+          "keepP": [0, 1, 2],
+          "child": {
+            "op": "OrientAs",
+            "n": 3,
+            "m": 7,
+            "p": 3,
+            "axisMap": "mpn",
+            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+          }
+        },
+        "right": {
+          "op": "Project",
+          "keepN": [0, 1, 2],
+          "keepM": [1, 2, 3, 4, 5, 6],
+          "keepP": [0, 1, 2],
+          "child": {
+            "op": "OrientAs",
+            "n": 3,
+            "m": 7,
+            "p": 3,
+            "axisMap": "mpn",
+            "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+          }
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "6x6x40@a018f32347f2f15f82153bb764006bb68e7163c7ee7a8a510a6aeefcfbd851f6"}
+  },
+  "n": [6, 6, 43],
+  "m": 1016,
+  "hash": "a02c368184b8154c1e37e3b8498ff33184d9d5e39a985c96adf608b9c69a7ebc",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 33944,
+  "has_buds": true,
+  "buds": "104×U⟨1,1,2⟩ + 40×W⟨1,2,1⟩ + 728×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 104},
+    "V": {},
+    "W": {"2": 40}
+  },
+  "projection_margin": 26,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-02"},
+  "scheme_type": "stub"
+}

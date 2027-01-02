@@ -1,0 +1,41 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/6x8x16_m510_ZT.json,sha256=d2160d887bf9cdad6fe5cef2d5dcbaa955c117d1d60f8e6043c507cae0dd4870), ⟨8,16,6⟩), Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=0c8ebc335fdf9a01a11aa85d78f226d7652d98f2,path=schemes/known/DzialoC/ZT/8x16x16_m1248_ZT.json,sha256=b24e8d0aef5d03feae2b34807e03db32a3677e33dbfd3a4042c7129a6679859e))",
+  "lineage_compact": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/6x8x16_m510_ZT.json,sha256=d2160d887bf9cdad6fe5cef2d5dcbaa955c117d1d60f8e6043c507cae0dd4870)→⟨8,16,6⟩ +p Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=0c8ebc335fdf9a01a11aa85d78f226d7652d98f2,path=schemes/known/DzialoC/ZT/8x16x16_m1248_ZT.json,sha256=b24e8d0aef5d03feae2b34807e03db32a3677e33dbfd3a4042c7129a6679859e)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 8,
+      "m": 16,
+      "p": 6,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=8e63d7055ba069f383fd67d16b3e4ac46bfc4828,path=schemes/results/ZT/6x8x16_m510_ZT.json,sha256=d2160d887bf9cdad6fe5cef2d5dcbaa955c117d1d60f8e6043c507cae0dd4870)"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=dronperminov/FastMatrixMultiplication,class=ZT,commit=0c8ebc335fdf9a01a11aa85d78f226d7652d98f2,path=schemes/known/DzialoC/ZT/8x16x16_m1248_ZT.json,sha256=b24e8d0aef5d03feae2b34807e03db32a3677e33dbfd3a4042c7129a6679859e)"}
+  },
+  "n": [8, 16, 22],
+  "m": 1758,
+  "hash": "cbf9744a87fd00ef44ecee84c41f7d33792a71bf8b613164ddfaa9d3bd83e048",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 72343,
+  "zt": true,
+  "has_buds": true,
+  "buds": "98×U⟨1,1,2⟩ + 16×V⟨2,1,1⟩ + 123×W⟨1,2,1⟩ + 1284×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 98},
+    "V": {"2": 65},
+    "W": {"2": 242}
+  },
+  "projection_margin": 65,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

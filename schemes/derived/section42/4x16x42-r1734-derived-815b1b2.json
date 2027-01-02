@@ -1,0 +1,65 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(ConcatRows(Recombination(base=Transpose(2x4x5, perm=\"ABC->CAB\"), allocA=[1, 1, 1, 1, 1], allocB=[1, 1], allocC=[1, 1, 1, 1], leaves=[naive-1x1x1]), OrientAs(2x4x11, ⟨11,2,4⟩)), ⟨4,16,2⟩), 4x16x40)",
+  "lineage_compact": "R[2x4x5^ABC->CAB; 1,1,1,1,1 | 1,1 | 1,1,1,1] +n 2x4x11→⟨11,2,4⟩→⟨4,16,2⟩ +p 4x16x40",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 4,
+      "m": 16,
+      "p": 2,
+      "axisMap": "pnm",
+      "child": {
+        "op": "ConcatRows",
+        "top": {
+          "op": "Recombination",
+          "base": {
+            "op": "Transpose",
+            "perm": "ABC->CAB",
+            "child": {"op": "Atom", "ref": "2x4x5@6216e1524c45656324cbdfd4107eab950cdff4a85a8c97d03d92c1adf609a69f"}
+          },
+          "allocA": [1, 1, 1, 1, 1],
+          "allocB": [1, 1],
+          "allocC": [1, 1, 1, 1],
+          "leaves": [
+            {"op": "Atom", "ref": "naive-1x1x1"}
+          ]
+        },
+        "bottom": {
+          "op": "OrientAs",
+          "n": 11,
+          "m": 2,
+          "p": 4,
+          "axisMap": "pnm",
+          "child": {"op": "Atom", "ref": "2x4x11@0ae9c5e"}
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "4x16x40@3c3051f10e4a88b515fb7a9ba6f1ae311a2f545023304729848e3a4f5e906934"}
+  },
+  "n": [4, 16, 42],
+  "m": 1734,
+  "hash": "815b1b2ab27618b2a6f4822ae50e0d533bd4ab4fbfde6133a1bc508bb1db0aad",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 89221,
+  "has_buds": true,
+  "buds": "224×U⟨1,1,2⟩ + 32×U⟨1,1,3⟩ + 10×W⟨1,2,1⟩ + 13×W⟨1,3,1⟩ + 2×W⟨1,4,1⟩ + 1123×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 32, "2": 224},
+    "V": {},
+    "W": {"4": 2, "3": 13, "2": 10}
+  },
+  "projection_margin": 152,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-02"},
+  "scheme_type": "stub"
+}

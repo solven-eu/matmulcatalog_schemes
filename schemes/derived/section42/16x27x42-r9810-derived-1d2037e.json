@@ -1,0 +1,84 @@
+{
+  "lineage_str": "KronProduct(2x3x3, Serendipitous(OrientAs(7x2x3, ⟨2,3,7⟩) ⊗ ⟨4,3,2⟩))",
+  "lineage_compact": "2x3x3 ⊗ 7x2x3→⟨2,3,7⟩ ⊗ˢ⟨4,3,2⟩",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "2x3x3@497eea7"},
+    "inner": {
+      "op": "SerendipitousProduct",
+      "n2": 4,
+      "m2": 3,
+      "p2": 2,
+      "base": {
+        "op": "OrientAs",
+        "n": 2,
+        "m": 3,
+        "p": 7,
+        "axisMap": "mpn",
+        "child": {"op": "Atom", "ref": "7x2x3@7d96426"}
+      },
+      "grouping": {
+        "trivial": [17],
+        "buds": [
+          ["U", 0, 15, 32],
+          ["U", 1, 19, 28],
+          ["U", 2, 21, 22],
+          ["U", 3, 20],
+          ["U", 4, 18],
+          ["U", 5, 16],
+          ["U", 6, 33],
+          ["U", 7, 23],
+          ["U", 8, 25],
+          ["U", 9, 34],
+          ["U", 10, 31],
+          ["U", 11, 30],
+          ["U", 12, 26, 27],
+          ["U", 13, 29],
+          ["U", 14, 24]
+        ]
+      },
+      "innerPins": {
+        "4x3x2": {
+          "op": "Transpose",
+          "perm": "ABC->CBA",
+          "child": {"op": "Atom", "ref": "2x3x4@91c6b69"}
+        },
+        "4x3x4": {
+          "op": "Transpose",
+          "perm": "ABC->CAB",
+          "child": {"op": "Atom", "ref": "3x4x4@644bd5e"}
+        },
+        "4x3x6": {
+          "op": "Transpose",
+          "perm": "ABC->BAC",
+          "child": {"op": "Atom", "ref": "3x4x6@c197868"}
+        }
+      }
+    }
+  },
+  "n": [16, 27, 42],
+  "m": 9810,
+  "hash": "1d2037e681b0809a113aa2aad24f7ce93e0a31ce7429e238f32dbc71637b2c50",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 455248,
+  "has_buds": true,
+  "buds": "495×U⟨1,1,2⟩ + 225×V⟨2,1,1⟩ + 15×W⟨1,2,1⟩ + 8340×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 495},
+    "V": {"2": 390},
+    "W": {"2": 15}
+  },
+  "projection_margin": 76,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-02"},
+  "scheme_type": "stub"
+}

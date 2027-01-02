@@ -1,0 +1,40 @@
+{
+  "lineage_str": "KronProduct(Upstream(repo=lclarko/smrt-fmm-schemes,class=ZT,commit=71209681273ca968e1b0903e82f3a3829d11242cbd3ef2d2ba0bde9ed706ec9c,path=schemes/1.2/2x5x7_m55_cr192_cn437_ZT_reduced.json,sha256=4d194b4791aa97ae4da282a7f0afcf810502b9abc7ac8bcdd4d0506c8cfb0e8f), Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]))",
+  "lineage_compact": "Upstream(repo=lclarko/smrt-fmm-schemes,class=ZT,commit=71209681273ca968e1b0903e82f3a3829d11242cbd3ef2d2ba0bde9ed706ec9c,path=schemes/1.2/2x5x7_m55_cr192_cn437_ZT_reduced.json,sha256=4d194b4791aa97ae4da282a7f0afcf810502b9abc7ac8bcdd4d0506c8cfb0e8f) ⊗ 3x3x7 ∖[||0]",
+  "lineage": {
+    "op": "KronProduct",
+    "outer": {"op": "Atom", "ref": "Upstream(repo=lclarko/smrt-fmm-schemes,class=ZT,commit=71209681273ca968e1b0903e82f3a3829d11242cbd3ef2d2ba0bde9ed706ec9c,path=schemes/1.2/2x5x7_m55_cr192_cn437_ZT_reduced.json,sha256=4d194b4791aa97ae4da282a7f0afcf810502b9abc7ac8bcdd4d0506c8cfb0e8f)"},
+    "inner": {
+      "op": "Project",
+      "keepN": [0, 1, 2],
+      "keepM": [0, 1, 2],
+      "keepP": [1, 2, 3, 4, 5, 6],
+      "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+    }
+  },
+  "n": [6, 15, 42],
+  "m": 2200,
+  "hash": "82ddf7d43f91e69d38edb9bbef2b10afbf926d753a8381ca16d7f564306e72f0",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 180436,
+  "has_buds": true,
+  "buds": "280×U⟨1,1,2⟩ + 1640×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 280},
+    "V": {},
+    "W": {}
+  },
+  "projection_margin": 0,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-02"},
+  "scheme_type": "stub"
+}

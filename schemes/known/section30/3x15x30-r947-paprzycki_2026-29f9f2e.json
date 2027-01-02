@@ -1,0 +1,58 @@
+{
+  "lineage_str": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/cyclic_cuts/3x15x30_m947_Q.json.gz,sha256=cd19d0ade00ddeb182f75fa4f8256a88b7cce2a6319217fe1213d4dd096dde93)",
+  "lineage_compact": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/cyclic_cuts/3x15x30_m947_Q.json.gz,sha256=cd19d0ade00ddeb182f75fa4f8256a88b7cce2a6319217fe1213d4dd096dde93)",
+  "lineage": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/cyclic_cuts/3x15x30_m947_Q.json.gz,sha256=cd19d0ade00ddeb182f75fa4f8256a88b7cce2a6319217fe1213d4dd096dde93)"},
+  "n": [3, 15, 30],
+  "m": 947,
+  "hash": "29f9f2e540a2d38af1062c4841254f446d70e0f7503db97b5db18a46ac23e108",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 21888,
+  "has_buds": true,
+  "buds": "69×U⟨1,1,2⟩ + 7×U⟨1,1,3⟩ + 2×U⟨1,1,4⟩ + 1×U⟨1,1,5⟩ + 2×U⟨1,1,6⟩ + 1×W⟨1,2,1⟩ + 761×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"6": 2, "5": 1, "4": 2, "3": 7, "2": 69},
+    "V": {},
+    "W": {"2": 2}
+  },
+  "projection_margin": 130,
+  "mergeable_products": 0,
+  "scheme_type": "stub",
+  "commutative": false,
+  "source": "Paprzycki 2026",
+  "year": 2026,
+  "source_paper_url": "https://github.com/compxed/fmm-4x4x6",
+  "source_scheme_url": "https://github.com/compxed/fmm-4x4x6/blob/3116db866f4ee5b93554f8c2a8e1d7f978ef5467/schemes/cyclic_cuts/3x15x30_m947_Q.json.gz",
+  "original_source_path": "schemes/cyclic_cuts/3x15x30_m947_Q.json.gz",
+  "upstream_mirror": "https://github.com/solven-eu/fmm-4x4x6",
+  "verified": true,
+  "verification": "exact identity (Verifier.isExactNonCubic) + random matmul spot-check mod a 31-bit prime on the exact coefficients, run by ImportUpstreamSchemeRepos --pin-large on the pinned bytes (sha256 cd19d0ade00ddeb182f75fa4f8256a88b7cce2a6319217fe1213d4dd096dde93)",
+  "notes": "Held upstream, not here: pin-only repository (no licence we read as covering its coefficients, so none is copied). The lineage atom pins commit 3116db866f4ee5b93554f8c2a8e1d7f978ef5467 and the sha256 of the raw file; replay fetches it from the origin or the solven-eu mirror fork and refuses any other bytes. Bartosz Paprzycki, A 72-product algorithm for 4 x 4 by 4 x 6 matrix multiplication, 2026, github.com/compxed/fmm-4x4x6 — no licence (pinned only).",
+  "upstream_index": "https://raw.githubusercontent.com/compxed/fmm-4x4x6/3116db866f4ee5b93554f8c2a8e1d7f978ef5467/matmulcatalog-index.json",
+  "upstream_licence": "CC-BY-4.0",
+  "upstream_citation": "Bartosz Paprzycki, Exact matrix multiplication schemes, 2026, https://github.com/compxed/fmm-4x4x6",
+  "upstream_sha256": "cd19d0ade00ddeb182f75fa4f8256a88b7cce2a6319217fe1213d4dd096dde93",
+  "upstream_construction": "Project the common prefix and delete one long label. Close the boundary with a smaller matrix product. Product count 4*15*14 + 2*16 + 75 = 947.",
+  "upstream_built_from": [
+    "https://github.com/compxed/fmm-4x4x6/blob/af7a41084e236b7a1272e144c78a11e305b97cc7/construction/cyclic_cuts/PROOF.md",
+    "https://github.com/compxed/fmm-4x4x6/blob/af7a41084e236b7a1272e144c78a11e305b97cc7/construction/cyclic_cuts/plans/3x15x30_947.json",
+    "https://github.com/compxed/fmm-4x4x6/blob/af7a41084e236b7a1272e144c78a11e305b97cc7/construction/cyclic_cuts/rebuild.py",
+    "https://github.com/compxed/fmm-4x4x6/blob/af7a41084e236b7a1272e144c78a11e305b97cc7/construction/cyclic_cuts/sources.csv",
+    "https://github.com/compxed/fmm-4x4x6/blob/af7a41084e236b7a1272e144c78a11e305b97cc7/construction/cyclic_cuts/windows.py",
+    "https://github.com/compxed/fmm-4x4x6/blob/af7a41084e236b7a1272e144c78a11e305b97cc7/construction/cyclic_cuts/plans/3x15x30_947.ops",
+    "https://github.com/compxed/fmm-4x4x6/blob/af7a41084e236b7a1272e144c78a11e305b97cc7/construction/cyclic_cuts/seeds/2x3x15_75Q.json.gz"
+  ],
+  "upstream_claim": "unknown",
+  "upstream_note": "Ordered products. Least common denominator 2. 23872 nonzero coefficients. 21888 direct additions.",
+  "upstream_contribution": {"published": "2027-01-01", "evidence": "https://github.com/compxed/fmm-4x4x6/blob/af7a41084e236b7a1272e144c78a11e305b97cc7/schemes/cyclic_cuts/3x15x30_m947_Q.json.gz"},
+  "discovery": true,
+  "discovery_note": "Audit 2027-01-01 (compxed/fmm-4x4x6, class Q): dated 2027-01-01 (declared contribution); Perminov's status.json at 0c8ebc335fdf (last before it): ZT/Z/Q = -/-/-. Nothing at most as low is known in our catalog (other sources) or FMM-Lille today."
+}

@@ -1,0 +1,56 @@
+{
+  "lineage_str": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/17x25x26_m6186_Q.json.gz,sha256=51f7d06f3a1ccd2b137cf1667a00060d3e0b96799f007b50cf3bf24b0d2aff85)",
+  "lineage_compact": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/17x25x26_m6186_Q.json.gz,sha256=51f7d06f3a1ccd2b137cf1667a00060d3e0b96799f007b50cf3bf24b0d2aff85)",
+  "lineage": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/17x25x26_m6186_Q.json.gz,sha256=51f7d06f3a1ccd2b137cf1667a00060d3e0b96799f007b50cf3bf24b0d2aff85)"},
+  "n": [17, 25, 26],
+  "m": 6186,
+  "hash": "54f5fcbe6e8397d2bd84809b95af1057025bc05f15cb36b42362b128ed6b03ee",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 609850,
+  "has_buds": true,
+  "buds": "174×U⟨1,1,2⟩ + 2×U⟨1,1,3⟩ + 3×V⟨2,1,1⟩ + 20×W⟨1,2,1⟩ + 5786×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 2, "2": 174},
+    "V": {"2": 5},
+    "W": {"2": 24}
+  },
+  "projection_margin": 68,
+  "mergeable_products": 0,
+  "scheme_type": "stub",
+  "commutative": false,
+  "source": "Paprzycki 2026",
+  "year": 2026,
+  "source_paper_url": "https://github.com/compxed/fmm-4x4x6",
+  "source_scheme_url": "https://github.com/compxed/fmm-4x4x6/blob/3116db866f4ee5b93554f8c2a8e1d7f978ef5467/schemes/17x25x26_m6186_Q.json.gz",
+  "original_source_path": "schemes/17x25x26_m6186_Q.json.gz",
+  "upstream_mirror": "https://github.com/solven-eu/fmm-4x4x6",
+  "verified": true,
+  "verification": "exact identity (Verifier.isExactNonCubic) + random matmul spot-check mod a 31-bit prime on the exact coefficients, run by ImportUpstreamSchemeRepos --pin-large on the pinned bytes (sha256 51f7d06f3a1ccd2b137cf1667a00060d3e0b96799f007b50cf3bf24b0d2aff85)",
+  "notes": "Held upstream, not here: pin-only repository (no licence we read as covering its coefficients, so none is copied). The lineage atom pins commit 3116db866f4ee5b93554f8c2a8e1d7f978ef5467 and the sha256 of the raw file; replay fetches it from the origin or the solven-eu mirror fork and refuses any other bytes. Bartosz Paprzycki, A 72-product algorithm for 4 x 4 by 4 x 6 matrix multiplication, 2026, github.com/compxed/fmm-4x4x6 — no licence (pinned only).",
+  "upstream_index": "https://raw.githubusercontent.com/compxed/fmm-4x4x6/3116db866f4ee5b93554f8c2a8e1d7f978ef5467/matmulcatalog-index.json",
+  "upstream_licence": "CC-BY-4.0",
+  "upstream_citation": "Bartosz Paprzycki, Exact matrix multiplication schemes, 2026, https://github.com/compxed/fmm-4x4x6",
+  "upstream_sha256": "51f7d06f3a1ccd2b137cf1667a00060d3e0b96799f007b50cf3bf24b0d2aff85",
+  "upstream_construction": "1 VW relation. Rescaled factors preserve each rank-one tensor.",
+  "upstream_built_from": [
+    "https://github.com/compxed/fmm-4x4x6/blob/8a82da3a216a803c2d2a324e9346e0679e990512/construction/pair_reductions/rebuild.py",
+    "https://github.com/compxed/fmm-4x4x6/blob/8a82da3a216a803c2d2a324e9346e0679e990512/construction/pair_reductions/reductions.json",
+    "https://github.com/compxed/fmm-4x4x6/blob/8a82da3a216a803c2d2a324e9346e0679e990512/schemes/17x25x26_m6187_Q.json.gz",
+    "https://github.com/compxed/fmm-4x4x6/blob/8a82da3a216a803c2d2a324e9346e0679e990512/construction/pair_reductions/balance.py",
+    "https://github.com/compxed/fmm-4x4x6/blob/8a82da3a216a803c2d2a324e9346e0679e990512/construction/pair_reductions/scaling.csv"
+  ],
+  "upstream_claim": "unknown",
+  "upstream_note": "Input order preserved. Least common denominator 4.",
+  "upstream_contribution": {"published": "2026-12-30", "evidence": "https://github.com/compxed/fmm-4x4x6/blob/8a82da3a216a803c2d2a324e9346e0679e990512/schemes/17x25x26_m6186_Q.json.gz"},
+  "discovery": true,
+  "discovery_note": "Audit 2027-01-01 (compxed/fmm-4x4x6, class Q): dated 2026-12-30 (declared contribution); Perminov's status.json at dcb01b29ebd4 (last before it): ZT/Z/Q = -/-/-. Nothing at most as low is known in our catalog (other sources) or FMM-Lille today."
+}

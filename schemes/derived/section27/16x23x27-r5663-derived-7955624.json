@@ -1,0 +1,41 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/2x16x23-r519.json,sha256=d55498c9f93f8c5f28b1ad24a33d9e4d32fdcc2a4d79e02e8a80d854ec4aa7ed), ⟨16,23,2⟩), Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/balanced/16x23x25_m5144_Q.json.gz,sha256=bca078511541ff48c3dce556f9053f422d70f6d1c6e1e9ccc929e6885682c698))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/2x16x23-r519.json,sha256=d55498c9f93f8c5f28b1ad24a33d9e4d32fdcc2a4d79e02e8a80d854ec4aa7ed)→⟨16,23,2⟩ +p Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/balanced/16x23x25_m5144_Q.json.gz,sha256=bca078511541ff48c3dce556f9053f422d70f6d1c6e1e9ccc929e6885682c698)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 16,
+      "m": 23,
+      "p": 2,
+      "axisMap": "mpn",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/2x16x23-r519.json,sha256=d55498c9f93f8c5f28b1ad24a33d9e4d32fdcc2a4d79e02e8a80d854ec4aa7ed)"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/balanced/16x23x25_m5144_Q.json.gz,sha256=bca078511541ff48c3dce556f9053f422d70f6d1c6e1e9ccc929e6885682c698)"}
+  },
+  "n": [16, 23, 27],
+  "m": 5663,
+  "hash": "79556242c29c08594e2164f43b9b230c6a3cd764e4782144c8eca989b23f1aa1",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 727117,
+  "has_buds": true,
+  "buds": "70×U⟨1,1,2⟩ + 23×V⟨2,1,1⟩ + 5×W⟨1,2,1⟩ + 5467×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 70},
+    "V": {"2": 46},
+    "W": {"2": 8}
+  },
+  "projection_margin": 151,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

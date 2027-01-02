@@ -1,0 +1,54 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Project(OrientAs(9x10x13, ⟨10,13,9⟩), keepN=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9], keepM=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], keepP=[0, 1, 2, 3, 4, 5, 6, 7, 8]), ⟨9,10,12⟩), Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/rectangular_windows/9x10x30_m1620_Q.json.gz,sha256=84ef1f1734c4b0a91d997e58a923ac6d68b1c4e8959ff5bee29b738c917a3929))",
+  "lineage_compact": "9x10x13→⟨10,13,9⟩ ∖[|0|]→⟨9,10,12⟩ +p Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/rectangular_windows/9x10x30_m1620_Q.json.gz,sha256=84ef1f1734c4b0a91d997e58a923ac6d68b1c4e8959ff5bee29b738c917a3929)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 9,
+      "m": 10,
+      "p": 12,
+      "axisMap": "pnm",
+      "child": {
+        "op": "Project",
+        "keepN": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+        "keepM": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+        "keepP": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+        "child": {
+          "op": "OrientAs",
+          "n": 10,
+          "m": 13,
+          "p": 9,
+          "axisMap": "mpn",
+          "child": {"op": "Atom", "ref": "9x10x13@16f3df1"}
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/rectangular_windows/9x10x30_m1620_Q.json.gz,sha256=84ef1f1734c4b0a91d997e58a923ac6d68b1c4e8959ff5bee29b738c917a3929)"}
+  },
+  "n": [9, 10, 42],
+  "m": 2288,
+  "hash": "0c91db75f7a06968ea0e5a612ecd1273767051806713a9460a9ea18c10b08a51",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 134366,
+  "has_buds": true,
+  "buds": "45×U⟨1,1,2⟩ + 2198×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 45},
+    "V": {},
+    "W": {}
+  },
+  "projection_margin": 34,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-02"},
+  "scheme_type": "stub"
+}

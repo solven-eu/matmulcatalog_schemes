@@ -1,0 +1,61 @@
+{
+  "lineage_str": "ConcatCols(Serendipitous(OrientAs(2x4x4, ⟨4,4,2⟩) ⊗ ⟨3,3,2⟩), 12x12x28)",
+  "lineage_compact": "2x4x4→⟨4,4,2⟩ ⊗ˢ⟨3,3,2⟩ +p 12x12x28",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "SerendipitousProduct",
+      "n2": 3,
+      "m2": 3,
+      "p2": 2,
+      "base": {
+        "op": "OrientAs",
+        "n": 4,
+        "m": 4,
+        "p": 2,
+        "axisMap": "mpn",
+        "child": {"op": "Atom", "ref": "2x4x4@a4ed740"}
+      },
+      "grouping": {
+        "trivial": [0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 25],
+        "buds": [
+          ["U", 7, 22]
+        ]
+      },
+      "innerPins": {
+        "3x3x2": {
+          "op": "Transpose",
+          "perm": "ABC->BCA",
+          "child": {"op": "Atom", "ref": "2x3x3@497eea7"}
+        },
+        "3x3x4": {"op": "Atom", "ref": "3x3x4@a5da05f"}
+      }
+    },
+    "right": {"op": "Atom", "ref": "12x12x28@ca02272933cede1e0e76d74f83d8272bb91e63fb8b053aff26cc9b6ef5d2715c"}
+  },
+  "n": [12, 12, 32],
+  "m": 2692,
+  "hash": "3f267b72711bd2414d102b8757cea66779470fd6fd73297c3885870f07280e41",
+  "fields": [
+    "F2",
+    "F3",
+    "Z",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [],
+  "additions": 72260,
+  "zt": false,
+  "has_buds": true,
+  "buds": "160×U⟨1,1,2⟩ + 8×V⟨2,1,1⟩ + 4×W⟨1,2,1⟩ + 2348×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 160},
+    "V": {"2": 8},
+    "W": {"3": 1, "2": 4}
+  },
+  "projection_margin": 61,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

@@ -1,0 +1,41 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x16x26-r1074.json,sha256=ca22949446189b8fc666719e0ab478a3ee23254eaaf89eff753eca8e3bf76650), ⟨4,26,16⟩), Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x26x32-r2001.json,sha256=60d8855ae8ecc5da14161f39421a0e6caab7d8c16154c6ef593373a21b026a91))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x16x26-r1074.json,sha256=ca22949446189b8fc666719e0ab478a3ee23254eaaf89eff753eca8e3bf76650)→⟨4,26,16⟩ +p Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x26x32-r2001.json,sha256=60d8855ae8ecc5da14161f39421a0e6caab7d8c16154c6ef593373a21b026a91)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 4,
+      "m": 26,
+      "p": 16,
+      "axisMap": "npm",
+      "child": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Z,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x16x26-r1074.json,sha256=ca22949446189b8fc666719e0ab478a3ee23254eaaf89eff753eca8e3bf76650)"}
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x26x32-r2001.json,sha256=60d8855ae8ecc5da14161f39421a0e6caab7d8c16154c6ef593373a21b026a91)"}
+  },
+  "n": [4, 26, 48],
+  "m": 3075,
+  "hash": "2347a4695c84748f076463adc27a70b493330d56c4e152fb27c250960cf6d409",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 1133046,
+  "has_buds": true,
+  "buds": "31×U⟨1,1,2⟩ + 84×W⟨1,2,1⟩ + 2845×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"2": 31},
+    "V": {},
+    "W": {"2": 96}
+  },
+  "projection_margin": 315,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-02"},
+  "scheme_type": "stub"
+}

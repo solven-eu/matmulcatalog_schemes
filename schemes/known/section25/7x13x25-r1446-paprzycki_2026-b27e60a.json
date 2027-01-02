@@ -1,0 +1,59 @@
+{
+  "lineage_str": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/window_cuts/7x13x25_m1446_Q.json.gz,sha256=6459ce3554886bb75a25a2487ba9505748d719b4c89b8f9597967b6b5faf8a7b)",
+  "lineage_compact": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/window_cuts/7x13x25_m1446_Q.json.gz,sha256=6459ce3554886bb75a25a2487ba9505748d719b4c89b8f9597967b6b5faf8a7b)",
+  "lineage": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=3116db866f4ee5b93554f8c2a8e1d7f978ef5467,path=schemes/window_cuts/7x13x25_m1446_Q.json.gz,sha256=6459ce3554886bb75a25a2487ba9505748d719b4c89b8f9597967b6b5faf8a7b)"},
+  "n": [7, 13, 25],
+  "m": 1446,
+  "hash": "b27e60a7ac9e2af082e6acea2554b135823074fead7c5942f2f7251abad3ce1e",
+  "fields": [
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "F3",
+    "Z"
+  ],
+  "additions": 67881,
+  "has_buds": true,
+  "buds": "5×U⟨1,1,11⟩ + 2×U⟨1,1,12⟩ + 47×U⟨1,1,2⟩ + 1×U⟨1,1,5⟩ + 1268×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"12": 2, "11": 5, "5": 1, "2": 47},
+    "V": {"7": 2},
+    "W": {"2": 14}
+  },
+  "projection_margin": 49,
+  "mergeable_products": 0,
+  "scheme_type": "stub",
+  "commutative": false,
+  "source": "Paprzycki 2026",
+  "year": 2026,
+  "source_paper_url": "https://github.com/compxed/fmm-4x4x6",
+  "source_scheme_url": "https://github.com/compxed/fmm-4x4x6/blob/3116db866f4ee5b93554f8c2a8e1d7f978ef5467/schemes/window_cuts/7x13x25_m1446_Q.json.gz",
+  "original_source_path": "schemes/window_cuts/7x13x25_m1446_Q.json.gz",
+  "upstream_mirror": "https://github.com/solven-eu/fmm-4x4x6",
+  "verified": true,
+  "verification": "exact identity (Verifier.isExactNonCubic) + random matmul spot-check mod a 31-bit prime on the exact coefficients, run by ImportUpstreamSchemeRepos --pin-large on the pinned bytes (sha256 6459ce3554886bb75a25a2487ba9505748d719b4c89b8f9597967b6b5faf8a7b)",
+  "notes": "Held upstream, not here: pin-only repository (no licence we read as covering its coefficients, so none is copied). The lineage atom pins commit 3116db866f4ee5b93554f8c2a8e1d7f978ef5467 and the sha256 of the raw file; replay fetches it from the origin or the solven-eu mirror fork and refuses any other bytes. Bartosz Paprzycki, A 72-product algorithm for 4 x 4 by 4 x 6 matrix multiplication, 2026, github.com/compxed/fmm-4x4x6 — no licence (pinned only).",
+  "upstream_index": "https://raw.githubusercontent.com/compxed/fmm-4x4x6/3116db866f4ee5b93554f8c2a8e1d7f978ef5467/matmulcatalog-index.json",
+  "upstream_licence": "CC-BY-4.0",
+  "upstream_citation": "Bartosz Paprzycki, Exact matrix multiplication schemes, 2026, https://github.com/compxed/fmm-4x4x6",
+  "upstream_sha256": "6459ce3554886bb75a25a2487ba9505748d719b4c89b8f9597967b6b5faf8a7b",
+  "upstream_construction": "Close a gap of three positions between cycles of lengths 14 and 11 using the 2x7x11 block by Aviv Orly. The three costs are 1210 + 119 + 117.",
+  "upstream_built_from": [
+    "https://github.com/compxed/fmm-4x4x6/blob/e8de99a540910f556c553122df63ab74ea777a5b/construction/window_cuts/README.md",
+    "https://github.com/compxed/fmm-4x4x6/blob/e8de99a540910f556c553122df63ab74ea777a5b/construction/window_cuts/plans/7x13x25.json",
+    "https://github.com/compxed/fmm-4x4x6/blob/e8de99a540910f556c553122df63ab74ea777a5b/construction/window_cuts/rebuild.py",
+    "https://github.com/compxed/fmm-4x4x6/blob/e8de99a540910f556c553122df63ab74ea777a5b/construction/window_cuts/UNEQUAL.md",
+    "https://github.com/compxed/fmm-4x4x6/blob/e8de99a540910f556c553122df63ab74ea777a5b/construction/window_cuts/unequal.py",
+    "https://github.com/compxed/fmm-4x4x6/blob/e8de99a540910f556c553122df63ab74ea777a5b/construction/window_cuts/seeds/2x7x11-r117.json",
+    "https://github.com/avivorly/matmul-explicit-schemes/blob/5409bc96ac7af970e59cacd66c7bc1a17c6e843f/r12/2x7x11-r117.json"
+  ],
+  "upstream_claim": "unknown",
+  "upstream_note": "Ordered products. Least common denominator 6. 70948 nonzero coefficients.",
+  "upstream_contribution": {"published": "2027-01-01", "evidence": "https://github.com/compxed/fmm-4x4x6/blob/e8de99a540910f556c553122df63ab74ea777a5b/schemes/window_cuts/7x13x25_m1446_Q.json.gz"},
+  "discovery": false,
+  "attribution_for_rank": "Paprzycki 2026",
+  "discovery_note": "Audit 2027-01-01 (compxed/fmm-4x4x6, class Q): dated 2027-01-01 (declared contribution); Perminov's status.json at 0c8ebc335fdf (last before it): ZT/Z/Q = -/-/-. The same source publishes 1431 at this format and class."
+}
