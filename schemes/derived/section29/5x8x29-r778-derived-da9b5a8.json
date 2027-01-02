@@ -1,0 +1,99 @@
+{
+  "lineage_str": "ConcatCols(MergeShared(saves=1, MergeShared(saves=1, Recombination(base=OrientAs(2x2x2, ⟨2,2,2⟩), allocA=[2, 3], allocB=[4, 4], allocC=[5, 6], leaves=[Isotropy(3x4x6, P=[[0, 0, 2], [1, 0, 0], [0, 1, 0]], Q=[[1, 0, 0, 1], [0, -1, -1, -1], [0, 1, 0, 0], [0, 0, 1, -1]], R=[[1, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0], [0, 0, 0, 0, 0, 1], [0, 0, 1, 0, 0, 0], [0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 1, 0]]), 2x4x5, 3x4x5, 2x4x6]))), Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/rectangular_windows/5x8x18_m468_Q.json.gz,sha256=9bc4ef7af0e85dc256210b5f25aa85d59b8a7b6698cdf767c524cd2b3fac7f4f))",
+  "lineage_compact": "R[2x2x2→⟨2,2,2⟩; 2,3 | 4,4 | 5,6]^merge^merge +p Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/rectangular_windows/5x8x18_m468_Q.json.gz,sha256=9bc4ef7af0e85dc256210b5f25aa85d59b8a7b6698cdf767c524cd2b3fac7f4f)",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "MergeShared",
+      "drop": [],
+      "groups": [
+        {
+          "axis": "U",
+          "products": [32, 250],
+          "scale": [1, -1],
+          "basisV": [32],
+          "basisW": [32, 250],
+          "coefV": [
+            [1]
+          ],
+          "coefW": [
+            [1, -1]
+          ]
+        }
+      ],
+      "child": {
+        "op": "MergeShared",
+        "drop": [233],
+        "groups": [],
+        "child": {
+          "op": "Recombination",
+          "base": {
+            "op": "OrientAs",
+            "n": 2,
+            "m": 2,
+            "p": 2,
+            "axisMap": "pnm",
+            "child": {"op": "Atom", "ref": "2x2x2@e498eb765d2b42757781b5e256bb19d73cf41c6395314a6b5186b7091cca1884"}
+          },
+          "allocA": [2, 3],
+          "allocB": [4, 4],
+          "allocC": [5, 6],
+          "leaves": [
+            {
+              "op": "Isotropy",
+              "P": [
+                [0, 0, 2],
+                [1, 0, 0],
+                [0, 1, 0]
+              ],
+              "Q": [
+                [1, 0, 0, 1],
+                [0, -1, -1, -1],
+                [0, 1, 0, 0],
+                [0, 0, 1, -1]
+              ],
+              "R": [
+                [1, 0, 0, 0, 0, 0],
+                [0, 1, 0, 0, 0, 0],
+                [0, 0, 0, 0, 0, 1],
+                [0, 0, 1, 0, 0, 0],
+                [0, 0, 0, 1, 0, 0],
+                [0, 0, 0, 0, 1, 0]
+              ],
+              "child": {"op": "Atom", "ref": "3x4x6@c1978684ff0f1dfec470f9b9e468e0874af004bc698ade1ebde8ecd21a160447"}
+            },
+            {"op": "Atom", "ref": "2x4x5@6216e1524c45656324cbdfd4107eab950cdff4a85a8c97d03d92c1adf609a69f"},
+            {"op": "Atom", "ref": "3x4x5@81f2a2f4fce1e66b1e6b993511f2e0d678f6f6c8948eef4f102cc4c04989bfba"},
+            {"op": "Atom", "ref": "2x4x6@573a23f06416ea9029fc79711540c0f9d3718ee43b8ac78d3c33fb6cb7dc5d86"}
+          ]
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=e9e2bb395b218fa5e729f4697a0f910bf98bbb7a,path=schemes/rectangular_windows/5x8x18_m468_Q.json.gz,sha256=9bc4ef7af0e85dc256210b5f25aa85d59b8a7b6698cdf767c524cd2b3fac7f4f)"}
+  },
+  "n": [5, 8, 29],
+  "m": 778,
+  "hash": "da9b5a8b83ce54f5a61fe3c2a312653e6470e8876a0a583c47067868ed639dfa",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 14696,
+  "has_buds": true,
+  "buds": "42×U⟨1,1,2⟩ + 2×U⟨1,1,3⟩ + 1×V⟨2,1,1⟩ + 10×W⟨1,2,1⟩ + 666×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 2, "2": 42},
+    "V": {"2": 3},
+    "W": {"2": 11}
+  },
+  "projection_margin": 72,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

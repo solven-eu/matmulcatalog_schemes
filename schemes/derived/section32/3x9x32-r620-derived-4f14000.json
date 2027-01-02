@@ -1,0 +1,52 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(KronProduct(naive-1x1x3, OrientAs(3x3x6, ⟨3,6,3⟩)), ⟨3,9,6⟩), 3x9x26)",
+  "lineage_compact": "naive-1x1x3 ⊗ 3x3x6→⟨3,6,3⟩→⟨3,9,6⟩ +p 3x9x26",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 9,
+      "p": 6,
+      "axisMap": "npm",
+      "child": {
+        "op": "KronProduct",
+        "outer": {"op": "Atom", "ref": "naive-1x1x3"},
+        "inner": {
+          "op": "OrientAs",
+          "n": 3,
+          "m": 6,
+          "p": 3,
+          "axisMap": "mpn",
+          "child": {"op": "Atom", "ref": "3x3x6@d246191"}
+        }
+      }
+    },
+    "right": {"op": "Atom", "ref": "3x9x26@f7e8a9ed0ae86ef567f5352cf8fd6adac5d1e6d50fd249c28625622dff305abd"}
+  },
+  "n": [3, 9, 32],
+  "m": 620,
+  "hash": "4f140000d8356dbb12db3367e0ec98b1b735005136e3c3552fbf2b1b4ede2a7c",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 13615,
+  "has_buds": true,
+  "buds": "155×U⟨1,1,2⟩ + 1×U⟨1,1,3⟩ + 1×U⟨1,1,4⟩ + 303×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 1, "3": 1, "2": 155},
+    "V": {},
+    "W": {"3": 80}
+  },
+  "projection_margin": 50,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

@@ -1,0 +1,47 @@
+{
+  "lineage_str": "ConcatCols(OrientAs(Project(3x3x7, keepN=[0, 1, 2], keepM=[0, 1, 2], keepP=[1, 2, 3, 4, 5, 6]), ⟨3,6,3⟩), 3x6x18)",
+  "lineage_compact": "3x3x7 ∖[||0]→⟨3,6,3⟩ +p 3x6x18",
+  "lineage": {
+    "op": "ConcatCols",
+    "left": {
+      "op": "OrientAs",
+      "n": 3,
+      "m": 6,
+      "p": 3,
+      "axisMap": "mpn",
+      "child": {
+        "op": "Project",
+        "keepN": [0, 1, 2],
+        "keepM": [0, 1, 2],
+        "keepP": [1, 2, 3, 4, 5, 6],
+        "child": {"op": "Atom", "ref": "3x3x7@00460b6"}
+      }
+    },
+    "right": {"op": "Atom", "ref": "3x6x18@bc8800f7db4c09f8be24bb5ac5b43114099efb163f260607a11cf66f7a9a822b"}
+  },
+  "n": [3, 6, 21],
+  "m": 276,
+  "hash": "ab8dbbfdffa2ecedd3503bbec63ca2fe2ffcc38a57e68b640cc73c44900b312f",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 3991,
+  "has_buds": true,
+  "buds": "20×U⟨1,1,2⟩ + 3×U⟨1,1,3⟩ + 227×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"3": 3, "2": 20},
+    "V": {},
+    "W": {}
+  },
+  "projection_margin": 34,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}

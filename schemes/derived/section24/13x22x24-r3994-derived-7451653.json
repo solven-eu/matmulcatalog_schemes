@@ -1,0 +1,34 @@
+{
+  "lineage_str": "ConcatRows(Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x22x24-r1306.json,sha256=b311e0044321a8d0476738f46645353412c1cd5af9590230fac2b66a03589ca5), Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=eec185e189d809d7a97093c2936d3ff221139418,path=schemes/balanced/9x22x24_m2688_Q.json.gz,sha256=9cef4ed8009dfa84279ed028112c154fd27e2a6c8e9f8e929c7d6a706338e6db))",
+  "lineage_compact": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x22x24-r1306.json,sha256=b311e0044321a8d0476738f46645353412c1cd5af9590230fac2b66a03589ca5) +n Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=eec185e189d809d7a97093c2936d3ff221139418,path=schemes/balanced/9x22x24_m2688_Q.json.gz,sha256=9cef4ed8009dfa84279ed028112c154fd27e2a6c8e9f8e929c7d6a706338e6db)",
+  "lineage": {
+    "op": "ConcatRows",
+    "top": {"op": "Atom", "ref": "Upstream(repo=avivorly/matmul-explicit-schemes,class=Q,commit=5409bc96ac7af970e59cacd66c7bc1a17c6e843f,path=r13/4x22x24-r1306.json,sha256=b311e0044321a8d0476738f46645353412c1cd5af9590230fac2b66a03589ca5)"},
+    "bottom": {"op": "Atom", "ref": "Upstream(repo=compxed/fmm-4x4x6,class=Q,commit=eec185e189d809d7a97093c2936d3ff221139418,path=schemes/balanced/9x22x24_m2688_Q.json.gz,sha256=9cef4ed8009dfa84279ed028112c154fd27e2a6c8e9f8e929c7d6a706338e6db)"}
+  },
+  "n": [13, 22, 24],
+  "m": 3994,
+  "hash": "74516533936b79441e2203ba3d40b70a05a57e3866c8e8da949035761518d994",
+  "fields": [
+    "F3",
+    "Q",
+    "R",
+    "C"
+  ],
+  "fields_not": [
+    "F2",
+    "Z"
+  ],
+  "additions": 624633,
+  "has_buds": true,
+  "buds": "9×U⟨1,1,2⟩ + 7×U⟨1,1,3⟩ + 5×U⟨1,1,4⟩ + 5×V⟨2,1,1⟩ + 4×V⟨3,1,1⟩ + 3913×⟨1,1,1⟩",
+  "bud_classes": {
+    "U": {"4": 5, "3": 7, "2": 9},
+    "V": {"4": 1, "3": 4, "2": 7},
+    "W": {"2": 2}
+  },
+  "projection_margin": 134,
+  "mergeable_products": 0,
+  "contribution": {"found": "2027-01-01"},
+  "scheme_type": "stub"
+}
